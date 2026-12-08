@@ -1,60 +1,20 @@
-Rodada de 08/12/2026, 00:22:29
+Rodada de 08/12/2026, 00:31:25
 
-Coleta: 61 de 61 feeds responderam, 2083 itens.
-Filtro: 60 manchetes de mercado em fonte confiável. Fora: 663 antigas, 1144 já vistas, 146 de fonte não confiável, 43 sem relação com negociação.
-+ ATUALIZA  David Neres → Palmeiras [negociação] Super Rádio Tupi: "Palmeiras avança para fechar a contratação de David Neres do Napoli"
-+ ATUALIZA  Robert Renan → Vasco [acerto] Estadão: "Vasco acerta contratação do zagueiro Robert Renan e faz acordo até o final de 2030"
-+ ATUALIZA  David Neres → Palmeiras [sondagem] Rádio Itatiaia: "Palmeiras estuda contratar David Neres, que tem interesse de voltar ao Brasil"
-+ ATUALIZA  Cuiabano → Vasco [negociação] NetVasco: "Nottingham Forest está propenso a aceitar a proposta do Vasco por Cuiabano"
+· feed fora do ar (ge rbb): This operation was aborted
+· feed fora do ar (ge cfc): This operation was aborted
+· feed fora do ar (ge for): This operation was aborted
+· feed fora do ar (ge juv): This operation was aborted
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 42 de 61 feeds responderam, 1367 itens.
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 662 antigas, 682 já vistas, 10 de fonte não confiável, 8 sem relação com negociação.
 … AGUARDA  Josué: Coritiba → Athletico-PR: só bandab.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Andrés Gómez: Vasco → Nottingham Forest: só netvasco.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Lescano: Vasco → Benfica: só br.bolavip.com noticiou; espero uma segunda fonte.
-★ NOVA      André Carrillo: Corinthians → Vasco [sondagem] 1 fonte: "Vasco faz consulta por André Carrillo, que deve deixar o Corinthians"
-… AGUARDA  Telasco Segovia: Inter Miami → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Tiago Volpi: Bragantino → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-41 manchetes de mercado ficaram de fora por falta de dado:
-   (assunto de técnico, dirigente ou fora de campo) ge: "Atlético-MG mira saída de atletas caros sem protagonismo e planeja mais espaço para base"
-   (sem clube de origem) ge: "Náutico encaminha acerto com zagueiro Anderson Jesus, ex-Vila Nova"
-   (não identifiquei o jogador) ge: "Cruzeiro negocia para mandar jogos do Mineiro no Independência"
-   (não identifiquei o jogador) Terra: "Palmeiras negocia contrato com meia até 2030"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "São Paulo quer jogador importante do Santos"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Santos negocia com jogador do Botafogo; Vasco fecha com goleiro"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "São Paulo assina com lateral-esquerdo; Santos recebe proposta absurda"
-   (não identifiquei o jogador) CNN Brasil: "São Paulo encaminha ex-Palmeiras para departamento de futebol"
-   (sem clube de destino) ge: "Avaí contrata meia Denner Melz"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Cruzeiro quer contratar jogador do Vasco da Gama"
-   (sem clube de destino) Bolavip: "Neymar pede permanência de Rollheiser e meia deve ficar no Santos em 2027"
-   (não identifiquei o jogador) Terra: "Atacante ex-Botafogo é oferecido ao Palmeiras e passa a ser tratado como "plano A""
-   (não identifiquei o jogador) Terra: "Santos monta operação para tentar contratar Danilo, do Botafogo"
-   (sem clube de destino) Terra: "Francis Amuzu aguarda proposta do Grêmio para ficar em 2027"
-   (não identifiquei o jogador) Banda B: "Odair pede reforços e Athletico já demonstra interesses no mercado para 2027"
-   (não identifiquei o jogador) Futebol Baiano: "Especulado no Bahia, atacante do Ceará pede rescisão na Justiça"
-   (não identifiquei o jogador) Coluna do Fla: "Juventude encaminha contratação de ex-atacante do Flamengo"
-   (não identifiquei o jogador) ge: "Palmeiras busca contratação de ponta e quer segurar argentinos pelo menos até o meio de 2027"
-   (sem clube de destino) Super Rádio Tupi: "Santos prepara oferta milionária por Danilo com apoio de Neymar"
-   (não identifiquei o jogador) Meu Timão: "Craque do Brasileirão de 2026 relembra negociação frustrada para defender o Corinthians"
-   (não identifiquei o jogador) Correio Braziliense: "Com cofres cheios, Vasco já tem uma nova contratação que deseja fazer e destaque do River Plate está na mira"
-   (sem clube de destino) O Povo: "Ceará anuncia contratação do goleiro Igor Bohn, ex-Avaí, para 2027"
-   (sem clube de origem) Correio Braziliense: "Vasco confirma contratação de Carlos Vinicius após vice do Grêmio; atacante chega com marca expressiva de gols"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atlético-MG fica perto de reforço; Craque do Cruzeiro é alvo do Bayern"
-   (não identifiquei o jogador) UOL: "Tarcísio diz que direita 'provavelmente' apoiaria reforma do Judiciário proposta pelo PT"
-   (sem clube de origem) Terra: "Santos tenta a contratação de Danilo com proposta expressiva ao Botafogo"
-   (assunto de técnico, dirigente ou fora de campo) Mais Goiás: "Vila Nova amplia programa de sócio-torcedor e anuncia novos valores para 2027; conheça os planos"
-   (não identifiquei o jogador) ge: "Vila Nova abre 1.500 vagas para novos sócios-torcedores e anuncia reajuste após acesso"
-   (sem clube de origem) Estadão: "Santos negocia com o Botafogo e avança por contratação de Danilo, jogador da seleção brasileira"
-   (sem clube de destino) Vasco Notícias: "Vasco admite negociar Brenner caso receba uma proposta vantajosa"
-   (não identifiquei o jogador) Estadão: "Conheça a definição de alimentos ultraprocessados proposta pelos EUA"
-   (sem clube de destino) Terra: "Jair não aceita proposta e volante deixará o Vasco em 2027"
-   (não identifiquei o jogador) Bem Paraná: "De volta à Sul-Americana, Coritiba observa atacante argentino e ponta equatoriano"
-   (sem clube de origem) NSC Total: "Campeão mundial pelo Corinthians, volante Ralf acerta com novo time para 2027"
-   (não identifiquei o jogador) Terra: "Thaciano entra no radar do São Paulo"
-   (não identifiquei o jogador) O Tempo: "América contrata goleiro que atuou no futebol italiano e já foi bicampeão da Série C"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Cruzeiro tem volante disputado por gigantes europeus; Atlético-MG quer zagueiro"
-   (não identifiquei o jogador) Terra: "Vasco sonda meia do Corinthians, mas encontra concorrência de outras dois clubes da Série A"
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Futebol árabe quer jogador do Corinthians; Atlético de Madrid encaminha chegada de brasileiro"
+   (sem clube de destino) Boa Informação: "Marília contrata Pedro Estevam da Ferroviária para Paulistão A2"
+   (não identifiquei o jogador) O Povo: "Ceará anuncia contratação do atacante cabo-verdiano Berto, ex-Operário, para 2027"
    (sem clube de origem) Goal: "São Paulo avança por Cícero Souza e prepara reforço para a estrutura do futebol"
-   (não identifiquei o jogador) Terra: "Vasco abre a porta de saída, e Coritiba mira atacante"
 
-Fontes fora da lista de confiáveis (ignoradas): paponacolina.com.br (6), fogaonet.com (4), diariodegoias.com.br (3), tvfoco.uai.com.br (3), saopaulo.blog (3), imprensa24h.com.br (3), supervasco.com (3), opopular.com.br (3), spacemoney.com.br (3), brasileirao.com.br (3), poder360.com.br (2), daqui.opopular.com.br (2), avantemeutricolor.com.br (2), boca.com.br (2), esportegoiano.com.br (2), abcdjornal.com.br (2), diariodepernambuco.com.br (2), santistas.net (2), netfla.com.br (2), diregional.com.br (2), spfc.net (2), portalhortolandia.com.br (2), tmc.com.br (2), tnsul.com (2), rede98.com.br (2)
+Fontes fora da lista de confiáveis (ignoradas): tmc.com.br (2), futebolinterior.com.br (1), pensarpiaui.com (1), vavel.com (1), galaticosonline.com (1), paponacolina.com.br (1), portaln10.com.br (1), gazetaweb.com (1), obairrista.news (1)
 
-Resultado: 1 negociações novas, 4 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
