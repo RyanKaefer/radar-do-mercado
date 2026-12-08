@@ -5,7 +5,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { baixar, lerFeed, UA } from './rss.mjs';
 import { lerSite, RAIZ } from './site.mjs';
-import { CONFIAVEIS, CORES, feeds } from './fontes.mjs';
+import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
+import { coletarX } from './x.mjs';
 import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 
@@ -40,8 +41,19 @@ const externos = [...new Set([...Object.keys(site.EXT), ...site.R.flatMap(r => [
 const confiaveis = new Map();
 for (const j of site.J) if (/\./.test(j.h) && !j.h.startsWith('@')) confiaveis.set(j.h.replace(/^www\./, ''), { n: j.n, w: j.w, role: j.role, net: j.net, c: j.c, url: j.url });
 for (const [h, [n, w, role]] of Object.entries(CONFIAVEIS)) if (!confiaveis.has(h)) confiaveis.set(h, { n, w, role, net: 'Portal', url: `https://${h}/` });
-const hostDe = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
+// contas do X confiáveis = as que o site já usa como fonte ("@conta") + a lista do motor
+const contasX = new Map();
+for (const j of site.J) if (j.h.startsWith('@')) contasX.set(j.h.toLowerCase(), { h: j.h, n: j.n, w: j.w, role: j.role, net: 'X', c: j.c, url: j.url });
+for (const [h, [n, w, role]] of Object.entries(CONTAS_X)) if (!contasX.has(h.toLowerCase())) contasX.set(h.toLowerCase(), { h, n, w, role, net: 'X', url: 'https://x.com/' + h.slice(1) });
+const hostDe = u => {
+  try {
+    const l = new URL(u), host = l.hostname.replace(/^www\./, '');
+    if (host === 'x.com' || host === 'twitter.com') { const c = '@' + l.pathname.split('/')[1].toLowerCase(); return contasX.get(c)?.h || c; }
+    return host;
+  } catch { return ''; }
+};
 function fonteDe(host) {
+  if (host.startsWith('@')) return contasX.get(host.toLowerCase()) || null;
   if (confiaveis.has(host)) return { h: host, ...confiaveis.get(host) };
   for (const [h, f] of confiaveis) if (host.endsWith('.' + h)) return { h, ...f };
   return null;
@@ -85,6 +97,7 @@ async function coletar() {
   }
   await Promise.all([trabalhador(), trabalhador(), trabalhador()]);
   diz(`Coleta: ${okFeeds} de ${lista.length} feeds responderam, ${itens.length} itens.`);
+  itens.push(...await coletarX(estado, [...contasX.values()].map(c => c.h.slice(1)), diz));
   return itens;
 }
 
@@ -130,7 +143,7 @@ async function fotoDoElenco(clube, nome, k) {
 /** A matéria existe mesmo? 404/410/erro de servidor derrubam; 403/429 são só bloqueio a robô e passam. */
 const vivos = new Map();
 async function linkVivo(url) {
-  if (/news\.google\.com/.test(url)) return true;
+  if (/news\.google\.com|^https:\/\/x\.com\//.test(url)) return true;   // post do X veio da API oficial: existe
   if (vivos.has(url)) return vivos.get(url);
   let ok = false;
   try {
@@ -156,7 +169,7 @@ const vistosTit = new Set();
 const candidatos = [];   // {item, fonte, e, existente?} ou novo
 const cont = { velho: 0, visto: 0, fonte: 0, ruido: 0 };
 const ignoradasFonte = new Map();
-const ordem = { ge: 0, feed: 1, bing: 2, google: 3 };
+const ordem = { ge: 0, x: 1, feed: 2, bing: 3, google: 4 };
 itens.sort((a, b) => ordem[a.tipo] - ordem[b.tipo] || (a.data || 0) - (b.data || 0));
 
 for (const it of itens) {

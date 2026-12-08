@@ -60,4 +60,14 @@ ok('valor R$', () => assert.equal(valor('Negócio de R$ 100 milhões'), 'R$ 100 
 ok('texto não copia manchete', () => { const t = 'Vasco faz proposta de € 6 milhões por Kaio César'; const s = redigir({ st: 1, jogador: 'Kaio César', de: 'Corinthians', para: 'Vasco', titulo: t }); assert.notEqual(s, t); assert.match(s, /Vasco fez proposta por Kaio César, do Corinthians\. Valor citado: € 6 mi\./); });
 ok('chave livre', () => assert.equal(chave('Eduardo Ribeiro', new Set(['rib'])), 'edu'));
 
+// --- X (API oficial) ---
+const { consultas, lerResposta, textoDoPost } = await import('./x.mjs');
+const CONTAS = ['geglobo', 'lancenet', 'SportsCenterBR', 'novaesrocha1', 'futebol_info', 'newscolina', 'fla_infos', 'EuroFootballRu', 'TMtr_news', 'GremioTimeLine', 'venecasagrande', 'jorgenicola', 'UOLEsporte', 'ESPNBrasil', 'gazetaesportiva', 'TNTSportsBR'];
+ok('X: consultas cabem no limite e cobrem todas as contas', () => { const Q = consultas(CONTAS); assert.ok(Q.every(q => q.length <= 480)); for (const c of CONTAS) assert.ok(Q.some(q => q.includes('from:' + c + ' ') || q.includes('from:' + c + ')'))); });
+ok('X: consulta exclui retweet e resposta', () => assert.match(consultas(['geglobo'])[0], /-is:retweet -is:reply$/));
+ok('X: limpa link, emoji e arroba', () => assert.equal(textoDoPost('🚨 Vasco fecha a contratação de Carlos Vinícius para 2027 ⚫⚪ @VascodaGama #Vasco https://t.co/abc'), 'Vasco fecha a contratação de Carlos Vinícius para 2027 VascodaGama Vasco'));
+const RESP = { data: [{ id: '2123475210775261539', author_id: '9', created_at: '2026-11-19T18:00:00.000Z', text: 'Vasco fecha a contratação de Carlos Vinícius para 2027 https://t.co/x' }], includes: { users: [{ id: '9', username: 'geglobo', name: 'ge' }] } };
+ok('X: resposta vira item do coletor', () => { const [i] = lerResposta(RESP); assert.equal(i.host, '@geglobo'); assert.equal(i.link, 'https://x.com/geglobo/status/2123475210775261539'); assert.equal(i.tipo, 'x'); assert.equal(estagio(i.titulo).st, 3); assert.deepEqual(clubesNoTitulo(i.titulo), ['vas']); });
+ok('X: resposta vazia', () => assert.deepEqual(lerResposta({ meta: { result_count: 0 } }), []));
+
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);

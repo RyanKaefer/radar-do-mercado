@@ -41,7 +41,18 @@ export const CONFIAVEIS = {
   'arenarubronegra.com': ['Arena Rubro-Negra', 20, 'Site de notícias do Vitória'],
 };
 
-export const CORES = ['#6d28d9', '#1e40af', '#b91c1c', '#0891b2', '#475569', '#15803d', '#c2410c', '#be185d', '#0f766e', '#7c3aed'];
+// Contas do X seguidas além das que o site já usa como fonte. Mesma escala de peso.
+// Conta que não existir simplesmente não devolve nada (e não custa nada).
+export const CONTAS_X = {
+  '@venecasagrande': ['Venê Casagrande', 30, 'Jornalista'],
+  '@jorgenicola': ['Jorge Nicola', 30, 'Jornalista'],
+  '@UOLEsporte': ['UOL Esporte', 36, 'Portal nacional, no X'],
+  '@ESPNBrasil': ['ESPN Brasil', 36, 'Canal esportivo, no X'],
+  '@gazetaesportiva': ['Gazeta Esportiva', 36, 'Jornal esportivo, no X'],
+  '@TNTSportsBR': ['TNT Sports Brasil', 36, 'Canal esportivo, no X'],
+};
+
+export const CORES =['#6d28d9', '#1e40af', '#b91c1c', '#0891b2', '#475569', '#15803d', '#c2410c', '#be185d', '#0f766e', '#7c3aed'];
 
 // Caminho de cada clube no ge (feed próprio, com link real e foto da matéria)
 export const GE = {

@@ -29,6 +29,10 @@ jobs:
       - name: Testar o motor
         run: node ferramentas/radar/teste.mjs
       - name: Coletar, validar e publicar
+        env:
+          # Chave da API oficial do X (segredo do repositório). Sem ela, a rodada usa só os portais.
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_MAX_POSTS_MES: ${{ vars.X_MAX_POSTS_MES }}
         run: node ferramentas/radar/rodar.mjs
       - name: Gravar o resultado no repositório
         run: |
