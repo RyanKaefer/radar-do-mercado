@@ -1,20 +1,25 @@
-Rodada de 08/12/2026, 00:31:25
+Rodada de 08/12/2026, 00:44:43
 
-· feed fora do ar (ge rbb): This operation was aborted
-· feed fora do ar (ge cfc): This operation was aborted
-· feed fora do ar (ge for): This operation was aborted
-· feed fora do ar (ge juv): This operation was aborted
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 42 de 61 feeds responderam, 1367 itens.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 662 antigas, 682 já vistas, 10 de fonte não confiável, 8 sem relação com negociação.
+Coleta: 61 de 61 feeds responderam, 2134 itens.
+· X: sem chave da API oficial configurada; rodada só com portais.
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 664 antigas, 1401 já vistas, 41 de fonte não confiável, 12 sem relação com negociação.
++ ATUALIZA  Cuiabano → Vasco [negociação] Lance!: "Vasco acelera negociação para comprar Cuiabano e tenta reduzir valor junto ao Nottingham Forest"
 … AGUARDA  Josué: Coritiba → Athletico-PR: só bandab.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Andrés Gómez: Vasco → Nottingham Forest: só netvasco.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Lescano: Vasco → Benfica: só br.bolavip.com noticiou; espero uma segunda fonte.
+… AGUARDA  Telasco Segovia: Inter Miami → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Tiago Volpi: Bragantino → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Futebol árabe quer jogador do Corinthians; Atlético de Madrid encaminha chegada de brasileiro"
-   (sem clube de destino) Boa Informação: "Marília contrata Pedro Estevam da Ferroviária para Paulistão A2"
-   (não identifiquei o jogador) O Povo: "Ceará anuncia contratação do atacante cabo-verdiano Berto, ex-Operário, para 2027"
-   (sem clube de origem) Goal: "São Paulo avança por Cícero Souza e prepara reforço para a estrutura do futebol"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Avaí anuncia goleiro Thiago Rodrigues como primeiro reforço para 2027"
+   (não identifiquei o jogador) Correio Braziliense: "Direita espanhola negocia aliança com extrema-direita contra imigrantes"
+   (sem clube de destino) O Tempo: "América anuncia a contratação do zagueiro Carlão para a temporada de 2027"
+   (sem clube de destino) Rádio Itatiaia: "América anuncia contratação de Carlão para a disputa da Série C em 2027"
+   (não identifiquei o jogador) ge: "América-MG anuncia contratação de zagueiro que estava no futebol paulista"
+   (sem clube de origem) Estadão: "Santos negocia com o Botafogo e avança por contratação de Danilo, jogador da seleção brasileira"
+   (sem clube de destino) Terra: "Jacy, do Coritiba, entra na mira de clubes da Série A"
+   (sem clube de origem) NetVasco: "Vasco tem proposta de clube da Série A por Spinelli"
 
-Fontes fora da lista de confiáveis (ignoradas): tmc.com.br (2), futebolinterior.com.br (1), pensarpiaui.com (1), vavel.com (1), galaticosonline.com (1), paponacolina.com.br (1), portaln10.com.br (1), gazetaweb.com (1), obairrista.news (1)
+Fontes fora da lista de confiáveis (ignoradas): folhavitoria.com.br (6), vitorianews.com.br (3), twaslnews1.twaslnews.com (2), bnews.com.br (2), netfla.com.br (2), arede.info (2), tvfoco.uai.com.br (1), sistemampa.com.br (1), lupa1.com.br (1), galaticosonline.com (1), deolhonacidade.net (1), meuvitoria.com.br (1), cnnportugal.iol.pt (1), observatoriodatv.com.br (1), terrabrasilnoticias.com (1), comprerural.com (1), trbn.com.br (1), record.pt (1), eshoje.com.br (1), aratuon.com.br (1), ogol.com.br (1), portaldoholanda.com.br (1), 7segundos.com.br (1), radiocom.org.br (1), spfc.net (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 5 aguardando.
