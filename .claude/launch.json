@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "radar",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["ferramentas/serve.js", "."],
+      "port": 8765
+    }
+  ]
+}

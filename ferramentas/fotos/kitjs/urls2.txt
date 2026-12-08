@@ -1,0 +1,11 @@
+and https://www.lance.com.br/corinthians/corinthians-recebe-proposta-milionaria-do-napoli-pelo-volante-andre.html
+and https://www.meutimao.com.br/noticias-do-corinthians/545532/corinthians-recebe-proposta-do-futebol-italiano-por-andre
+and https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-napoli-andre-volante-15-milhoes-euros/
+and https://www.lance.com.br/corinthians/juventus-faz-proposta-milionario-por-andre-volante-do-corinthians.html
+and https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-milionaria-juventus-andre/
+vit https://www.fogaonet.com/noticias-do-botafogo/vitinho-vibra-com-vitoria-do-botafogo-estamos-no-caminho-certo-esperamos-fazer-um-grande-ano/
+vit https://www.fogaonet.com/noticias-do-botafogo/vitinho-celebra-marca-100-jogos-botafogo-clube-me-abriu-portas-proporcionou-momentos-maravilhosos-sou-grato/
+vit https://www.fogaonet.com/noticias-do-botafogo/vitinho-critica-atuacao-botafogo-volta-intervalo/
+vit https://www.lance.com.br/botafogo/barboza-e-vitinho-brilham-em-noite-pouco-inspirada-do-botafogo.html
+vit https://www.fogaonet.com/noticias-do-botafogo/vitinho-mantem-pes-no-chao-vitoria-botafogo-nao-podemos-tomar-gols-tomamos-objetivo-maior/
+jvi https://www.terra.com.br/esportes/vasco/vasco-pode-buscar-mais-um-reforco-em-sao-paulo,68835963ba789d3b96f7777ef545c969u3wnk1v4.html

@@ -1,0 +1,9 @@
+ner https://www.lance.com.br/futebol-internacional/david-neres-brilha-napoli-vence-bologna-e-conquista-a-supercopa-da-italia.html
+ner https://www.terra.com.br/esportes/arabia-saudita/napoli-vence-bologna-com-dois-gols-de-david-neres-e-conquista-supercopa-da-italia,c9a69ce8b1effd34fd18ef0aaf68dc77evb2yds9.html
+ner https://www.terra.com.br/esportes/futebol/napoli-ganha-pela-3-vez-a-supercopa-da-italia-ao-derrotar-o-bologna-com-dois-gols-de-david-neres,e97f6250cf951ab1b2a9feb9e1d18550kplm6byd.html
+ner https://www.terra.com.br/esportes/futebol/internacional/equipes/milan/david-neres-marca-napoli-vence-o-milan-e-avanca-a-final-da-supercopa-da-italia,27c744525f30fbb7fbb522a1651bd8406j3kj93v.html
+ner https://www.terra.com.br/esportes/com-gol-de-david-neres-napoli-vence-o-como-e-abre-vantagem-na-lideranca-do-italiano,a9750c8121711715dd9ccb4d7d01a15ei9e5zxdp.html
+ner https://www.terra.com.br/esportes/com-gol-de-brasileiro-napoli-derrota-como-e-mantem-lideranca,782cabc4eae95fdd1b69a4c200ff1289twj3pcc3.html
+ner https://www.terra.com.br/esportes/sao-paulo/dois-clubes-brasileiros-procuram-empresario-de-david-neres-ex-sao-paulo-para-2027,75ecbce2bbf8bbc94beb5658927eabc723q686iw.html
+ner https://www.lance.com.br/futebol-internacional/na-briga-pelo-titulo-napoli-perde-david-neres-por-lesao.html
+ner https://www.terra.com.br/esportes/david-neres-passa-por-cirurgia-e-seguira-desfalcando-napoli,d1b30013ece99ce651ccd78d918cabe44upr6vcc.html

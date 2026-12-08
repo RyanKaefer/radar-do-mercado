@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar do Mercado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;500;600;700;800&family=Sofia+Sans+Extra+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
+<style>
+/* VOICE clube de torcedor, no estilo da referência, em versão escura: preto, grafite e um vermelho forte
+   IDEA o anúncio de reforço: o escudo do clube de destino em destaque, como capa
+   PICTURE escudos estilizados nas cores e padrões de cada clube; destaque em círculo na cor do clube de destino
+   COLOUR fundo grafite quase preto, texto claro, vermelho #d4143a; quente vermelho, morna âmbar, fria azul, confirmada verde
+   TYPE Sofia Sans Extra Condensed (títulos, menus, botões em caixa alta) + Sofia Sans
+   LAYOUT menu fino, faixa preta e vermelha, seções numeradas, painéis de borda fina; no celular, abas embaixo */
+:root{color-scheme:dark;--bg:#0d0d0f;--surf:#17171a;--card:#141417;--ink:#f2f2f2;--mut:#a1a1a8;--line:#2a2a2f;--rt:#2c2c31;--red:#d4143a;--on:#ffffff;--rink:color-mix(in srgb,var(--red) 62%,#fff);--blk:#050506}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;letter-spacing:-.005em;margin:0;text-transform:uppercase}
+a{color:var(--rink)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px,env(safe-area-inset-left))}
+.t0{--c:#e4002b;--ct:#ff6b7f}.t1{--c:#f2a900;--ct:#ffc94d}.t2{--c:#2f6fdf;--ct:#86b4ff}.t3{--c:#14a452;--ct:#4fd88a}
+.hdr{position:sticky;top:0;z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:22px;height:62px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo .lw{font:italic 900 32px/1 "Sofia Sans Extra Condensed",sans-serif;color:var(--red);letter-spacing:-.01em;transform:skewX(-6deg)}
+.logo .lt{padding:3px 6px;border:1.5px solid currentColor;border-radius:4px;font:800 12px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.nav{display:flex;align-self:stretch}
+.nav a{display:flex;align-items:center;padding:0 11px;border-bottom:3px solid transparent;color:var(--ink);font:700 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none}
+.nav a:hover{color:var(--rink)}
+.nav a[aria-current]{border-color:var(--red)}
+.srch{position:relative;margin-inline-start:auto}
+.srch svg{position:absolute;left:11px;top:11px;color:var(--mut)}
+.srch input{width:230px;height:40px;padding:0 12px 0 36px;border:1px solid var(--line);border-radius:999px;background:var(--surf);color:var(--ink);font:16px "Sofia Sans",sans-serif}
+.mybtn{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;white-space:nowrap}
+.mybtn.pick{padding:0 16px;border-color:var(--red);background:var(--red);color:var(--on);border-radius:8px}
+.strip{display:grid;grid-template-columns:1fr 1fr;color:#fff;font:700 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.strip div{display:flex;align-items:center;gap:10px;padding:9px max(4vw,16px);white-space:nowrap;overflow:hidden}
+.strip div:first-child{justify-content:flex-end;background:var(--blk)}
+.strip div:last-child{background:var(--red);color:var(--on)}
+.strip b{font-size:22px;font-weight:900;letter-spacing:0}
+.strip small{font-size:13px;opacity:.75}
+.rail{border-bottom:1px solid var(--line)}
+.rail .wrap{display:flex;gap:2px;overflow-x:auto;padding-block:6px;scrollbar-width:none}
+.rail a{flex:none;display:grid;justify-items:center;gap:2px;width:60px;padding:5px 0 3px;border-radius:10px;color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;letter-spacing:.04em;text-decoration:none}
+.rail a:hover{background:var(--surf);color:var(--ink)}
+.rail a.cur{background:var(--surf);color:var(--ink);box-shadow:inset 0 -3px 0 var(--red)}
+.rail a.me span::after{content:" ♥";color:var(--red)}
+.tabbar{display:none}
+.shirt{display:block;flex:none;overflow:visible}
+.crest{object-fit:contain;filter:drop-shadow(0 0 1px #ffffff66) drop-shadow(0 2px 3px #0009)}
+.crest.sh{filter:none;transform:scale(1.3125)}
+.pf{position:relative;width:min(100%,400px);aspect-ratio:4/5;margin:0;border-radius:24px;overflow:hidden;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--hc) 70%,#fff) 0%,var(--hc) 45%,color-mix(in srgb,var(--hc) 40%,#000) 100%);box-shadow:0 30px 60px -30px #000c}
+.pf .pitch{position:absolute;inset:0;width:100%;height:100%}
+.pf .pimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pf::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 55%,#000c 100%);pointer-events:none}
+.pf .pbadge{position:absolute;left:16px;bottom:14px;z-index:1}
+.pf figcaption{position:absolute;right:14px;bottom:12px;z-index:1;max-width:62%;text-align:right;font-size:11px;line-height:1.3;color:#ffffffb3}
+.pf figcaption a,.fphoto a,.credits a{color:inherit}
+.swr{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:4px 0 16px}
+.swh{display:flex;align-items:center;gap:10px;margin:0;font:900 28px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.swh i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal}
+.swh i svg{width:16px;height:16px}
+.swh i.in{background:#1fb15a24;color:#3ad27a}
+.swh i.out{background:#e0303a24;color:#ff5b63}
+.swh i.out svg{transform:rotate(-45deg)}
+.swh i.in svg{transform:rotate(45deg)}
+.swr a{color:var(--mut);font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;white-space:nowrap}
+.swr a:hover{color:var(--ink)}
+.pgrid+.swr{margin-top:40px}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pcard{position:relative;display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;isolation:isolate;color:#fff;text-decoration:none;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--hc) 70%,#fff) 0%,var(--hc) 45%,color-mix(in srgb,var(--hc) 35%,#000) 100%);box-shadow:inset 0 0 0 1px #ffffff14;transition:transform .25s,box-shadow .25s}
+.pcard>img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:50% 18%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.pcard::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0000 0%,#0000 38%,color-mix(in srgb,var(--hc) 22%,#000000c4) 68%,#000000f2 100%)}
+.pcard::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--hc);box-shadow:0 0 18px var(--hc)}
+.pcard:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hc) 70%,#fff),0 22px 44px -22px var(--hc)}
+.pcard:hover>img{transform:scale(1.05)}
+.pnp{position:absolute;inset:0 0 30%;z-index:-2;display:grid;place-items:center}
+.pst{position:absolute;left:12px;top:12px;padding:6px 9px;border-radius:8px;background:#0000008c;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pov{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:2px 10px;padding:16px 16px 18px}
+.pnm{min-width:0}
+.pnm h3{margin:0;font:900 30px/.92 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.005em;text-shadow:0 2px 14px #0009}
+.pnm small{display:block;margin-top:5px;color:#ffffffb3;font-size:13px}
+.pcf{font:900 42px/.85 "Sofia Sans Extra Condensed",sans-serif;text-shadow:0 2px 14px #0009}
+.pcf i{font-style:normal;font-size:20px;opacity:.75;margin-left:1px}
+.pxf{grid-column:1/-1;display:flex;align-items:center;gap:6px;min-width:0;margin-top:12px;padding-top:11px;border-top:1px solid #ffffff2b;font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#ffffffd9;white-space:nowrap}
+.pxf span{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pxf svg{flex:none;opacity:.7}
+.pxf .crest{flex:none}
+@media(max-width:1060px){.pnm h3{font-size:26px}.pcf{font-size:36px}}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pgrid{gap:10px}.pcard{border-radius:14px}.pov{padding:11px 11px 13px}.pnm h3{font-size:19px}.pcf i{font-size:15px}.pxf{gap:4px;font-size:11.5px}.pxf span{display:none}.pst{left:7px;top:7px;padding:3px 6px;border-radius:6px}.pst .tag{font-size:11px;gap:4px}.pst .tag::before{transform:scale(.8)}.pnm small{display:none}.pcf{font-size:26px}.pxf{margin-top:8px;padding-top:8px}.swh{font-size:23px}.swh i{width:26px;height:26px}.swr a{font-size:12px}}
+.cpl{display:flex;align-items:center;gap:12px}
+.face{flex:none;display:inline-grid;place-items:center;border-radius:50%;object-fit:cover;object-position:50% 22%;background:var(--surf);border:2px solid var(--line);font:800 15px "Sofia Sans Extra Condensed",sans-serif;color:var(--mut)}
+.fphoto{margin:-4px -4px 16px}
+.fphoto img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+.fphoto figcaption{margin-top:6px;font-size:11px;color:var(--mut)}
+.credits{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.credits li{display:flex;align-items:center;gap:12px}
+.credits b{display:block;font-size:14px}
+.credits small{font-size:12px;color:var(--mut)}
+.orig{color:var(--rink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-block:48px}
+.live{display:inline-flex;align-items:center;gap:8px;font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--rink)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red);animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 55%,transparent)}100%{box-shadow:0 0 0 9px transparent}}
+.hero h1{margin:14px 0 16px;font-size:clamp(46px,6.4vw,84px);font-weight:900;line-height:.92;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 .ol{display:block;color:var(--bg);-webkit-text-stroke:3.2px var(--ink);paint-order:stroke fill;letter-spacing:.012em;font-weight:800}
+.hero .meta{margin:0 0 22px;color:var(--mut);font-size:17px}
+.facts{display:flex;flex-wrap:wrap;align-items:center;gap:18px 26px}
+.facts ul{display:grid;gap:5px;margin:0;padding:0;list-style:none;font-size:15px;color:var(--mut)}
+.facts b{color:var(--ink)}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border:1.5px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.pri{background:var(--red);border-color:var(--red);color:var(--on)}
+.btn.pri:hover{filter:brightness(.88)}
+.btn.blk{background:#fff;color:#111;border-color:#fff}
+.ul{font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:2px}
+.ul:hover{color:var(--rink);border-color:var(--rink)}
+.art{display:grid;justify-items:center;gap:16px}
+.disc{position:relative;display:grid;place-items:center;width:min(100%,430px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--hc) 70%,#fff) 0%,var(--hc) 45%,color-mix(in srgb,var(--hc) 45%,#000) 100%);overflow:hidden;box-shadow:0 30px 60px -30px #000c}
+.disc .pitch{position:absolute;inset:0;width:100%;height:100%}
+.disc .big{position:relative;width:72%;height:auto}
+.chipx{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.ring{position:relative;flex:none}
+.ring svg{position:absolute;inset:0}
+.ring>div{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1}
+.ring b{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:900}
+.ring span{display:block;margin-top:3px;font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--ct)}
+.tick{display:flex;align-items:stretch;background:var(--blk);color:#fff;overflow:hidden;border-block:1px solid var(--line);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.tick>b{flex:none;display:flex;align-items:center;padding:12px 18px;background:var(--red);color:var(--on);font-weight:900;z-index:1}
+.tick .tr{flex:1;overflow:hidden}
+.tick .in{display:flex;width:max-content;animation:roll 60s linear infinite}
+.tick .in:hover{animation-play-state:paused}
+.tick a{display:flex;align-items:center;gap:10px;padding:12px 22px;color:#fff;text-decoration:none;white-space:nowrap}
+.tick a::before{content:"✦";color:#ffffff70}
+.tick a em{font-style:normal;color:var(--ct)}
+@keyframes roll{to{transform:translateX(-50%)}}
+.sec{padding-block:48px}
+.sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 20px;margin-bottom:22px}
+.sh h2{display:flex;align-items:baseline;gap:12px;font-size:clamp(32px,3.6vw,42px)}
+.sh h2 .no{font-size:17px;font-weight:900;color:var(--rink)}
+.sh p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.sh .r{display:flex;align-items:center;gap:8px}
+.ib{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer;font-size:18px}
+.ib:hover{border-color:var(--ink)}
+.hs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(min(86%,320px),1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.hs>*{scroll-snap-align:start}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+.card{display:grid;align-content:start;gap:14px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.ctop{display:flex;align-items:center;gap:12px}
+.xfer{display:flex;align-items:center;gap:4px;color:var(--mut)}
+.card h3{font-size:26px}
+.sub{margin:3px 0 0;color:var(--mut);font-size:14px}
+.tag{display:inline-flex;align-items:center;gap:6px;padding:0;border-radius:0;background:none;color:var(--ct);font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.tag::before{content:"";flex:none;width:11px;height:11px;margin-top:-2px;--o:#ffffff24;background:linear-gradient(var(--b1,var(--c)),var(--b1,var(--c))) 0 100%/3px 45% no-repeat,linear-gradient(var(--b2,var(--c)),var(--b2,var(--c))) 4px 100%/3px 72% no-repeat,linear-gradient(var(--b3,var(--c)),var(--b3,var(--c))) 8px 100%/3px 100% no-repeat}
+.tag.t1::before{--b3:var(--o)}.tag.t2::before{--b2:var(--o);--b3:var(--o)}
+.org{display:inline-flex;align-items:center;gap:4px;padding:0;color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;vertical-align:middle}
+.org svg{flex:none;width:12px;height:12px}.org.up svg{color:#3ccf7d}
+.org.camp{color:#e9c46a}.org.camp svg{color:#f2b630}
+.trk{display:grid;gap:6px}
+.trk .bars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.trk i{height:6px;border-radius:3px;background:var(--rt)}
+.trk i.on{background:var(--c)}
+.trk .lb{display:flex;justify-content:space-between;gap:8px;color:var(--mut);font-size:13px}
+.trk .lb b{color:var(--ink)}
+.q{display:flex;gap:10px;padding:12px;border-radius:10px;background:var(--surf)}
+.q p{margin:0;font-size:15px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.q small{display:block;margin-bottom:2px;color:var(--mut);font-size:13px}
+.q small b{color:var(--ink)}
+.av{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--avc,#333);color:#fff;font-weight:800;font-size:13px}
+.cfoot{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cfoot b{font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.promo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:14px;color:#111;text-decoration:none}
+.pc h3{font-size:26px}
+.pc p{margin:6px 0 10px;font-size:15px;opacity:.85}
+.pc span.go{font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid currentColor}
+.pc.am{background:#fdecc0;border-color:#f1d38a}
+.pc.st{background:repeating-linear-gradient(0deg,var(--red) 0 22px,#111 22px 44px);color:#fff;border-color:#111}
+.pc.st>div{padding:14px;border-radius:10px;background:#111111e6}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:36px;align-items:start}
+.side{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+.row:first-of-type{border-top:1px solid var(--line)}
+.row:hover{background:var(--surf)}
+.row b{display:block;font-size:16px}
+.row small{color:var(--mut);font-size:14px}
+.row .r{display:grid;justify-items:end;gap:4px;font:900 22px "Sofia Sans Extra Condensed",sans-serif}
+.wd{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.wd h3{margin-bottom:14px;font-size:24px}
+.wd .lnk{display:inline-block;margin-top:16px}
+.kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kp div{padding:12px;border-radius:10px;background:var(--surf)}
+.kp b{display:block;font:900 32px/1 "Sofia Sans Extra Condensed",sans-serif}
+.kp span{color:var(--mut);font-size:13px}
+.tm{display:flex;align-items:center;gap:8px;color:inherit;text-decoration:none;font-weight:700}
+.src{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 0;color:inherit;text-decoration:none}
+.src small{display:block;color:var(--mut);font-size:13px}
+.meter{grid-column:2/-1;height:6px;border-radius:3px;background:var(--rt);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:3px;background:var(--red)}
+.ph{border-bottom:1px solid var(--line)}
+.ph .wrap{padding-top:36px}
+.ph .lbl{display:block;margin-bottom:10px;font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--rink)}
+.ph .lbl a{color:var(--mut);text-decoration:none}
+.ph h1{font-size:clamp(40px,5vw,64px);font-weight:900}
+.ph .lede{max-width:66ch;margin:12px 0 0;color:var(--mut);font-size:17px}
+.stabs{display:flex;gap:2px;margin-top:22px;overflow-x:auto;scrollbar-width:none}
+.stabs a,.stabs button{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 14px;border:0;border-bottom:3px solid transparent;background:none;color:var(--mut);font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;white-space:nowrap;cursor:pointer}
+.stabs a:hover,.stabs button:hover{color:var(--ink)}
+.stabs [aria-current],.stabs [aria-pressed=true]{color:var(--ink);border-color:var(--red)}
+.stabs em{font-style:normal;padding:0 8px;border-radius:999px;background:var(--rt);font-size:14px}
+.stabs i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.tb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:20px}
+.fld{height:46px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:16px "Sofia Sans",sans-serif}
+.fld.q{flex:1 1 240px;max-width:380px}
+.cnt{margin-inline-start:auto;color:var(--mut);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px;padding-bottom:48px}
+.empty{grid-column:1/-1;padding:40px 20px;border:2px dashed var(--line);border-radius:14px;color:var(--mut);text-align:center}
+.empty p{margin:0 0 14px}
+.dh{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:20px;padding-block:24px 8px}
+.xf{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:28px 18px;border:1px solid var(--line);border-radius:14px;background:radial-gradient(90% 120% at 50% 40%,#1e1e24 0%,#0a0a0c 100%);color:#fff;overflow:hidden}
+.xf .pitch{position:absolute;inset:0;width:100%;height:100%}
+.xf .sd{position:relative;display:grid;justify-items:center;gap:6px;text-align:center}
+.xf .sd img{width:min(100%,150px);height:auto}
+.xf small{color:#ffffffa0;font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.xf b{font:800 20px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.xf .mid{position:relative;display:grid;justify-items:center;gap:8px;text-align:center}
+.xf .mid strong{font:900 24px "Sofia Sans Extra Condensed",sans-serif}
+.cc2{display:grid;gap:16px;align-content:start;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.cc2 .top{display:flex;align-items:center;gap:18px}
+.cc2 h3{font-size:26px}
+.stk{display:flex;height:12px;border-radius:6px;background:var(--rt);overflow:hidden}
+.stk i{height:100%}
+.leg{display:grid;gap:9px;margin:0;padding:0;list-style:none;font-size:15px}
+.leg li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:10px;align-items:center}
+.leg i{width:12px;height:12px;border-radius:3px}
+.leg small{display:block;color:var(--mut);font-size:13px}
+.leg b{font-variant-numeric:tabular-nums}
+.tl{position:relative;display:grid;gap:18px;margin:0;padding:0 0 0 30px;list-style:none}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-27px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px var(--bg)}
+.tl .when{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px;color:var(--mut);font-size:14px}
+.tl .when b{font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--ink)}
+.post{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.post .ph2{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.post .ph2 b{display:block;font-size:15px}
+.post .ph2 small{color:var(--mut);font-size:13px}
+.post p{margin:12px 0 10px;font-size:17px}
+.rel{margin-inline-start:auto;padding:3px 10px;border-radius:999px;background:var(--surf);font-weight:800;font-size:13px;white-space:nowrap}
+.orig{font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--rink)}
+.facts2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0;font-size:15px}
+.facts2 dt{color:var(--mut)}
+.facts2 dd{margin:0;font-weight:700;text-align:right}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;padding-block:28px 48px}
+.club{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.club:hover{border-color:var(--ink);transform:translateY(-2px)}
+.club.me{box-shadow:inset 0 0 0 2px var(--red)}
+.club h3{font-size:26px}
+.club small{color:var(--mut);font-size:14px}
+.club .pl{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:8px}
+.pill{padding:0;font-weight:700;font-size:13px;color:var(--mut)}
+.ch{background:var(--hc);color:var(--ht);overflow:hidden}
+.ch .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px;align-items:center;padding-block:36px}
+.ch .lbl{margin-bottom:8px;font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.ch .lbl a{color:inherit}
+.ch h1{font-size:clamp(46px,6vw,80px);font-weight:900}
+.ch .stats{display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:16px}
+.ch .stats b{display:block;font:900 34px/1 "Sofia Sans Extra Condensed",sans-serif}
+.ch .stats span{font-size:14px;opacity:.85}
+.ch .btn{border-color:currentColor;color:inherit}
+.ch .btn.on{background:var(--ht);color:var(--hc);border-color:var(--ht)}
+.ch .crest{filter:none}
+.scroll{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tbl th{padding:10px 8px;border-bottom:2px solid var(--ink);color:var(--mut);font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;text-align:right;white-space:nowrap}
+.tbl th:nth-child(2){text-align:left}
+.tbl td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.tbl td.ps{border-left:4px solid var(--z);text-align:center;font-weight:800}
+.tbl td.cl{text-align:left}
+.tbl td.cl .org{margin-left:6px;padding-left:9px;border-left:1px solid var(--line)}
+.tbl tr.me td{background:color-mix(in srgb,var(--red) 12%,transparent)}
+.tbl tbody tr:hover td{background:var(--surf)}
+.zl{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;color:var(--mut);font-size:14px}
+.zl i{display:inline-block;width:12px;height:12px;margin-right:6px;border-radius:3px;background:var(--z);vertical-align:-1px}
+.sim{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:start;padding-block:28px 48px}
+.fxw{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.fxw h3{margin:20px 0 6px;font-size:22px}
+.fx{display:grid;grid-template-columns:minmax(0,1fr) 46px 12px 46px minmax(0,1fr);align-items:center;gap:6px;padding:7px 4px;border-bottom:1px solid var(--line)}
+.fx.me{background:color-mix(in srgb,var(--red) 12%,transparent)}
+.fx .h,.fx .a{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px}
+.fx .h{justify-content:flex-end;text-align:right}
+.fx .x{color:var(--mut);text-align:center}
+.fx input{width:46px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:var(--ink);font:900 22px "Sofia Sans Extra Condensed",sans-serif;text-align:center}
+.cd{display:none}
+.note{margin:14px 0 0;color:var(--mut);font-size:14px}
+.rk{display:grid;grid-template-columns:44px auto minmax(0,1fr) minmax(120px,220px);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.rk .n{font:900 32px "Sofia Sans Extra Condensed",sans-serif;color:var(--rink);text-align:center}
+.rk small{display:block;color:var(--mut);font-size:14px}
+.rk .pc2{display:grid;gap:6px;text-align:right}
+.rk .pc2 b{font:900 26px "Sofia Sans Extra Condensed",sans-serif}
+.foot{background:var(--blk);border-top:1px solid var(--line);color:#ffffffbf;font-size:15px}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px;padding-block:44px}
+.foot h4{margin:0 0 10px;color:#fff;font:800 17px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.foot a{display:block;padding:3px 0;color:#ffffffbf;text-decoration:none}
+.foot a:hover{color:#fff}
+.foot p{margin:10px 0 0;max-width:46ch}
+.ov{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:#000000c0}
+.ov[hidden]{display:none}
+.dlg{width:100%;max-width:760px;max-height:88vh;overflow:auto;padding:26px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink)}
+.dlg h2{font-size:38px;font-weight:900}
+.dlg .lede{margin:8px 0 0;color:var(--mut)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:20px 0}
+.pg button{display:grid;justify-items:center;gap:6px;padding:12px 8px;border:1px solid var(--line);border-radius:12px;background:var(--card);font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer}
+.pg button:hover{border-color:var(--red)}
+@media(max-width:1060px){.two,.dh,.sim{grid-template-columns:minmax(0,1fr)}.srch input{width:170px}.nav a{padding:0 8px}}
+@media(max-width:900px){
+.nav,.srch{display:none}.mybtn{margin-inline-start:auto}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom);background:var(--bg);border-top:1px solid var(--line)}
+.tabbar a{display:grid;justify-items:center;gap:1px;padding:8px 0 7px;color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:0;text-decoration:none;overflow:hidden}
+.tabbar a[aria-current]{color:var(--rink)}
+body{padding-bottom:68px}
+.hero .wrap{grid-template-columns:minmax(0,1fr);padding-block:30px 40px;gap:28px}
+.disc{width:min(80%,340px)}
+.ch .wrap{grid-template-columns:minmax(0,1fr)}
+.promo{grid-template-columns:minmax(0,1fr)}
+.foot .wrap{grid-template-columns:minmax(0,1fr)}
+.rk{grid-template-columns:32px auto minmax(0,1fr)}.rk .pc2{grid-column:2/-1;text-align:left}
+}
+@media(max-width:600px){.strip div{gap:6px;padding:8px 12px}.strip b{font-size:18px}.strip .xh,.strip div small:first-child{display:none}.nm{display:none}.cd{display:inline}.tbl{font-size:13px}.tbl th,.tbl td{padding:8px 4px}.mybtn:not(.pick) span{display:none}.mybtn:not(.pick){padding:0 4px}.xf{padding:20px 8px}.xf .mid strong{font-size:18px}.pc{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.dot,.tick .in{animation:none}.tick .tr{overflow-x:auto}.card,.club{transition:none}.card:hover,.club:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Radar do Mercado, início"><span class="lw">RADAR</span><span class="lt">do mercado</span></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#fontes" data-v="fontes">Fontes</a>
+    </nav>
+    <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="q" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar" autocomplete="off"></label>
+    <button class="mybtn" id="mybtn"></button>
+  </div>
+</header>
+<div class="strip" id="strip"></div>
+<div class="rail"><div class="wrap" id="rail" aria-label="Clubes da Série A 2027"></div></div>
+<main id="view"></main>
+<footer class="foot">
+  <div class="wrap">
+    <div><h4>Radar do Mercado</h4><p>Uma busca automática acompanha jornalistas, setoristas e portais e reúne as notícias de contratação dos 20 clubes da Série A 2027. Cada notícia recebe uma nota de confiança e sempre leva ao post original de quem deu a informação.</p><p>Notícias reais publicadas por Terra, Gazeta Esportiva, Lance!, TMC, Papo na Colina e PIRANOT entre 21/11 e 05/12/2026, sempre com link para a matéria original. A nota de confiança é uma estimativa do site. Fotos dos jogadores: Wikimedia Commons, clubes e veículos de imprensa (créditos na página Fontes). Escudos: Wikimedia Commons e Wikipédia. Confrontos de 2027 são exemplos até a CBF divulgar a tabela.</p></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#fontes">Fontes</a></div>
+    <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Principal">
+  <a href="#inicio" data-v="inicio"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Início</a>
+  <a href="#mercado" data-v="mercado"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg>Mercado</a>
+  <a href="#clubes" data-v="clubes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v7c0 5-3 8-7 10-4-2-7-5-7-10z"/></svg>Clubes</a>
+  <a href="#tabela" data-v="tabela"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16M4 15h16M9 5v14"/></svg>Tabela</a>
+  <a href="#fontes" data-v="fontes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Fontes</a>
+</nav>
+<div class="ov" id="ov" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ovt">
+    <h2 id="ovt">Qual é o seu time do coração?</h2>
+    <p class="lede">O site passa a usar as cores do seu clube, e ele ganha destaque no início, na tabela e no filtro de notícias. Dá para trocar quando quiser.</p>
+    <div class="pg" id="pg"></div>
+    <button class="btn" data-close>Agora não</button>
+  </div>
+</div>
+<script>
+{
+const C=[
+['cap','Athletico-PR','CAP','h','#c8102e','#111111','','#111111','#b00d27',.55,'swiss',''],
+['cam','Atlético-MG','CAM','v','#ffffff','#111111','','#111111','#1a1a1a',.62,'heater',''],
+['bah','Bahia','BAH','band','#0057a8','#ffffff','#d71920','#ffffff','#0057a8',.6,'round',''],
+['rbb','Bragantino','RBB','plain','#ffffff','','','#d6001c','#c4001a',.48,'heater',''],
+['cor','Corinthians','COR','plain','#ffffff','','','#111111','#1a1a1a',.5,'round',''],
+['cfc','Coritiba','CFC','h','#ffffff','#00573f','','#00573f','#00573f',.38,'french',''],
+['cru','Cruzeiro','CRU','plain','#0033a0','','','#ffffff','#0033a0',.7,'round',''],
+['fla','Flamengo','FLA','h','#c8102e','#111111','','#111111','#b00d27',.85,'heater','camp'],
+['flu','Fluminense','FLU','tri','#7a1c32','#ffffff','#00703c','#ffffff','#7a1c32',.6,'french',''],
+['for','Fortaleza','FOR','htri','#d6001c','#ffffff','#0033a0','#0033a0','#0033a0',.5,'heater','up'],
+['gre','Grêmio','GRE','tri','#0d80bf','#111111','#ffffff','#111111','#0b6fa6',.5,'round',''],
+['juv','Juventude','JUV','v','#00843d','#ffffff','','#00843d','#00753a',.4,'round','up'],
+['mir','Mirassol','MIR','plain','#ffd200','','','#00843d','#e8bf00',.55,'heater',''],
+['nov','Novorizontino','NOV','plain','#ffcc00','','','#111111','#e0b400',.45,'swiss','up'],
+['pal','Palmeiras','PAL','plain','#006437','','','#ffffff','#006437',.82,'round',''],
+['san','Santos','SAN','plain','#ffffff','','','#111111','#1a1a1a',.45,'french',''],
+['sao','São Paulo','SAO','band','#ffffff','#d6001c','#111111','#111111','#c4001a',.56,'tri',''],
+['vas','Vasco','VAS','sash','#111111','#ffffff','','#ffffff','#1a1a1a',.47,'heater',''],
+['vno','Vila Nova','VIL','plain','#d6001c','','','#ffffff','#c4001a',.35,'french','up'],
+['vit','Vitória','VIT','h','#d71920','#111111','','#111111','#b5141b',.36,'swiss','']
+].map(([id,n,s,p,a,b,c,t,hc,str,sh,org])=>({id,n,s,k:{p,a,b,c,t},hc,str,sh,org,img:`escudos/${id}.png`}));
+const AC={cap:['#d4143a','#fff'],cam:['#f2f2f2','#111'],bah:['#1f6fd1','#fff'],rbb:['#e3002b','#fff'],cor:['#f2f2f2','#111'],cfc:['#00995a','#fff'],cru:['#2257d6','#fff'],fla:['#e0112b','#fff'],flu:['#a3203f','#fff'],for:['#2257d6','#fff'],gre:['#1a9ae0','#fff'],juv:['#0f9a4a','#fff'],mir:['#ffd200','#111'],nov:['#ffcc00','#111'],pal:['#0a9b4a','#fff'],san:['#f2f2f2','#111'],sao:['#e3002b','#fff'],vas:['#f2f2f2','#111'],vno:['#e3002b','#fff'],vit:['#e3172b','#fff']};
+C.forEach(c=>{[c.ac,c.on]=AC[c.id]});
+const CM={};C.forEach(c=>CM[c.id]=c);
+const EXT={'Boca Juniors (ARG)':['BOC','band','#0a3a8c','#f6c400','#f6c400','#f6c400','#0a3a8c','heater'],'Racing (ARG)':['RAC','v','#ffffff','#6cace4','','#3d8fd1','#3d8fd1','round'],'Peñarol (URU)':['PEN','v','#111111','#f6c400','','#f6c400','#111111','heater'],'Benfica (POR)':['BEN','plain','#e30613','','','#ffffff','#c40511','round'],'Cerro Porteño (PAR)':['CER','v','#0033a0','#d6001c','','#ffffff','#0033a0','heater'],'Ajax (HOL)':['AJA','cband','#ffffff','#d2122e','','#d2122e','#b50f27','round'],'Botafogo (Série B)':['BOT','plain','#111111','','','#ffffff','#1a1a1a','heater'],'Internacional (Série B)':['INT','plain','#e30613','','','#ffffff','#c40511','round'],'Remo (Série B)':['REM','plain','#0b2a5b','','','#ffffff','#0b2a5b','heater'],'Chapecoense (Série B)':['CHA','plain','#00843d','','','#ffffff','#00753a','round'],'Zenit (RUS)':['ZEN','plain','#1e88e5','','','#ffffff','#1565c0','round'],'Nottingham Forest (ING)':['NFO','plain','#c8102e','','','#ffffff','#b00e28','round'],'América (MEX)':['AME','plain','#f2c200','','','#0b2a5b','#d9ad00','round'],'Napoli (ITA)':['NAP','plain','#1e8fd6','','','#ffffff','#127ac0','round'],'Bayern de Munique (ALE)':['BAY','plain','#dc052d','','','#ffffff','#c00427','round'],'Monterrey (MEX)':['MON','plain','#0b1f4b','','','#ffffff','#0b1f4b','round'],'Independiente (ARG)':['IND','plain','#c8102e','','','#ffffff','#b00e28','round'],'Al-Rayyan (CAT)':['RAY','plain','#c8102e','','','#ffffff','#b00e28','round']};
+const cl=x=>{if(CM[x])return CM[x];const e=EXT[x]||['EXT','plain','#8a948f','','','#ffffff','#555555','heater'];return{id:null,n:x.replace(/ \(.*\)$/,''),full:x,s:e[0],k:{p:e[1],a:e[2],b:e[3],c:e[4],t:e[5]},hc:e[6],sh:e[7],img:`escudos/${e[0].toLowerCase()}.png`}};
+const NOW=Date.UTC(2026,11,5,21);
+const D=(d,mo=12)=>Math.round((NOW-Date.UTC(2026,mo-1,d,15))/60000);
+const J=[{n:'Terra',h:'terra.com.br',net:'Portal',w:36,role:'Portal nacional de notícias',c:'#6d28d9',url:'https://www.terra.com.br/esportes/futebol/mercado-da-bola/'},{n:'Gazeta Esportiva',h:'gazetaesportiva.com',net:'Jornal',w:36,role:'Jornal esportivo',c:'#1e40af',url:'https://www.gazetaesportiva.com/futebol/mercado/'},{n:'Lucas Bayer',h:'Lance!',net:'Lance!',w:36,role:'Repórter do Lance!',c:'#b91c1c',url:'https://www.lance.com.br/'},{n:'Izabella Giannola',h:'TMC',net:'TMC',w:30,role:'Repórter do TMC',c:'#0891b2',url:'https://tmc.com.br/esporte/'},{n:'Daniel Morais',h:'Papo na Colina',net:'Papo na Colina',w:30,role:'Site de notícias do Vasco',c:'#475569',url:'https://paponacolina.com.br/'},{n:'PIRANOT',h:'piranot.com.br',net:'Portal',w:26,role:'Portal agregador',c:'#15803d',url:'https://www.piranot.com.br/'}];
+const U={pc:'https://paponacolina.com.br/vasco-jogadores-livres-mercado-da-bola-2027/',tmc:'https://tmc.com.br/esporte/mercado-da-bola-novidades-sao-paulo-corinthians-palmeiras-santos-2027/',lance:'https://www.lance.com.br/flamengo/mercado-da-bola-quem-chega-quem-sai-e-quem-fica-no-flamengo-para-2027.html',t:'https://www.terra.com.br/esportes/'};
+const PH={cvi:['Lucas Uebel/Grêmio','Terra','https://www.terra.com.br/esportes/futebol/carlos-vinicius-confirma-acerto-com-o-vasco,cf332a0c47f5de214149233b334b50cd2uufzxee.html'],rre:['Matheus Lima/Vasco','Gávea News via Terra','https://www.terra.com.br/esportes/futebol/vasco-prepara-compra-de-robert-renan-veja-valores,d1288331f01eb44e35921e4f7cdf97c5n3yq5rrk.html'],jvi:['Reprodução','NetVasco','https://netvasco.com.br/n/396076/vasco-estaria-interessado-no-zagueiro-joao-victor-do-mirassol'],kce:['Rodrigo Coca/Agência Corinthians','Terra','https://www.terra.com.br/esportes/corinthians/kaio-cesar-pode-se-despedir-do-corinthians-apos-impasse-com-o-al-hilal,750cfa5cdb3b5bc644807e69e2cb79e4p6rcbmrw.html'],vei:['Manuel Velásquez/Getty Images','Terra','https://www.terra.com.br/esportes/futebol/internacional/permanencia-de-raphael-veiga-no-mexico-fica-mais-dificil,cc76c7fbe4fa4708efe689cea7906efbgyo7dywl.html'],dan:['Reprodução','Jogada10 via Terra','https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-bolada-e-naves-ao-botafogo-para-contratar-danilo-santos,5382309141f2ad7635f5a62847edd9a1gb86kgln.html'],gab:['Santos FC','Esporte News Mundo via Terra','https://www.terra.com.br/esportes/gabigol-abre-o-jogo-sobre-futuro-no-santos-e-nao-descarta-retorno-ao-cruzeiro,2c924696796bd34ad84d9be871f729726eh9qwhu.html'],and:['Rodrigo Coca/Agência Corinthians','Lance!','https://www.lance.com.br/corinthians/corinthians-recebe-proposta-milionaria-do-napoli-pelo-volante-andre.html'],yur:['SOCCER DIGITAL','Domínio público','Brasileirão_2022_Corinthians_2x0_Cuiabá_(52661306474)_(cropped).jpg'],lmo:['São Paulo FC','Terra','https://www.terra.com.br/esportes/sao-paulo/lucas-moura-pode-sair-do-sao-paulo-entenda-o-cenario-para-2027,6bf58feccfb498d1d0cf6a432fc0ebdf38xz8k6x.html'],pla:['Adriano Fontes/Flamengo','RTI Esporte via Terra','https://www.terra.com.br/esportes/flamengo/gonzalo-plata-no-al-hilal-saiba-a-posicao-do-flamengo,5aeab7184ff72fc19d204562ff11ad3ebd2qx0fp.html'],dsa:['Анна Майер','CC BY-SA 3.0','Douglas_dos_Santos_Justino_de_Melo_3.jpg'],ner:['ANSA','Ansa Brasil via Terra','https://www.terra.com.br/esportes/david-neres-passa-por-cirurgia-e-seguira-desfalcando-napoli,d1b30013ece99ce651ccd78d918cabe44upr6vcc.html'],mem:['Rodrigo Coca/Ag. Corinthians','Gávea News via Terra','https://www.terra.com.br/esportes/corinthians/corinthians-e-memphis-depay-fecham-acordo-por-renovacao,2a2a1f71c0dc8d52201495bfa2c0e5df93y3kbe9.html'],gan:['Marcelo Gonçalves/Fluminense','Gávea News via Terra','https://www.terra.com.br/esportes/santos/ganso-e-sincero-sobre-retorno-ao-santos-de-neymar,f2651961256ca7da368fd38289aee161hoclehcu.html'],vit:['Reprodução/Botafogo TV','FogãoNET','https://www.fogaonet.com/noticias-do-botafogo/vitinho-vibra-com-vitoria-do-botafogo-estamos-no-caminho-certo-esperamos-fazer-um-grande-ano/'],kjo:['Gustavo Aleixo/Cruzeiro','RTI Esporte via Terra','https://www.terra.com.br/esportes/cruzeiro/kaio-jorge-no-bayern-de-munique-saiba-a-posicao-do-cruzeiro,e489566e277411363687df2902714b782zo9ifno.html'],mar:['Haruo7876','CC0','Matheus_Martinelli.jpg'],cui:['Matheus Lima/Vasco','Gávea News via Terra','https://www.terra.com.br/esportes/vasco/vasco-acerta-valores-com-clube-ingles-e-encaminha-compra-de-cuiabano,e0f8dd9d14920fa8ff786b840eb47163b8m032lb.html'],grg:['Reprodução/Instagram @gregore94','RTI Esporte via Terra','https://www.terra.com.br/esportes/futebol/mercado-da-bola/rebaixamento-do-botafogo-aproxima-gregore-do-cruzeiro,c10e541b5f2c146084309912f681c2df8lcqjefy.html']};
+const R=[
+{k:'cvi',p:'Carlos Vinícius',pos:'Centroavante',age:31,fr:'gre',to:'vas',v:'Sem custo (fim de contrato)',src:[[4,D(21,11),2,'Vasco e Carlos Vinícius têm acordo verbal por duas temporadas. O atacante chega sem custo, porque o contrato com o Grêmio termina em dezembro (informação de Léo Lacerda).',U.pc],[0,D(3),2,'Carlos Vinícius se emociona ao confirmar a saída do Grêmio. O Vasco já conta com ele na reapresentação de 2027.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/reforco-do-vasco-carlos-vinicius-chora-ao-confirmar-saida-do-gremio,6bcf80c7e17f21513dc8b4fcf509af811dwg94ms.html'],[5,D(3),2,'Carlos Vinícius deixa o Grêmio rumo ao Vasco depois da Copa do Brasil.','https://www.piranot.com.br/2026/12/03/noticias/esporte/carlos-vinicius-deixa-gremio-rumo-vasco-apos-copa-do-brasil/']]},
+{k:'gab',p:'Gabigol',pos:'Atacante',fr:'cru',to:'san',v:'Empréstimo',src:[[1,D(27,11),0,'Diretor do Cruzeiro diz que o clube pode repensar a situação de Gabigol, emprestado ao Santos.','https://www.gazetaesportiva.com/times/santos/futuro-gabigol-santos-cruzeiro-paulinho/'],[1,D(3),2,'Pedrinho, dono da SAF do Cruzeiro, diz que Gabigol deve ficar no Santos e indica acordo próximo.','https://www.gazetaesportiva.com/times/santos/pedrinho-diz-que-gabigol-deve-ficar-no-santos-e-indica-acordo-proximo-com-o-atacante/'],[0,D(3),2,'Pedro Lourenço confirma Gabigol no Santos em 2027. O Cruzeiro descarta um empréstimo gratuito.','https://www.terra.com.br/esportes/santos/pedro-lourenco-confirma-gabigol-no-santos-em-2027,73d125b7f134e4121bf2b5834d367e98hwqc7ypm.html']]},
+{k:'cui',p:'Cuiabano',pos:'Lateral-esquerdo',fr:'Nottingham Forest (ING)',to:'vas',src:[[4,D(21,11),1,'Vasco ofereceu entre € 6 e 7 milhões para comprar Cuiabano, que está emprestado pelo Nottingham Forest. Os ingleses aceitariam € 9 milhões.',U.pc],[0,D(4),2,'Vasco acerta valores com o Nottingham Forest e encaminha a compra de Cuiabano.','https://www.terra.com.br/esportes/vasco/vasco-acerta-valores-com-clube-ingles-e-encaminha-compra-de-cuiabano,e0f8dd9d14920fa8ff786b840eb47163b8m032lb.html']]},
+{k:'rre',p:'Robert Renan',pos:'Zagueiro',fr:'Zenit (RUS)',to:'vas',v:'€ 8 mi (70% dos direitos)',src:[[4,D(21,11),2,'Vasco exerceu a opção de compra de 70% dos direitos de Robert Renan, por € 8 milhões. O zagueiro deve assinar por quatro anos.',U.pc]]},
+{k:'kce',p:'Kaio César',pos:'Atacante',age:22,fr:'cor',to:'vas',v:'€ 6 mi (pedida do Al-Hilal)',src:[[3,D(3),0,'Emprestado pelo Al-Hilal, Kaio César dificilmente fica no Corinthians. O clube árabe pede € 6 milhões; Vasco e Bragantino monitoram.',U.tmc],[0,D(3),1,'Vasco avança na negociação com o Al-Hilal por Kaio César.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-avanca-por-kaio-cesar-entenda-a-negociacao-com-o-al-hilal,7b0ddd08f8d000d818cc674261df951cdr4y6caw.html']]},
+{k:'and',p:'André',pos:'Volante',fr:'cor',to:'Napoli (ITA)',v:'Cerca de € 15 mi',src:[[1,D(5),1,'Corinthians recebe proposta do Napoli pelo volante André, na casa de € 15 milhões.','https://www.gazetaesportiva.com/times/corinthians/corinthians-proposta-napoli-andre-volante-15-milhoes-euros/'],[0,D(5),1,'A proposta do Napoli por André chega a quase R$ 100 milhões.','https://www.terra.com.br/esportes/corinthians/corinthians-recebe-proposta-de-quase-r-100-milhoes-do-napoli-por-andre,8bbe52556ab7dbeac143e73d2a9be845opeahrxh.html']]},
+{k:'vei',p:'Raphael Veiga',pos:'Meia',fr:'América (MEX)',to:'pal',src:[[3,D(3),3,'Raphael Veiga é reforço confirmado do Palmeiras para 2027. Ele se recupera de uma cirurgia no ombro esquerdo e deve voltar em meados de fevereiro.',U.tmc]]},
+{k:'dan',p:'Danilo',pos:'Volante',fr:'Botafogo (Série B)',to:'pal',src:[[0,D(2),0,'Palmeiras aposta no rebaixamento do Botafogo para contratar o volante Danilo.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/danilo-palmeiras-aposta-em-rebaixamento-do-botafogo-para-contratar-o-volante,3941b8ddd0f405f84a4877177ff9ec2dmgptmm53.html'],[1,D(3),0,'Leila Pereira não descarta a volta de Danilo ao Palmeiras.','https://www.gazetaesportiva.com/times/palmeiras/palmeiras-leila-interesse-danilo-botafogo/'],[3,D(3),0,'Danilo é a prioridade do Palmeiras para o meio-campo de 2027.',U.tmc],[0,D(4),0,'Palmeiras retoma a busca por Danilo depois da queda do Botafogo.','https://www.terra.com.br/esportes/palmeiras/palmeiras-retoma-busca-por-danilo-apos-rebaixamento-do-botafogo,6cc0b9c1b7a43969a90e1477e22371d5lvmt4c3a.html']]},
+{k:'jvi',p:'João Victor',pos:'Zagueiro',age:29,fr:'mir',to:'vas',src:[[4,D(21,11),1,'Vasco negocia com o Mirassol a contratação do zagueiro João Victor, que tem contrato até dezembro de 2027.',U.pc]]},
+{k:'yur',p:'Yuri Alberto',pos:'Centroavante',fr:'cor',to:'fla',src:[[0,D(30,11),0,'Flamengo estuda a contratação de Yuri Alberto, do Corinthians.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/flamengo-estuda-contratacao-de-yuri-alberto-do-corinthians,f7729ba4d59a725feaddbc7e80288444vnm0jzr4.html'],[0,D(3),0,'Yuri Alberto pede a rescisão unilateral do contrato com o Corinthians.','https://www.terra.com.br/esportes/corinthians/yuri-alberto-pede-rescisao-unilateral-do-contrato-com-o-corinthians,82f9184ce945e9e020d72c5b3ee0a52cqsj8g03p.html'],[0,D(4),0,'Três clubes europeus monitoram Yuri Alberto.','https://www.terra.com.br/esportes/corinthians/corinthians-yuri-alberto-entra-na-mira-de-tres-clubes-europeus,6f743aa2efff4611e658b5692924e9e30nq5unua.html']]},
+{k:'grg',p:'Gregore',pos:'Volante',fr:'Al-Rayyan (CAT)',to:'cru',src:[[0,D(5),0,'Com o rebaixamento do Botafogo, a volta de Gregore ao clube carioca ficou inviável. Cruzeiro tenta a contratação, com aval de Artur Jorge, mas depende de liberação do Al-Rayyan e do salário alto.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/rebaixamento-do-botafogo-aproxima-gregore-do-cruzeiro,c10e541b5f2c146084309912f681c2df8lcqjefy.html']]},
+{k:'vit',p:'Vitinho',pos:'Lateral-direito',fr:'Botafogo (Série B)',to:'cru',src:[[0,D(4),0,'Cruzeiro não renova com Fagner e mira Vitinho, do Botafogo.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/cruzeiro-nao-renova-com-fagner-e-mira-vitinho-do-botafogo,6636945b977b0ca4683979ddb590011cihm9oz3v.html'],[4,D(4),0,'O Vasco também sondou Vitinho, pensando numa possível saída de Paulo Henrique.','https://paponacolina.com.br/vasco-sonda-lateral-botafogo-vitinho-mercado/']]},
+{k:'gan',p:'Paulo Henrique Ganso',pos:'Meia',fr:'flu',to:'san',src:[[3,D(3),0,'Neymar chama Ganso para jogar no Santos em 2027.','https://tmc.com.br/esporte/neymar-chama-ganso-para-jogar-no-santos-em-2027/'],[0,D(4),0,'Neymar quer Ganso no Santos e revela a conversa com o meia.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/neymar-quer-ganso-no-santos-e-revela-conversa-esta-disposto,d407018be7832eaa2d13fd7447a55c56f93yhccx.html']]},
+{k:'mar',p:'Martinelli',pos:'Volante',fr:'flu',to:'pal',src:[[3,D(3),0,'Martinelli aparece como opção do Palmeiras, mas não é prioridade.',U.tmc],[0,D(3),0,'Fluminense descarta negociar Martinelli com o Palmeiras.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/fluminense-descarta-negociar-martinelli-com-o-palmeiras-entenda,52eb1387c9b1dae60050e726895ffd0foilcdwd4.html']]},
+{k:'lmo',p:'Lucas Moura',pos:'Meia-atacante',fr:'sao',to:'Monterrey (MEX)',src:[[3,D(3),0,'Monterrey fez contatos iniciais por Lucas Moura, que termina contrato e prefere ficar no São Paulo (informação de André Hernán).',U.tmc],[1,D(3),0,'A renovação de Lucas Moura com o São Paulo segue em aberto.','https://www.gazetaesportiva.com/times/sao-paulo/massis-lucas-moura-renovacao-sao-paulo-futuro-em-aberto/']]},
+{k:'pla',p:'Gonzalo Plata',pos:'Atacante',fr:'fla',to:'Ajax (HOL)',src:[[0,D(3),0,'Al-Hilal se interessa por Gonzalo Plata; o Flamengo define sua posição.','https://www.terra.com.br/esportes/flamengo/gonzalo-plata-no-al-hilal-saiba-a-posicao-do-flamengo,5aeab7184ff72fc19d204562ff11ad3ebd2qx0fp.html'],[0,D(4),0,'Ajax entra na disputa por Gonzalo Plata para 2027.','https://www.terra.com.br/esportes/flamengo/ajax-entra-na-disputa-por-atacante-do-flamengo-para-2027,1fa365646f53506e71c9248bca20e687nmcmecrs.html']]},
+{k:'dsa',p:'Douglas Santos',pos:'Lateral-esquerdo',fr:'Zenit (RUS)',to:'fla',src:[[2,D(4),0,'Douglas Santos está no radar do Flamengo para a lateral esquerda, e o jogador já disse que quer jogar no clube.',U.lance]]},
+{k:'kjo',p:'Kaio Jorge',pos:'Atacante',fr:'cru',to:'Bayern de Munique (ALE)',src:[[0,D(1),0,'Jornal alemão crava o interesse do Bayern de Munique em Kaio Jorge.','https://www.terra.com.br/esportes/futebol/mercado-da-bola/jornal-crava-interesse-do-bayern-em-kaio-jorge-do-cruzeiro,928f8e45cd41c12340d7a3cef128d9d1hth1dq9w.html']]},
+{k:'ner',p:'David Neres',pos:'Atacante',fr:'Napoli (ITA)',to:'sao',src:[[0,D(4),0,'David Neres no São Paulo: o que se sabe sobre a possibilidade.','https://www.terra.com.br/esportes/sao-paulo/david-neres-do-napoli-no-sao-paulo-veja-o-que-sabemos,47857f715385a741ed6c8cd005c632a70r00sunf.html']]},
+{k:'mem',p:'Memphis Depay',pos:'Atacante',fr:'cor',to:'Independiente (ARG)',src:[[0,D(4),0,'Agüero tenta levar Memphis Depay para o Independiente.','https://www.terra.com.br/esportes/corinthians/aguero-tenta-levar-memphis-depay-para-o-independiente,423c29487c0850423c9d665a092af2e8god04x8z.html']]}];
+const ST=['Sondagem','Negociação','Acerto','Assinado'];
+const TN=['Quente','Morna','Fria','Confirmada'];
+const SC=['#9a9a9a','#f2a900','#e4002b','#14a452'];
+R.forEach((r,i)=>{r.id=i;r.src=r.src.map(([j,m,st,t,u])=>({j,m,st,t,u})).sort((a,b)=>a.m-b.m);r.st=Math.max(...r.src.map(s=>s.st));r.m=r.src[0].m;r.fn=new Set(r.src.map(s=>s.j)).size;r.rel=Math.max(...r.src.map(s=>J[s.j].w));r.bk=r.st===3?null:{f:r.rel,e:[8,18,30][r.st],c:(r.fn-1)*7};r.cf=r.st===3?100:Math.min(95,r.bk.f+r.bk.e+r.bk.c);r.tp=r.st===3?3:r.cf>=75?0:r.cf>=50?1:2});
+let seed=20270101;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const base=C.map(c=>({id:c.id,j:0,v:0,e:0,d:0,gp:0,gc:0}));
+const ord=C.map(c=>c.id);for(let i=ord.length-1;i>0;i--){const k=Math.floor(rnd()*(i+1));[ord[i],ord[k]]=[ord[k],ord[i]]}
+const FX=[];for(let i=0;i<20;i+=2)FX.push({r:1,h:ord[i],a:ord[i+1]});for(let i=1;i<20;i+=2)FX.push({r:2,h:ord[(i+1)%20],a:ord[i]});
+const S={fav:null,seen:false,sc:{},f:'all',club:'',sort:'rec',q:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem('radar-v4')||'{}'))}catch(e){}
+if(S.fav&&!CM[S.fav])S.fav=null;S.q='';
+const save=()=>{try{const{q,...k}=S;localStorage.setItem('radar-v4',JSON.stringify(k))}catch(e){}};
+const $=q=>document.querySelector(q);
+const lum=h=>{const n=parseInt(h.slice(1),16);return(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
+const ago=m=>{const d=new Date(NOW-m*60000);return `em ${String(d.getUTCDate()).padStart(2,'0')}/${String(d.getUTCMonth()+1).padStart(2,'0')}`};
+const ageTxt=r=>r.age?`, ${r.age} anos`:'';
+const credit=k=>{const c=PH[k];if(c&&/^https?:/.test(c[2]))return `Foto: ${c[0]} · <a href="${c[2]}" target="_blank" rel="noopener">${c[1]}</a>`;return c?`Foto: ${c[0]} · ${c[1]} · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[2])}" target="_blank" rel="noopener">Wikimedia Commons</a>`:''};
+const face=(r,z)=>PH[r.k]?`<img class="face" src="fotos/${r.k}.jpg" width="${z}" height="${z}" alt="" loading="lazy">`:`<span class="face nf" style="width:${z}px;height:${z}px">${ini(r.p)}</span>`;
+const pcard=r=>{const fr=cl(r.fr),to=cl(r.to);return `<a class="pcard" href="#noticia-${r.id}" style="--hc:${to.hc}" aria-label="${r.p}: ${fr.n} para ${to.n}, ${r.cf}%">${PH[r.k]?`<img src="fotos/${r.k}.jpg" alt="" loading="lazy" title="Foto: ${PH[r.k][0]}">`:`<div class="pnp">${crest(to,110)}</div>`}<span class="pst">${tag(r)}</span><div class="pov"><div class="pnm"><h3>${r.p}</h3><small>${r.pos}${ageTxt(r)}</small></div><b class="pcf">${r.cf}<i>%</i></b><div class="pxf">${crest(fr,20)}<span>${fr.n}</span>${arrow(12)}${crest(to,20)}<span>${to.n}</span></div></div></a>`};
+const heroArt=(r,to)=>PH[r.k]?`<figure class="pf" style="--hc:${to.hc}">${pitch}<img class="pimg" src="fotos/${r.k}.jpg" alt="${r.p}"><span class="pbadge">${crest(to,58)}</span><figcaption>${credit(r.k)}</figcaption></figure>`:`<div class="disc" style="--hc:${to.hc}">${pitch}<img class="big crest sh" src="${hd(to)}" alt="Escudo ${to.n}"></div>`;
+const nm=c=>`<span class="nm">${c.n}</span><span class="cd">${c.s}</span>`;
+const ini=n=>n.split(' ').map(w=>w[0]).slice(0,2).join('');
+const plural=(n,a,b)=>`${n} ${n===1?a:b}`;
+const orgTxt=c=>c.org==='camp'?'Campeão brasileiro de 2026':c.org==='up'?'Subiu da Série B em 2026':'Na Série A em 2026';
+const ICO_CUP='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 2h12v2h3v3a5 5 0 0 1-4.6 5A6 6 0 0 1 13 15.9V19h4v3H7v-3h4v-3.1A6 6 0 0 1 7.6 12 5 5 0 0 1 3 7V4h3V2zm0 4H5v1a3 3 0 0 0 1.4 2.5A6 6 0 0 1 6 8V6zm12 0v2a6 6 0 0 1-.4 1.5A3 3 0 0 0 19 7V6h-1z"/></svg>',ICO_UP='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 4l9 10h-6v6H9v-6H3z"/></svg>';
+const orgTag=c=>c.org==='camp'?'<span class="org camp">'+ICO_CUP+'Campeão 2026</span>':c.org==='up'?'<span class="org up">'+ICO_UP+'Acesso</span>':'';
+const arrow=(z,col)=>`<svg width="${z}" height="${z}" viewBox="0 0 24 24" fill="none" stroke="${col||'currentColor'}" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
+const hd=c=>c.img.replace('escudos/','escudos/sh/');
+const crest=(c,z)=>`<img class="shirt crest${z>=80?' sh':''}" src="${z>=80?hd(c):c.img}" width="${z}" height="${z}" alt="Escudo ${c.n}" decoding="async">`;
+const SH0={heater:'M14 8H86V46C86 72 68 88 50 96C32 88 14 72 14 46Z',round:'M50 5A45 45 0 1 1 49.9 5Z',swiss:'M12 8Q50 18 88 8V52C88 76 70 90 50 97C30 90 12 76 12 52Z',french:'M12 8H88V62Q88 78 70 82Q56 85 50 96Q44 85 30 82Q12 78 12 62Z',tri:'M8 8H92L50 96Z'};
+let sid=0;
+function crestSvg(c,z){
+  const k=c.k,id='k'+(++sid),P=SH0[c.sh]||SH0.heater;let f=`<rect width="100" height="100" fill="${k.a}"/>`;
+  if(k.p==='v')for(let x=9;x<100;x+=18)f+=`<rect x="${x}" width="9" height="100" fill="${k.b}"/>`;
+  if(k.p==='h')for(let y=12;y<100;y+=16)f+=`<rect y="${y}" width="100" height="8" fill="${k.b}"/>`;
+  if(k.p==='tri'){const cs=[k.a,k.b,k.c];for(let i=0;i<13;i++)f+=`<rect x="${i*8}" width="8" height="100" fill="${cs[i%3]}"/>`}
+  if(k.p==='htri'){const cs=[k.a,k.b,k.c];for(let i=0;i<11;i++)f+=`<rect y="${i*10}" width="100" height="10" fill="${cs[i%3]}"/>`}
+  if(k.p==='sash')f+=`<polygon points="10,0 30,0 96,100 76,100" fill="${k.b}"/>`;
+  if(k.p==='band')f+=`<rect y="${c.sh==='tri'?26:34}" width="100" height="9" fill="${k.b}"/><rect y="${c.sh==='tri'?35:43}" width="100" height="9" fill="${k.c}"/>`;
+  if(k.p==='cband')f+=`<rect x="38" width="24" height="100" fill="${k.b}"/>`;
+  const cy=c.sh==='tri'?36:c.sh==='round'?50:46,big=z>=30,dk=lum(k.a)<.55?k.a:(lum(k.t)<.55?k.t:'#111111');
+  const mono=big?`<circle cx="50" cy="${cy}" r="${c.sh==='tri'?16:19}" fill="#ffffff" stroke="${dk}" stroke-width="2.5"/><text x="50" y="${cy+6.5}" text-anchor="middle" font-family="'Sofia Sans Extra Condensed','Arial Narrow',sans-serif" font-weight="900" font-size="${c.sh==='tri'?16:19}" fill="${dk}">${c.s}</text>`:'';
+  return `<svg class="shirt" viewBox="0 0 100 100" width="${z}" height="${z}" role="img" aria-label="Escudo ${c.n}"><defs><clipPath id="${id}"><path d="${P}"/></clipPath><linearGradient id="${id}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></defs><g clip-path="url(#${id})">${f}<rect width="100" height="100" fill="url(#${id}g)"/></g><path d="${P}" fill="none" stroke="${k.t}" stroke-width="6" stroke-linejoin="round"/><path d="${P}" fill="none" stroke="#ffffff55" stroke-width="1.2" stroke-linejoin="round"/>${mono}</svg>`;
+}
+function ring(r,z){const R2=z/2-6,L=2*Math.PI*R2,w=z>90?9:6;return `<div class="ring t${r.tp}" style="width:${z}px;height:${z}px"><svg viewBox="0 0 ${z} ${z}" aria-hidden="true"><circle cx="${z/2}" cy="${z/2}" r="${R2}" fill="none" stroke="var(--rt)" stroke-width="${w}"/><circle cx="${z/2}" cy="${z/2}" r="${R2}" fill="none" stroke="var(--c)" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${(L*r.cf/100).toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 ${z/2} ${z/2})"/></svg><div><b style="font-size:${Math.round(z*.3)}px">${r.cf}%</b>${z>90?`<span>${TN[r.tp]}</span>`:''}</div></div>`}
+const tag=r=>`<span class="tag t${r.tp}">${TN[r.tp]}</span>`;
+const hl=r=>{const t=cl(r.to).n;return[`${t} sonda ${r.p}`,`${t} negocia ${r.p}`,`${r.p} encaminha acerto com o ${t}`,`${r.p} assina com o ${t}`][r.st]};
+const xfer=(r,z)=>`<span class="xfer">${crest(cl(r.fr),z)}${arrow(16)}${crest(cl(r.to),z)}</span>`;
+const trk=r=>`<div class="trk t${r.tp}"><div class="bars">${ST.map((_,i)=>`<i class="${i<=r.st?'on':''}"></i>`).join('')}</div><div class="lb"><span>Estágio: <b>${ST[r.st]}</b></span><span>${plural(r.fn,'fonte','fontes')}</span></div></div>`;
+const card=r=>{const s=r.src[0],j=J[s.j];return `<a class="card" href="#noticia-${r.id}"><div class="ctop">${xfer(r,42)}<span style="margin-inline-start:auto">${ring(r,60)}</span></div><div class="cpl">${face(r,46)}<div><h3>${r.p}</h3><p class="sub">${r.pos}${ageTxt(r)} · ${cl(r.fr).n} → ${cl(r.to).n}${r.v?' · '+r.v:''}</p></div></div>${trk(r)}<div class="q"><span class="av" style="--avc:${j.c}">${ini(j.n)}</span><div><small><b>${j.n}</b> · ${j.net} · ${ago(s.m)}</small><p>${s.t}</p></div></div><div class="cfoot">${tag(r)}<b>Ver negociação →</b></div></a>`};
+const row=r=>`<a class="row" href="#noticia-${r.id}">${xfer(r,30)}<span><b>${hl(r)}</b><small>via ${J[r.src[0].j].n} · ${ago(r.m)}</small></span><span class="r t${r.tp}">${r.cf}%${tag(r)}</span></a>`;
+const secH=(n,t,p,right)=>`<div class="sh"><div><h2><span class="no">${n}</span>${t}</h2>${p?`<p>${p}</p>`:''}</div>${right?`<div class="r">${right}</div>`:''}</div>`;
+function standings(sc){const t={};base.forEach(b=>t[b.id]={...b});FX.forEach((f,i)=>{const x=sc[i];if(!x||x[0]===''||x[1]===''||x[0]==null||x[1]==null)return;const g=+x[0],h=+x[1],H=t[f.h],A=t[f.a];H.j++;A.j++;H.gp+=g;H.gc+=h;A.gp+=h;A.gc+=g;if(g>h){H.v++;A.d++}else if(g<h){A.v++;H.d++}else{H.e++;A.e++}});return Object.values(t).map(r=>({...r,p:r.v*3+r.e,sg:r.gp-r.gc})).sort((a,b)=>b.p-a.p||b.v-a.v||b.sg-a.sg||b.gp-a.gp||CM[a.id].n.localeCompare(CM[b.id].n,'pt'))}
+const zone=i=>i<4?'#14a452':i<6?'#7fd1a0':i<12?'#2f6fdf':i>=16?'#dc2626':'transparent';
+const zleg=`<div class="zl"><span><i style="--z:#14a452"></i>Libertadores</span><span><i style="--z:#7fd1a0"></i>Pré-Libertadores</span><span><i style="--z:#2f6fdf"></i>Sul-Americana</span><span><i style="--z:#dc2626"></i>Rebaixamento</span></div>`;
+const pitch=`<svg class="pitch" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#ffffff2e" stroke-width="2"><circle cx="200" cy="200" r="80"/><line x1="0" y1="200" x2="400" y2="200"/><rect x="110" y="-2" width="180" height="70"/><rect x="110" y="332" width="180" height="70"/></g><circle cx="200" cy="200" r="4" fill="#ffffff40"/></svg>`;
+const clubRumors=id=>R.filter(r=>r.fr===id||r.to===id);
+const sorted=L=>[...L].sort(S.sort==='conf'?(a,b)=>b.cf-a.cf||a.m-b.m:(a,b)=>a.m-b.m);
+const avgCf=L=>L.length?Math.round(L.reduce((s,r)=>s+r.cf,0)/L.length):0;
+const gameRows=id=>FX.map((f,i)=>({...f,i})).filter(f=>f.h===id||f.a===id).map(f=>{const x=S.sc[f.i],sc=x&&x[0]!==''&&x[1]!==''&&x[0]!=null&&x[1]!=null?`${x[0]} × ${x[1]}`:'×';return `<div class="row" style="grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr)"><small>R${f.r}</small><span class="tm" style="justify-content:flex-end">${nm(CM[f.h])}${crest(CM[f.h],28)}</span><b style="font:900 22px 'Sofia Sans Extra Condensed',sans-serif">${sc}</b><span class="tm">${crest(CM[f.a],28)}${nm(CM[f.a])}</span></div>`}).join('');
+function vHome(){
+  const top=[...R].filter(r=>r.st<3).sort((a,b)=>b.cf-a.cf||a.m-b.m)[0],to=cl(top.to),fr=cl(top.fr);
+  const hot=[...R].filter(r=>r!==top&&r.tp<=1).sort((a,b)=>b.cf-a.cf);
+  const inn=R.filter(r=>CM[r.to]).sort((a,b)=>b.cf-a.cf),out=R.filter(r=>CM[r.fr]&&!CM[r.to]).sort((a,b)=>b.cf-a.cf);
+  const latest=[...R].sort((a,b)=>a.m-b.m).slice(0,7);
+  const fav=S.fav?CM[S.fav]:null,fr2=fav?clubRumors(fav.id):[];
+  const mov=C.map(c=>({c,n:clubRumors(c.id).length})).sort((a,b)=>b.n-a.n||a.c.n.localeCompare(b.c.n,'pt')).slice(0,6),mx=mov[0].n;
+  const tk=[...R].sort((a,b)=>a.m-b.m).map(r=>`<a href="#noticia-${r.id}" class="t${r.tp}"><em>${TN[r.tp]} ${r.cf}%</em>${hl(r)}</a>`).join('');
+  return `<section class="hero"><div class="wrap"><div><span class="live"><span class="dot"></span>Mais quente agora</span><h1>${top.p}<span class="ol">${['sondado pelo','negocia com o','perto do','assina com o'][top.st]} ${to.n}</span></h1><p class="meta">${top.pos}${ageTxt(top)} · ${fr.full||fr.n} → ${to.n}${top.v?' · '+top.v:''}</p>
+<div class="facts">${ring(top,116)}<ul><li><b>${plural(top.fn,'fonte','fontes')}</b> noticiaram a negociação</li><li>Estágio: <b>${ST[top.st]}</b></li><li>Atualizado <b>${ago(top.m)}</b>, por ${J[top.src[0].j].n}</li></ul></div>
+<div class="ctas"><a class="btn pri" href="#noticia-${top.id}">Ver negociação completa</a><a class="ul" href="#mercado" data-setf="0">Todas as quentes ↗</a></div></div>
+<div class="art">${heroArt(top,to)}<div class="chipx">${crest(fr,26)}<span>${fr.n}</span>${arrow(16)}${crest(to,26)}<span>${to.n}</span></div></div></div></section>
+<div class="tick"><b>Agora no mercado</b><div class="tr"><div class="in">${tk}${tk}</div></div></div>
+<section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Chegando</h3><a href="#mercado">Ver todos os ${inn.length} →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Saindo da Série A</h3><a href="#mercado">Ver todos os ${out.length} →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="cgrid">${hot.slice(0,3).map(card).join('')}</div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap promo"><a class="pc am" href="#simulador"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="6" y="14" width="72" height="56" rx="8" fill="#111"/><rect x="14" y="24" width="24" height="20" rx="3" fill="#d4143a"/><rect x="46" y="24" width="24" height="20" rx="3" fill="#fff"/><text x="26" y="40" text-anchor="middle" font-family="Sofia Sans Extra Condensed,sans-serif" font-weight="900" font-size="18" fill="#fff">2</text><text x="58" y="40" text-anchor="middle" font-family="Sofia Sans Extra Condensed,sans-serif" font-weight="900" font-size="18" fill="#111">1</text><rect x="14" y="52" width="56" height="8" rx="4" fill="#f2a900"/></svg><div><h3>Simule o começo de 2027</h3><p>Chute os placares das duas primeiras rodadas e veja a tabela da Série A 2027 se formar.</p><span class="go">Abrir simulador ›</span></div></a>
+<a class="pc st" href="#fontes"><span></span><div><h3>De onde vêm as notícias</h3><p>Os jornalistas e veículos monitorados, com link para cada matéria original.</p><span class="go">Ver fontes ›</span></div></a></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('03','Últimas do mercado','Levantamento de 21/11 a 05/12/2026.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}${latest.map(row).join('')}</div>
+<aside class="side"><div class="wd">${fav?`<div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">${crest(fav,60)}<div><h3 style="margin:0">${fav.n}</h3><span class="sub">${orgTxt(fav)}</span></div></div><div class="kp"><div><b>${fr2.filter(r=>r.to===fav.id).length}</b><span>Podem chegar</span></div><div><b>${fr2.filter(r=>r.fr===fav.id).length}</b><span>Podem sair</span></div></div><a class="ul lnk" href="#clube-${fav.id}">Página do ${fav.n} ↗</a>`:`<h3>Seu time do coração</h3><p class="sub" style="margin-bottom:16px">Escolha o seu time para ver as notícias dele em destaque.</p><button class="btn pri" data-pick>Escolher meu time</button>`}</div>
+<div class="wd"><h3>Mais movimentados</h3>${mov.map(({c,n})=>`<a class="src" href="#clube-${c.id}">${crest(c,30)}<span><b>${c.n}</b><small>${orgTxt(c)}</small></span><b>${n}</b><span class="meter"><i style="width:${n/mx*100}%"></i></span></a>`).join('')}<a class="ul lnk" href="#clubes">Todos os clubes ↗</a></div>
+<div class="wd"><h3>Fontes mais citadas</h3>${(()=>{const L=J.map(j=>({j,n:R.filter(r=>r.src.some(s=>J[s.j]===j)).length})).sort((a,b)=>b.n-a.n),mx2=L[0].n;return L.slice(0,4).map(({j,n})=>`<div class="src"><span class="av" style="--avc:${j.c}">${ini(j.n)}</span><span><b>${j.n}</b><small>${j.h} · ${j.role}</small></span><b>${n}</b><span class="meter"><i style="width:${n/mx2*100}%"></i></span></div>`).join('')})()}<a class="ul lnk" href="#fontes">Todas as fontes ↗</a></div></aside></div></section>`;
+}
+function mList(){let L=R;if(S.f==='meu')L=S.fav?clubRumors(S.fav):[];else if(S.f!=='all')L=L.filter(r=>r.tp===+S.f);if(S.club)L=L.filter(r=>r.fr===S.club||r.to===S.club);const q=S.q.trim().toLowerCase();if(q)L=L.filter(r=>[r.p,cl(r.fr).n,cl(r.to).n,...r.src.map(s=>J[s.j].n)].join(' ').toLowerCase().includes(q));return sorted(L)}
+function mGrid(){const g=$('#mg');if(!g)return;const L=mList();$('#cnt').textContent=plural(L.length,'notícia','notícias');g.innerHTML=L.map(card).join('')||`<div class="empty">${S.f==='meu'&&!S.fav?'<p>Escolha seu time do coração para ver só as notícias dele.</p><button class="btn pri" data-pick>Escolher meu time</button>':'<p>Nenhuma notícia com esses filtros.</p><button class="btn" data-clear>Limpar filtros</button>'}</div>`}
+function vMercado(){
+  const tabs=[['all','Todas',R.length],['0','Quentes'],['1','Mornas'],['2','Frias'],['3','Confirmadas'],['meu','Meu time',S.fav?clubRumors(S.fav).length:'']].map(t=>t.length===2?[...t,R.filter(r=>r.tp===+t[0]).length]:t);
+  return `<section class="ph"><div class="wrap"><span class="lbl">Busca automática · ${plural(J.length,'fonte','fontes')} monitoradas</span><h1>Mercado da Série A 2027</h1><p class="lede">A busca varre jornalistas, setoristas e portais. Cada notícia recebe uma nota de confiança e vira quente, morna ou fria, sempre com o crédito e o link de quem deu a informação.</p>
+<div class="stabs" role="group" aria-label="Temperatura">${tabs.map(([k,l,n])=>`<button data-f="${k}" aria-pressed="${S.f===k}" class="${/\d/.test(k)?'t'+k:''}">${/\d/.test(k)?'<i></i>':''}${l}${n!==''?` <em>${n}</em>`:''}</button>`).join('')}</div></div></section>
+<div class="wrap"><div class="tb"><input class="fld q" id="q2" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar notícias" value="${S.q.replace(/"/g,'&quot;')}" autocomplete="off"><select class="fld" id="fclub" aria-label="Filtrar por clube"><option value="">Todos os clubes</option>${C.map(c=>`<option value="${c.id}"${S.club===c.id?' selected':''}>${c.n}</option>`).join('')}</select><select class="fld" id="fsort" aria-label="Ordenar"><option value="rec"${S.sort==='rec'?' selected':''}>Mais recentes</option><option value="conf"${S.sort==='conf'?' selected':''}>Maior confiança</option></select><span class="cnt" id="cnt"></span></div><div class="grid" id="mg"></div></div>`;
+}
+function vNoticia(id){
+  const r=R[id];if(!r)return vMercado();
+  const fr=cl(r.fr),to=cl(r.to),dest=CM[r.to]?r.to:r.fr;
+  const rel=R.filter(x=>x!==r&&(x.to===dest||x.fr===dest)).slice(0,4);
+  const best=J[r.src.find(s=>J[s.j].w===r.rel).j];
+  return `<section class="ph"><div class="wrap" style="padding-bottom:30px"><span class="lbl"><a href="#mercado">Mercado</a> / <a href="#clube-${dest}">${CM[dest].n}</a> / ${r.p}</span><h1>${hl(r)}</h1><p class="lede">${r.pos}${ageTxt(r)}. ${plural(r.fn,'fonte noticiou','fontes noticiaram')} a negociação; a mais recente ${ago(r.m)}.</p></div></section>
+<div class="wrap"><div class="dh"><div class="xf">${pitch}<div class="sd">${crest(fr,140)}<small>Sai de</small><b>${fr.full||fr.n}</b></div><div class="mid"><span class="tag t${r.tp}" style="color:#fff;padding:5px 10px;background:#0000004d;border:1px solid #ffffff2e">${ST[r.st]}</span>${arrow(40,'#fff')}<strong>${r.v||'Valor não divulgado'}</strong></div><div class="sd">${crest(to,140)}<small>Vai para</small><b>${to.full||to.n}</b></div></div>
+<div class="cc2"><div class="top">${ring(r,128)}<div><h3>${r.st===3?'Negócio confirmado':'Nota de confiança'}</h3><p class="sub">${r.st===3?'Assinatura anunciada; a negociação está encerrada.':`${r.cf} de 100 pontos. Acima de 75 a notícia é quente.`}</p></div></div>
+${r.bk?`<div class="stk" role="img" aria-label="Composição da nota"><i style="width:${r.bk.f}%;background:var(--red)"></i><i style="width:${r.bk.e}%;background:#f2a900"></i><i style="width:${r.bk.c}%;background:#2f6fdf"></i></div><ul class="leg"><li><i style="background:var(--red)"></i><span>Fonte<small>${best.n} (${best.h}): peso de ${best.role.toLowerCase()}</small></span><b>+${r.bk.f}</b></li><li><i style="background:#f2a900"></i><span>Estágio<small>${ST[r.st]} é o estágio mais avançado relatado</small></span><b>+${r.bk.e}</b></li><li><i style="background:#2f6fdf"></i><span>Confirmações<small>${r.fn>1?plural(r.fn-1,'outra fonte independente','outras fontes independentes'):'Nenhuma outra fonte ainda'}</small></span><b>+${r.bk.c}</b></li></ul>`:''}
+${trk(r)}</div></div>
+<div class="two sec" style="padding-top:30px"><div>${secH('01','Linha do tempo','Todas as publicações encontradas pela busca, da mais recente à primeira.')}<ol class="tl">${r.src.map(s=>{const j=J[s.j];return `<li style="--c:${SC[s.st]}"><div class="when"><b>${ST[s.st]}</b> · ${ago(s.m)}</div><div class="post"><div class="ph2"><span class="av" style="--avc:${j.c}">${ini(j.n)}</span><span><b>${j.n}</b><small>${j.h} · ${j.net}</small></span><span class="rel">peso ${j.w}</span></div><p>${s.t}</p><a class="orig" href="${s.u}" target="_blank" rel="noopener">Abrir matéria original ↗</a></div></li>`}).join('')}</ol></div>
+<aside class="side"><div class="wd">${PH[r.k]?`<figure class="fphoto"><img src="fotos/${r.k}.jpg" alt="${r.p}"><figcaption>${credit(r.k)}</figcaption></figure>`:''}<h3>Ficha</h3><dl class="facts2"><dt>Jogador</dt><dd>${r.p}</dd><dt>Posição</dt><dd>${r.pos}</dd>${r.age?`<dt>Idade</dt><dd>${r.age} anos</dd>`:''}<dt>Clube atual</dt><dd>${fr.full||fr.n}</dd><dt>Destino</dt><dd>${to.full||to.n}</dd><dt>Valor</dt><dd>${r.v||'Não divulgado'}</dd></dl></div>
+${rel.length?`<div class="wd"><h3>Mais do ${CM[dest].n}</h3>${rel.map(x=>`<a class="row" href="#noticia-${x.id}" style="grid-template-columns:minmax(0,1fr) auto"><span><b>${x.p}</b><small>${cl(x.fr).n} → ${cl(x.to).n}</small></span><span class="r t${x.tp}">${x.cf}%</span></a>`).join('')}</div>`:''}</aside></div></div>`;
+}
+function vClubes(){
+  return `<section class="ph"><div class="wrap" style="padding-bottom:32px"><span class="lbl">Série A 2027</span><h1>Os 20 clubes</h1><p class="lede">Flamengo é o atual campeão. Fortaleza, Juventude, Novorizontino e Vila Nova subiram da Série B; Botafogo, Internacional, Remo e Chapecoense caíram.</p></div></section>
+<div class="wrap cg">${C.map(c=>{const L=clubRumors(c.id),hot=L.filter(r=>r.tp===0).length;return `<a class="club${S.fav===c.id?' me':''}" href="#clube-${c.id}">${crest(c,64)}<span><h3>${c.n}</h3><small>${orgTxt(c)}</small></span><span class="pl"><span class="pill">${plural(L.filter(r=>r.to===c.id).length,'chegada','chegadas')}</span><span class="pill">${plural(L.filter(r=>r.fr===c.id).length,'saída','saídas')}</span>${hot?`<span class="tag t0">${plural(hot,'quente','quentes')}</span>`:''}${orgTag(c)}</span></a>`}).join('')}</div>`;
+}
+function vClube(id,sub){
+  const c=CM[id],me=S.fav===id,ht=lum(c.hc)>.6?'#111111':'#ffffff';
+  const ins=sorted(R.filter(x=>x.to===id)),outs=sorted(R.filter(x=>x.fr===id)),all=[...ins,...outs],hot=all.filter(r=>r.tp===0).length;
+  const tabs=[['geral','Visão geral'],['chegadas',`Chegadas <em>${ins.length}</em>`],['saidas',`Saídas <em>${outs.length}</em>`],['jogos','Jogos']];
+  const games=`${gameRows(id)}<p class="note">Confrontos de exemplo: a CBF ainda vai divulgar a tabela de 2027.</p><a class="ul lnk" href="#simulador" style="display:inline-block;margin-top:14px">Simular esses jogos ↗</a>`;
+  const list=L=>`<div class="grid" style="padding-top:24px">${L.length?L.map(card).join(''):'<div class="empty"><p>Nada no radar por enquanto. A busca automática continua de olho.</p></div>'}</div>`;
+  let body;
+  if(sub==='chegadas')body=list(ins);else if(sub==='saidas')body=list(outs);else if(sub==='jogos')body=`<div class="sec" style="max-width:760px">${secH('01','Primeiras rodadas de 2027')}${games}</div>`;
+  else body=`<div class="two sec"><div>${secH('01','No radar',`Todas as negociações que envolvem o ${c.n}.`)}${sorted(all).map(row).join('')||'<div class="empty"><p>Nenhuma negociação no radar.</p></div>'}</div><aside class="side"><div class="wd"><h3>Mercado do clube</h3><div class="kp"><div><b>${ins.length}</b><span>Podem chegar</span></div><div><b>${outs.length}</b><span>Podem sair</span></div><div><b>${hot}</b><span>Quentes</span></div><div><b>${avgCf(all)}%</b><span>Confiança média</span></div></div><p class="sub" style="margin-top:14px">${orgTxt(c)}.</p></div><div class="wd"><h3>Primeiras rodadas</h3>${games}</div></aside></div>`;
+  return `<section class="ch" style="--hc:${c.hc};--ht:${ht}"><div class="wrap">${crest(c,160)}<div><div class="lbl"><a href="#clubes">Clubes</a> / Série A 2027</div><h1>${c.n}</h1><div class="stats"><div><b>${c.org==='camp'?'Campeão':c.org==='up'?'Acesso':'Série A'}</b><span>${c.org==='camp'?'brasileiro de 2026':c.org==='up'?'subiu da Série B':'em 2026'}</span></div><div><b>${ins.length}</b><span>podem chegar</span></div><div><b>${outs.length}</b><span>podem sair</span></div><div><b>${hot}</b><span>notícias quentes</span></div></div><div class="ctas"><button class="btn${me?' on':''}" data-fav="${id}" aria-pressed="${me}">${me?'♥ Meu time':'♡ Definir como meu time'}</button><a class="btn" href="#tabela">Ver na tabela</a></div></div></div></section>
+<section class="ph"><div class="wrap" style="padding-top:0"><nav class="stabs" style="margin-top:0" aria-label="Seções do clube">${tabs.map(([k,l])=>`<a href="#clube-${id}${k==='geral'?'':'-'+k}"${(sub||'geral')===k?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div></section><div class="wrap">${body}</div>`;
+}
+const tblRow=(r,i)=>`<tr class="${S.fav===r.id?'me':''}"><td class="ps" style="--z:${zone(i)}">${i+1}</td><td class="cl"><a class="tm" href="#clube-${r.id}">${crest(CM[r.id],28)}${nm(CM[r.id])}${orgTag(CM[r.id])}</a></td><td><b>${r.p}</b></td><td>${r.j}</td><td>${r.v}</td><td>${r.e}</td><td>${r.d}</td><td>${r.gp}</td><td>${r.gc}</td><td>${r.sg>0?'+':''}${r.sg}</td></tr>`;
+const thead=`<thead><tr><th style="text-align:center">#</th><th>Clube</th><th>P</th><th>J</th><th>V</th><th>E</th><th>D</th><th>GP</th><th>GC</th><th>SG</th></tr></thead>`;
+function vTabela(sim){
+  const head=`<section class="ph"><div class="wrap"><span class="lbl">Série A 2027 · pré-temporada</span><h1>${sim?'Simulador do começo de 2027':'Classificação 2027'}</h1><p class="lede">${sim?'Chute os placares das duas primeiras rodadas e veja a tabela da Série A 2027 se formar na hora.':'A temporada 2027 ainda não começou: os 20 clubes partem do zero. Use o simulador para chutar as primeiras rodadas.'}</p><nav class="stabs" aria-label="Tabela"><a href="#tabela"${sim?'':' aria-current="page"'}>Classificação</a><a href="#simulador"${sim?' aria-current="page"':''}>Simulador</a></nav></div></section>`;
+  if(!sim)return head+`<div class="wrap sec"><div class="scroll"><table class="tbl">${thead}<tbody>${standings({}).map(tblRow).join('')}</tbody></table></div>${zleg}<p class="note">Faixas de classificação de exemplo. Em caso de empate em tudo, a ordem é alfabética.</p></div>`;
+  const rd=n=>FX.map((f,i)=>({...f,i})).filter(f=>f.r===n).map(f=>{const x=S.sc[f.i]||['',''],H=CM[f.h],A=CM[f.a];return `<div class="fx${S.fav&&(f.h===S.fav||f.a===S.fav)?' me':''}"><span class="h">${nm(H)}${crest(H,28)}</span><input id="g${f.i}h" aria-label="Gols do ${H.n}" inputmode="numeric" autocomplete="off" data-i="${f.i}" data-k="0" value="${x[0]}"><span class="x">×</span><input id="g${f.i}a" aria-label="Gols do ${A.n}" inputmode="numeric" autocomplete="off" data-i="${f.i}" data-k="1" value="${x[1]}"><span class="a">${crest(A,28)}${nm(A)}</span></div>`}).join('');
+  return head+`<div class="wrap sim"><div><div class="scroll"><table class="tbl">${thead}<tbody id="tb"></tbody></table></div>${zleg}</div><div class="fxw"><div style="display:flex;flex-wrap:wrap;gap:8px"><button class="btn pri" data-rand>Preencher no chute</button><button class="btn" data-zero>Zerar palpites</button></div><h3>Rodada 1</h3>${rd(1)}<h3>Rodada 2</h3>${rd(2)}<p class="note">Confrontos de exemplo: a CBF ainda vai divulgar a tabela de 2027.</p></div></div>`;
+}
+function drawTable(){const tb=$('#tb');if(!tb)return;tb.innerHTML=standings(S.sc).map(tblRow).join('')}
+function vFontes(){
+  const cnt=j=>R.filter(r=>r.src.some(s=>J[s.j]===j)).length;
+  return `<section class="ph"><div class="wrap" style="padding-bottom:32px"><span class="lbl">Levantamento de 21/11 a 05/12/2026</span><h1>Fontes monitoradas</h1><p class="lede">Os jornalistas e veículos de onde saíram as notícias do Radar. Cada notícia leva à matéria original. O peso de cada fonte na nota depende do tipo de veículo.</p></div></section>
+<div class="wrap two sec"><div>${[...J].sort((a,b)=>cnt(b)-cnt(a)).map((j,i)=>`<div class="rk"><span class="n">${String(i+1).padStart(2,'0')}</span><span class="av" style="--avc:${j.c};width:48px;height:48px;font-size:16px">${ini(j.n)}</span><span><b style="font-size:17px">${j.n}</b><small>${j.h} · ${j.role}</small><small>${plural(cnt(j),'negociação citada','negociações citadas')} · <a href="${j.url}" target="_blank" rel="noopener">abrir site ↗</a></small></span><span class="pc2"><b>${j.w}</b><small style="display:block;color:var(--mut)">peso</small></span></div>`).join('')}
+<div class="wd" style="margin-top:28px"><h3>Créditos das fotos</h3><ul class="credits">${R.filter(r=>PH[r.k]).map(r=>`<li>${face(r,36)}<span><b>${r.p}</b><small>${credit(r.k)}</small></span></li>`).join('')}</ul></div></div>
+<aside class="side"><div class="wd"><h3>Como a nota é calculada</h3><ul class="leg"><li><i style="background:var(--red)"></i><span>Fonte<small>Peso do tipo de veículo: jornal ou portal nacional 36, site regional ou de clube 30, agregador 26</small></span><b>até 36</b></li><li><i style="background:#f2a900"></i><span>Estágio<small>Sondagem 8, negociação 18, acerto 30</small></span><b>até 30</b></li><li><i style="background:#2f6fdf"></i><span>Confirmações<small>7 pontos por veículo independente a mais</small></span><b>+7 cada</b></li></ul><p class="sub" style="margin-top:14px">A nota é uma estimativa do Radar e vai até 95%. Só um anúncio oficial leva a 100%.</p></div></aside></div>`;
+}
+function head(v,club){
+  $('#strip').innerHTML=`<div><small>Série A 2027</small><b>Pré-temporada</b><small>20 clubes</small></div><div><small>Mercado</small><b>${R.length}</b><small>negociações<span class="xh"> · ${R.filter(r=>r.tp===0).length} quentes</span></small></div>`;
+  $('#rail').innerHTML=C.map(c=>`<a href="#clube-${c.id}" class="${club===c.id?'cur':''}${S.fav===c.id?' me':''}" aria-label="${c.n}">${crest(c,34)}<span>${c.s}</span></a>`).join('');
+  const fc=S.fav?CM[S.fav]:null,rs=document.documentElement.style;
+  rs.setProperty('--red',fc?fc.ac:'#d4143a');rs.setProperty('--on',fc?fc.on:'#ffffff');
+  const b=$('#mybtn');
+  if(S.fav){b.className='mybtn';b.innerHTML=`${crest(CM[S.fav],30)}<span>Meu time</span>`;b.dataset.go='clube-'+S.fav;delete b.dataset.pick}else{b.className='mybtn pick';b.innerHTML='<span>Escolher meu time</span>';b.dataset.pick='';delete b.dataset.go}
+  document.querySelectorAll('[data-v]').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+}
+function route(){
+  const h=location.hash.slice(1),p=h.split('-');let v='inicio',html,club='';
+  if(p[0]==='noticia'){v='mercado';html=vNoticia(+p[1])}
+  else if(p[0]==='clube'&&CM[p[1]]){v='clubes';club=p[1];html=vClube(p[1],p[2])}
+  else if(h==='mercado'){v='mercado';html=vMercado()}
+  else if(h==='clubes'){v='clubes';html=vClubes()}
+  else if(h==='tabela'){v='tabela';html=vTabela(false)}
+  else if(h==='simulador'){v='simulador';html=vTabela(true)}
+  else if(h==='fontes'){v='fontes';html=vFontes()}
+  else html=vHome();
+  $('#view').innerHTML=html;head(v,club);
+  if(v==='simulador')document.querySelectorAll('.tabbar [data-v=tabela]').forEach(a=>a.setAttribute('aria-current','page'));
+  mGrid();drawTable();
+}
+const ov=$('#ov');
+const openPick=()=>{ov.hidden=false;ov.querySelector('#pg button').focus()};
+const closePick=()=>{ov.hidden=true;S.seen=true;save()};
+$('#pg').innerHTML=C.map(c=>`<button data-fav="${c.id}">${crest(c,52)}${c.n}</button>`).join('');
+const goals=s=>{let k=0,p=1;const L=Math.exp(-(.6+s*1.4));do{k++;p*=Math.random()}while(p>L);return k-1};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-go],[data-f],[data-fav],[data-pick],[data-close],[data-rand],[data-zero],[data-scroll],[data-setf],[data-clear]');
+  if(!t){if(e.target===ov)closePick();return}
+  const d=t.dataset;
+  if('setf' in d){S.f=d.setf;S.club='';save();if(location.hash==='#mercado'){e.preventDefault();route();window.scrollTo(0,0)}}
+  else if('go' in d)location.hash=d.go;
+  else if('pick' in d)openPick();
+  else if('close' in d)closePick();
+  else if('f' in d){S.f=d.f;save();document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===S.f));mGrid()}
+  else if('clear' in d){S.f='all';S.club='';S.q='';$('#q').value='';save();route()}
+  else if('fav' in d){S.fav=(S.fav===d.fav&&!t.closest('#ov'))?null:d.fav;S.seen=true;ov.hidden=true;save();route()}
+  else if('rand' in d){FX.forEach((f,i)=>{S.sc[i]=[String(goals(CM[f.h].str+.1)),String(goals(CM[f.a].str))]});save();route()}
+  else if('zero' in d){S.sc={};save();route()}
+  else if('scroll' in d){const hs=$('#hs');if(hs)hs.scrollBy({left:+d.scroll*hs.clientWidth*.8,behavior:'smooth'})}
+});
+document.addEventListener('input',e=>{
+  const t=e.target;
+  if(t.matches('.fx input')){t.value=t.value.replace(/\D/g,'').slice(0,2);const k=t.dataset.i;S.sc[k]=S.sc[k]||['',''];S.sc[k][+t.dataset.k]=t.value;save();drawTable()}
+  else if(t.id==='q'){S.q=t.value;if(location.hash!=='#mercado')location.hash='mercado';else{const q2=$('#q2');if(q2)q2.value=S.q;mGrid()}}
+  else if(t.id==='q2'){S.q=t.value;$('#q').value=S.q;mGrid()}
+});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='fclub'){S.club=t.value;save();mGrid()}else if(t.id==='fsort'){S.sort=t.value;save();mGrid()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closePick()});
+window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
+const boot=d=>{if(d&&d.S)Object.assign(S,d.S);route();if(!S.fav&&!S.seen)openPick()};
+window.claude?.hot?.snapshot?.(()=>({S}));
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>

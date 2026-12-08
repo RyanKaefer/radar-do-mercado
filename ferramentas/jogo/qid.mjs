@@ -1,0 +1,4 @@
+const UA={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) RadarPrototype/1.0'};
+const Q={gre:'Grêmio Foot-Ball Porto Alegrense',juv:'Esporte Clube Juventude',mir:'Mirassol Futebol Clube',nov:'Grêmio Novorizontino',pal:'Sociedade Esportiva Palmeiras',san:'Santos FC',sao:'São Paulo FC',vas:'CR Vasco da Gama',vno:'Vila Nova Futebol Clube',vit:'Esporte Clube Vitória'};
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+for(const[k,q]of Object.entries(Q)){const u='https://www.wikidata.org/w/api.php?action=wbsearchentities&format=json&language=pt&limit=3&search='+encodeURIComponent(q);let j;for(let t=0;t<5;t++){const r=await fetch(u,{headers:UA});const x=await r.text();try{j=JSON.parse(x);break}catch(e){await sleep(5000)}}console.log(k,j.search.map(s=>s.id+' '+s.label+' — '+(s.description||'')).join(' | '));await sleep(2500)}

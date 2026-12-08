@@ -1,0 +1,12 @@
+{
+  "name": "radar-automatico",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "rodar": "node rodar.mjs",
+    "teste": "node teste.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}

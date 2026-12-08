@@ -1,0 +1,5646 @@
+{
+ "cap": {
+  "title": "Club Athletico Paranaense",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Mycael",
+    "disp": "Mycael",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gilberto (footballer, born 2005)",
+    "other": "on loan from [[SE Palmeiras"
+   },
+   {
+    "no": "3",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Léo Pelé",
+    "disp": "Léo Pelé",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Arthur Dias",
+    "disp": "Arthur Dias",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Felipinho (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Léo Derik",
+    "disp": "Léo Derik",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Stiven Mendoza",
+    "disp": "Stiven Mendoza",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "João Cruz (footballer, born 2006)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Kevin Viveros",
+    "disp": "Kevin Viveros",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "Argentina",
+    "pos": "MF",
+    "link": "Bruno Zapelli",
+    "disp": "Bruno Zapelli",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gilberto (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Luiz Gustavo",
+    "disp": "Luiz Gustavo",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Jadson (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "Colombia",
+    "pos": "MF",
+    "link": null,
+    "disp": "Alejandro García (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Kerwin Vargas",
+    "disp": "Kerwin Vargas",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Jorge Rivaldo",
+    "disp": "Jorge Rivaldo",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Leozinho (footballer, born 1998)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "Colombia",
+    "pos": "DF",
+    "link": "Carlos Terán",
+    "disp": "Carlos Terán",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Santos (footballer, born 1990)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "25",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Dantas (footballer)",
+    "other": "on loan from [[Grêmio Novorizontino"
+   },
+   {
+    "no": "26",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Claudinho (footballer, born 2005)",
+    "other": ""
+   },
+   {
+    "no": "27",
+    "nat": "Colombia",
+    "pos": "MF",
+    "link": "Juan Portilla",
+    "disp": "Juan Portilla",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": "Gastón Benavídez",
+    "disp": "Gastón Benavídez",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "Colombia",
+    "pos": "DF",
+    "link": "Juan Felipe Aguirre",
+    "disp": "Juan Felipe Aguirre",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": "Lucas Esquivel",
+    "disp": "Lucas Esquivel",
+    "other": ""
+   },
+   {
+    "no": "42",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Matheus Soares Rocha",
+    "other": ""
+   },
+   {
+    "no": "47",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Felipe Chiqueti",
+    "disp": "Felipe Chiqueti",
+    "other": ""
+   },
+   {
+    "no": "50",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Renan Rodrigues Fonseca Viana",
+    "other": ""
+   },
+   {
+    "no": "53",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Dudu (footballer, born 2006)",
+    "other": ""
+   },
+   {
+    "no": "63",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Riquelme (footballer, born 2005)",
+    "other": ""
+   },
+   {
+    "no": "70",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Renan Peixoto",
+    "disp": "Renan Peixoto",
+    "other": ""
+   }
+  ]
+ },
+ "cam": {
+  "title": "Clube Atlético Mineiro",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Gabriel Delfim",
+    "disp": "Gabriel Delfim",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Natanael (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Léo Duarte",
+    "disp": "Léo Duarte",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Ruan Tressoldi",
+    "disp": "Ruan Tressoldi",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Alexsander (footballer, born 2003)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Renan Lodi",
+    "disp": "Renan Lodi",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Fred (footballer, born 1993)",
+    "other": "[[Vice-captain (association football)"
+   },
+   {
+    "no": "8",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Maycon (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Mateo Cassierra",
+    "disp": "Mateo Cassierra",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Gustavo Scarpa",
+    "disp": "Gustavo Scarpa",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Bernard (footballer)",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Lyanco",
+    "disp": "Lyanco",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Vitor Hugo (footballer, born 1991)",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "Colombia",
+    "pos": "MF",
+    "link": "Kevin Castaño",
+    "disp": "Kevin Castaño",
+    "other": "on loan from [[Club Atlético River Plate"
+   },
+   {
+    "no": "17",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Igor Gomes",
+    "disp": "Igor Gomes",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "Uruguay",
+    "pos": "FW",
+    "link": "Thiago Borbas",
+    "disp": "Thiago Borbas",
+    "other": "on loan from [[Red Bull Bragantino]]"
+   },
+   {
+    "no": "19",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Reinier Jesus",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "Ecuador",
+    "pos": "MF",
+    "link": null,
+    "disp": "Alan Franco (footballer, born 1998)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Everson (footballer, born 1990)",
+    "other": "[[captain (association football)"
+   },
+   {
+    "no": "23",
+    "nat": "Ecuador",
+    "pos": "DF",
+    "link": "Ángelo Preciado",
+    "disp": "Ángelo Preciado",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "Argentina",
+    "pos": "MF",
+    "link": null,
+    "disp": "Tomás Pérez (footballer)",
+    "other": "on loan from [[FC Porto"
+   },
+   {
+    "no": "27",
+    "nat": "Ecuador",
+    "pos": "FW",
+    "link": "Alan Minda",
+    "disp": "Alan Minda",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "Argentina",
+    "pos": "FW",
+    "link": "Tomás Cuello",
+    "disp": "Tomás Cuello",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Cauã Soares",
+    "disp": "Cauã Soares",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Victor Hugo (footballer, born 11 May 2004)",
+    "other": ""
+   },
+   {
+    "no": "31",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Robert Pinto Alves Assunção",
+    "other": ""
+   },
+   {
+    "no": "36",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Kauã Pascini",
+    "disp": "Kauã Pascini",
+    "other": ""
+   },
+   {
+    "no": "38",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Índio (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "39",
+    "nat": "Guinea",
+    "pos": "MF",
+    "link": "Mamady Cissé",
+    "disp": "Mamady Cissé",
+    "other": ""
+   },
+   {
+    "no": "40",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Vitão (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "46",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Pedro Cobra",
+    "disp": "Pedro Cobra",
+    "other": ""
+   },
+   {
+    "no": "92",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Dudu (footballer, born 1992)",
+    "other": ""
+   }
+  ]
+ },
+ "bah": {
+  "title": "Esporte Clube Bahia",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Ronaldo (footballer, born August 1996)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "ESP",
+    "pos": "DF",
+    "link": "Marco Moreno",
+    "disp": "Marco Moreno",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Kanu (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "URU",
+    "pos": "MF",
+    "link": "Nicolás Acevedo",
+    "disp": "Nicolás Acevedo",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Jean Lucas (footballer, born 1998)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Ademir (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Caio Alexandre",
+    "disp": "Caio Alexandre",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": null,
+    "disp": "Alejo Véliz (footballer)",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Éverton Ribeiro",
+    "disp": "Éverton Ribeiro",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Rodrigo Nestor",
+    "disp": "Rodrigo Nestor",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Willian José",
+    "disp": "Willian José",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Erick (footballer, born November 1997)",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "URU",
+    "pos": "MF",
+    "link": "Michel Araújo",
+    "disp": "Michel Araújo",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Erick Pulga",
+    "disp": "Erick Pulga",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "ARG",
+    "pos": "GK",
+    "link": "Guido Herrera",
+    "disp": "Guido Herrera",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lautaro López (footballer)",
+    "other": "on loan from [[Montevideo City Torque]]"
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Léo (footballer, born 1990)",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Mateo Sanabria",
+    "disp": "Mateo Sanabria",
+    "other": ""
+   },
+   {
+    "no": "27",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Everaldo (footballer, born 1991)",
+    "other": "on loan from [[Fluminense FC"
+   },
+   {
+    "no": "31",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": null,
+    "disp": "Román Gómez (footballer)",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "David Duarte",
+    "disp": "David Duarte",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Luiz Gustavo (footballer, born April 2006)",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Marcos Victor",
+    "disp": "Marcos Victor",
+    "other": ""
+   },
+   {
+    "no": "46",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Luciano Juba",
+    "disp": "Luciano Juba",
+    "other": ""
+   },
+   {
+    "no": "57",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Kauê Furquim",
+    "disp": "Kauê Furquim",
+    "other": ""
+   },
+   {
+    "no": "63",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "David Martins Almeida de Lira",
+    "other": ""
+   },
+   {
+    "no": "66",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "José Guilherme",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Ruan Pablo",
+    "disp": "Ruan Pablo",
+    "other": ""
+   },
+   {
+    "no": "99",
+    "nat": "URU",
+    "pos": "FW",
+    "link": null,
+    "disp": "Cristian Olivera",
+    "other": "on loan from [[Grêmio FBPA"
+   }
+  ]
+ },
+ "rbb": {
+  "title": "Red Bull Bragantino",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Cleiton (footballer, born 1997)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "2",
+    "nat": "URU",
+    "pos": "DF",
+    "link": "Guzmán Rodríguez",
+    "disp": "Guzmán Rodríguez",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Eduardo Santos (footballer)",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Alix Vinicius",
+    "disp": "Alix Vinicius",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Fabinho (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Eric Ramires",
+    "disp": "Eric Ramires",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Eduardo Sasha",
+    "disp": "Eduardo Sasha",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "PAR",
+    "pos": "FW",
+    "link": "Isidro Pitta",
+    "disp": "Isidro Pitta",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Fernando (footballer, born March 1999)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Vanderlan",
+    "disp": "Vanderlan",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "URU",
+    "pos": "MF",
+    "link": null,
+    "disp": "Ignacio Sosa",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Gustavo Marques",
+    "disp": "Gustavo Marques",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Vinicius Pereira",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Tiago Volpi",
+    "disp": "Tiago Volpi",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Bruno Gonçalves (footballer, born 2003)",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Rodriguinho (footballer, born 2004)",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Lucas Barbosa (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Gustavinho (footballer, born 2004)",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "URU",
+    "pos": "DF",
+    "link": "Agustín Sant'Anna",
+    "disp": "Agustín Sant'Anna",
+    "other": ""
+   },
+   {
+    "no": "27",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Davi Gomes",
+    "disp": "Davi Gomes",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Patrick (footballer, born 2004)",
+    "other": "on loan from [[Clube Atlético Mineiro"
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Juninho Capixaba",
+    "disp": "Juninho Capixaba",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "COL",
+    "pos": "FW",
+    "link": "Henry Mosquera",
+    "disp": "Henry Mosquera",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "José María Herrera",
+    "disp": "José María Herrera",
+    "other": ""
+   },
+   {
+    "no": "34",
+    "nat": "ECU",
+    "pos": "DF",
+    "link": null,
+    "disp": "José Hurtado (footballer)",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Matheus Fernandes",
+    "disp": "Matheus Fernandes",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Fabrício Oliveira de Souza",
+    "other": ""
+   },
+   {
+    "no": "47",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Wallace Yan",
+    "disp": "Wallace Yan",
+    "other": ""
+   },
+   {
+    "no": "51",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Cauê (footballer, born 2006)",
+    "other": ""
+   },
+   {
+    "no": "56",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Gustavo Reis de Alcantara",
+    "other": ""
+   },
+   {
+    "no": "57",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Marcelinho (footballer, born 2004)",
+    "other": ""
+   }
+  ]
+ },
+ "cor": {
+  "title": "SC Corinthians Paulista",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Hugo Souza",
+    "disp": "Hugo Souza",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Matheuzinho (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Gabriel Paulista",
+    "disp": "Gabriel Paulista",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Pedro (footballer, born December 2003)",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "André Ramalho",
+    "disp": "André Ramalho",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Breno Bidon",
+    "disp": "Breno Bidon",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": "Rodrigo Garro",
+    "disp": "Rodrigo Garro",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "9",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Yuri Alberto",
+    "disp": "Yuri Alberto",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "NED",
+    "pos": "FW",
+    "link": "Memphis Depay",
+    "disp": "Memphis Depay",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Vitinho (footballer, born October 1993)",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gustavo Henrique (footballer, born 1993)",
+    "other": "[[Vice-captain (association football)"
+   },
+   {
+    "no": "14",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Raniele",
+    "disp": "Raniele",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Pedro Raul",
+    "disp": "Pedro Raul",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "PER",
+    "pos": "MF",
+    "link": "André Carrillo",
+    "disp": "André Carrillo",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "URU",
+    "pos": "DF",
+    "link": "Pedro Milans",
+    "disp": "Pedro Milans",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Matheus Bidu",
+    "disp": "Matheus Bidu",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Matheus Pereira (footballer, born 1998)",
+    "other": "on loan from [[Fortaleza Esporte Clube"
+   },
+   {
+    "no": "26",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": "Fabrizio Angileri",
+    "disp": "Fabrizio Angileri",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Allan (footballer, born 1997)",
+    "other": "on loan from [[CR Flamengo"
+   },
+   {
+    "no": "31",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Kayke Ferrari",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Charles (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Kaio César",
+    "disp": "Kaio César",
+    "other": "on loan from [[Al Hilal SFC"
+   },
+   {
+    "no": "40",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Felipe Longo",
+    "disp": "Felipe Longo",
+    "other": ""
+   },
+   {
+    "no": "46",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Hugo (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "49",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "André Luiz (footballer, born 2006)",
+    "other": ""
+   },
+   {
+    "no": "51",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Kauê (footballer, born february 2004)",
+    "other": ""
+   },
+   {
+    "no": "52",
+    "nat": "MAR",
+    "pos": "MF",
+    "link": "Zakaria Labyad",
+    "disp": "Zakaria Labyad",
+    "other": ""
+   },
+   {
+    "no": "54",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Luiz Gustavo (footballer, born January 2006)",
+    "other": ""
+   },
+   {
+    "no": "55",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Iago Machado",
+    "disp": "Iago Machado",
+    "other": ""
+   },
+   {
+    "no": "56",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Gui Negão",
+    "disp": "Gui Negão",
+    "other": ""
+   },
+   {
+    "no": "61",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Dieguinho (footballer, born 2007)",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "ENG",
+    "pos": "MF",
+    "link": "Jesse Lingard",
+    "disp": "Jesse Lingard",
+    "other": ""
+   },
+   {
+    "no": "80",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Alex Santana",
+    "disp": "Alex Santana",
+    "other": ""
+   },
+   {
+    "no": "42",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Guilherme Pellegrin Almeida",
+    "other": ""
+   },
+   {
+    "no": "48",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Guilherme Alexandre Amorim da Silva",
+    "other": ""
+   },
+   {
+    "no": "59",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Vitor Barros Silva",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Nícollas Vitor Pascoal Melo",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Gustavo Milani da Silva",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Matheus Corrêa Leite de Moraes Gonçalves",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Levy Dias de Lima",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Yago Vitor de Melo Veloso",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Vitor Disaro Pinto",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Christian Oliveira dos Santos",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Guilherme Marques da Silva",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Pedro Henrique Silva Thomas",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Luiz Fernando dos Santos de Nardi",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Nicolas de Araújo Nogueira",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Kayque Dallaqua Cardoso da Silva",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lucca Arcolini Caramico",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Leonardo Rodrigues Silva",
+    "other": ""
+   }
+  ]
+ },
+ "cfc": {
+  "title": "Coritiba Foot Ball Club",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Pedro Morisco",
+    "disp": "Pedro Morisco",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Tinga (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Maicon (footballer, born September 1988)",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Rodrigo Moledo",
+    "disp": "Rodrigo Moledo",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "URU",
+    "pos": "MF",
+    "link": "Nicolás Fonseca",
+    "disp": "Nicolás Fonseca",
+    "other": "{{small"
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Felipe Jonatan",
+    "disp": "Felipe Jonatan",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "URU",
+    "pos": "FW",
+    "link": "Joaquín Lavega",
+    "disp": "Joaquín Lavega",
+    "other": "{{small"
+   },
+   {
+    "no": "10",
+    "nat": "POR",
+    "pos": "MF",
+    "link": "Josué Pesqueira",
+    "disp": "Josué Pesqueira",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Lucas Ronier",
+    "disp": "Lucas Ronier",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Keiller (footballer)",
+    "other": "{{small"
+   },
+   {
+    "no": "14",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": "Fabricio Bustos",
+    "disp": "Fabricio Bustos",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "COL",
+    "pos": "MF",
+    "link": null,
+    "disp": "Alejandro Ararat",
+    "other": "{{small"
+   },
+   {
+    "no": "17",
+    "nat": "URU",
+    "pos": "FW",
+    "link": "Brian Ocampo",
+    "disp": "Brian Ocampo",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Paulo Roberto da Silva Souza",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "COL",
+    "pos": "MF",
+    "link": null,
+    "disp": "Sebastián Gómez (Colombian footballer)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Keno (footballer)",
+    "other": "{{small"
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Thiago Santos (footballer, born 1989)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Pedro Rangel (footballer)",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Tiago Cóser",
+    "disp": "Tiago Cóser",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Richard (footballer, born 1994)",
+    "other": ""
+   },
+   {
+    "no": "26",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Bruno Melo",
+    "disp": "Bruno Melo",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Fabinho (footballer, born 1999)",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Pedro Rocha (footballer, born 1994)",
+    "other": ""
+   },
+   {
+    "no": "36",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Vini Paulista",
+    "disp": "Vini Paulista",
+    "other": ""
+   },
+   {
+    "no": "39",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Gustavo (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "50",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Vitor Tissi",
+    "disp": "Vitor Tissi",
+    "other": ""
+   },
+   {
+    "no": "55",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Jacy (footballer)",
+    "other": ""
+   },
+   {
+    "no": "66",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Rodrigo Gelado",
+    "disp": "Rodrigo Gelado",
+    "other": ""
+   },
+   {
+    "no": "67",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Benassi",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Breno Lopes (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "78",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Renato Marques (Brazilian footballer)",
+    "other": "{{small"
+   },
+   {
+    "no": "86",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Lucas Taverna",
+    "disp": "Lucas Taverna",
+    "other": ""
+   },
+   {
+    "no": "99",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Rodrigo Rodrigues (footballer)",
+    "other": ""
+   }
+  ]
+ },
+ "cru": {
+  "title": "Cruzeiro EC",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Cássio (footballer, born 1987)",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Kauã Moraes Silva",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Zé Lucas (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Uruguay",
+    "pos": "DF",
+    "link": "Matías Viña",
+    "disp": "Matías Viña",
+    "other": "on loan from [[CR Flamengo"
+   },
+   {
+    "no": "7",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Matheus Henrique",
+    "disp": "Matheus Henrique",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Gerson (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Bruno Rodrigues (footballer, born 1997)",
+    "other": "on loan from [[SE Palmeiras"
+   },
+   {
+    "no": "10",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Matheus Pereira (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Marquinhos (footballer, born 2003)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "William (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Fabrício Bruno",
+    "disp": "Fabrício Bruno",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lucas Silva (footballer, born 1993)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "17",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Luis Sinisterra",
+    "disp": "Luis Sinisterra",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Kaio Jorge",
+    "disp": "Kaio Jorge",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Wesley (footballer, born 2005)",
+    "other": "on loan from [[Al Nassr"
+   },
+   {
+    "no": "22",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Néiser Villarreal",
+    "disp": "Néiser Villarreal",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Fagner (footballer, born 1989)",
+    "other": ""
+   },
+   {
+    "no": "24",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Marcelo Eráclito de Souza Filho",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": "Lucas Villalba",
+    "disp": "Lucas Villalba",
+    "other": ""
+   },
+   {
+    "no": "27",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gabriel Rojas (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "Argentina",
+    "pos": "MF",
+    "link": "Lucas Romero",
+    "disp": "Lucas Romero",
+    "other": "[[Captain (association football)#Vice-captain"
+   },
+   {
+    "no": "34",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Jonathan Jesus",
+    "disp": "Jonathan Jesus",
+    "other": ""
+   },
+   {
+    "no": "40",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Rhuan Gabriel",
+    "disp": "Rhuan Gabriel",
+    "other": ""
+   },
+   {
+    "no": "41",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Léo Aragão",
+    "disp": "Léo Aragão",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Marcelo (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "51",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Vitor Lamounier Rego",
+    "other": ""
+   },
+   {
+    "no": "57",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Rayan Passaglia Lelis",
+    "other": ""
+   },
+   {
+    "no": "67",
+    "nat": "Portugal",
+    "pos": "FW",
+    "link": null,
+    "disp": "João Costa (footballer, born 28 March 2005)",
+    "other": "on loan from [[Al-Ettifaq Club"
+   },
+   {
+    "no": "70",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Kaique Kenji",
+    "disp": "Kaique Kenji",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Gabriel Pec",
+    "disp": "Gabriel Pec",
+    "other": ""
+   },
+   {
+    "no": "81",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Otávio (footballer, born 27 December 2005)",
+    "other": ""
+   },
+   {
+    "no": "94",
+    "nat": "Belgium",
+    "pos": "FW",
+    "link": null,
+    "disp": "Wanderson (footballer, born 7 October 1994)",
+    "other": ""
+   },
+   {
+    "no": "97",
+    "nat": "Uruguay",
+    "pos": "FW",
+    "link": "Luciano Rodríguez",
+    "disp": "Luciano Rodríguez",
+    "other": "on loan from [[Neom SC"
+   },
+   {
+    "no": "99",
+    "nat": "Ecuador",
+    "pos": "FW",
+    "link": "Keny Arroyo",
+    "disp": "Keny Arroyo",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Rodriguinho (footballer, born 2003)",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Chico da Costa",
+    "disp": "Chico da Costa",
+    "other": ""
+   }
+  ]
+ },
+ "fla": {
+  "title": "CR Flamengo",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Argentina",
+    "pos": "GK",
+    "link": null,
+    "disp": "Agustín Rossi (footballer)",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "Uruguay",
+    "pos": "DF",
+    "link": "Guillermo Varela",
+    "disp": "Guillermo Varela",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Léo Ortiz",
+    "disp": "Léo Ortiz",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Léo Pereira (footballer, born 1996)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "5",
+    "nat": "Chile",
+    "pos": "MF",
+    "link": "Erick Pulgar",
+    "disp": "Erick Pulgar",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Ayrton Lucas",
+    "disp": "Ayrton Lucas",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Luiz Araújo (footballer)",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "Spain",
+    "pos": "MF",
+    "link": null,
+    "disp": "Saúl (footballer, born 1994)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Pedro (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "Uruguay",
+    "pos": "MF",
+    "link": "Giorgian de Arrascaeta",
+    "disp": "Giorgian de Arrascaeta",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "11",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Lucas Paquetá",
+    "disp": "Lucas Paquetá",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Danilo (footballer, born July 1991)",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "Ecuador",
+    "pos": "FW",
+    "link": "Anthony Valencia",
+    "disp": "Anthony Valencia",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "Colombia",
+    "pos": "MF",
+    "link": "Jorge Carrascal",
+    "disp": "Jorge Carrascal",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Samuel Lino",
+    "disp": "Samuel Lino",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "Uruguay",
+    "pos": "MF",
+    "link": "Nicolás de la Cruz",
+    "disp": "Nicolás de la Cruz",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "Ecuador",
+    "pos": "FW",
+    "link": "Gonzalo Plata",
+    "disp": "Gonzalo Plata",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "Italy",
+    "pos": "MF",
+    "link": null,
+    "disp": "Jorginho (footballer, born December 1991)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Emerson Royal",
+    "disp": "Emerson Royal",
+    "other": ""
+   },
+   {
+    "no": "26",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Alex Sandro",
+    "disp": "Alex Sandro",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "27",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Bruno Henrique (footballer, born 1990)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "30",
+    "nat": "Argentina",
+    "pos": "FW",
+    "link": "Joaquín Freitas",
+    "disp": "Joaquín Freitas",
+    "other": ""
+   },
+   {
+    "no": "42",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Andrew (footballer)",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Vitão (footballer, born February 2000)",
+    "other": ""
+   },
+   {
+    "no": "49",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Dyogo Alves",
+    "disp": "Dyogo Alves",
+    "other": ""
+   },
+   {
+    "no": "52",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Evertton Araújo",
+    "disp": "Evertton Araújo",
+    "other": ""
+   },
+   {
+    "no": "61",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Victor (footballer, born January 2007)",
+    "other": ""
+   }
+  ]
+ },
+ "flu": {
+  "title": "Fluminense FC",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Fábio (footballer, born 1980)",
+    "other": "[[Vice-captain (association football)"
+   },
+   {
+    "no": "2",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Samuel Xavier",
+    "disp": "Samuel Xavier",
+    "other": "[[Vice-captain (association football)"
+   },
+   {
+    "no": "3",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Thiago Silva",
+    "disp": "Thiago Silva",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "4",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Ignácio (footballer)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Renê (footballer, born 1992)",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Hulk (footballer)",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Matheus Martinelli",
+    "disp": "Matheus Martinelli",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "John Kennedy (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Paulo Henrique Ganso",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "Venezuela",
+    "pos": "MF",
+    "link": "Jefferson Savarino",
+    "disp": "Jefferson Savarino",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Guilherme Arana",
+    "disp": "Guilherme Arana",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "Argentina",
+    "pos": "FW",
+    "link": "Germán Cano",
+    "disp": "Germán Cano",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Nonato (footballer, born 1998)",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "Uruguay",
+    "pos": "FW",
+    "link": "Agustín Canobbio",
+    "disp": "Agustín Canobbio",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "Argentina",
+    "pos": "FW",
+    "link": null,
+    "disp": "Rodrigo Castillo (footballer, born 1999)",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Igor Rabello",
+    "disp": "Igor Rabello",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": "Juan Pablo Freytes",
+    "disp": "Juan Pablo Freytes",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Guga (footballer, born 1998)",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Alisson (footballer, born 1993)",
+    "other": "<small>on loan from [[São Paulo FC"
+   },
+   {
+    "no": "27",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Marcelo Pitaluga",
+    "disp": "Marcelo Pitaluga",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Riquelme Felipe",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "Colombia",
+    "pos": "DF",
+    "link": "Julián Millán",
+    "disp": "Julián Millán",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "Venezuela",
+    "pos": "FW",
+    "link": "Yeferson Soteldo",
+    "disp": "Yeferson Soteldo",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "Argentina",
+    "pos": "MF",
+    "link": null,
+    "disp": "Luciano Acosta",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Hércules (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Jemmes",
+    "disp": "Jemmes",
+    "other": ""
+   },
+   {
+    "no": "46",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Júlio Fidelis",
+    "disp": "Júlio Fidelis",
+    "other": ""
+   },
+   {
+    "no": "90",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": "Kevin Serna",
+    "disp": "Kevin Serna",
+    "other": ""
+   },
+   {
+    "no": "94",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Otávio (footballer, born 1994)",
+    "other": ""
+   },
+   {
+    "no": "98",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Vitor Eudes",
+    "disp": "Vitor Eudes",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "Mexico",
+    "pos": "FW",
+    "link": null,
+    "disp": "Matheus Reis (footballer, born 2007)",
+    "other": ""
+   },
+   {
+    "no": "34",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Wesley Natã (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "36",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Vagno",
+    "other": ""
+   },
+   {
+    "no": "39",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Keven Samuel",
+    "other": ""
+   },
+   {
+    "no": "41",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Ruan Sales",
+    "other": ""
+   },
+   {
+    "no": "50",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Lucas Emanuel",
+    "other": ""
+   },
+   {
+    "no": "52",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Breno Britez",
+    "other": ""
+   },
+   {
+    "no": "58",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Naarã",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Léo Jance",
+    "other": ""
+   }
+  ]
+ },
+ "for": {
+  "title": "Fortaleza Esporte Clube",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "João Ricardo (footballer, born 1988)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Lucas Gazal",
+    "disp": "Lucas Gazal",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Luan Freitas",
+    "disp": "Luan Freitas",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Pierre (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": "Tomás Cardona",
+    "disp": "Tomás Cardona",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Ronald Falkoski",
+    "other": "on loan from [[Grêmio FBPA"
+   },
+   {
+    "no": "9",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Juan Miritello",
+    "disp": "Juan Miritello",
+    "other": "on loan from [[Defensa y Justicia]]"
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Lucas Crispim",
+    "disp": "Lucas Crispim",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Vitinho (footballer, born April 2001)",
+    "other": "on loan from [[Club Tijuana"
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Kaio Henrique",
+    "disp": "Kaio Henrique",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Maurício Mucuri",
+    "other": "on loan from [[Londrina Esporte Clube"
+   },
+   {
+    "no": "15",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Magrão (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Pedro Henrique (footballer, born 1990)",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Nathan Fogaça",
+    "disp": "Nathan Fogaça",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "COL",
+    "pos": "DF",
+    "link": "Gabriel Fuentes",
+    "disp": "Gabriel Fuentes",
+    "other": "on loan from [[Fluminense FC"
+   },
+   {
+    "no": "19",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lucas Emanoel",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Jailson (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "COL",
+    "pos": "MF",
+    "link": null,
+    "disp": "Juan Cantillo",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Maílton",
+    "disp": "Maílton",
+    "other": "on loan from [[São Paulo FC"
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Hueglo Neris",
+    "other": "on loan from [[Esporte Clube Vitória"
+   },
+   {
+    "no": "25",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Vinícius Silvestre",
+    "disp": "Vinícius Silvestre",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Paulinho (footballer, born 23 May 2005)",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Rodrigo Oliveira dos Santos",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Luiz Fernando (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Kauã Rocha",
+    "other": ""
+   },
+   {
+    "no": "34",
+    "nat": "Angola",
+    "pos": "DF",
+    "link": null,
+    "disp": "Bastos (footballer, born 1991)",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Bruno César Pereira Silva",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Ryan (footballer, born 2003)",
+    "other": "on loan from [[SC Corinthians Paulista"
+   },
+   {
+    "no": "38",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lucca Prior Pimenta",
+    "other": ""
+   },
+   {
+    "no": "41",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Cássio",
+    "other": ""
+   },
+   {
+    "no": "88",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Lucas Sasha",
+    "disp": "Lucas Sasha",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Kauan (footballer)",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Pablo Roberto",
+    "disp": "Pablo Roberto",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Allanzinho",
+    "disp": "Allanzinho",
+    "other": ""
+   }
+  ]
+ },
+ "gre": {
+  "title": "Grêmio FBPA",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Weverton (footballer, born 1987)",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "PAR",
+    "pos": "DF",
+    "link": "Fabián Balbuena",
+    "disp": "Fabián Balbuena",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Wagner Leonardo",
+    "disp": "Wagner Leonardo",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": "Walter Kannemann",
+    "disp": "Walter Kannemann",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "5",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": "Juan Nardoni",
+    "disp": "Juan Nardoni",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Gustavo Martins",
+    "disp": "Gustavo Martins",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Cristian Pavon",
+    "disp": "Cristian Pavon",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "PER",
+    "pos": "MF",
+    "link": "Erick Noriega",
+    "disp": "Erick Noriega",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "GHA",
+    "pos": "FW",
+    "link": "Francis Amuzu",
+    "disp": "Francis Amuzu",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "CRO",
+    "pos": "MF",
+    "link": "Filip Krovinović",
+    "disp": "Filip Krovinović",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Tetê",
+    "disp": "Tetê",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Gabriel Grando",
+    "disp": "Gabriel Grando",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Marcos Rocha",
+    "disp": "Marcos Rocha",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Danilo Barbosa",
+    "disp": "Danilo Barbosa",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Dodi (footballer)",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Pedro (footballer, born 15 November 1996)",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "PAR",
+    "pos": "MF",
+    "link": "Mathías Villasanti",
+    "disp": "Mathías Villasanti",
+    "other": "[[Vice-captain (association football)"
+   },
+   {
+    "no": "22",
+    "nat": "DEN",
+    "pos": "FW",
+    "link": "Martin Braithwaite",
+    "disp": "Martin Braithwaite",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Marlon (footballer, born May 1997)",
+    "other": "[[Vice-captain (association football)"
+   },
+   {
+    "no": "24",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Thiago Beltrame",
+    "disp": "Thiago Beltrame",
+    "other": ""
+   },
+   {
+    "no": "27",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Diego Caito",
+    "disp": "Diego Caito",
+    "other": "on loan from [[Goiás Esporte Clube"
+   },
+   {
+    "no": "30",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Matheus Nascimento (footballer, born 2004)",
+    "other": ""
+   },
+   {
+    "no": "31",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Gabriel Menegon",
+    "disp": "Gabriel Menegon",
+    "other": ""
+   },
+   {
+    "no": "38",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Caio Paulista",
+    "disp": "Caio Paulista",
+    "other": "on loan from [[SE Palmeiras"
+   },
+   {
+    "no": "39",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Tiago (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "42",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Athos",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Luis Eduardo",
+    "disp": "Luis Eduardo",
+    "other": ""
+   },
+   {
+    "no": "47",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Roger (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "54",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Pedro Gabriel",
+    "disp": "Pedro Gabriel",
+    "other": ""
+   },
+   {
+    "no": "65",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Riquelme (footballer, born August 2006)",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "CPV",
+    "pos": "FW",
+    "link": "Jovane Cabral",
+    "disp": "Jovane Cabral",
+    "other": ""
+   },
+   {
+    "no": "82",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Wallace (footballer, born 2004)",
+    "other": ""
+   },
+   {
+    "no": "95",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Carlos Vinícius",
+    "disp": "Carlos Vinícius",
+    "other": ""
+   },
+   {
+    "no": "99",
+    "nat": "COL",
+    "pos": "FW",
+    "link": "José Enamorado",
+    "disp": "José Enamorado",
+    "other": ""
+   }
+  ]
+ },
+ "juv": {
+  "title": "Esporte Clube Juventude",
+  "players": [
+   {
+    "no": "2",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Raí Ramos",
+    "disp": "Raí Ramos",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Titi (footballer, born 1988)",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Messias (footballer)",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Luan Martins",
+    "other": "on loan from [[Primavera Esporte Clube"
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Wadson",
+    "other": "on loan from [[Associação Atlética Anapolina"
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Pablo Roberto",
+    "disp": "Pablo Roberto",
+    "other": "on loan from [[Fortaleza Esporte Clube"
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lucas Mineiro (footballer, born 1996)",
+    "other": "on loan from [[Cuiabá Esporte Clube"
+   },
+   {
+    "no": "9",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Alan Kardec",
+    "disp": "Alan Kardec",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "POR",
+    "pos": "FW",
+    "link": null,
+    "disp": "Marcos Paulo (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Fábio Lima (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Pedro Rocha (footballer, born 1998)",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Aderlan",
+    "disp": "Aderlan",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Diogo Barbosa (footballer)",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "URU",
+    "pos": "FW",
+    "link": null,
+    "disp": "Manuel Castro (footballer)",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "PAR",
+    "pos": "FW",
+    "link": "Luis Amarilla",
+    "disp": "Luis Amarilla",
+    "other": "on loan from [[Cerro Porteño]]"
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Allanzinho",
+    "disp": "Allanzinho",
+    "other": "on loan from [[Fortaleza Esporte Clube"
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Ruan Carneiro",
+    "disp": "Ruan Carneiro",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Nathan Santos",
+    "disp": "Nathan Santos",
+    "other": "on loan from [[Santos FC"
+   },
+   {
+    "no": "25",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Alisson Safira",
+    "disp": "Alisson Safira",
+    "other": ""
+   },
+   {
+    "no": "26",
+    "nat": "SEN",
+    "pos": "MF",
+    "link": "Iba Ly",
+    "disp": "Iba Ly",
+    "other": "on loan from [[São Paulo FC"
+   },
+   {
+    "no": "27",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Ray Breno",
+    "other": "on loan from [[CR Vasco da Gama"
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Alan Ruschel",
+    "disp": "Alan Ruschel",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Gabriel Pires",
+    "disp": "Gabriel Pires",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Patryck Lanza",
+    "disp": "Patryck Lanza",
+    "other": "on loan from [[São Paulo FC"
+   },
+   {
+    "no": "31",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Zé Henrique",
+    "other": ""
+   },
+   {
+    "no": "34",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Rodrigo Sam",
+    "disp": "Rodrigo Sam",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Bernardo (footballer, born March 2005)",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Luis Mandaca",
+    "disp": "Luis Mandaca",
+    "other": ""
+   },
+   {
+    "no": "47",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Marcos Paulo (footballer, born 2003)",
+    "other": ""
+   },
+   {
+    "no": "72",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Lucas Alves (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "73",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Juan Christian",
+    "disp": "Juan Christian",
+    "other": "on loan from [[Riga FC"
+   },
+   {
+    "no": "75",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Raí (footballer, born 2002)",
+    "other": ""
+   },
+   {
+    "no": "88",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Davi Góes",
+    "disp": "Davi Góes",
+    "other": ""
+   },
+   {
+    "no": "93",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Jandrei",
+    "disp": "Jandrei",
+    "other": "on loan from [[São Paulo FC"
+   },
+   {
+    "no": "97",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Gabriel Pinheiro",
+    "disp": "Gabriel Pinheiro",
+    "other": "on loan from [[Volta Redonda FC"
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Luiz Eduardo",
+    "other": ""
+   }
+  ]
+ },
+ "mir": {
+  "title": "Mirassol Futebol Clube",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Georgemy",
+    "disp": "Georgemy",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Lucas Oliveira (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Willian Machado",
+    "disp": "Willian Machado",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Japa (footballer, born 2004)",
+    "other": "on loan from [[Cruzeiro EC"
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Reinaldo (footballer, born 1989)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Shaylon",
+    "disp": "Shaylon",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Denilson (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Zé Roberto (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Chico (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Negueba (footballer, born 1999)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Victor Luis",
+    "disp": "Victor Luis",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Gustavo Silva (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Fernandinho (footballer, born July 1997)",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Elias (footballer, born 1999)",
+    "other": "on loan from [[Vila Nova Futebol Clube"
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Daniel Borges",
+    "disp": "Daniel Borges",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "José Aldo (footballer)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Walter (footballer, born 1987)",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Alex Muralha",
+    "disp": "Alex Muralha",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Neto Moura",
+    "disp": "Neto Moura",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Bruno Santos (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Igor Formiga",
+    "disp": "Igor Formiga",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Carlos Eduardo (footballer, born 1989)",
+    "other": ""
+   },
+   {
+    "no": "34",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Victor (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gabriel (footballer, born 2003)",
+    "other": "on loan from [[Cuiabá Esporte Clube"
+   },
+   {
+    "no": "53",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Marcelo Barbosa de Santos",
+    "other": ""
+   },
+   {
+    "no": "55",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Gustavo Cazonatti",
+    "disp": "Gustavo Cazonatti",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Alesson",
+    "disp": "Alesson",
+    "other": ""
+   },
+   {
+    "no": "80",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Wallisson",
+    "disp": "Wallisson",
+    "other": ""
+   },
+   {
+    "no": "90",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Thomazella",
+    "disp": "Thomazella",
+    "other": ""
+   },
+   {
+    "no": "95",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Edson Carioca",
+    "disp": "Edson Carioca",
+    "other": ""
+   },
+   {
+    "no": "96",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Carlos Eduardo (footballer, born October 1996)",
+    "other": ""
+   },
+   {
+    "no": "99",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "André Luis (footballer, born 1994)",
+    "other": ""
+   }
+  ]
+ },
+ "nov": {
+  "title": "Grêmio Novorizontino",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Lucas Pereira Ribeiro de Souza",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Madson (footballer, born 1992)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Carlos Adalberto de Oliveira Junior",
+    "other": "{{small"
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Patrick (footballer, born 1999)",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Sander (footballer)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Luís Oyama",
+    "disp": "Luís Oyama",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Ronald Barcellos",
+    "disp": "Ronald Barcellos",
+    "other": "{{small"
+   },
+   {
+    "no": "8",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": null,
+    "disp": "Christian Ortiz",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Carlão (footballer, born 1992)",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Rômulo (footballer, born 2001)",
+    "other": "{{small"
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Robson (footballer, born 1991)",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "João Vitor Indalecio Scapin",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Eduardo Brock",
+    "disp": "Eduardo Brock",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Luiz Otávio Maria",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Vinícius Paiva",
+    "disp": "Vinícius Paiva",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Matheus Bianqui",
+    "disp": "Matheus Bianqui",
+    "other": "{{small"
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Léo Naldi",
+    "disp": "Léo Naldi",
+    "other": "{{small"
+   },
+   {
+    "no": "19",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Diego Galo (footballer, born 2005)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": null,
+    "disp": "Alexis Alvariño",
+    "other": "{{small"
+   },
+   {
+    "no": "24",
+    "nat": "PER",
+    "pos": "DF",
+    "link": "Jhilmar Lora",
+    "disp": "Jhilmar Lora",
+    "other": ""
+   },
+   {
+    "no": "26",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Gabriel Bahia",
+    "disp": "Gabriel Bahia",
+    "other": "{{small"
+   },
+   {
+    "no": "27",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Diego Mathias",
+    "disp": "Diego Mathias",
+    "other": "{{small"
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Marlon (footballer, born 1990)",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Paulo Henrique Fagundes dos Anjos",
+    "other": "{{small"
+   },
+   {
+    "no": "31",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "César (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Renato Palm",
+    "disp": "Renato Palm",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Hector Bianchi Rodrigues",
+    "other": ""
+   },
+   {
+    "no": "36",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Miguel Tavares Contiero",
+    "other": ""
+   },
+   {
+    "no": "40",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Jardiel",
+    "disp": "Jardiel",
+    "other": "{{small"
+   },
+   {
+    "no": "41",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Francisco Reidiney Duarte Gomes",
+    "other": ""
+   },
+   {
+    "no": "50",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Juninho (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "66",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Maykon Jesus",
+    "disp": "Maykon Jesus",
+    "other": "{{small"
+   },
+   {
+    "no": "77",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Hélio Borges",
+    "disp": "Hélio Borges",
+    "other": ""
+   },
+   {
+    "no": "78",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Arthur Barbosa (footballer)",
+    "other": ""
+   },
+   {
+    "no": "93",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Jordi (footballer)",
+    "other": ""
+   }
+  ]
+ },
+ "pal": {
+  "title": "SE Palmeiras",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Carlos Miguel (footballer, born 1998)",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": "Alexander Barboza",
+    "disp": "Alexander Barboza",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Bruno Fuchs (footballer)",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": "Agustín Giay",
+    "disp": "Agustín Giay",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Jefté",
+    "disp": "Jefté",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Felipe Anderson",
+    "disp": "Felipe Anderson",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Andreas Pereira",
+    "disp": "Andreas Pereira",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Vitor Roque",
+    "disp": "Vitor Roque",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Paulinho (footballer, born July 2000)",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "Colombia",
+    "pos": "FW",
+    "link": null,
+    "disp": "Jhon Arias (footballer)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Khellven",
+    "disp": "Khellven",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Marcelo Lomba",
+    "disp": "Marcelo Lomba",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "Paraguay",
+    "pos": "DF",
+    "link": "Gustavo Gómez",
+    "disp": "Gustavo Gómez",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "17",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Marlon Freitas",
+    "disp": "Marlon Freitas",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "Paraguay",
+    "pos": "MF",
+    "link": null,
+    "disp": "Maurício (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "Paraguay",
+    "pos": "FW",
+    "link": "Ramón Sosa",
+    "disp": "Ramón Sosa",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Bruno Bertinato",
+    "disp": "Bruno Bertinato",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "Uruguay",
+    "pos": "DF",
+    "link": "Joaquín Piquerez",
+    "disp": "Joaquín Piquerez",
+    "other": ""
+   },
+   {
+    "no": "26",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Murilo Cerqueira",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Lucas Evangelista",
+    "disp": "Lucas Evangelista",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "Uruguay",
+    "pos": "MF",
+    "link": null,
+    "disp": "Emiliano Martínez (footballer, born 1999)",
+    "other": ""
+   },
+   {
+    "no": "42",
+    "nat": "Argentina",
+    "pos": "FW",
+    "link": null,
+    "disp": "José Manuel López (footballer)",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Luiz Benedetti",
+    "disp": "Luiz Benedetti",
+    "other": ""
+   },
+   {
+    "no": "48",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Larson (footballer)",
+    "other": ""
+   },
+   {
+    "no": "56",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Arthur Gabriel Santana Marcolino",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "Cameroon",
+    "pos": "FW",
+    "link": "Miguel Bilong",
+    "disp": "Miguel Bilong",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Fabiano (footballer, born 2006)",
+    "other": "on loan from [[FC Karpaty Lviv"
+   },
+   {
+    "no": "39",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Heittor",
+    "disp": "Heittor",
+    "other": ""
+   },
+   {
+    "no": "40",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Geovanne",
+    "disp": "Geovanne",
+    "other": ""
+   },
+   {
+    "no": "41",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Eduardo",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "Ivory Coast",
+    "pos": "DF",
+    "link": "Koné Zie Mohamed",
+    "disp": "Koné Zie Mohamed",
+    "other": ""
+   },
+   {
+    "no": "45",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Erick Belé",
+    "disp": "Erick Belé",
+    "other": ""
+   },
+   {
+    "no": "47",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Victor Gabriel (footballer, born 2006)",
+    "other": ""
+   },
+   {
+    "no": "50",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Luis Pacheco (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "63",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Robson",
+    "other": ""
+   },
+   {
+    "no": "65",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Rafael Coutinho (footballer)",
+    "other": ""
+   },
+   {
+    "no": "66",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "André Lucas",
+    "disp": "André Lucas",
+    "other": ""
+   },
+   {
+    "no": "72",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Kauan Lima",
+    "other": ""
+   }
+  ]
+ },
+ "san": {
+  "title": "Santos FC",
+  "players": [
+   {
+    "no": "1",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "Diógenes (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Vinicius Lira",
+    "disp": "Vinicius Lira",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Lucas Veríssimo",
+    "disp": "Lucas Veríssimo",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "João Schmidt",
+    "disp": "João Schmidt",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Arthur Melo",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Everton Soares",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Gabriel Bontempo",
+    "disp": "Gabriel Bontempo",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Gabriel Barbosa",
+    "disp": "Gabriel Barbosa",
+    "other": "on loan from [[Cruzeiro EC"
+   },
+   {
+    "no": "10",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Neymar",
+    "disp": "Neymar",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "11",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Philippe Coutinho",
+    "disp": "Philippe Coutinho",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Luan Peres",
+    "disp": "Luan Peres",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Willian Arão",
+    "disp": "Willian Arão",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": "Thaciano",
+    "disp": "Thaciano",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "Paraguay",
+    "pos": "FW",
+    "link": "Gustavo Caballero",
+    "disp": "Gustavo Caballero",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Igor Vinícius",
+    "disp": "Igor Vinícius",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Pepê Fermino",
+    "disp": "Pepê Fermino",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Moisés (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "Argentina",
+    "pos": "FW",
+    "link": "Álvaro Barreal",
+    "disp": "Álvaro Barreal",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Rodinei",
+    "disp": "Rodinei",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Gabriel Menino",
+    "disp": "Gabriel Menino",
+    "other": "on loan from [[Clube Atlético Mineiro"
+   },
+   {
+    "no": "26",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Ananias (footballer, born 2007)",
+    "other": ""
+   },
+   {
+    "no": "27",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": null,
+    "disp": "Davi Fernandes",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "Uruguay",
+    "pos": "MF",
+    "link": "Christian Oliva",
+    "disp": "Christian Oliva",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "Bolivia",
+    "pos": "MF",
+    "link": "Miguel Terceros",
+    "disp": "Miguel Terceros",
+    "other": ""
+   },
+   {
+    "no": "31",
+    "nat": "Argentina",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gonzalo Escobar (footballer)",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "Argentina",
+    "pos": "MF",
+    "link": "Benjamín Rollheiser",
+    "disp": "Benjamín Rollheiser",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Rony (footballer)",
+    "other": ""
+   },
+   {
+    "no": "34",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "João Paulo (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "38",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "Rafael Gonzaga",
+    "disp": "Rafael Gonzaga",
+    "other": ""
+   },
+   {
+    "no": "42",
+    "nat": "Brazil",
+    "pos": "DF",
+    "link": "João Alencar",
+    "disp": "João Alencar",
+    "other": ""
+   },
+   {
+    "no": "45",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Lima (footballer, born 1996)",
+    "other": "on loan from [[Fluminense FC"
+   },
+   {
+    "no": "48",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": null,
+    "disp": "Gustavo Henrique (footballer, born 2005)",
+    "other": ""
+   },
+   {
+    "no": "57",
+    "nat": "Brazil",
+    "pos": "FW",
+    "link": null,
+    "disp": "Nadson (footballer, born 2009)",
+    "other": ""
+   },
+   {
+    "no": "67",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Rodrigo Falcão",
+    "disp": "Rodrigo Falcão",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": "Gabriel Brazão",
+    "disp": "Gabriel Brazão",
+    "other": ""
+   },
+   {
+    "no": "79",
+    "nat": "Brazil",
+    "pos": "GK",
+    "link": null,
+    "disp": "João Pedro (footballer, born 2008)",
+    "other": ""
+   },
+   {
+    "no": "81",
+    "nat": "Brazil",
+    "pos": "MF",
+    "link": "Samuel Pierri",
+    "disp": "Samuel Pierri",
+    "other": ""
+   }
+  ]
+ },
+ "sao": {
+  "title": "São Paulo FC",
+  "players": [
+   {
+    "no": "2",
+    "nat": "ITA",
+    "pos": "DF",
+    "link": "Rafael Tolói",
+    "disp": "Rafael Tolói",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "ECU",
+    "pos": "DF",
+    "link": "Robert Arboleda",
+    "disp": "Robert Arboleda",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Lucas Moura",
+    "disp": "Lucas Moura",
+    "other": "[[captain (association football)"
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Marcos Antônio (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Jonathan Calleri",
+    "disp": "Jonathan Calleri",
+    "other": "[[captain (association football)"
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Luciano (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Ferreira (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Iago (footballer, born 1997)",
+    "other": "on loan from [[Esporte Clube Bahia"
+   },
+   {
+    "no": "13",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": null,
+    "disp": "Enzo Díaz (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "PAR",
+    "pos": "MF",
+    "link": "Damián Bobadilla",
+    "disp": "Damián Bobadilla",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "André Silva (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Wendell (footballer, born 1993)",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Lucas Ramon",
+    "disp": "Lucas Ramon",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "POR",
+    "pos": "DF",
+    "link": "Aurélio Buta",
+    "disp": "Aurélio Buta",
+    "other": ""
+   },
+   {
+    "no": "21",
+    "nat": "POR",
+    "pos": "DF",
+    "link": "Cédric Soares",
+    "disp": "Cédric Soares",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "POR",
+    "pos": "DF",
+    "link": "Domingos Duarte",
+    "disp": "Domingos Duarte",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Rafael (footballer, born 1989)",
+    "other": "[[captain (association football)"
+   },
+   {
+    "no": "27",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Victor Sá",
+    "disp": "Victor Sá",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Newton (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Pablo Maia",
+    "disp": "Pablo Maia",
+    "other": ""
+   },
+   {
+    "no": "31",
+    "nat": "PAR",
+    "pos": "GK",
+    "link": "Carlos Coronel",
+    "disp": "Carlos Coronel",
+    "other": ""
+   },
+   {
+    "no": "32",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Pedro Lima (footballer, born 2006)",
+    "other": "on loan from [[Wolverhampton Wanderers F.C."
+   },
+   {
+    "no": "34",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Perivan dos Santos",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Sabino (footballer, born 1996)",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Artur (footballer, born 1998)",
+    "other": "on loan from [[Botafogo FR"
+   },
+   {
+    "no": "41",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "João Pedro",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Gustavo Santana",
+    "disp": "Gustavo Santana",
+    "other": ""
+   },
+   {
+    "no": "45",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Lucca Marques",
+    "disp": "Lucca Marques",
+    "other": ""
+   },
+   {
+    "no": "46",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Pedro Henrique Ferreira da Silva",
+    "other": ""
+   },
+   {
+    "no": "48",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Djhordney",
+    "disp": "Djhordney",
+    "other": ""
+   },
+   {
+    "no": "49",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Ryan Francisco",
+    "disp": "Ryan Francisco",
+    "other": ""
+   },
+   {
+    "no": "50",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Young (footballer)",
+    "other": ""
+   },
+   {
+    "no": "52",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Felipe Preis",
+    "other": ""
+   },
+   {
+    "no": "53",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Isac Silvestre",
+    "other": ""
+   },
+   {
+    "no": "54",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Luis Osorio (footballer)",
+    "other": ""
+   },
+   {
+    "no": "56",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Nicolas Bosshardt",
+    "other": ""
+   },
+   {
+    "no": "80",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Cauly",
+    "disp": "Cauly",
+    "other": "on loan from [[Esporte Clube Bahia"
+   },
+   {
+    "no": "94",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Danielzinho (footballer, born 1994)",
+    "other": ""
+   }
+  ]
+ },
+ "vas": {
+  "title": "CR Vasco da Gama",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Léo Jardim",
+    "disp": "Léo Jardim",
+    "other": ""
+   },
+   {
+    "no": "2",
+    "nat": "URU",
+    "pos": "DF",
+    "link": null,
+    "disp": "José Luis Rodríguez (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Tchê Tchê",
+    "disp": "Tchê Tchê",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "URU",
+    "pos": "DF",
+    "link": "Alan Saldivia",
+    "disp": "Alan Saldivia",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": "Santiago Sosa",
+    "disp": "Santiago Sosa",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Lucas Piton",
+    "disp": "Lucas Piton",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "David (footballer, born October 1995)",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Jair (footballer, born 26 August 1994)",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Facundo Colidio",
+    "disp": "Facundo Colidio",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "COL",
+    "pos": "MF",
+    "link": null,
+    "disp": "Johan Rojas (footballer)",
+    "other": "<small>on loan from [[C.F. Monterrey"
+   },
+   {
+    "no": "11",
+    "nat": "COL",
+    "pos": "FW",
+    "link": null,
+    "disp": "Andrés Gómez (footballer)",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Daniel Fuzato",
+    "disp": "Daniel Fuzato",
+    "other": ""
+   },
+   {
+    "no": "17",
+    "nat": "POR",
+    "pos": "FW",
+    "link": "Nuno Moreira",
+    "disp": "Nuno Moreira",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "COL",
+    "pos": "FW",
+    "link": "Marino Hinestroza",
+    "disp": "Marino Hinestroza",
+    "other": ""
+   },
+   {
+    "no": "19",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Bruno Duarte",
+    "disp": "Bruno Duarte",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Brenner (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": "Alan Lescano",
+    "disp": "Alan Lescano",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Thiago Mendes",
+    "disp": "Thiago Mendes",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Adson (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Paulinho (footballer, born 2004)",
+    "other": ""
+   },
+   {
+    "no": "30",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Robert Renan",
+    "disp": "Robert Renan",
+    "other": ""
+   },
+   {
+    "no": "37",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Pablo",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Lucas Freitas",
+    "disp": "Lucas Freitas",
+    "other": ""
+   },
+   {
+    "no": "45",
+    "nat": "ANG",
+    "pos": "FW",
+    "link": "Loide Augusto",
+    "disp": "Loide Augusto",
+    "other": ""
+   },
+   {
+    "no": "46",
+    "nat": "COL",
+    "pos": "DF",
+    "link": null,
+    "disp": "Carlos Cuesta (footballer)",
+    "other": "<small>on loan from [[Galatasaray S.K. (football)"
+   },
+   {
+    "no": "55",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Gabriel Pereira (footballer, born 2000)",
+    "other": "<small>on loan from [[F.C. Copenhagen"
+   },
+   {
+    "no": "60",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "João Vitor Fonseca da Silva",
+    "other": ""
+   },
+   {
+    "no": "66",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Cuiabano",
+    "disp": "Cuiabano",
+    "other": "<small>on loan from [[Nottingham Forest F.C."
+   },
+   {
+    "no": "77",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Claudio Spinelli",
+    "disp": "Claudio Spinelli",
+    "other": ""
+   },
+   {
+    "no": "83",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Ramon Rique",
+    "disp": "Ramon Rique",
+    "other": ""
+   },
+   {
+    "no": "85",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Mateus Carvalho",
+    "disp": "Mateus Carvalho",
+    "other": ""
+   },
+   {
+    "no": "88",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Cauan Barros",
+    "disp": "Cauan Barros",
+    "other": ""
+   },
+   {
+    "no": "96",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Paulo Henrique (footballer, born July 1996)",
+    "other": ""
+   }
+  ]
+ },
+ "vno": {
+  "title": "Vila Nova Futebol Clube",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Helton Leite",
+    "disp": "Helton Leite",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Tiago Pagnussat",
+    "disp": "Tiago Pagnussat",
+    "other": ""
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Douglas Mendes (footballer, born 2004)",
+    "other": ""
+   },
+   {
+    "no": "5",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "João Vieira (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Higor Luiz",
+    "disp": "Higor Luiz",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "André Luis (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Willian Maranhão",
+    "disp": "Willian Maranhão",
+    "other": ""
+   },
+   {
+    "no": "9",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Lincoln (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Marquinhos Gabriel",
+    "disp": "Marquinhos Gabriel",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Ryan",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Willian Formiga",
+    "disp": "Willian Formiga",
+    "other": ""
+   },
+   {
+    "no": "14",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Anderson (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "15",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Dudu (footballer, born 2001)",
+    "other": ""
+   },
+   {
+    "no": "16",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Igor Cariús",
+    "disp": "Igor Cariús",
+    "other": "<small>on loan from [[Mirassol Futebol Clube"
+   },
+   {
+    "no": "17",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Everton Galdino",
+    "disp": "Everton Galdino",
+    "other": "<small>on loan from [[FC Tokyo]]</small>"
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Enzo",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Nathan Camargo",
+    "disp": "Nathan Camargo",
+    "other": "<small>on loan from [[Red Bull Bragantino]]</small>"
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Higor Meritão",
+    "disp": "Higor Meritão",
+    "other": ""
+   },
+   {
+    "no": "22",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Hayner",
+    "disp": "Hayner",
+    "other": "<small>on loan from [[Santos FC"
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Jonathan Costa",
+    "disp": "Jonathan Costa",
+    "other": "<small>on loan from [[Guarani FC"
+   },
+   {
+    "no": "29",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Dalberson",
+    "disp": "Dalberson",
+    "other": "<small>on loan from [[Guarani FC"
+   },
+   {
+    "no": "30",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Gabriel Átila",
+    "other": ""
+   },
+   {
+    "no": "31",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Dodô (footballer, born 1994)",
+    "other": "<small>on loan from [[Clube do Remo"
+   },
+   {
+    "no": "33",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Bruno Xavier (footballer)",
+    "other": ""
+   },
+   {
+    "no": "49",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Dellatorre",
+    "disp": "Dellatorre",
+    "other": ""
+   },
+   {
+    "no": "70",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Emerson Urso",
+    "disp": "Emerson Urso",
+    "other": ""
+   },
+   {
+    "no": "99",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Janderson (footballer, born February 1999)",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Breno Bora",
+    "other": "<small>on loan from [[Foz do Iguaçu Futebol Clube"
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Samuel Lucas",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Gustavo Puskas",
+    "other": ""
+   }
+  ]
+ },
+ "vit": {
+  "title": "Esporte Clube Vitória",
+  "players": [
+   {
+    "no": "1",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Lucas Arcanjo",
+    "disp": "Lucas Arcanjo",
+    "other": "[[Captain (association football)#Vice-captain"
+   },
+   {
+    "no": "2",
+    "nat": "ARG",
+    "pos": "DF",
+    "link": "Emanuel Brítez",
+    "disp": "Emanuel Brítez",
+    "other": ""
+   },
+   {
+    "no": "3",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Darlan (footballer, born 2003)",
+    "other": "on loan from [[Grêmio Esportivo Anápolis"
+   },
+   {
+    "no": "4",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Camutanga (footballer)",
+    "other": ""
+   },
+   {
+    "no": "6",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": null,
+    "disp": "Emmanuel Martínez (footballer, born 1994)",
+    "other": ""
+   },
+   {
+    "no": "7",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Marinho (footballer, born 1990)",
+    "other": ""
+   },
+   {
+    "no": "8",
+    "nat": "ARG",
+    "pos": "MF",
+    "link": "Tomás Pochettino",
+    "disp": "Tomás Pochettino",
+    "other": "on loan from [[Fortaleza Esporte Clube"
+   },
+   {
+    "no": "9",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Alex Bruno (footballer, born 1999)",
+    "other": "on loan from [[Agremiação Sportiva Arapiraquense"
+   },
+   {
+    "no": "10",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Matheuzinho (footballer, born 1997)",
+    "other": ""
+   },
+   {
+    "no": "11",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Osvaldo (footballer, born 1987)",
+    "other": ""
+   },
+   {
+    "no": "12",
+    "nat": "ARG",
+    "pos": "FW",
+    "link": "Diego Tarzia",
+    "disp": "Diego Tarzia",
+    "other": ""
+   },
+   {
+    "no": "13",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Ramon (footballer, born 2001)",
+    "other": "on loan from [[SC Internacional"
+   },
+   {
+    "no": "15",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Walace (footballer, born 1995)",
+    "other": "on loan from [[Cruzeiro EC"
+   },
+   {
+    "no": "16",
+    "nat": "POR",
+    "pos": "MF",
+    "link": "Rúben Ismael",
+    "disp": "Rúben Ismael",
+    "other": ""
+   },
+   {
+    "no": "18",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Kauan Santos Neves Coutinho",
+    "other": ""
+   },
+   {
+    "no": "20",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Lucas Rodrigues (footballer, born 1999)",
+    "other": "on loan from [[FC Seoul"
+   },
+   {
+    "no": "21",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Dudu (footballer, born June 1999)",
+    "other": ""
+   },
+   {
+    "no": "23",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Fabrício (footballer, born October 2000)",
+    "other": ""
+   },
+   {
+    "no": "25",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Cacá (footballer, born 1999)",
+    "other": "on loan from [[SC Corinthians Paulista"
+   },
+   {
+    "no": "26",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Edenilson Santos Nascimento Filho",
+    "other": ""
+   },
+   {
+    "no": "28",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Anderson Pato",
+    "disp": "Anderson Pato",
+    "other": ""
+   },
+   {
+    "no": "33",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Erick (footballer, born December 1997)",
+    "other": ""
+   },
+   {
+    "no": "35",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": null,
+    "disp": "Alexandre Fintelman de Mello Ribeiro da Silva",
+    "other": ""
+   },
+   {
+    "no": "36",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Luan Cândido",
+    "disp": "Luan Cândido",
+    "other": "on loan from [[Red Bull Bragantino]]"
+   },
+   {
+    "no": "41",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Wendell Santos",
+    "disp": "Wendell Santos",
+    "other": ""
+   },
+   {
+    "no": "43",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Edu (footballer, born 2000)",
+    "other": ""
+   },
+   {
+    "no": "44",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Gabriel Baralhas",
+    "disp": "Gabriel Baralhas",
+    "other": "[[Captain (association football)"
+   },
+   {
+    "no": "45",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": "Nathan Mendes",
+    "disp": "Nathan Mendes",
+    "other": "on loan from [[Red Bull Bragantino]]"
+   },
+   {
+    "no": "70",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Fabiano (footballer, born 2000)",
+    "other": "on loan from [[Moreirense F.C."
+   },
+   {
+    "no": "71",
+    "nat": "BRA",
+    "pos": "GK",
+    "link": "Yuri Sena",
+    "disp": "Yuri Sena",
+    "other": ""
+   },
+   {
+    "no": "77",
+    "nat": "URU",
+    "pos": "FW",
+    "link": "Ignacio Laquintana",
+    "disp": "Ignacio Laquintana",
+    "other": "on loan from [[Red Bull Bragantino]]"
+   },
+   {
+    "no": "79",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": "Renato Kayzer",
+    "disp": "Renato Kayzer",
+    "other": ""
+   },
+   {
+    "no": "83",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Jamerson Bahia",
+    "other": "on loan from [[Coritiba Foot Ball Club"
+   },
+   {
+    "no": "88",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Zé Vitor (footballer, born 2000)",
+    "other": "on loan from [[Maringá Futebol Clube"
+   },
+   {
+    "no": "91",
+    "nat": "BRA",
+    "pos": "FW",
+    "link": null,
+    "disp": "Renê (footballer, born 2003)",
+    "other": ""
+   },
+   {
+    "no": "95",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": null,
+    "disp": "Caíque (footballer, born 1995)",
+    "other": ""
+   },
+   {
+    "no": "98",
+    "nat": "BRA",
+    "pos": "DF",
+    "link": null,
+    "disp": "Mateusinho",
+    "other": ""
+   },
+   {
+    "no": "",
+    "nat": "BRA",
+    "pos": "MF",
+    "link": "Pablo Baianinho",
+    "disp": "Pablo Baianinho",
+    "other": ""
+   }
+  ]
+ }
+}
