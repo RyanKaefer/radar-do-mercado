@@ -1,0 +1,42 @@
+# Publica o site no GitHub Pages: a cada alteração no repositório e depois de cada rodada do Radar.
+# Só vão ao ar os arquivos do site; a pasta ferramentas não é publicada.
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ['Radar automático']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Separar os arquivos do site
+        run: |
+          mkdir _site
+          cp -r index.html dados fotos escudos marca marca-brasileirao _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
