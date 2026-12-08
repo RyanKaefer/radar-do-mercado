@@ -1,5 +1,5 @@
 {
- "now": 1796699809498,
+ "now": 1796700149963,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -72,6 +72,42 @@
    "net": "Portal",
    "c": "#dc2626",
    "url": "https://www.espn.com.br/futebol/mercado-da-bola/"
+  },
+  "tupi.fm": {
+   "h": "tupi.fm",
+   "n": "Super Rádio Tupi",
+   "w": 26,
+   "role": "Rádio",
+   "net": "Portal",
+   "url": "https://tupi.fm/",
+   "c": "#be185d"
+  },
+  "estadao.com.br": {
+   "h": "estadao.com.br",
+   "n": "Estadão",
+   "w": 36,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://estadao.com.br/",
+   "c": "#6d28d9"
+  },
+  "itatiaia.com.br": {
+   "h": "itatiaia.com.br",
+   "n": "Rádio Itatiaia",
+   "w": 30,
+   "role": "Rádio",
+   "net": "Portal",
+   "url": "https://itatiaia.com.br/",
+   "c": "#1e40af"
+  },
+  "lance.com.br": {
+   "h": "lance.com.br",
+   "n": "Lance!",
+   "w": 36,
+   "role": "Jornal esportivo",
+   "net": "Portal",
+   "c": "#e11d48",
+   "url": "https://www.lance.com.br/"
   }
  },
  "neg": [
@@ -177,6 +213,13 @@
      "st": 3,
      "t": "Robert Renan é confirmado como reforço do Vasco.",
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/05/vasco-oficializa-compra-de-robert-renan.ghtml"
+    },
+    {
+     "h": "estadao.com.br",
+     "d": 1796643151000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Robert Renan, do Zenit.",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN3FNdWdVS0JpNGVCUnNXTGdFUGd0N0gzTFFBLWlabW9EWmJHdzdHODRmR3lBMGxQQkhOWERVWjdBVG9DZEQ4b1VNNkg4S1JfVFhmMElyWFF0dkxtYWhfd09zYXdzaVN4b3oyNlFpOEFxRDBLNktucHFpU2lONE15UUNQWUxjZjZ0MVNkV0hfMll6TTZaRnBDeGJ6dFBfUDhndnQtT0FrdEJnXy0tdHpaaXdWSHM?oc=5"
     }
    ]
   },
@@ -191,6 +234,13 @@
      "st": 1,
      "t": "Vasco negocia a contratação de Cuiabano, do Nottingham Forest.",
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/06/apos-robert-renan-vasco-prioriza-compra-de-cuiabano-e-acelera-tratativas-com-clube-ingles.ghtml"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796691420000,
+     "st": 1,
+     "t": "Vasco fez proposta por Cuiabano, do Nottingham Forest.",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0RkUmc3Zmh6VXh6YzlDYnJ1NHBSNnJjbUUzeEd1Z1luR2ZQZ2RTZUYzSUdWS2piclZSeDhOYnJKVDhkT19mWXVjRjRBR1pYQU5KekxhLWhCVEo3a0k1Zld5Q2IyU1FEcjJ1TTZ2QXNNSXN5WEIydjd2YWxGR3hQcHdYd09jNDB0WFhieFM2M1NFOEFkLXdfa0ZmYzV6ZWlldDVQZmpwd2V5UGJEbmxJOA?oc=5"
     }
    ]
   },
@@ -247,6 +297,20 @@
      "st": 0,
      "t": "Palmeiras tem interesse em David Neres, do Napoli.",
      "u": "https://jogada10.com.br/palmeiras-sonda-david-neres-para-reforcar-o-ataque-em-2027/"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1796560198000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de David Neres, do Napoli.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYnVFVVYwY1E4UF81Tlg4MXNtOWpWN1dodVRILUR5YTVWc3JURk95eEMyRlNuX0Z6d1RtNlQwU0JwbDNaT3M2VUNkUlN0WVFnemp3NmNfSVhpLVdlbjNTVUNsNGM1eDN4YmZEc1NjLVdYV01DY1pfMGFXQnVacklVZ3VHMmRMYjZfNmhrbWUwZmp5cTkyZ0E4MWpyOXVmQQ?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1796663508000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em David Neres, do Napoli.",
+     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc0NLQTN3WTYxUmxGWnI4a1JuSVhvMmtJbWhxU1VrdVFuUnIzZ0wyNnFnTnhKUl9oSU1GWWdfLVhwQU5NOTRJS21QRWR1Q2NoMHpXeDFVdzJMenQ5bzg5ZmdmalhLMzh3RkRncGM0LU84WkZOSC13UHJXaC1iUm9id2F1R0ZCdmxPdEp4dm9NbDkxWXdPR29VMFM1cl82Q0Z3WEF0OV82MUs0WGdpOHZKLW5CNUNuN0VBUHRvb2tZNUxOMHo3Zy16OTNEd1dBWklPSUpMN2tDZjFjS1FYcUlrSzk5VXZBQjlPazlOUHJVTjN0UXZ5ODl2S3hB?oc=5"
     }
    ]
   },
@@ -328,6 +392,26 @@
      "st": 0,
      "t": "Santos tem interesse em Jacy, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMnM5MHdnODBnN2JsbHRrM0s3Q09SRU5GVlU1OEpVdE9MTFFBcjJYbFQyclpXaVBnUl85Mm5yQVg4aU00a1RQRmJZQWpyd0pJS09UaVBYbFVEanp0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "crr>vas",
+   "k": "crr",
+   "to": "vas",
+   "novo": {
+    "p": "André Carrillo",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "lance.com.br",
+     "d": 1796667714000,
+     "st": 0,
+     "t": "Vasco tem interesse em André Carrillo, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYl91UEZMckRDa2YyTjZ1WnkzdEptM2VhT1p0d0h4WU5UYmFycmpXNk5fUktpZEcxZG01NjIySE1DTC1MN0s0Ui1rMnlFbjEzNTVPY2NLdEFEaWlKajlfb2NsTHo4NHpvMzduMlUtY2puS2JYb09pN2dUMFVUbGdJX3NmQ0FPMjNrMXd6ZmZGN0c2dGVKSml4WGQ4S0psSkpLRlNPbWk3Ukk0dkNTY3RFRFJHWU8?oc=5"
     }
    ]
   }
