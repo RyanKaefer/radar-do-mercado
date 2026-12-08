@@ -1,25 +1,69 @@
-Rodada de 08/12/2026, 00:44:43
+Rodada de 08/12/2026, 20:31:52
 
-Coleta: 61 de 61 feeds responderam, 2134 itens.
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 54 de 61 feeds responderam, 1840 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 664 antigas, 1401 já vistas, 41 de fonte não confiável, 12 sem relação com negociação.
-+ ATUALIZA  Cuiabano → Vasco [negociação] Lance!: "Vasco acelera negociação para comprar Cuiabano e tenta reduzir valor junto ao Nottingham Forest"
+Filtro: 114 manchetes de mercado em fonte confiável. Fora: 662 antigas, 563 já vistas, 265 de fonte não confiável, 158 sem relação com negociação.
++ ATUALIZA  Kaio César → Vasco [sondagem] Gazeta Esportiva: "Kaio César desperta interesse do Vasco, mas prioriza permanência no Corinthians"
++ ATUALIZA  Bruno Rodrigues → Cruzeiro [acerto] Terra: "Cruzeiro busca acordo com o Palmeiras para manter Bruno Rodrigues em 2027"
++ ATUALIZA  Kaio César → Vasco [acerto] Bolavip: "Vasco se aproxima de Kaio César, destaque do Corinthians, e aceita pedida salarial"
++ ATUALIZA  Kaio César → Vasco [negociação] ESPN: "Vasco avança por Kaio César e aguarda Al Hilal por acerto; clube também corre por Amuzu, do Grêmio"
++ ATUALIZA  Kaio César → Vasco [negociação] CNN Brasil: "Vasco abre negociação para contratar Kaio César, atacante do Corinthians"
++ ATUALIZA  Kaio César → Vasco [negociação] NetVasco: "Além de Kaio César, Vasco negocia a contratação do atacante Amuzu, do Grêmio"
+★ NOVA      Lima: Santos → Fluminense [negociação] 1 fonte: "Santos não exerce opção de compra, e Lima deve se reapresentar ao Fluminense"
+★ NOVA      Yuri Alberto: Corinthians → Santos [sondagem] 2 fontes: "Após pedir rescisão com o Corinthians, Yuri Alberto é oferecido ao Santos"
+… AGUARDA  Gabriel Bontempo: Santos → Corinthians: só jornalcruzeiro.com.br noticiou; espero uma segunda fonte.
+★ NOVA      Piquerez: Palmeiras → Flamengo [sondagem] 1 fonte: "Volante rival na mira, salário milionário de Piquerez revelado e provocação ao Flamengo: as últimas notícias do Palmeiras"
 … AGUARDA  Josué: Coritiba → Athletico-PR: só bandab.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Andrés Gómez: Vasco → Nottingham Forest: só netvasco.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Lescano: Vasco → Benfica: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Telasco Segovia: Inter Miami → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Tiago Volpi: Bragantino → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Cassierra: Atlético-MG → Ceará: só otempo.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Walter: Mirassol → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Lucas Ronier: Coritiba → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
+★ NOVA      Amuzu: Grêmio → Vasco [acerto] 2 fontes: "Vasco prepara investida por Amuzu após saída encaminhada do Grêmio"
+… AGUARDA  Lavega: Coritiba → Fluminense: só br.bolavip.com noticiou; espero uma segunda fonte.
+… AGUARDA  Marcelo Hermes: Criciúma → Novorizontino: sem foto do jogador ainda.
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Avaí anuncia goleiro Thiago Rodrigues como primeiro reforço para 2027"
-   (não identifiquei o jogador) Correio Braziliense: "Direita espanhola negocia aliança com extrema-direita contra imigrantes"
-   (sem clube de destino) O Tempo: "América anuncia a contratação do zagueiro Carlão para a temporada de 2027"
-   (sem clube de destino) Rádio Itatiaia: "América anuncia contratação de Carlão para a disputa da Série C em 2027"
-   (não identifiquei o jogador) ge: "América-MG anuncia contratação de zagueiro que estava no futebol paulista"
-   (sem clube de origem) Estadão: "Santos negocia com o Botafogo e avança por contratação de Danilo, jogador da seleção brasileira"
-   (sem clube de destino) Terra: "Jacy, do Coritiba, entra na mira de clubes da Série A"
-   (sem clube de origem) NetVasco: "Vasco tem proposta de clube da Série A por Spinelli"
+82 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Atacante revive drama no Cruzeiro, perde mais de 70% dos jogos no ano e mira recomeço"
+   (não identifiquei o jogador) ge: "Lateral deixa o Corinthians depois de 12 anos e fecha com a Ponte Preta"
+   (não identifiquei o jogador) ge: "Cruzeiro tem interesse em Cristiane, atacante do Flamengo e ex-Seleção"
+   (sem clube de origem) ge: "Arsenal faz segunda proposta por Breno Sales, zagueiro do Vasco"
+   (não identifiquei o jogador) Gazeta Esportiva: "Santos assina contrato profissional com promessa marfinense até 2031"
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Após cinco anos, São Paulo está perto de quitar dívida milionária com Daniel Alves"
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Santos negocia contratação de Claudinho, e definição fica para depois das eleições"
+   (não identifiquei o jogador) Gazeta Esportiva: "Santos assina primeiro contrato profissional de marfinense"
+   (sem clube de origem) Gazeta Esportiva: "Atlético-MG oficializa saída de Paulo Bracks do departamento de futebol"
+   (sem clube de destino) Gazeta Esportiva: "Mattos avalia busca do Santos por Danilo e cita papel de Neymar no mercado"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "São Paulo encaminha contratação; Bahia quer dar chapéu no Palmeiras"
+   (não identifiquei o jogador) O Dia: "Vasco tem interesse na contratação de atacante do Grêmio para 2027"
+   (assunto de técnico, dirigente ou fora de campo) Super Rádio Tupi: "Mirassol acerta o retorno de técnico responsável por acesso histórico à Série A"
+   (não identifiquei o jogador) R7: "Rodrigo Caetano vira alvo de leilão, que também inclui o Flamengo"
+   (assunto de técnico, dirigente ou fora de campo) UOL: "Mirassol acerta retorno do técnico Mozart após saída de Rafael Guanaes"
+   (sem clube de origem) O Tempo: "Mirassol acerta retorno de Mozart para a temporada 2027"
+   (não identifiquei o jogador) Correio Braziliense: "Vasco mira contratação de atacante do Grêmio e pode fechar negócio sem pagar transferência"
+   (assunto de técnico, dirigente ou fora de campo) Metrópoles: "Mirassol anuncia retorno do técnico Mozart após saída de Rafael Guanaes"
+   (sem clube de origem) Terra: "Mirassol acerta a contratação de Mozart para o lugar de Rafael Guanaes"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Palmeiras quer assinar com ídolo; Santos quer lateral da Europa"
+   (não identifiquei o jogador) Super Rádio Tupi: "Vasco empresta Walace Falcão ao Bangu, e zagueiro é apresentado como reforço para 2027"
+   (sem clube de destino) Boa Informação: "Floresta contrata Rafinha Potiguar e reforça elenco para 2027"
+   (não identifiquei o jogador) O Dia: "Vasco avança em negociações com equipe saudita para contratar atacante"
+   (não identifiquei o jogador) Lance!: "Ex-Vasco e campeão olímpico é contratado por clube da Série B"
+   (não identifiquei o jogador) Super Rádio Tupi: "Santos mira reforços na Europa e pode repatriar velho conhecido para 2027"
+   (assunto de técnico, dirigente ou fora de campo) Terra: "Mirassol Acerta Volta de Técnico Que Conquistou Acesso Histórico à Série A"
+   (não identifiquei o jogador) Rádio Itatiaia: "Campeão da Série B encaminha contratação de lateral que defendeu o Cruzeiro"
+   (não identifiquei o jogador) Lance!: "Novorizontino encaminha contratação de ex-Cruzeiro e Grêmio para a Série A"
+   (sem clube de destino) Boa Informação: "Ponte Preta contrata atacante Léo Passos do Ituano para 2027"
+   (não identifiquei o jogador) ESPN: "Santos define Claudinho como prioridade para disputa da Libertadores e inicia conversas para repatriar o meia"
+   (assunto de técnico, dirigente ou fora de campo) Rádio Itatiaia: "Mirassol anuncia contratação do técnico Mozart, ex-Cruzeiro e campeão da Série B em 2025"
+   (sem clube de destino) ge: "Ituano anuncia Douglas Baggio, ex-CRB, como novo reforço"
+   (sem clube de origem) Jogada10: "Santos negocia contratação de Claudinho, que sinaliza interesse"
+   (sem clube de origem) Terra: "Santos negocia contratação de Claudinho, que sinaliza interesse"
+   (não identifiquei o jogador) Terra: "Cruzeiro faz investida por atacante do Flamengo"
+   (assunto de técnico, dirigente ou fora de campo) Terra: "Corinthians encaminha acordo milionário com novo patrocinador para 2027"
+   (não identifiquei o jogador) O Povo: "Evandro envia Lei de Uso e Ocupação do Solo à Câmara até amanhã; líder prevê votação ainda em 2026"
+   (sem clube de destino) O Globo: "Após negativa de Fux, DF tenta reverter fim de contrato bilionário do BRB com Tribunal de Justiça da Bahia"
+   (sem clube de origem) NetVasco: "Ceará diz que não recebeu proposta por Melk; Lyanco foi sondado por Vasco e Corinthians"
+   (não identifiquei o jogador) UmDois Esportes: "Alvo do Athletico, atacante é oferecido e avaliado pelo Coritiba"
 
-Fontes fora da lista de confiáveis (ignoradas): folhavitoria.com.br (6), vitorianews.com.br (3), twaslnews1.twaslnews.com (2), bnews.com.br (2), netfla.com.br (2), arede.info (2), tvfoco.uai.com.br (1), sistemampa.com.br (1), lupa1.com.br (1), galaticosonline.com (1), deolhonacidade.net (1), meuvitoria.com.br (1), cnnportugal.iol.pt (1), observatoriodatv.com.br (1), terrabrasilnoticias.com (1), comprerural.com (1), trbn.com.br (1), record.pt (1), eshoje.com.br (1), aratuon.com.br (1), ogol.com.br (1), portaldoholanda.com.br (1), 7segundos.com.br (1), radiocom.org.br (1), spfc.net (1)
+Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (11), noataque.com.br (8), brasileirao.com.br (7), tribunadejundiai.com.br (5), futebolinterior.com.br (5), netflu.com.br (5), ogol.com.br (4), imprensa24h.com.br (4), bahianoticias.com.br (4), nossoflu.com.br (4), identidadecorinthiana.com (4), abcdjornal.com.br (4), somosfanaticos.fans (3), diarioceleste.com.br (3), ecbahia.com (3), tvfoco.uai.com.br (3), vavel.com (3), tmc.com.br (3), jornalopiniao.net (3), torcidaflamengo.com.br (3), flashscore.com.br (3), leouve.com.br (3), supervasco.com (3), reconcavobahia.com.br (3), explosaotricolor.com.br (3)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 4 negociações novas, 6 atualizações, 0 retiradas, 7 aguardando.

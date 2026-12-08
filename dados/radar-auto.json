@@ -1,5 +1,5 @@
 {
- "now": 1796701483880,
+ "now": 1796772712833,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -108,6 +108,42 @@
    "net": "Portal",
    "c": "#e11d48",
    "url": "https://www.lance.com.br/"
+  },
+  "gazetaesportiva.com": {
+   "h": "gazetaesportiva.com",
+   "n": "Gazeta Esportiva",
+   "w": 36,
+   "role": "Jornal esportivo",
+   "net": "Jornal",
+   "c": "#1e40af",
+   "url": "https://www.gazetaesportiva.com/futebol/mercado/"
+  },
+  "terra.com.br": {
+   "h": "terra.com.br",
+   "n": "Terra",
+   "w": 36,
+   "role": "Portal nacional de notícias",
+   "net": "Portal",
+   "c": "#6d28d9",
+   "url": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/"
+  },
+  "br.bolavip.com": {
+   "h": "br.bolavip.com",
+   "n": "Bolavip",
+   "w": 26,
+   "role": "Portal esportivo",
+   "net": "Portal",
+   "c": "#ea580c",
+   "url": "https://br.bolavip.com/"
+  },
+  "cnnbrasil.com.br": {
+   "h": "cnnbrasil.com.br",
+   "n": "CNN Brasil",
+   "w": 36,
+   "role": "Canal de notícias",
+   "net": "Portal",
+   "url": "https://cnnbrasil.com.br/",
+   "c": "#7c3aed"
   }
  },
  "neg": [
@@ -421,6 +457,156 @@
      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYl91UEZMckRDa2YyTjZ1WnkzdEptM2VhT1p0d0h4WU5UYmFycmpXNk5fUktpZEcxZG01NjIySE1DTC1MN0s0Ui1rMnlFbjEzNTVPY2NLdEFEaWlKajlfb2NsTHo4NHpvMzduMlUtY2puS2JYb09pN2dUMFVUbGdJX3NmQ0FPMjNrMXd6ZmZGN0c2dGVKSml4WGQ4S0psSkpLRlNPbWk3Ukk0dkNTY3RFRFJHWU8?oc=5"
     }
    ]
+  },
+  {
+   "id": "kce>vas",
+   "k": "kce",
+   "to": "vas",
+   "src": [
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1796753488000,
+     "st": 0,
+     "t": "Vasco tem interesse em Kaio César, do Corinthians.",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/vasco-kaio-cesar-corinthians-permanencia-al-hilal/"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1796740687000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMkpwOUdsYmZjTmR3d0ZXX2RkaGktX21NajJ0R3pGRkNDOW9rZDZEV0hVME9nYTR2S3RhZEdLZUlUUXZlTXpZLVFVVHo4SlJVS1FGOHRzZFR3SklsZGcyTjFnTThxZDA5?oc=5"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1796743320000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMTVtRmV4TXRLSWUyV1h6RWlIYU5aWVB5YV9GZDRhbGpHeWNpQ1lPbWk2ZEhCQ0JYdmFPZ1lxbGMzVnF3NnEyeXJCcjJ0bnVHT3Nlc19xcFpnY3JfVzhWSVctY2otdEV4QzY5elJ0T1poUW9venZpZkp3dUpBYmVzVDVuNDM0NS1iTzljcVZzZ1pqN3Z2UWdBc2lwQXNORkRXUXVDVlA3a0xnSmhKTTVRVmhWZENYYm5JWmNnb0JzblluMjI3Z3JRNFZuYWU5RUhBSXNVZDNZUzhyOXh4SjJMRVFyMA?oc=5"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1796750231000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFY4MFViSzl0VUVSREZ2SThHeDJsQWkzQWhseXdnWVl6WnNiVXhwX0Nmd3dlbHhqdFFfclVjT25Cd2NxandobUtHZFc0aXNUMG1WWmhuV2pCSDZnd2pDWjU4eG1zVGJZT0dZSGtXT0Q1MWVmSFd4cWZwWkc2bXYxUmotN2huc3pEYmhZSHA5MXd0X1JHeXlqNlJMaktjQzAwZjlrOUhVa3g0c2VGWUZMaGhQV2JQZXVvQTdXOXhkNVhac29ub2ozRG9n?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796754420000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHFFbE96bmN0TlNZM0M4QjhRRkl6bnVrbGNac0tfSm5CRl9CVjNBNmh4bVNJdXRoSE5wQTZIelEtcy1mcVh3OGNpWVdxTGRmdXV0X2RUV2pnU3VNZnFRcVM2cmp5aTRtWTJNVGxBdWprdnFNcjJnT1B3T3Y1cVJ3Mm1iOE91Um5BYVVoTjQ3ZnByLWdpeXJCYnB2NVFZdllpejBLVWIxVjFiM3NBQ1dTVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "bro>cru",
+   "k": "bro",
+   "to": "cru",
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796739660000,
+     "st": 2,
+     "t": "Cruzeiro encaminha o acerto com Bruno Rodrigues, do Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWlhDUnVkUXZhMjFCa1NDMUE3T2RZdFB3dVRCOHlKN2xKYXlodW10ZmdodWZFTWZ4Z2Z4SGptYkh0RDJaWHA5QXNyVWlmMHJrQmg0MmVqci0tYllsbEhTeHJRZ1JDQWRSUl96Q3B4U3QtQVFHUDlGcV9NOGlHZnJpZElQYWhNdTd0M1VKTDNsdEF3cFZKaGwxOU55d21xWGl5R1VTZHdOSnZLRjYtV3JqczZBT2ctTVFWYjBhOXY4X1A0Xy1YbURyTU11LVRFRG1DMGZucGMyTFJCVkx5dXpaUlJhQWN3cTBxU3EtcTNzV09FRUY2YUNaVFlrQUVPNkJuOGU2YmczZl8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "lim>flu",
+   "k": "lim",
+   "to": "flu",
+   "novo": {
+    "p": "Lima",
+    "pos": "Meio-campista",
+    "fr": "san",
+    "to": "flu"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1796761865000,
+     "st": 1,
+     "t": "Fluminense negocia a contratação de Lima, do Santos.",
+     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/08/santos-nao-exerce-opcao-de-compra-e-lima-deve-se-reapresentar-ao-fluminense.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "yur>san",
+   "k": "yur",
+   "to": "san",
+   "novo": {
+    "p": "Yuri Alberto",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1796766847000,
+     "st": 0,
+     "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/yuri-alberto-oferecido-santos-rescisao-corinthians/"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1796770753000,
+     "st": 0,
+     "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHNHZjRTTFoxV08zNHZweGJwRkJqTUc1cFlxbF85MDMta3Z6by1zYmY2RlE3Z2NUN2hUb19TOVVIRU5CLXpYbVRoczdjcnJsRTdYTkh2VU5GOVhLQXNJaU4wS2JjMzBsUUZtMDVrampaemlxM1ZBZ3RGVDJHcXJJNTN0NWE3V3IweE5PRjZiLUZLSjlHbkQyR0VRQmZveGRy0gGmAUFVX3lxTFBPTHlSbFhJay1rUkFNZE1iaHdnVVZGZ3pzeFpjbEtRcG1EQnoxN3JDdWVHV1ZQVXhwZGIycjBZM2tlMzBLS2xibGdCMEVpeXFtRU41Z1ZObTFGMFpuVHExZFVvenVlOUtXa05pNW9lYTF0QXFyM1Y5LXBQenJQaTY2Q1ZtZUlWb1IyVE93eGNHdUJtY2RHMjdvQmZGMjZ4ams0LVFyLXc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "piq>fla",
+   "k": "piq",
+   "to": "fla",
+   "novo": {
+    "p": "Piquerez",
+    "pos": "Volante",
+    "fr": "pal",
+    "to": "fla"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796739060000,
+     "st": 0,
+     "t": "Flamengo tem interesse em Piquerez, do Palmeiras.",
+     "u": "https://www.terra.com.br/esportes/palmeiras/volante-rival-na-mira-salario-milionario-de-piquerez-revelado-e-provocacao-ao-flamengo-as-ultimas-noticias-do-palmeiras,a61256bcee933a921f3765c25082f5f1ujmy3lot.html"
+    }
+   ]
+  },
+  {
+   "id": "amu>vas",
+   "k": "amu",
+   "to": "vas",
+   "novo": {
+    "p": "Amuzu",
+    "pos": "Atacante",
+    "fr": "gre",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1796743434000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Amuzu, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GemRta1F3dGRsTGRpVllwRnBPOEQybVZQckZOMEpBR3U4SGxSRmx6R0s5WndxSTlycWZ4cHVFU3EzT2dLczhUdktxVW1MRmZOZGwwVDRZWTdMSlFueU8xOUFBRTgydGxJaFpzMllHQmI4Q3JiNXhFX3RTUEFwQQ?oc=5"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1796747601000,
+     "st": 1,
+     "t": "Vasco fez proposta por Amuzu, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1M1UkJZUEd6a1lXeGFSYWRYU2taUlBIRnZUN205eW8tVkpsN2YwSUFHSW5zWUl6ZldCOGY0YTV2MHA3T3FHNG54dkE0aEgzN24teDRzWV9Oeko3MXZwNlIxX1FWZDhoNDNjTzlzY056Nk4tRkZmMWJZeEs0QklfYjg1RUtvUU9RYjlGQkVEUW80ZHlOQVl1b3JqOUlKal9yMi01RnhCRdIBrAFBVV95cUxObzVwdEhFYlhZbVk3Zmtma3JQWnFJVGJ0RVJDcWF1di1jbHFYZFdta1ZMVV9FTXozc184VnFNY3pBWHJqREExeExFYWY4cUM2RzZzci1mWkFkeXJ0eDVoZ2tpblBnNDk0MHpWenZVV1A3N0FCbU1XbzExcEhtaUZxWjdHNmJDRlc4Mk9tWm5CTnZNQ2RaT205QzJZcVpqUGZWcVZYMzlKZXM0SF94?oc=5"
+    }
+   ]
   }
  ],
  "fora": {},
@@ -434,6 +620,21 @@
    "Foto oficial",
    "Coritiba",
    "https://www.coritiba.com.br/elenco/masculino-profissional"
+  ],
+  "lim": [
+   "Foto oficial",
+   "Santos",
+   "https://www.santosfc.com.br/masculino/"
+  ],
+  "piq": [
+   "Foto oficial",
+   "Palmeiras",
+   "https://www.palmeiras.com.br/elenco/"
+  ],
+  "amu": [
+   "Foto oficial",
+   "Grêmio",
+   "https://gremio.net/futebol/profissional"
   ]
  }
 }
