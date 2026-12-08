@@ -536,6 +536,127 @@ body{padding-bottom:68px}
 @media(max-width:600px){.ctabs{gap:0;justify-content:space-between}.ctabs a{gap:4px;padding:0 5px;font-size:15px}.ctabs em{padding:0 5px;font-size:12px}.ctabs .xv{display:none}.slot{transform:translate(-50%,-20px)}.slot .av{width:40px;height:40px;font-size:14px}.slot b{margin-top:4px;padding:1px 4px;font-size:12.5px}.slot small{font-size:10.5px}.slot .nw{font-size:8.5px;padding:0 3px}.pitch{border-radius:12px}}
 .xf .mid{max-width:min(42vw,340px)}
 @media (max-width:640px){.xf{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.xf .mid{max-width:none}.xf .mid strong{font-size:15px;line-height:1.15}.xf b{font-size:16px;line-height:1.05;overflow-wrap:anywhere}}
+/* diretor de futebol */
+.gsw{display:flex;gap:8px;margin-bottom:20px;overflow-x:auto;scrollbar-width:none}
+.gsw a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--mut);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.gsw a:hover{color:var(--ink);border-color:var(--mut)}
+.gsw a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.promo{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1180px){.promo{grid-template-columns:minmax(0,1fr)}}
+.pc.dj{background:#101c3a;border-color:#2b4a9a;color:#fff}
+.pc.gm,.pc.dj{padding:22px}
+.djph h1{font-size:clamp(32px,4vw,46px)}
+.djph .wrap{padding-top:22px}
+.djph .lbl{display:none}
+.djph .gsw{margin-bottom:14px}
+.dj{--hc:#b00d27;--ac:#d4143a;display:grid;gap:18px;padding-block:28px 56px}
+.dj .lbl{display:block;margin-bottom:8px;font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--rink)}
+.djp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;max-width:920px;padding:28px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--hc) 34%,transparent),transparent 62%),var(--card)}
+.djp.won{border:2px solid #14a452;background:linear-gradient(135deg,#14a45226,transparent 60%),var(--card)}
+.djp.lost{border:2px solid #b3122f;background:linear-gradient(135deg,#b3122f26,transparent 60%),var(--card)}
+.djp.won .lbl{color:#4fd88a}.djp.lost .lbl{color:#ff6b7f}
+.djp-a{align-self:start;padding-top:6px}
+.djp h2{font-size:clamp(32px,4vw,46px);font-weight:900}
+.djp p{margin:10px 0 0;max-width:60ch;color:var(--mut)}
+.djp .djfin{color:var(--ink)}
+.djp .djm{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:18px;max-width:620px}
+.djrl{display:grid;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.djrl li{display:flex;align-items:center;gap:10px;color:var(--mut)}
+.djrl b{color:var(--ink)}
+.djmi{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--rt);color:var(--ink)}
+.djgo{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-top:22px}
+.djcl{display:grid;gap:4px}
+.djcl span{color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.djcl select{min-width:200px}
+.djst{grid-template-columns:repeat(4,minmax(0,1fr));max-width:920px}
+.djg{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:36px;align-items:start;max-width:1000px}
+.dja,.djb{display:grid;gap:14px}
+.djb{order:2}
+.djtop{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.djwho{display:flex;align-items:center;gap:10px}
+.djwho b{display:block;font:900 24px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.djwho small,.djday span{color:var(--mut);font-size:13px}
+.djday{display:grid;gap:5px;min-width:120px;text-align:right}
+.djday b{color:var(--ink);font:900 22px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.djm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.djmt{position:relative;display:grid;gap:7px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--surf)}
+.djmh{display:flex;align-items:center;gap:7px}
+.djmh b{font:800 15px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.djmh .djmi{width:26px;height:26px;border-radius:7px}
+.djdot{position:absolute;top:8px;right:8px;width:14px;height:14px;border-radius:50%;background:var(--ink);opacity:0;transform:scale(.2);transition:opacity .12s,transform .12s}
+.djmt[data-pk="1"] .djdot{opacity:1;transform:scale(.55)}
+.djmt[data-pk="2"] .djdot{opacity:1;transform:scale(1)}
+.djmb{height:8px;border-radius:4px;background:var(--rt);overflow:hidden}
+.djmb i{display:block;height:100%;border-radius:4px;background:var(--ink);transition:width .55s cubic-bezier(.2,.7,.2,1)}
+.djmt.lo{border-color:#b3122f}
+.djmt.lo .djmb i{background:#e4002b}
+.djmt.lo .djmi{background:#b3122f;color:#fff}
+.djmt.up{animation:djup 1.1s}
+.djmt.dn{animation:djdn 1.1s}
+@keyframes djup{0%,35%{border-color:#14a452;background:#14a45233}}
+@keyframes djdn{0%,35%{border-color:#e4002b;background:#e4002b33}}
+.djlast{min-height:104px;padding:14px 16px;border:1px dashed var(--line);border-radius:12px}
+.djlast small{display:block;color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.djlast p{margin:4px 0 0;font-size:17px;line-height:1.4}
+.djchs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.djch{padding:2px 9px;border-radius:999px;background:var(--rt);color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.djch.up{background:#14a45233;color:#4fd88a}.djch.dn{background:#e4002b33;color:#ff6b7f}
+.djstage{position:relative;isolation:isolate}
+.djstage::before,.djstage::after{content:"";position:absolute;inset:0;z-index:-1;border:1px solid var(--line);border-radius:18px;background:var(--surf)}
+.djstage::before{transform:translateY(12px) scale(.92);opacity:.5}
+.djstage::after{transform:translateY(6px) scale(.96)}
+.djcard{--sl:0;--sr:0;position:relative;display:flex;flex-direction:column;min-height:330px;border:1px solid color-mix(in srgb,var(--hc) 50%,var(--line));border-radius:18px;background:var(--card);box-shadow:0 18px 40px -18px #000;overflow:hidden;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;transition:transform .25s cubic-bezier(.2,.7,.2,1),opacity .23s;animation:djin .28s both}
+.djcard.drag{cursor:grabbing;transition:none}
+.djcard.gol{transform:translateX(-125%) rotate(-16deg)!important;opacity:0}
+.djcard.gor{transform:translateX(125%) rotate(16deg)!important;opacity:0}
+@keyframes djin{from{opacity:0;transform:translateY(10px) scale(.96)}}
+.djcard header{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:3px solid var(--ac);background:linear-gradient(135deg,var(--hc),color-mix(in srgb,var(--hc) 45%,#000));color:#fff}
+.djcard header div{flex:1}
+.djcard header small{display:block;font:800 16px/1.1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.djcard header b{display:block;margin-top:2px;font-size:13px;font-weight:600;opacity:.75}
+.djcard header .crest{flex:none;filter:drop-shadow(0 1px 2px #0008);pointer-events:none}
+.djav{flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#ffffff24;box-shadow:inset 0 0 0 2px #ffffff5c;overflow:hidden}
+.djav img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;pointer-events:none}
+.djcard>p{flex:1;display:flex;align-items:center;margin:0;padding:22px 20px 26px;font-size:20px;line-height:1.42}
+.djcard.rk{border-color:#14a452}
+.djstamp{position:absolute;left:0;right:0;top:0;display:flex;align-items:center;justify-content:center;height:89px;padding:0 16px;background:var(--ink);color:var(--bg);font:900 26px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;text-align:center;pointer-events:none}
+.djstamp.l{opacity:var(--sl)}.djstamp.r{opacity:var(--sr)}
+.djbtn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:8px}
+.djbt{display:flex;align-items:center;gap:8px;min-height:60px;padding:8px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surf);color:var(--ink);font:800 17px/1.1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;text-align:left;cursor:pointer}
+.djbt:last-child{justify-content:flex-end;text-align:right}
+.djbt i{flex:none;font-style:normal;font-size:20px;color:var(--mut)}
+.djbt:hover,.djbt.pk{border-color:var(--ink);background:var(--card)}
+.djbt.pk i{color:var(--ink)}
+.djtip{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin:0;color:var(--mut);font-size:13px}
+.djquit{padding:0;border:0;background:none;color:var(--mut);font-size:13px;text-decoration:underline;cursor:pointer}
+.djquit:hover{color:var(--ink)}
+@media(max-width:900px){
+.djg{grid-template-columns:minmax(0,1fr);gap:14px;max-width:460px;margin-inline:auto;width:100%}
+.djb{order:0}
+.djm{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.djmt{gap:6px;padding:7px 6px}
+.djmh{gap:5px}
+.djmh b{font-size:13px;letter-spacing:0}
+.djmh .djmi{width:22px;height:22px;border-radius:6px}.djmh .djmi svg{width:14px;height:14px}
+.djdot{top:5px;right:5px;width:10px;height:10px}
+.djlast{min-height:0;padding:10px 12px}
+.djlast p{font-size:15px}
+.djchs{margin-top:7px}
+.djcard{min-height:270px}
+.djcard>p{padding:16px 16px 20px;font-size:18px}
+.djcard header{padding:12px 14px}
+.djav{width:46px;height:46px}
+.djstamp{height:73px;font-size:22px}
+.dj{padding-block:18px 40px}
+.djph h1{font-size:30px}.djph .wrap{padding-top:14px;padding-bottom:14px!important}
+.djp{grid-template-columns:minmax(0,1fr);gap:14px;padding:20px}
+.djp-a .crest{width:84px;height:84px}
+.djp .djm,.djst{grid-template-columns:repeat(2,minmax(0,1fr))}
+.djgo .btn{flex:1 1 100%}.djcl{flex:1 1 100%}
+}
+@media(max-width:520px){.djmh .djmi{display:none}.djmt{padding:8px 7px}}
+@media(max-width:380px){.djbt{font-size:15px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){.djcard,.djmt.up,.djmt.dn{animation:none}.djcard,.djmb i,.djdot{transition:none}}
 </style>
 </head>
 <body>
@@ -543,7 +664,7 @@ body{padding-bottom:68px}
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="Radar do Brasileirão, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644.65 126.24" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M14.05 26.24L33.05 26.24L19 126.24L0 126.24ZM32.45 26.24L46.65 26.24L43.98 45.24L29.78 45.24ZM26.69 67.24L40.89 67.24L38.22 86.24L24.02 86.24ZM46.05 26.24C62.62 26.24 74.17 39.67 71.84 56.24C69.51 72.81 54.19 86.24 37.62 86.24L40.29 67.24C46.37 67.24 51.98 62.32 52.84 56.24C53.69 50.17 49.46 45.24 43.38 45.24ZM28.51 76.74L49.41 76.74L62 126.24L41.48 126.24ZM79.98 55.24C82.23 39.23 97.04 26.24 113.05 26.24C129.07 26.24 140.23 39.23 137.98 55.24L118.98 55.24C119.75 49.72 115.91 45.24 110.38 45.24C104.86 45.24 99.75 49.72 98.98 55.24ZM80.06 54.64L99.06 54.64L89 126.24L70 126.24ZM119.06 54.64L138.06 54.64L128 126.24L109 126.24ZM94.44 83.24L115.64 83.24L113.45 98.82L92.25 98.82ZM150.05 26.24L169.05 26.24L155 126.24L136 126.24ZM168.45 26.24L180.65 26.24L177.98 45.24L165.78 45.24ZM157.07 107.24L169.27 107.24L166.6 126.24L154.4 126.24ZM180.05 26.24C196.62 26.24 208.17 39.67 205.84 56.24L186.84 56.24C187.69 50.17 183.46 45.24 177.38 45.24ZM186.92 55.64L205.92 55.64L200.13 96.84L181.13 96.84ZM200.22 96.24C197.89 112.81 182.57 126.24 166 126.24L168.67 107.24C174.75 107.24 180.36 102.32 181.22 96.24ZM213.98 55.24C216.23 39.23 231.04 26.24 247.05 26.24C263.07 26.24 274.23 39.23 271.98 55.24L252.98 55.24C253.75 49.72 249.91 45.24 244.38 45.24C238.86 45.24 233.75 49.72 232.98 55.24ZM214.06 54.64L233.06 54.64L223 126.24L204 126.24ZM253.06 54.64L272.06 54.64L262 126.24L243 126.24ZM228.44 83.24L249.64 83.24L247.45 98.82L226.25 98.82ZM284.05 26.24L303.05 26.24L289 126.24L270 126.24ZM302.45 26.24L316.65 26.24L313.98 45.24L299.78 45.24ZM296.69 67.24L310.89 67.24L308.22 86.24L294.02 86.24ZM316.05 26.24C332.62 26.24 344.17 39.67 341.84 56.24C339.51 72.81 324.19 86.24 307.62 86.24L310.29 67.24C316.37 67.24 321.98 62.32 322.84 56.24C323.69 50.17 319.46 45.24 313.38 45.24ZM298.51 76.74L319.41 76.74L332 126.24L311.48 126.24Z"/><path fill="#d4143a" d="M318.04 56.24C317.56 59.67 314.39 62.44 310.97 62.44C307.54 62.44 305.16 59.67 305.64 56.24C306.12 52.82 309.29 50.04 312.71 50.04C316.13 50.04 318.52 52.82 318.04 56.24ZM321.18 11.85C343.09 13.4 358.23 31.01 356.67 53.14L348.1 53.73C349.37 35.83 337.12 21.58 319.4 20.33ZM331.7 0C352.56 4.57 367.26 21 369.58 42.33L362.05 44.15C360.03 25.6 347.25 11.31 329.11 7.34Z"/><path fill="#d4143a" d="M381.85 26.24L644.65 26.24L630.59 126.24L367.79 126.24Z"/><path fill="#ffffff" d="M389.58 35.24L397.5 35.24L392.44 71.24L384.52 71.24ZM396.9 35.24L400.98 35.24L399.87 43.16L395.79 43.16ZM392.95 63.32L397.03 63.32L395.92 71.24L391.84 71.24ZM400.38 35.24C406.35 35.24 410.5 40.08 409.66 46.04L401.74 46.04C401.97 44.45 400.86 43.16 399.27 43.16ZM401.83 45.44L409.75 45.44L407.56 61.04L399.64 61.04ZM407.64 60.44C406.8 66.41 401.29 71.24 395.32 71.24L396.43 63.32C398.03 63.32 399.5 62.03 399.72 60.44ZM414.16 46.04C415 40.08 420.52 35.24 426.48 35.24C432.45 35.24 436.6 40.08 435.76 46.04L427.84 46.04C428.07 44.45 426.96 43.16 425.37 43.16C423.78 43.16 422.31 44.45 422.08 46.04ZM414.25 45.44L422.17 45.44L419.98 61.04L412.06 61.04ZM427.93 45.44L435.85 45.44L433.66 61.04L425.74 61.04ZM433.74 60.44C432.9 66.41 427.39 71.24 421.42 71.24C415.46 71.24 411.3 66.41 412.14 60.44L420.06 60.44C419.84 62.03 420.94 63.32 422.53 63.32C424.13 63.32 425.6 62.03 425.82 60.44Z"/><path fill="#ffffff" d="M383.12 81.24L391.04 81.24L385.98 117.24L378.06 117.24ZM390.44 81.24L394.47 81.24L393.6 87.42L389.57 87.42ZM388.93 91.99L392.96 91.99L392.09 98.16L388.06 98.16ZM393.87 81.24C398.54 81.24 401.79 85.03 401.14 89.7C400.48 94.38 396.16 98.16 391.49 98.16L392.36 91.99C393.62 91.99 394.78 90.96 394.96 89.7C395.14 88.44 394.26 87.42 393 87.42ZM386.25 111.07L387.78 111.07L386.91 117.24L385.38 117.24ZM389.86 91.99C396.83 91.99 401.69 97.64 400.71 104.61C399.73 111.59 393.28 117.24 386.31 117.24L387.18 111.07C390.74 111.07 394.03 108.18 394.53 104.61C395.03 101.05 392.55 98.16 388.99 98.16ZM408.5 81.24L416.42 81.24L411.36 117.24L403.44 117.24ZM415.82 81.24L420.26 81.24L419.14 89.16L414.7 89.16ZM413.99 94.2L418.43 94.2L417.32 102.12L412.88 102.12ZM419.66 81.24C425.42 81.24 429.44 85.92 428.63 91.68C427.82 97.45 422.49 102.12 416.72 102.12L417.83 94.2C419.23 94.2 420.51 93.08 420.71 91.68C420.9 90.29 419.94 89.16 418.54 89.16ZM412.92 98.16L421.63 98.16L425.04 117.24L416.48 117.24ZM433.13 91.68C433.94 85.92 439.27 81.24 445.04 81.24C450.8 81.24 454.82 85.92 454.01 91.68L446.09 91.68C446.28 90.29 445.32 89.16 443.92 89.16C442.53 89.16 441.24 90.29 441.05 91.68ZM433.21 91.08L441.13 91.08L437.46 117.24L429.54 117.24ZM446.17 91.08L454.09 91.08L450.42 117.24L442.5 117.24ZM439.03 101.76L445.27 101.76L444.36 108.26L438.12 108.26ZM467.87 103.2C462.42 103.2 458.36 99.21 458.33 93.81C458.29 88.42 462.3 83.27 467.74 81.7C473.18 80.14 478.41 82.64 480.02 87.58L472.37 90.93C471.92 89.55 470.46 88.86 468.95 89.29C467.43 89.73 466.31 91.16 466.32 92.67C466.33 94.17 467.46 95.28 468.98 95.28ZM468.98 95.28C474.43 95.28 478.5 99.28 478.53 104.67C478.56 110.06 474.55 115.22 469.11 116.78C463.67 118.35 458.45 115.84 456.84 110.9L464.48 107.56C464.93 108.93 466.39 109.63 467.91 109.19C469.42 108.76 470.54 107.32 470.53 105.82C470.52 104.32 469.39 103.2 467.87 103.2ZM486.44 81.24L494.36 81.24L489.3 117.24L481.38 117.24ZM498.86 81.24L506.78 81.24L501.72 117.24L493.8 117.24ZM494.91 109.32L511.47 109.32L510.36 117.24L493.8 117.24ZM519.92 81.24L527.84 81.24L522.78 117.24L514.86 117.24ZM519.92 81.24L537.92 81.24L536.8 89.16L518.8 89.16ZM517.9 95.6L533.38 95.6L532.35 102.89L516.87 102.89ZM515.97 109.32L533.97 109.32L532.86 117.24L514.86 117.24ZM542.42 81.24L550.34 81.24L545.28 117.24L537.36 117.24ZM554.84 81.24L562.76 81.24L557.7 117.24L549.78 117.24ZM562.16 81.24L566.6 81.24L565.48 89.16L561.04 89.16ZM560.33 94.2L564.77 94.2L563.66 102.12L559.22 102.12ZM566 81.24C571.76 81.24 575.78 85.92 574.97 91.68C574.16 97.45 568.83 102.12 563.06 102.12L564.17 94.2C565.57 94.2 566.85 93.08 567.05 91.68C567.24 90.29 566.28 89.16 564.88 89.16ZM559.26 98.16L567.97 98.16L571.38 117.24L562.82 117.24ZM579.47 91.68C580.28 85.92 585.61 81.24 591.38 81.24C597.14 81.24 601.16 85.92 600.35 91.68L592.43 91.68C592.62 90.29 591.66 89.16 590.26 89.16C588.87 89.16 587.58 90.29 587.39 91.68ZM579.55 91.08L587.47 91.08L583.8 117.24L575.88 117.24ZM592.51 91.08L600.43 91.08L596.76 117.24L588.84 117.24ZM585.37 101.76L591.61 101.76L590.7 108.26L584.46 108.26ZM582.16 69.75L583.03 69.21L583.99 68.64L585.06 68.1L586.24 67.63L587.52 67.31L588.86 67.19L590.17 67.31L591.36 67.63L592.41 68.1L593.32 68.64L594.13 69.21L594.84 69.75L595.48 70.23L596.04 70.62L596.5 70.9L596.86 71.06L597.11 71.13L597.28 71.15L597.46 71.13L597.73 71.06L598.14 70.9L598.68 70.62L599.35 70.23L600.12 69.75L603.07 75.09L602.2 75.63L601.24 76.19L600.17 76.73L598.99 77.2L597.71 77.53L596.37 77.64L595.07 77.53L593.87 77.2L592.83 76.73L591.91 76.19L591.11 75.63L590.39 75.09L589.76 74.6L589.2 74.21L588.73 73.93L588.37 73.77L588.12 73.7L587.95 73.68L587.77 73.7L587.5 73.77L587.1 73.93L586.55 74.21L585.89 74.6L585.11 75.09ZM604.8 92.04C605.64 86.08 611.15 81.24 617.12 81.24C623.08 81.24 627.24 86.08 626.4 92.04L618.48 92.04C618.7 90.45 617.59 89.16 616 89.16C614.41 89.16 612.94 90.45 612.72 92.04ZM604.88 91.44L612.8 91.44L610.61 107.04L602.69 107.04ZM618.56 91.44L626.48 91.44L624.29 107.04L616.37 107.04ZM624.37 106.44C623.54 112.41 618.02 117.24 612.06 117.24C606.09 117.24 601.94 112.41 602.77 106.44L610.69 106.44C610.47 108.03 611.58 109.32 613.17 109.32C614.76 109.32 616.23 108.03 616.45 106.44Z"/></svg></a>
     <nav class="nav" aria-label="Principal">
-      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#jogo" data-v="jogo">Jogo</a>
+      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#jogo" data-v="jogo">Jogos</a>
     </nav>
     <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="q" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar" autocomplete="off"></label>
     <button class="mybtn" id="mybtn"></button>
@@ -555,7 +676,7 @@ body{padding-bottom:68px}
 <footer class="foot">
   <div class="wrap">
     <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p></div>
-    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a></div>
     <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
   </div>
 </footer>
@@ -564,7 +685,7 @@ body{padding-bottom:68px}
   <a href="#mercado" data-v="mercado"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg>Mercado</a>
   <a href="#clubes" data-v="clubes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v7c0 5-3 8-7 10-4-2-7-5-7-10z"/></svg>Clubes</a>
   <a href="#tabela" data-v="tabela"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16M4 15h16M9 5v14"/></svg>Tabela</a>
-  <a href="#jogo" data-v="jogo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" fill="currentColor"/></svg>Jogo</a>
+  <a href="#jogo" data-v="jogo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" fill="currentColor"/></svg>Jogos</a>
 </nav>
 <div class="ov" id="ov" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ovt">
@@ -778,7 +899,8 @@ function vHome(){
 <section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Chegando</h3><a href="#mercado">Ver todos os ${inn.length} →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Saindo da Série A</h3><a href="#mercado">Ver todos os ${out.length} →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="cgrid">${hot.slice(0,3).map(card).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap promo"><a class="pc am" href="#simulador"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="6" y="14" width="72" height="56" rx="8" fill="#111"/><rect x="14" y="24" width="24" height="20" rx="3" fill="#d4143a"/><rect x="46" y="24" width="24" height="20" rx="3" fill="#fff"/><text x="26" y="40" text-anchor="middle" font-family="Sofia Sans Extra Condensed,sans-serif" font-weight="900" font-size="18" fill="#fff">2</text><text x="58" y="40" text-anchor="middle" font-family="Sofia Sans Extra Condensed,sans-serif" font-weight="900" font-size="18" fill="#111">1</text><rect x="14" y="52" width="56" height="8" rx="4" fill="#f2a900"/></svg><div><h3>Simule a temporada 2027</h3><p>Chute os placares das 38 rodadas e veja a classificação da Série A 2027 se formar.</p><span class="go">Abrir simulador ›</span></div></a>
-<a class="pc gm" href="#jogo"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="6" y="10" width="22" height="20" rx="4" fill="#14a452"/><rect x="31" y="10" width="22" height="20" rx="4" fill="#d99a00"/><rect x="56" y="10" width="22" height="20" rx="4" fill="#b3122f"/><rect x="6" y="33" width="22" height="20" rx="4" fill="#b3122f"/><rect x="31" y="33" width="22" height="20" rx="4" fill="#14a452"/><rect x="56" y="33" width="22" height="20" rx="4" fill="#d99a00"/><rect x="6" y="56" width="22" height="20" rx="4" fill="#14a452"/><rect x="31" y="56" width="22" height="20" rx="4" fill="#14a452"/><rect x="56" y="56" width="22" height="20" rx="4" fill="#14a452"/></svg><div><h3>Chute o Craque</h3><p>Um craque da história do Brasileirão por dia. Adivinhe pelas pistas de clube, posição, país e idade.</p><span class="go">Jogar agora ›</span></div></a></div></section>
+<a class="pc gm" href="#jogo"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="6" y="10" width="22" height="20" rx="4" fill="#14a452"/><rect x="31" y="10" width="22" height="20" rx="4" fill="#d99a00"/><rect x="56" y="10" width="22" height="20" rx="4" fill="#b3122f"/><rect x="6" y="33" width="22" height="20" rx="4" fill="#b3122f"/><rect x="31" y="33" width="22" height="20" rx="4" fill="#14a452"/><rect x="56" y="33" width="22" height="20" rx="4" fill="#d99a00"/><rect x="6" y="56" width="22" height="20" rx="4" fill="#14a452"/><rect x="31" y="56" width="22" height="20" rx="4" fill="#14a452"/><rect x="56" y="56" width="22" height="20" rx="4" fill="#14a452"/></svg><div><h3>Chute o Craque</h3><p>Um craque da história do Brasileirão por dia. Adivinhe pelas pistas de clube, posição, país e idade.</p><span class="go">Jogar agora ›</span></div></a>
+<a class="pc dj" href="#diretor"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="16" y="14" width="42" height="56" rx="7" fill="#2b4a9a" transform="rotate(-10 37 42)"/><g transform="rotate(8 49 41)"><rect x="28" y="12" width="42" height="58" rx="7" fill="#fff"/><path d="M28 19a7 7 0 0 1 7-7h28a7 7 0 0 1 7 7v11H28z" fill="#d4143a"/><rect x="34" y="37" width="30" height="4" rx="2" fill="#101c3a"/><rect x="34" y="45" width="24" height="4" rx="2" fill="#101c3a"/><rect x="34" y="53" width="28" height="4" rx="2" fill="#101c3a"/></g><path d="M3 42l9-7v14z" fill="#fff"/><path d="M81 42l-9-7v14z" fill="#fff"/></svg><div><h3>Diretor de Futebol</h3><p>Assuma o seu clube na janela de transferências: uma decisão por dia, quatro medidores e um presidente impaciente.</p><span class="go">Assumir o cargo ›</span></div></a></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('03','Últimas do mercado','Levantamento de 13/11 a 05/12/2026, com posts do X.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}${latest.map(row).join('')}</div>
 <aside class="side"><div class="wd">${fav?`<div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">${crest(fav,60)}<div><h3 style="margin:0">${fav.n}</h3><span class="sub">${orgTxt(fav)}</span></div></div><div class="kp"><div><b>${fr2.filter(r=>r.to===fav.id).length}</b><span>Podem chegar</span></div><div><b>${fr2.filter(r=>r.fr===fav.id).length}</b><span>Podem sair</span></div></div><a class="ul lnk" href="#clube-${fav.id}">Página do ${fav.n} ↗</a>`:`<h3>Seu time do coração</h3><p class="sub" style="margin-bottom:16px">Escolha o seu time para ver as notícias dele em destaque.</p><button class="btn pri" data-pick>Escolher meu time</button>`}</div>
 <div class="wd"><h3>Mais movimentados</h3>${mov.map(({c,n})=>`<a class="src" href="#clube-${c.id}">${crest(c,30)}<span><b>${c.n}</b><small>${orgTxt(c)}</small></span><b>${n}</b><span class="meter"><i style="width:${n/mx*100}%"></i></span></a>`).join('')}<a class="ul lnk" href="#clubes">Todos os clubes ↗</a></div>
@@ -833,20 +955,27 @@ const escPos=f=>{const rows=FMS[f],n=rows.length,out=[];rows.forEach((k,ri)=>{co
 // rumor ligado ao nome: chegada (to=clube) ou saída (fr=clube)
 const escRum=(id,n)=>{const k=nrm(n);if(!k)return null;return R.find(r=>(nrm(r.p)===k||(r.al||[]).some(a=>nrm(a)===k))&&(r.to===id||r.fr===id))||null};
 const escTag=(id,n)=>{const r=escRum(id,n);if(!r)return '';if(r.to===id)return r.st===3?'<i class="nw in">Reforço</i>':`<i class="nw may">Alvo ${r.cf}%</i>`;return r.st===3?'<i class="nw out">Saiu</i>':`<i class="nw out">Sai? ${r.cf}%</i>`};
+// chegada ligada ao nome (to=clube) e grupo da posição dela
+const escIn=(id,n)=>{const k=nrm(n);return k?R.find(r=>r.to===id&&(nrm(r.p)===k||(r.al||[]).some(a=>nrm(a)===k)))||null:null};
+const escGrp=p=>{const t=nrm(p);return /goleir/.test(t)?'G':/zagueir|lateral|defens|\bala\b/.test(t)?'D':/volante|meia|meio/.test(t)?'M':/atacante|centroavante|ponta/.test(t)?'A':''};
 function escPool(id,L){
   const P=[...ESC[id].p],seen=new Set(P.map(p=>nrm(p[0])));
-  const add=[];R.filter(r=>r.to===id).forEach(r=>{if(!seen.has(nrm(r.p))){seen.add(nrm(r.p));add.push(r.p)}});
+  // reforço confirmado entra no elenco, na posição dele; quem ainda é alvo fica no grupo à parte
+  const add=[];R.filter(r=>r.to===id).forEach(r=>{if(seen.has(nrm(r.p)))return;seen.add(nrm(r.p));const g=r.st===3?escGrp(r.pos):'';if(g)P.push([r.p,g]);else add.push(r.p)});
   [...L.t,...L.r].forEach(n=>{if(n&&!seen.has(nrm(n))){seen.add(nrm(n));add.push(n)}});
   return {P,add};
 }
 function escSelect(id,L,kind,i){
   const cur=L[kind][i],{P,add}=escPool(id,L),used=n=>{const a=L.t.indexOf(n),b=L.r.indexOf(n);return a>=0&&!(kind==='t'&&a===i)?' · titular':b>=0&&!(kind==='r'&&b===i)?' · reserva':''};
-  const opt=n=>`<option value="${n.replace(/"/g,'&quot;')}"${n===cur?' selected':''}>${n}${used(n)}</option>`;
+  const novo=n=>{const r=escIn(id,n);return !r?'':r.st===3?' · reforço':` · alvo ${r.cf}%`};
+  const opt=n=>`<option value="${n.replace(/"/g,'&quot;')}"${n===cur?' selected':''}>${n}${novo(n)}${used(n)}</option>`;
   const grp=[['G','Goleiros'],['D','Defensores'],['M','Meio-campistas'],['A','Atacantes']].map(([k,l])=>{const o=P.filter(p=>p[1]===k).map(p=>p[0]).sort((a,b)=>a.localeCompare(b,'pt'));return o.length?`<optgroup label="${l}">${o.map(opt).join('')}</optgroup>`:''}).join('');
   return `<select class="fld" data-es="${kind}" data-i="${i}" aria-label="${kind==='t'?'Titular':'Reserva'}">${kind==='r'?`<option value=""${cur?'':' selected'}>Sem reserva</option>`:''}${grp}${add.length?`<optgroup label="Reforços e alvos">${add.map(opt).join('')}</optgroup>`:''}</select>`;
 }
 // foto oficial do clube (sprite fotos/esc/<id>.jpg, 96px por jogador)
-const escPh=(id,n)=>{const e=EF[id],k=e&&n!=null?e.m[nrm(n)]:undefined;return k===undefined?'':` style="background-image:url(fotos/esc/${id}.jpg?v=2);background-size:${e.n*100}% 100%;background-position:${e.n>1?k/(e.n-1)*100:0}% 0"`};
+const escSp=(id,n)=>{const e=EF[id],k=e&&n!=null?e.m[nrm(n)]:undefined;return k===undefined?'':` style="background-image:url(fotos/esc/${id}.jpg?v=2);background-size:${e.n*100}% 100%;background-position:${e.n>1?k/(e.n-1)*100:0}% 0"`};
+// reforço ou alvo ainda não tem foto pelo clube novo: usa a foto da negociação e, sem ela, a oficial do clube de origem
+const escPh=(id,n)=>{const s=escSp(id,n);if(s||n==null)return s;const r=escIn(id,n);if(!r)return '';return PH[r.k]?` style="background-image:url(fotos/${r.k}.jpg);background-size:cover;background-position:50% 14%"`:escSp(r.fr,r.p)};
 function escHtml(id){
   const c=CM[id],L=escCur(id),ht=lum(c.hc)>.6?'#111111':'#ffffff',pos=escPos(L.f),lab=POSL[L.f],mine=!!S.esc[id];
   if(escSel&&(escSel.id!==id||escSel.i>10))escSel=null;
@@ -949,7 +1078,7 @@ function gShare(){
 }
 function vJogo(){
   gInit();const t=S.g.m==='t';
-  return `<section class="ph"><div class="wrap"><span class="lbl">Jogo · história do Brasileirão</span><h1>Chute o Craque</h1><p class="lede">Adivinhe o jogador que passou pela Série A. A cada chute, as cores mostram o que bate: <b class="kk ok">verde</b> é igual, <b class="kk near">amarelo</b> chega perto e <b class="kk no">vermelho</b> não tem nada a ver. As setas dizem se o ano e a altura são maiores ou menores.</p><nav class="stabs" aria-label="Modo de jogo"><button data-gm="d" aria-pressed="${!t}">Desafio do dia</button><button data-gm="t" aria-pressed="${t}">Modo treino</button></nav></div></section>
+  return `<section class="ph"><div class="wrap">${gSwitch('jogo')}<span class="lbl">Jogo · história do Brasileirão</span><h1>Chute o Craque</h1><p class="lede">Adivinhe o jogador que passou pela Série A. A cada chute, as cores mostram o que bate: <b class="kk ok">verde</b> é igual, <b class="kk near">amarelo</b> chega perto e <b class="kk no">vermelho</b> não tem nada a ver. As setas dizem se o ano e a altura são maiores ou menores.</p><nav class="stabs" aria-label="Modo de jogo"><button data-gm="d" aria-pressed="${!t}">Desafio do dia</button><button data-gm="t" aria-pressed="${t}">Modo treino</button></nav></div></section>
 <div class="wrap sec gm"><div id="gtop"></div>
 <div class="gform" id="gform"><div class="gin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gq" type="text" placeholder="Digite o nome de um jogador" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="gsug" aria-label="Nome do jogador"><div id="gsug" class="gsug" role="listbox" hidden></div></div><span class="gcount" id="gcount"></span></div>
 <div id="ghint"></div><div class="gg" id="gg"></div><div id="gfoot"></div></div>`;
@@ -994,6 +1123,615 @@ function gGuess(i){
   if(gDone()){const w=$('#gtop');if(w)w.scrollIntoView({behavior:'smooth',block:'start'})}else if(inp)inp.focus();
 }
 
+// ---- Diretor de Futebol: cartas e regras
+// medidores, nesta ordem: torcida, caixa, elenco, diretoria. Cada escolha tem e:[t,c,e,d].
+// p = chance do desfecho principal; alt = o outro desfecho. nx:[carta,dias] agenda uma consequência. x:1 tira a carta do baralho comum.
+const DJN=30,DJK0=6,DJK1=.03,DJM=['Torcida','Caixa','Elenco','Diretoria'];
+const DJR={cap:'Coritiba',cam:'Cruzeiro',bah:'Vitória',rbb:'Mirassol',cor:'Palmeiras',cfc:'Athletico-PR',cru:'Atlético-MG',fla:'Vasco',flu:'Flamengo',for:'Ceará',gre:'Internacional',juv:'Caxias',mir:'Novorizontino',nov:'Mirassol',pal:'Corinthians',san:'Corinthians',sao:'Palmeiras',vas:'Flamengo',vno:'Goiás',vit:'Bahia'};
+const DJW={pres:'Presidente',emp:'Empresário',tec:'Técnico',tor:'Torcida',set:'Setorista',fin:'Diretor financeiro',cap:'Capitão',base:'Coordenador da base',med:'Departamento médico',pat:'Patrocinador',riv:'Rival',ext:'Proposta do exterior',mkt:'Marketing',jur:'Departamento jurídico',fed:'Federação',fun:'Funcionários do CT',radar:'Radar do Brasileirão'};
+const DJC={
+aumento:{w:'emp',t:'O empresário do seu camisa 10 ligou: ou sai um aumento de 40%, ou o craque vai “escutar propostas”.',
+ l:{b:'Dar o aumento',e:[0,-12,6,-4],r:'Renovado. O diretor financeiro foi visto chorando no estacionamento.'},
+ r:{b:'Deixar escutar',e:[-6,4,-8,0],r:'O camisa 10 treinou de cara fechada a semana inteira.'}},
+artilheiro:{w:'ext',t:'Um clube da Europa oferece uma bolada pelo seu artilheiro. Pagamento à vista, resposta até amanhã.',
+ l:{b:'Vender',e:[-10,20,-14,0],r:'Vendido. O caixa respira, o ataque nem tanto.',nx:['artilheiro2',4]},
+ r:{b:'Recusar',e:[8,-2,0,-6],r:'Você disse não. A torcida vibrou, o presidente fez as contas em voz alta.'}},
+artilheiro2:{x:1,w:'tor',t:'O artilheiro que você vendeu fez três gols na estreia lá fora. A torcida invadiu as suas redes cobrando uma explicação.',
+ l:{b:'Lembrar do dinheiro',e:[-8,0,0,4],r:'Você soltou uma nota oficial com gráfico de barras. Ninguém leu.'},
+ r:{b:'Prometer um substituto',e:[4,0,0,-4],r:'Promessa feita. Agora é com você.',nx:['substituto',3]}},
+substituto:{x:1,w:'tor',t:'Lembra do substituto que você prometeu? A torcida lembra. Tem até contagem regressiva na internet.',
+ l:{b:'Trazer um atacante',e:[8,-12,8,0],r:'Chegou o novo camisa 9. A contagem regressiva virou contagem de gols.'},
+ r:{b:'Pedir calma',e:[-11,0,0,-3],r:'“Calma” foi a palavra mais xingada do dia.'}},
+vazamento:{w:'set',t:'Um setorista descobriu a negociação secreta com o volante argentino. Vai publicar em dez minutos.',
+ l:{b:'Confirmar em off',e:[6,0,0,-6],r:'Saiu com “segundo apurou a reportagem”. O presidente sabe que foi você.'},
+ r:{b:'Negar tudo',e:[-2,0,0,3],r:'Você negou com tanta firmeza que quase acreditou.',p:.5,alt:{e:[-8,0,-3,-2],r:'Ele publicou mesmo assim. O volante leu e pediu mais dinheiro.'}}},
+protesto:{w:'tor',t:'A organizada apareceu no CT com uma faixa: “Queremos reforços, não desculpas”.',
+ l:{b:'Descer e conversar',e:[9,0,0,-5],r:'Meia hora de papo no portão. Saiu de lá aplaudido e sem a caneta.'},
+ r:{b:'Sair pelos fundos',e:[-10,0,0,2],r:'Filmaram seu carro saindo de ré. Virou figurinha.'}},
+sobrinho:{w:'pres',t:'O presidente quer contratar o sobrinho dele, um meia de 29 anos que “arrebentava no society”.',
+ l:{b:'Contratar o sobrinho',e:[-6,-4,-5,12],r:'Assinado. Na apresentação ele errou o nome do clube.',nx:['sobrinho2',5]},
+ r:{b:'Recusar com jeitinho',e:[0,0,2,-11],r:'O almoço de domingo na casa do presidente vai ser tenso.'}},
+sobrinho2:{x:1,w:'pres',t:'O sobrinho do presidente agora quer ser titular. O técnico avisou: se escalar, ele pede o boné.',
+ l:{b:'Escalar o sobrinho',e:[-8,0,-10,8],r:'Ele deu um chapéu no próprio zagueiro. Sem querer.'},
+ r:{b:'Banco nele',e:[2,0,5,-10],r:'O técnico agradeceu. O presidente parou de te seguir.'}},
+lateral:{w:'tec',t:'O técnico exige um lateral-esquerdo “pra ontem”. Diz que não dá mais para improvisar zagueiro ali.',
+ l:{b:'Buscar no mercado',e:[2,-10,10,0],r:'Chegou o lateral. Cruza bem e, melhor ainda, é lateral.'},
+ r:{b:'Subir o garoto do sub-20',e:[6,0,8,0],r:'O garoto estreou com assistência. Você já fala em “DNA da base”.',p:.55,alt:{e:[-5,0,-6,-3],r:'O garoto levou um baile do ponta adversário. Faz parte, dizem.'}}},
+folha:{w:'fin',t:'O diretor financeiro entrou na sala com uma planilha toda vermelha: a folha do mês não fecha.',
+ l:{b:'Antecipar cotas de TV',e:[0,14,0,-8],r:'Dinheiro na conta. O do ano que vem já era.'},
+ r:{b:'Atrasar direitos de imagem',e:[-2,8,-10,0],r:'O elenco soube pelo grupo de mensagens. O clima pesou.'}},
+bet:{w:'pat',t:'Uma casa de apostas quer estampar a camisa. Paga muito bem, mas a logo é verde-limão e pisca.',
+ l:{b:'Assinar',e:[-8,15,0,2],r:'Contrato assinado. A camisa agora dá para ver do espaço.',nx:['bet2',6]},
+ r:{b:'Recusar',e:[5,-2,0,-6],r:'A camisa segue limpa. O caixa também, infelizmente.'}},
+bet2:{x:1,w:'pat',t:'A casa de apostas da camisa atrasou a segunda parcela. O dono parou de atender o telefone.',
+ l:{b:'Cobrar na Justiça',e:[0,-5,0,4],r:'Processo aberto. Previsão de receber: 2034.'},
+ r:{b:'Trocar de patrocinador',e:[7,-8,0,0],r:'Saiu o verde-limão. A torcida comemorou como se fosse gol.'}},
+bicho:{w:'cap',t:'O capitão veio em nome do grupo: a premiação da temporada passada ainda não caiu na conta.',
+ l:{b:'Pagar agora',e:[0,-10,9,0],r:'Pago. No treino seguinte, todo mundo correu o dobro.'},
+ r:{b:'Pedir paciência',e:[0,0,-9,3],r:'“Paciência” não paga boleto, respondeu o capitão.'}},
+joia:{w:'base',t:'A joia da base, de 17 anos, recebeu proposta da Europa antes mesmo de estrear no profissional.',
+ l:{b:'Vender já',e:[-9,14,-2,2],r:'Vendido sem estrear. A torcida nunca vai saber se era craque.'},
+ r:{b:'Segurar e dar minutos',e:[7,-3,3,0],r:'O garoto fica. A torcida já pede a camisa 10 para ele.',nx:['joia2',5]}},
+joia2:{x:1,w:'base',t:'A joia que você segurou fez um golaço na estreia. A proposta da Europa voltou, e dobrou.',
+ l:{b:'Vender valorizado',e:[-7,22,-4,4],r:'Maior venda da história do clube. Tem torcedor de luto.'},
+ r:{b:'Renovar com multa alta',e:[9,-6,4,2],r:'Multa de 100 milhões de euros. Ninguém vai pagar, mas fica bonito.'}},
+xerife:{w:'med',t:'O departamento médico avisa: seu zagueiro xerife precisa parar três semanas, ou a lesão fica séria.',
+ l:{b:'Poupar o zagueiro',e:[-2,0,-5,-3],r:'Três semanas de molho. A zaga vai de improviso.'},
+ r:{b:'Infiltrar e jogar',e:[6,0,3,0],r:'Jogou no sacrifício e saiu carregado. Nos braços, como herói.',p:.5,alt:{e:[-4,0,-14,-2],r:'Estourou. Agora são três meses, não três semanas.'}}},
+troca:{w:'riv',t:'O diretor do {rival} propõe uma troca: o seu reserva de luxo pelo volante titular deles.',
+ l:{b:'Topar a troca',e:[-9,0,7,0],r:'Negócio bom no papel. Negociar com o rival, a torcida não engoliu.'},
+ r:{b:'Nem atender',e:[5,0,-2,0],r:'Você deixou tocar até cair. A torcida aprova.'}},
+tecnico:{w:'ext',t:'Um clube saudita ofereceu ao seu técnico o triplo do salário. Ele passou na sua sala “só para avisar”.',
+ l:{b:'Cobrir a proposta',e:[0,-14,5,-3],r:'Ele ficou. Agora ganha mais que o presidente, que não achou graça.'},
+ r:{b:'Desejar boa sorte',e:[-5,4,-10,0],r:'Ele foi. O auxiliar assume “até segunda ordem”.'}},
+hashtag:{w:'tor',t:'Um torcedor influente criou a hashtag #ForaDiretor. Já passou de 40 mil publicações.',
+ l:{b:'Dar uma coletiva',e:[8,0,0,3],r:'Você foi sincero e pediu apoio. A hashtag perdeu força.',p:.5,alt:{e:[-9,0,0,-4],r:'Você disse que “o torcedor não entende de mercado”. A hashtag dobrou.'}},
+ r:{b:'Anunciar um reforço',e:[10,-10,3,0],r:'Reforço anunciado às pressas. A hashtag agora é #ObrigadoDiretor.'}},
+medalhao:{w:'pres',t:'É ano de eleição no clube. O presidente quer um “nome de impacto” para apresentar no telão do estádio.',
+ l:{b:'Trazer o medalhão de 36',e:[10,-14,1,8],r:'Estádio cheio na apresentação. Ele acenou, chorou e pediu folga.',nx:['medalhao2',6]},
+ r:{b:'Dizer que não tem dinheiro',e:[0,3,0,-12],r:'O presidente ouviu, respirou fundo e anotou seu nome num papel.'}},
+medalhao2:{x:1,w:'med',t:'O medalhão de 36 anos sentiu a coxa. No aquecimento. Da sessão de fotos. O médico pergunta quanto você quer gastar para recuperá-lo.',
+ l:{b:'Tratamento de ponta',e:[0,-7,3,0],r:'Câmara hiperbárica, fisioterapeuta particular e muita fé.'},
+ r:{b:'Deixar no banco',e:[-6,0,-2,-4],r:'O reserva mais caro do país. A torcida faz as contas por minuto jogado.'}},
+pacote:{w:'emp',t:'Um empresário oferece um “pacote”: três jogadores medianos pelo preço de dois.',
+ l:{b:'Levar o pacote',e:[-3,-10,8,0],r:'Chegaram os três. Um deles é bom, só não se sabe ainda qual.'},
+ r:{b:'Passar',e:[0,0,-3,2],r:'Você recusou a promoção. O empresário já ligou para o {rival}.'}},
+tv:{w:'set',t:'Um programa de TV quer você ao vivo, à meia-noite, para explicar a janela do {clube}.',
+ l:{b:'Ir ao programa',e:[8,0,0,4],r:'Você foi bem. Virou meme, mas do tipo bom.',p:.5,alt:{e:[-8,0,0,-6],r:'Você disse “projeto” onze vezes. Virou meme, do tipo ruim.'}},
+ r:{b:'Mandar o assessor',e:[-4,0,0,0],r:'O assessor gaguejou ao vivo. Sobrou para você do mesmo jeito.'}},
+divida:{w:'fin',t:'Dá para fazer acordo naquela dívida antiga com um ex-jogador. Ou esperar a Justiça decidir.',
+ l:{b:'Fazer o acordo',e:[0,-8,0,6],r:'Acordo assinado. Uma dor de cabeça a menos, um boleto a mais.'},
+ r:{b:'Empurrar com a barriga',e:[0,2,0,0],r:'Ninguém cobrou. Por enquanto.',p:.6,alt:{e:[0,-18,0,-6],r:'A Justiça bloqueou as contas do clube. Com juros.'}}},
+idolo:{w:'tec',t:'O técnico quer barrar o ídolo da torcida, que anda mal das pernas. E pede o seu apoio público.',
+ l:{b:'Apoiar o técnico',e:[-9,0,6,2],r:'O time melhorou. Seu nome nas redes, piorou.'},
+ r:{b:'Defender o ídolo',e:[7,0,-7,0],r:'O ídolo joga. Andando, mas joga.'}},
+orlando:{w:'pat',t:'O patrocinador máster quer um amistoso em Orlando bem no meio da pré-temporada.',
+ l:{b:'Viajar',e:[0,12,-8,2],r:'Catorze horas de voo, um empate sem gols e três jogadores gripados.'},
+ r:{b:'Ficar treinando',e:[0,-4,6,-5],r:'O time treinou em paz. O patrocinador não gostou nada.'}},
+alojamento:{w:'base',t:'O coordenador da base pede verba para reformar o alojamento dos garotos. Tem beliche de 1998.',
+ l:{b:'Liberar a verba',e:[3,-8,3,4],r:'Alojamento novo. Os garotos descobriram o que é ar-condicionado.'},
+ r:{b:'Deixar para depois',e:[-3,2,-3,-2],r:'O beliche de 1998 segue firme. Mais ou menos firme.'}},
+briga:{w:'cap',t:'Dois jogadores saíram no tapa no rachão. O vídeo já está no grupo da imprensa.',
+ l:{b:'Multar os dois',e:[3,0,-5,6],r:'Multa aplicada. Os dois se uniram contra você.'},
+ r:{b:'Abafar o caso',e:[-6,0,3,-4],r:'“Coisa de jogo”, você disse. O vídeo tem dois milhões de visualizações.'}},
+sonho:{w:'emp',t:'O atacante dos sonhos da torcida topou vir. Quer luvas, casa, carro e vaga na escolinha para os três filhos.',
+ l:{b:'Aceitar tudo',e:[14,-18,10,0],r:'Fechado! Teve carreata. E mensalidade de escolinha no orçamento.'},
+ r:{b:'Fazer contraproposta',e:[12,-10,10,2],r:'Ele aceitou por menos. Você se sente um gênio.',p:.45,alt:{e:[-12,0,0,-4],r:'Ele achou pouco e assinou com o {rival}.'}}},
+atravessar:{w:'riv',t:'O {rival} está prestes a fechar com o meia que você monitora há meses.',
+ l:{b:'Atravessar o negócio',e:[12,-14,7,-2],r:'Você atravessou. O meia desembarcou com a sua camisa e a torcida foi ao delírio.'},
+ r:{b:'Deixar ir',e:[-8,2,0,0],r:'Ele foi apresentado lá e disse que “sempre sonhou em jogar no {rival}”.'}},
+ingresso:{w:'tor',t:'Os sócios-torcedores reclamam: ingresso caro e duas horas de fila na estreia.',
+ l:{b:'Baixar o preço',e:[10,-8,0,-2],r:'Casa cheia. A bilheteria rendeu menos, a arquibancada cantou mais.'},
+ r:{b:'Manter os preços',e:[-9,5,0,2],r:'O borderô ficou bonito. O setor norte ficou vazio.'}},
+audio:{w:'pres',t:'O presidente mandou um áudio de sete minutos às duas da manhã. Resumo: por que ninguém foi anunciado ainda?',
+ l:{b:'Prometer anúncio na sexta',e:[0,0,0,8],r:'Ele respondeu com um joinha. Sexta-feira está logo ali.',nx:['sexta',3]},
+ r:{b:'Visualizar e não responder',e:[0,0,0,-9],r:'Os dois risquinhos azuis apareceram. Ele viu que você viu.'}},
+sexta:{x:1,w:'pres',t:'Sexta-feira chegou. O presidente está na porta da sua sala, de braços cruzados: “E o anúncio?”',
+ l:{b:'Anunciar quem estiver livre',e:[-3,-8,3,5],r:'Você anunciou um volante desempregado. Ele ficou tão surpreso quanto a torcida.'},
+ r:{b:'Pedir mais uma semana',e:[-4,0,0,-13],r:'O presidente saiu sem dizer nada. Isso é pior do que gritar.'}},
+engorda:{w:'med',t:'A nutricionista fez o alerta: metade do elenco voltou das férias acima do peso. Ela sugere antecipar a concentração em dez dias, com cardápio controlado.',
+ l:{b:'Antecipar a concentração',e:[0,-5,7,0],r:'Dez dias de salada e treino. O churrasqueiro do CT entrou em depressão.'},
+ r:{b:'Confiar nos atletas',e:[-3,0,-7,0],r:'O centroavante perdeu a corrida para o roupeiro.'}},
+goleiro:{w:'ext',t:'Proposta maluca do mundo árabe pelo seu goleiro titular. Dá para pagar seis meses de folha.',
+ l:{b:'Vender',e:[-8,22,-15,2],r:'Vendido. O reserva assume e já avisou que “não sai bem do gol”.'},
+ r:{b:'Recusar',e:[6,0,2,-8],r:'O goleiro fica. O presidente ainda não entendeu por quê.'}},
+exclusiva:{w:'set',t:'Um setorista garante ter a informação de que você e o técnico não se falam. É mentira. Mais ou menos.',
+ l:{b:'Dar uma exclusiva',e:[4,0,2,-4],r:'Você e o técnico posaram abraçados para a foto. Ficou bem forçado.'},
+ r:{b:'Ameaçar processar',e:[-5,0,-2,2],r:'A matéria saiu com o título “Diretor ameaça jornalista”.'}},
+serra:{w:'tec',t:'O técnico quer levar o elenco para a pré-temporada na serra. Hotel cinco estrelas, é claro.',
+ l:{b:'Pagar a serra',e:[0,-9,9,0],r:'Ar puro e fondue. O time voltou voando, e dois quilos mais pesado.'},
+ r:{b:'Treinar no CT',e:[0,2,-5,0],r:'O técnico passou a semana elogiando “a estrutura dos outros clubes”.'}},
+arena:{w:'fin',t:'Apareceu comprador para o nome do estádio. A torcida odiou a ideia: “Arena Colchões Bom Sono”.',
+ l:{b:'Vender o nome',e:[-12,18,0,4],r:'O contrato é ótimo. O apelido “Colchão” pegou em dois dias.',nx:['arena2',6]},
+ r:{b:'Manter o nome',e:[6,0,0,-6],r:'O estádio continua com nome de estádio.'}},
+arena2:{x:1,w:'pat',t:'O time dormiu em campo na Arena Colchões Bom Sono e as piadas viralizaram. O patrocinador adorou, e quer renovar por mais.',
+ l:{b:'Renovar por mais',e:[-6,12,0,2],r:'Mais dinheiro, mais piada. Teve travesseiro arremessado no gramado.'},
+ r:{b:'Encerrar o contrato',e:[7,-5,0,-2],r:'O estádio recuperou o nome. O travesseiro, ninguém devolveu.'}},
+folga:{w:'cap',t:'O grupo pede folga na segunda-feira, depois da goleada no jogo-treino.',
+ l:{b:'Dar a folga',e:[0,0,6,-4],r:'Folga dada. Sete jogadores postaram foto no mesmo churrasco.'},
+ r:{b:'Treino em dois períodos',e:[2,0,-5,4],r:'O elenco treinou em silêncio. Um silêncio cheio de recado.'}},
+garotos:{w:'base',t:'Três garotos do sub-20 estão voando nos treinos. O técnico não quer nem olhar.',
+ l:{b:'Impor os garotos',e:[7,3,-3,-2],r:'Os garotos subiram. O técnico entendeu o recado e não gostou.'},
+ r:{b:'Emprestar para rodar',e:[-3,5,-2,0],r:'Emprestados. Um deles já é artilheiro da Série C.'}},
+esquema:{w:'emp',t:'Um empresário “amigo” sugere aumentar o valor de uma compra no papel. “Todo mundo sai ganhando.”',
+ l:{b:'Desligar o telefone',e:[2,0,0,4],r:'Você desligou e bloqueou o número. Dormiu tranquilo.'},
+ r:{b:'Ouvir a proposta',e:[0,10,0,0],r:'Ninguém ficou sabendo. Ainda.',p:.35,alt:{e:[-12,0,0,-18],r:'Vazou. Você é capa de jornal, e não é o caderno de esportes.'}}},
+vaquinha:{w:'tor',t:'A torcida fez uma vaquinha na internet para “ajudar a contratar”. Arrecadaram R$ 3.412,50 e querem entregar o cheque gigante no gramado.',
+ l:{b:'Agradecer e aceitar',e:[6,1,0,-4],r:'Dá para pagar meia hora do salário do camisa 10. O que vale é a intenção.'},
+ r:{b:'Devolver com educação',e:[-3,0,0,3],r:'Você devolveu. Agora querem o dinheiro corrigido.'}},
+demissao:{w:'pres',t:'O presidente quer demitir o técnico depois de um empate em jogo-treino.',
+ l:{b:'Bancar o técnico',e:[0,0,8,-10],r:'O técnico fica. O presidente avisou que “a conta é sua”.'},
+ r:{b:'Demitir',e:[3,-12,-8,8],r:'Demitido. A multa rescisória dava para contratar dois laterais.'}},
+dancinha:{w:'pat',t:'Um banco digital oferece patrocínio, mas exige que o camisa 10 grave uma dancinha por semana.',
+ l:{b:'Aceitar',e:[0,12,-6,0],r:'O camisa 10 dança mal e de má vontade. Já são dois milhões de visualizações.'},
+ r:{b:'Recusar',e:[0,-2,3,-4],r:'O camisa 10 agradeceu. O financeiro, não.'}},
+exrival:{w:'riv',t:'Um ex-ídolo do {rival} está livre no mercado e se ofereceu para jogar no {clube}. E joga muito.',
+ l:{b:'Contratar',e:[-10,-6,11,0],r:'Ele chegou beijando o escudo. A torcida ainda desconfia.'},
+ r:{b:'Dispensar',e:[5,0,-2,0],r:'“Aqui não”, você disse. Virou camiseta.'}},
+gramado:{w:'med',t:'O gramado do CT está um pasto. O preparador físico diz que aquilo é uma fábrica de lesão.',
+ l:{b:'Reformar o gramado',e:[0,-10,8,2],r:'Tapete novo. Já dá para rolar a bola sem ela mudar de ideia.'},
+ r:{b:'Remendar com areia',e:[0,0,0,0],r:'A areia segurou. Por enquanto, ninguém se machucou.',p:.5,alt:{e:[0,0,-12,-2],r:'Dois titulares torceram o tornozelo no mesmo buraco.'}}},
+pacotao:{w:'set',t:'Um setorista cravou que o {clube} vai anunciar “um pacotão” de reforços. Você não tem pacotão nenhum.',
+ l:{b:'Montar um pacotão',e:[8,-14,8,0],r:'Três anúncios em uma tarde. O setorista está se achando.'},
+ r:{b:'Desmentir',e:[-8,0,0,2],r:'Você desmentiu. A torcida preferia a mentira.'}},
+emprestimo:{w:'ext',t:'Um clube português quer o seu lateral por empréstimo, com opção de compra. E paga o salário inteiro.',
+ l:{b:'Emprestar',e:[0,8,-7,0],r:'Emprestado. A folha ficou mais leve, o banco de reservas também.'},
+ r:{b:'Manter',e:[0,-4,3,0],r:'Ele fica. E continua caro.'}},
+capitao:{w:'cap',t:'O capitão, de 37 anos, pede renovação por duas temporadas. O joelho dele pede aposentadoria.',
+ l:{b:'Renovar',e:[8,-8,-3,0],r:'Renovado. A torcida fez festa, o joelho fez barulho.'},
+ r:{b:'Agradecer pelos serviços',e:[-10,5,2,2],r:'Despedida com placa e vídeo emocionante. A torcida não te perdoa.'}},
+credito:{w:'fin',t:'Boa notícia, para variar: o contador achou um crédito tributário esquecido numa gaveta. O técnico quer reforço, o financeiro quer pagar dívida.',
+ l:{b:'Usar em reforço',e:[5,0,8,-3],r:'Virou um meia canhoto. O contador queria uma estátua.'},
+ r:{b:'Abater a dívida',e:[-3,12,0,5],r:'Dívida menor. Ninguém comemora gol de contador, mas foi um golaço.'}},
+podcast:{w:'tec',t:'O técnico quer um “camisa 9 de ofício”. O mercado só tem um: 34 anos e um podcast.',
+ l:{b:'Contratar o do podcast',e:[3,-9,7,0],r:'Ele chegou. Fez gol na estreia e um episódio de duas horas sobre o gol.',nx:['podcast2',5]},
+ r:{b:'Improvisar o ponta',e:[0,2,-6,0],r:'O ponta virou centroavante. A bola ainda não foi avisada.'}},
+podcast2:{x:1,w:'tec',t:'O seu camisa 9 criticou o esquema tático do técnico. No próprio podcast, com convidado.',
+ l:{b:'Multar o jogador',e:[0,0,-4,5],r:'Multado. O episódio seguinte se chamou “Censura”.'},
+ r:{b:'Ir ao podcast responder',e:[8,0,0,-5],r:'Você foi e mandou bem. O episódio bateu recorde de audiência.'}},
+mosaico:{w:'tor',t:'O mosaico da estreia custa caro e a organizada quer que o clube pague a conta.',
+ l:{b:'Bancar o mosaico',e:[10,-7,0,0],r:'Ficou lindo. Passou em todos os programas esportivos do país.'},
+ r:{b:'Negar',e:[-8,2,0,0],r:'Fizeram com cartolina. Na legenda, o seu nome.'}},
+conselho:{w:'pres',t:'Os conselheiros querem uma reunião de cinco horas para você “apresentar o planejamento”.',
+ l:{b:'Ir e apresentar',e:[0,0,-3,10],r:'Cinco horas, 84 slides. Um conselheiro dormiu, os outros aprovaram.'},
+ r:{b:'Remarcar',e:[0,0,3,-9],r:'Você remarcou pela terceira vez. Eles estão contando.'}},
+zagueiro:{w:'emp',t:'Chance de mercado: zagueiro bom e barato, mas com média de três cartões vermelhos por mês.',
+ l:{b:'Arriscar',e:[5,-5,10,0],r:'O homem é um muro. E só foi expulso uma vez.',p:.55,alt:{e:[-6,-5,-4,-4],r:'Foi expulso na estreia. Aos seis minutos.'}},
+ r:{b:'Passar',e:[0,0,-2,0],r:'Você passou. Ele foi expulso em outro clube, você viu pela TV.'}},
+fatia:{w:'ext',t:'Um fundo estrangeiro quer comprar 20% dos direitos da sua joia da base. Dinheiro na conta amanhã.',
+ l:{b:'Vender a fatia',e:[-5,13,0,-3],r:'Dinheiro na mão. Um pedaço do futuro agora mora em outro país.'},
+ r:{b:'Manter 100%',e:[3,-3,0,2],r:'A joia é toda sua. O boleto do mês, também.'}},
+jantar:{w:'set',t:'Fotografaram você jantando com o empresário de um jogador do {rival}. A foto viralizou e a imprensa quer uma resposta.',
+ l:{b:'Assumir o interesse',e:[7,0,0,-3],r:'“Jogador bom interessa a todo mundo”, você disse. A torcida já sonha.'},
+ r:{b:'Dizer que foi coincidência',e:[-4,0,0,0],r:'Coincidência, com reserva para dois e sobremesa.'}},
+virose:{w:'med',t:'Surto de virose no elenco, às vésperas do amistoso de pré-temporada contra o {rival}.',
+ l:{b:'Adiar o amistoso',e:[-4,-6,4,0],r:'Jogo adiado. O {rival} soltou uma nota irônica.'},
+ r:{b:'Jogar com o sub-20',e:[12,0,3,2],r:'Os garotos ganharam do {rival}! Tem torcedor pedindo estátua para o sub-20.',p:.4,alt:{e:[-10,0,0,-5],r:'Os garotos levaram quatro. Foi “laboratório”, disse o técnico.'}}},
+volantes:{w:'tec',t:'O técnico reclama: tem volante demais e ponta de menos. São sete volantes no elenco.',
+ l:{b:'Vender dois volantes',e:[0,9,-3,0],r:'Vendidos. Ainda sobraram cinco, por via das dúvidas.'},
+ r:{b:'Transformar um em ponta',e:[4,0,8,0],r:'Virou o ponta mais marcador do país. E funcionou.',p:.4,alt:{e:[-2,0,-6,0],r:'Ele pegou a bola, olhou para a linha de fundo e tocou para trás.'}}},
+camisa3:{w:'pat',t:'A fornecedora quer lançar a terceira camisa: rosa-choque com estampa de onça.',
+ l:{b:'Aprovar',e:[6,14,0,0],r:'Esgotou em duas horas. Ninguém entendeu, todo mundo comprou.',p:.5,alt:{e:[-10,4,0,-2],r:'Virou piada nacional. O mascote se recusou a vestir.'}},
+ r:{b:'Vetar',e:[2,-4,0,-3],r:'Vetada. O designer levou para o lado pessoal.'}},
+show:{w:'cap',t:'O camisa 10 foi visto num show na véspera do treino. Chegou atrasado e de óculos escuros.',
+ l:{b:'Multa e conversa',e:[3,0,-3,6],r:'Ele pagou a multa e prometeu foco. De óculos escuros.'},
+ r:{b:'Fingir que não viu',e:[-4,0,3,-6],r:'Você não viu nada. O estádio inteiro viu.'}},
+premio:{w:'fin',t:'Milagre: a premiação atrasada do campeonato caiu na conta hoje de manhã. O técnico já apareceu na sua sala com uma lista de nomes.',
+ l:{b:'Guardar',e:[-3,12,0,3],r:'Guardado. O diretor financeiro sorriu pela primeira vez no ano.'},
+ r:{b:'Gastar em reforço',e:[6,-2,9,0],r:'Virou um ponta veloz. O dinheiro durou seis horas na conta.'}},
+bonus:{w:'pres',t:'O presidente quer te pagar um bônus por “bons serviços”. O elenco está com o salário atrasado.',
+ l:{b:'Aceitar o bônus',e:[-6,0,-10,4],r:'Alguém contou para o elenco. O vestiário parou de te cumprimentar.'},
+ r:{b:'Repassar ao elenco',e:[4,0,10,-3],r:'Você abriu mão. O capitão te chamou de “um dos nossos”.'}},
+treinoaberto:{w:'tor',t:'A torcida pede um treino aberto no estádio antes da estreia. O técnico odeia a ideia: “treino não é show”.',
+ l:{b:'Abrir os portões',e:[8,0,-5,0],r:'Vinte mil pessoas num treino. O técnico passou a tarde de cara amarrada.'},
+ r:{b:'Manter o treino fechado',e:[-6,0,4,0],r:'Portões fechados. A torcida assistiu pelo drone de um vizinho.'}},
+resposta:{w:'riv',t:'O {rival} anunciou três reforços de peso numa única tarde. O seu celular não para de vibrar.',
+ l:{b:'Responder no mercado',e:[8,-13,8,0],r:'Você respondeu com dois anúncios. A guerra fria virou guerra de verdade.'},
+ r:{b:'Manter o planejamento',e:[-9,2,0,5],r:'“Seguimos o planejamento”, você publicou. Leram com voz de deboche.'}},
+minutos:{w:'emp',t:'O seu lateral reserva quer sair: “preciso de minutos”. Tem proposta de um clube da Série B.',
+ l:{b:'Liberar',e:[0,7,-6,0],r:'Liberado. Lá ele é titular e já foi eleito o craque da rodada.'},
+ r:{b:'Segurar',e:[0,-3,3,0],r:'Ele fica. No banco, de braços cruzados.'}},
+sub17:{w:'base',t:'O sub-17 foi campeão! Os pais dos garotos querem saber quando os filhos sobem para o profissional.',
+ l:{b:'Subir cinco ao profissional',e:[6,-4,4,0],r:'Cinco garotos no profissional. Um deles ainda vem de van escolar.'},
+ r:{b:'Parabenizar e só',e:[-3,0,0,2],r:'Você mandou parabéns. Três pais já procuraram outro clube.'}},
+gigante:{w:'ext',t:'Um gigante europeu está sondando o seu técnico. A multa de saída do contrato dele é irrisória.',
+ l:{b:'Aumentar salário e multa',e:[0,-10,5,3],r:'Contrato novo, multa nova. Ele sorriu e pediu mais um auxiliar.'},
+ r:{b:'Pagar para ver',e:[0,0,0,0],r:'Era só especulação. Desta vez.',p:.5,alt:{e:[-6,0,-14,0],r:'Ele foi. E levou o preparador físico junto.'}}},
+estagiario:{w:'set',t:'Vazou o áudio de um conselheiro te chamando de “estagiário de terno”.',
+ l:{b:'Rebater em público',e:[6,0,0,-10],r:'Você rebateu ao vivo. A torcida amou, o conselho anotou.'},
+ r:{b:'Engolir seco',e:[-4,0,0,5],r:'Você riu por educação. Por dentro, nem tanto.'}},
+churrasco:{w:'med',t:'O psicólogo do clube diz que o elenco está sentindo a pressão. Sugere um churrasco de integração.',
+ l:{b:'Bancar o churrasco',e:[0,-4,8,0],r:'Picanha, pagode e paz. O grupo fechou com você.'},
+ r:{b:'Vetar: foco total',e:[0,0,-6,3],r:'Sem churrasco. O elenco fez um por conta própria, e não te chamou.'}},
+clausula:{w:'emp',t:'O empresário do seu zagueiro titular achou uma brecha no contrato: se o clube não renovar até sexta, ele sai de graça no meio do ano.',
+ l:{b:'Renovar com aumento',e:[0,-10,5,2],r:'Renovado até 2030. O empresário saiu da sala assobiando.'},
+ r:{b:'Pagar para ver',e:[0,0,0,0],r:'Era blefe. O zagueiro gosta do clube e nem sabia da história.',p:.5,alt:{e:[-5,0,-9,-4],r:'Não era blefe. Ele assinou pré-contrato com outro clube, de graça.'}}},
+irmao:{w:'emp',t:'Para fechar com o meia que você quer, o empresário exige que o clube contrate também o irmão dele, que é goleiro. Mais ou menos goleiro.',
+ l:{b:'Levar os dois',e:[3,-11,6,0],r:'O meia é craque. O irmão cuida muito bem das garrafinhas de água.'},
+ r:{b:'Só o meia ou nada',e:[5,-7,8,2],r:'O empresário cedeu. O irmão foi tentar a sorte em outro clube.',p:.4,alt:{e:[-5,0,0,0],r:'Nada feito. Os dois irmãos assinaram com o {rival}.'}}},
+comissao:{w:'emp',t:'O atacante que o técnico pediu está acertado. Só falta o empresário, que quer 20% de comissão. O normal é 10%.',
+ l:{b:'Pagar os 20%',e:[4,-13,8,-3],r:'Negócio fechado. O empresário trocou de carro na mesma semana.'},
+ r:{b:'Bater o pé nos 10%',e:[4,-6,8,3],r:'Ele aceitou os 10%. Você negociou como gente grande.',p:.5,alt:{e:[-6,0,-2,0],r:'Ele levou o atacante para outro clube, que pagou os 20% sem reclamar.'}}},
+leilao:{w:'emp',t:'Um empresário espalhou que o {clube} quer o jogador dele, só para arrancar aumento de outro clube. A torcida acreditou e está empolgada.',
+ l:{b:'Desmentir o boato',e:[-4,0,0,4],r:'Você desmentiu. A torcida ficou chateada com tanta sinceridade.'},
+ r:{b:'Deixar o boato correr',e:[6,0,0,-5],r:'A torcida sonhou por três dias. No quarto, o jogador renovou com o outro clube.'}},
+estrangeiro:{w:'emp',t:'Apareceu a chance de contratar um bom meia uruguaio, mas o elenco já está no limite de estrangeiros. Para ele entrar, alguém tem que sair.',
+ l:{b:'Trazer e dispensar um',e:[5,-8,5,0],r:'O uruguaio chegou tomando mate. O dispensado saiu sem se despedir.'},
+ r:{b:'Manter o grupo',e:[-3,0,2,0],r:'O grupo agradeceu. O uruguaio assinou com outro clube da Série A.'}},
+idoloeua:{w:'ext',t:'Um clube dos Estados Unidos quer o seu meia de 33 anos, ídolo da torcida. Ele pede para ir: “é a chance da minha família”.',
+ l:{b:'Liberar o ídolo',e:[-9,10,-6,0],r:'Despedida com volta olímpica. Metade do estádio chorou, a outra metade xingou você.'},
+ r:{b:'Segurar o ídolo',e:[5,-3,-4,0],r:'Ele fica. Treina bem, mas vive olhando preço de passagem.'}},
+japao:{w:'ext',t:'Um clube japonês convida o {clube} para um amistoso em Tóquio, com tudo pago e um bom cachê. São 26 horas de viagem para ir e 26 para voltar.',
+ l:{b:'Aceitar o convite',e:[3,12,-9,0],r:'Cachê na conta. O elenco voltou trocando o dia pela noite.'},
+ r:{b:'Recusar',e:[0,-2,4,-4],r:'O time ficou treinando. O presidente já tinha comprado o guia de viagem.'}},
+percentual:{w:'ext',t:'O clube tem direito a 30% da próxima venda de um ex-jogador que está na Europa. O clube dele oferece comprar essa parte agora, por um valor baixo.',
+ l:{b:'Vender a parte agora',e:[0,9,0,-2],r:'Dinheiro pequeno, mas na conta. Melhor que promessa.'},
+ r:{b:'Esperar a venda grande',e:[0,18,0,4],r:'Ele foi vendido por uma fortuna. Os 30% salvaram o ano.',p:.45,alt:{e:[0,0,0,-4],r:'Ele se machucou e a venda esfriou. Os 30% continuam valendo zero.'}}},
+olheiros:{w:'ext',t:'Olheiros de um clube inglês pedem credencial para assistir ao treino. Eles querem ver o seu volante de 19 anos, xodó da torcida.',
+ l:{b:'Receber os ingleses',e:[-5,7,-3,2],r:'Eles gostaram e pagaram por uma preferência de compra. A torcida já se despede do garoto.'},
+ r:{b:'Barrar na portaria',e:[6,0,2,-4],r:'Barrados. Os ingleses assistiram ao treino do bar em frente ao CT.'}},
+turco:{w:'ext',t:'Um clube turco quer o seu centroavante reserva e paga bem. O técnico diz que ele é “peça importante do grupo”, embora nunca o coloque em campo.',
+ l:{b:'Vender',e:[0,11,-6,0],r:'Vendido. O técnico reclamou por dois dias e depois esqueceu.'},
+ r:{b:'Manter no elenco',e:[0,-2,3,-3],r:'Ele fica. Segue sendo peça importante do banco de reservas.'}},
+auxiliares:{w:'tec',t:'O técnico quer contratar mais três auxiliares de confiança. A comissão técnica já tem onze pessoas.',
+ l:{b:'Contratar os três',e:[0,-8,6,-3],r:'Agora são catorze. No banco de reservas falta lugar para os jogadores.'},
+ r:{b:'Negar o pedido',e:[0,0,-6,3],r:'Pedido negado. O técnico disse que “assim fica difícil trabalhar”.'}},
+alas:{w:'tec',t:'O técnico decidiu mudar o esquema e agora precisa de dois alas. O elenco não tem nenhum.',
+ l:{b:'Comprar dois alas',e:[3,-13,10,0],r:'Chegaram os alas. O esquema novo já parece coisa de time grande.'},
+ r:{b:'Pedir outro esquema',e:[0,0,-6,2],r:'Ele voltou ao esquema antigo, contrariado. Fez questão de avisar a imprensa.'}},
+cobranca:{w:'tec',t:'Depois da derrota no jogo-treino, o técnico disse na coletiva que “pediu reforços e não foi atendido”. O recado era para você.',
+ l:{b:'Responder em público',e:[3,0,-7,4],r:'Você rebateu na coletiva seguinte. Agora os dois só se falam por assessor.'},
+ r:{b:'Conversar a portas fechadas',e:[-4,0,4,-3],r:'Vocês se acertaram. Para a torcida, ficou parecendo que ele tinha razão.'}},
+veterano:{w:'tec',t:'O técnico quer afastar um veterano que “contamina o ambiente”. O veterano tem o maior salário do elenco e mais dois anos de contrato.',
+ l:{b:'Afastar o veterano',e:[-3,-5,6,0],r:'Ele treina separado e recebe em dia. O ambiente melhorou, a folha não.'},
+ r:{b:'Manter no grupo',e:[2,0,-7,0],r:'Ele fica no grupo. O técnico agora almoça sozinho.'}},
+sumico:{w:'tec',t:'O técnico pede três dias de folga para “assuntos pessoais” em outra cidade. A imprensa garante que é entrevista de emprego.',
+ l:{b:'Liberar a folga',e:[0,0,4,0],r:'Era a formatura da filha. Ele voltou emocionado e agradecido.',p:.6,alt:{e:[-5,0,-10,-3],r:'Era entrevista de emprego. Ele voltou só para buscar as coisas.'}},
+ r:{b:'Negar a folga',e:[0,0,-5,3],r:'Ele ficou, de mau humor. O treino parecia um velório.'}},
+goleiros:{w:'tec',t:'O preparador de goleiros garante que o reserva está melhor que o titular. O titular é ídolo da torcida.',
+ l:{b:'Bancar a troca',e:[-7,0,7,0],r:'O reserva assumiu e fechou o gol. A torcida ainda grita o nome do outro.'},
+ r:{b:'Manter o titular',e:[3,0,-5,0],r:'O ídolo segue no gol. O reserva pediu para conversar sobre o futuro.'}},
+dados:{w:'tec',t:'O técnico quer um departamento de análise de dados: “todo clube grande tem”. Custa caro e leva meses para dar resultado.',
+ l:{b:'Montar o departamento',e:[0,-9,6,3],r:'Chegaram quatro analistas e doze telas. Ninguém entende os gráficos, mas impressionam.'},
+ r:{b:'Deixar para depois',e:[0,2,-4,0],r:'Fica para o ano que vem. A análise continua sendo o olho do auxiliar.'}},
+tradutor:{w:'tec',t:'O reforço estrangeiro não entende uma palavra de português. O técnico dispensa tradutor: “futebol é uma língua universal”.',
+ l:{b:'Contratar um tradutor',e:[0,-4,6,0],r:'Com tradutor, o reforço descobriu que era para jogar de ponta. Estava jogando de volante.'},
+ r:{b:'Confiar na língua universal',e:[0,0,4,0],r:'Deu certo. Ele aprendeu “toca”, “chuta” e “churrasco” em uma semana.',p:.4,alt:{e:[0,0,-6,0],r:'Ele entendeu “marca” como “vai embora” e saiu do campo no meio do treino.'}}},
+caravana:{w:'tor',t:'A torcida organizada pede ajuda do clube para pagar os ônibus da caravana do primeiro jogo fora de casa.',
+ l:{b:'Pagar os ônibus',e:[8,-6,0,-3],r:'Dez ônibus na estrada. O setor visitante cantou mais que o estádio inteiro.'},
+ r:{b:'Negar o pedido',e:[-8,0,0,3],r:'Sem ônibus. A faixa do jogo seguinte tinha o seu nome e nenhum elogio.'}},
+desembarque:{w:'tor',t:'O time volta de um jogo-treino ruim e há torcedores esperando no aeroporto. O chefe de segurança sugere sair por um portão lateral.',
+ l:{b:'Sair pela frente',e:[9,0,3,0],r:'Vocês pararam, ouviram e conversaram. Saíram de lá aplaudidos.',p:.5,alt:{e:[-6,0,-6,0],r:'Teve bate-boca e empurra-empurra. Estava tudo no jornal da noite.'}},
+ r:{b:'Sair pelo portão lateral',e:[-7,0,0,0],r:'Ninguém viu o time. Viram o ônibus fugindo, e isso bastou.'}},
+camisapop:{w:'tor',t:'A camisa nova custa caro e a torcida reclama. O marketing avisa que uma versão popular derruba a receita da versão oficial.',
+ l:{b:'Lançar a versão popular',e:[9,-7,0,-2],r:'Fila na porta da loja. A arquibancada nunca esteve tão uniformizada.'},
+ r:{b:'Manter só a oficial',e:[-8,5,0,2],r:'A receita se manteve. O camelô em frente ao estádio agradece.'}},
+estatua:{w:'tor',t:'Um grupo de torcedores quer uma estátua do maior ídolo da história do clube, na entrada do estádio. A conta ficaria com o clube.',
+ l:{b:'Bancar a estátua',e:[9,-8,0,2],r:'Estátua inaugurada. Não ficou muito parecida, mas a torcida se emocionou.'},
+ r:{b:'Sugerir uma vaquinha',e:[-4,0,0,0],r:'Você sugeriu vaquinha. Sugeriram de volta que você pedisse demissão.'}},
+musica:{w:'tor',t:'A torcida criou uma música que debocha da diretoria inteira, você incluído. O estádio todo já canta.',
+ l:{b:'Levar na esportiva',e:[6,0,0,-6],r:'Você cantou junto num vídeo. A torcida adorou, o presidente não achou graça.'},
+ r:{b:'Soltar nota de repúdio',e:[-8,0,0,4],r:'A nota de repúdio virou a segunda estrofe da música.'}},
+muro:{w:'tor',t:'Torcedores pularam o muro do CT para cobrar os jogadores no meio do treino. A segurança pergunta se chama a polícia.',
+ l:{b:'Chamar a polícia',e:[-9,0,4,3],r:'A polícia retirou todo mundo. Saiu nas redes como “diretor manda prender torcedor”.'},
+ r:{b:'Deixar conversarem',e:[6,0,3,-2],r:'A conversa foi dura, mas respeitosa. O elenco entendeu o recado.',p:.5,alt:{e:[-3,0,-9,-3],r:'O clima esquentou. Dois jogadores pediram para deixar o clube.'}}},
+salarios:{w:'set',t:'Um jornal vai publicar o salário de cada jogador do elenco. O repórter aceita segurar a lista em troca de uma entrevista sua, sem assunto proibido.',
+ l:{b:'Dar a entrevista',e:[5,0,0,2],r:'Você se saiu bem e a lista ficou na gaveta.',p:.5,alt:{e:[-6,0,0,-6],r:'Você falou demais. Teria sido melhor publicar a lista.'}},
+ r:{b:'Deixar publicar',e:[0,0,-8,0],r:'O vestiário descobriu quem ganha quanto. Tem jogador sem falar com jogador.'}},
+garantia:{w:'set',t:'Na sua coletiva, um repórter pergunta se o técnico está garantido no cargo até o fim do ano.',
+ l:{b:'Garantir o técnico',e:[0,0,5,-4],r:'“Está garantido.” O presidente te ligou para perguntar quem autorizou.'},
+ r:{b:'Dizer que depende',e:[3,0,-6,2],r:'“Futebol é resultado.” O técnico assistiu à coletiva, e não gostou.'}},
+dispensas:{w:'set',t:'Um perfil de torcedores publicou a “lista de dispensas” do clube. Metade é verdade, e os jogadores estão lendo.',
+ l:{b:'Confirmar a lista',e:[3,5,-8,0],r:'Lista confirmada. Os dispensados já nem trocam de roupa para o treino.'},
+ r:{b:'Negar tudo',e:[-3,-3,3,-2],r:'Você negou. Agora não pode dispensar ninguém sem passar por mentiroso.'}},
+comentarista:{w:'set',t:'Um comentarista de rádio pede a sua demissão todos os dias. Agora ele te convidou para ir ao estúdio, ao vivo.',
+ l:{b:'Ir ao estúdio',e:[8,0,0,3],r:'Você encarou e ganhou o debate. Ele te chamou de “corajoso”.',p:.5,alt:{e:[-7,0,0,-4],r:'Ele te interrompeu por uma hora. Você saiu menor do que entrou.'}},
+ r:{b:'Ignorar o convite',e:[-3,0,0,0],r:'Ele passou o programa falando com uma cadeira vazia. A cadeira perdeu a discussão.'}},
+documentario:{w:'mkt',t:'Uma plataforma de streaming quer gravar um documentário sobre os bastidores do {clube}. Câmera em todo lugar, inclusive na sua sala.',
+ l:{b:'Abrir as portas',e:[5,11,-5,-3],r:'Câmeras ligadas. Todo mundo no CT passou a falar frases de efeito.',nx:['documentario2',6]},
+ r:{b:'Recusar',e:[0,-2,3,2],r:'Sem câmeras. O {rival} aceitou no seu lugar.'}},
+documentario2:{x:1,w:'mkt',t:'O documentário filmou você reclamando do árbitro, do técnico e do presidente, nessa ordem. O episódio vai ao ar na sexta.',
+ l:{b:'Pagar para cortar a cena',e:[0,-6,0,2],r:'A cena caiu, e a multa do contrato veio. Seu segredo custou caro.'},
+ r:{b:'Deixar ir ao ar',e:[9,0,0,-3],r:'O público adorou a sinceridade. Você virou o personagem favorito da série.',p:.5,alt:{e:[-3,0,-4,-10],r:'O presidente assistiu. Junto com o conselho inteiro.'}}},
+sorteio:{w:'mkt',t:'O marketing quer sortear sócios-torcedores para viajar no avião do time. Os jogadores detestaram a ideia.',
+ l:{b:'Fazer o sorteio',e:[8,3,-6,0],r:'Os sorteados pediram autógrafo o voo inteiro. Ninguém dormiu.'},
+ r:{b:'Vetar a ideia',e:[-4,0,3,0],r:'Vetado. O marketing já tinha feito o vídeo da campanha.'}},
+mascote:{w:'mkt',t:'O marketing quer aposentar o mascote tradicional e lançar um novo, “mais jovem e digital”.',
+ l:{b:'Trocar o mascote',e:[5,7,0,0],r:'As crianças adoraram. Nunca se vendeu tanta pelúcia.',p:.4,alt:{e:[-9,0,0,-2],r:'A torcida fez abaixo-assinado pela volta do antigo. Já são 80 mil assinaturas.'}},
+ r:{b:'Manter o tradicional',e:[2,-2,0,0],r:'O mascote antigo fica. A fantasia, de 1994, também.'}},
+suspense:{w:'mkt',t:'O marketing quer anunciar o próximo reforço com uma série de vídeos de suspense. Se o negócio melar no meio, o vexame é público.',
+ l:{b:'Fazer os vídeos',e:[9,0,0,2],r:'Os vídeos bombaram e o reforço chegou. Golaço do marketing.',p:.6,alt:{e:[-10,0,0,-4],r:'O negócio melou depois do terceiro vídeo. O suspense continua até hoje.'}},
+ r:{b:'Só com tudo assinado',e:[-2,0,0,2],r:'Anúncio simples, com foto e aperto de mão. Sem graça, mas sem risco.'}},
+luz:{w:'fin',t:'A conta de energia do estádio está três meses atrasada. A companhia ameaça cortar a luz antes do primeiro jogo.',
+ l:{b:'Pagar a conta',e:[0,-9,0,3],r:'Conta paga. Os refletores agradecem.'},
+ r:{b:'Pedir mais prazo',e:[0,0,0,0],r:'Deram mais trinta dias. Ufa.',p:.6,alt:{e:[-9,-4,0,-5],r:'Cortaram a luz. O jogo-treino acabou às cinco da tarde, por falta de refletor.'}}},
+banco:{w:'fin',t:'Um banco oferece um empréstimo rápido, com juros de assustar. Resolve o caixa agora e complica mais para a frente.',
+ l:{b:'Pegar o empréstimo',e:[0,16,0,-5],r:'Dinheiro na conta. O contrato tem 40 páginas, e ninguém leu as últimas 30.',nx:['banco2',7]},
+ r:{b:'Recusar',e:[0,0,0,2],r:'Você recusou. O gerente avisou que a oferta “não vai durar”.'}},
+banco2:{x:1,w:'fin',t:'Venceu a primeira parcela daquele empréstimo do banco. Os juros, como prometido, assustam.',
+ l:{b:'Pagar a parcela',e:[0,-11,0,3],r:'Paga. Faltam só outras trinta e cinco.'},
+ r:{b:'Renegociar a dívida',e:[0,-3,0,-8],r:'Renegociada, com mais juros. O conselho pediu explicações por escrito.'}},
+sertanejo:{w:'fin',t:'O financeiro sugere alugar o estádio para um show de sertanejo na semana da estreia. Paga muito bem, mas o gramado vai sofrer.',
+ l:{b:'Alugar o estádio',e:[-4,13,-6,0],r:'Show lotado. O gramado ficou com a marca do palco e de 40 mil botas.'},
+ r:{b:'Preservar o gramado',e:[2,-3,3,-2],r:'O gramado está um tapete. O caixa continua um deserto.'}},
+fretado:{w:'med',t:'O médico pede voo fretado para o jogo fora de casa: a viagem de linha tem duas conexões e leva catorze horas.',
+ l:{b:'Fretar o avião',e:[0,-9,7,0],r:'Voo direto, poltrona larga. O elenco chegou inteiro e descansado.'},
+ r:{b:'Ir de voo de linha',e:[0,2,-7,0],r:'Catorze horas e uma mala extraviada: a do goleiro, com as luvas.'}},
+token:{w:'pat',t:'Uma empresa de criptomoedas quer lançar o “token oficial do torcedor”. Promete uma fortuna, sem explicar direito de onde ela vem.',
+ l:{b:'Lançar o token',e:[0,15,0,3],r:'Por incrível que pareça, o dinheiro entrou.',p:.45,alt:{e:[-10,3,0,-6],r:'O token perdeu 90% do valor em uma semana. Tem torcedor processando o clube.'}},
+ r:{b:'Recusar',e:[2,-2,0,-2],r:'Você recusou. O presidente não entendeu o que é token, mas queria o dinheiro.'}},
+parcelamento:{w:'jur',t:'O jurídico encontrou um programa para parcelar as dívidas de imposto do clube. A condição é cortar 10% da folha salarial.',
+ l:{b:'Aderir e cortar a folha',e:[-3,12,-8,3],r:'Dívida parcelada. Três jogadores foram negociados para a conta fechar.'},
+ r:{b:'Ficar como está',e:[0,-4,2,-2],r:'Nada muda. A dívida segue crescendo em silêncio.'}},
+racha:{w:'cap',t:'O capitão te procura: o elenco rachou em dois grupos que não se falam, os antigos e os recém-chegados.',
+ l:{b:'Reunir todo mundo',e:[0,0,8,2],r:'Lavaram a roupa suja e saíram abraçados. Até combinaram um churrasco.',p:.55,alt:{e:[0,0,-7,-2],r:'A reunião virou discussão. Agora são três grupos.'}},
+ r:{b:'Deixar com o técnico',e:[0,0,-4,0],r:'O técnico resolveu do jeito dele: fingiu que não era com ele.'}},
+quartos:{w:'cap',t:'Os jogadores pedem quartos individuais na concentração. O clube sempre usou quartos duplos, para economizar.',
+ l:{b:'Quartos individuais',e:[0,-6,6,0],r:'Cada um no seu quarto. Acabou a briga pelo controle da TV.'},
+ r:{b:'Manter os duplos',e:[0,2,-5,0],r:'Quartos duplos mantidos. O zagueiro que ronca continua fazendo vítimas.'}},
+convocado:{w:'cap',t:'O seu melhor jogador foi chamado para amistosos da seleção e vai perder o início da temporada. O clube pode pedir a dispensa dele.',
+ l:{b:'Pedir a dispensa',e:[-2,0,6,-4],r:'Ele ficou, meio emburrado. A federação anotou o seu nome.'},
+ r:{b:'Deixar ir',e:[3,0,-7,2],r:'Ele foi, jogou os dois amistosos inteiros e voltou esgotado.'}},
+vice:{w:'cap',t:'O vice-capitão pede para ser negociado: perdeu espaço no time e não quer “virar peso no grupo”.',
+ l:{b:'Negociar o jogador',e:[-3,7,-5,0],r:'Negociado. Na despedida, o vestiário inteiro foi até o estacionamento.'},
+ r:{b:'Convencê-lo a ficar',e:[0,0,6,0],r:'Ele ficou e voltou a brigar por posição. Boa conversa.',p:.5,alt:{e:[0,0,-6,-2],r:'Ele ficou, a contragosto. Dá para ver no treino.'}}},
+premiacao:{w:'cap',t:'O elenco propõe trocar parte do salário fixo por premiação por vitória. Se o time ganhar muito, sai caro.',
+ l:{b:'Aceitar a proposta',e:[0,8,5,0],r:'O time engrenou na medida certa. Ficou bom para todo mundo.',p:.5,alt:{e:[0,-9,6,-3],r:'O time não para de ganhar. O diretor financeiro torce contra, em segredo.'}},
+ r:{b:'Manter os salários',e:[0,0,-3,2],r:'Fica tudo como está. O elenco esperava mais ousadia.'}},
+palavrao:{w:'cap',t:'Um dos seus atacantes respondeu a um torcedor nas redes com um palavrão. A imagem já está em todo lugar.',
+ l:{b:'Exigir desculpas públicas',e:[4,0,-4,3],r:'Ele pediu desculpas num vídeo, lendo o texto. Deu para ver que estava lendo.'},
+ r:{b:'Defender o jogador',e:[-6,0,5,-2],r:'“Ele também é ser humano”, você disse. O vestiário gostou, a torcida não.'}},
+licenca:{w:'cap',t:'O artilheiro pede uma semana de licença: o primeiro filho dele nasce bem na data da estreia.',
+ l:{b:'Liberar a semana',e:[-4,0,6,-3],r:'Ele agradeceu emocionado. O time estreou sem centroavante.'},
+ r:{b:'Pedir que jogue a estreia',e:[3,0,-8,2],r:'Ele jogou e saiu correndo para a maternidade. O vestiário achou desumano.'}},
+camisa10:{w:'cap',t:'O reforço recém-chegado quer a camisa 10. O dono atual da 10 está no clube há seis anos e não aceita ceder.',
+ l:{b:'Dar a 10 ao reforço',e:[4,3,-7,0],r:'A 10 mudou de dono. O antigo agora veste a 28 e uma cara de poucos amigos.'},
+ r:{b:'Manter com o dono',e:[-2,0,4,0],r:'A 10 fica onde está. O reforço escolheu a 99, “para ser diferente”.'}},
+testes:{w:'base',t:'Dois garotos do sub-17 foram convidados para testes num clube europeu, sem o {clube} saber. Os pais já compraram as passagens.',
+ l:{b:'Oferecer contrato já',e:[3,-7,4,0],r:'Contrato profissional assinado. As passagens viraram férias em família.'},
+ r:{b:'Deixar viajarem',e:[0,0,0,0],r:'Eles voltaram em duas semanas, com saudade de casa e do feijão.',p:.5,alt:{e:[-6,0,-5,-3],r:'Ficaram por lá. O clube não recebeu um centavo.'}}},
+peneira:{w:'base',t:'O coordenador da base quer fazer uma peneira gigante, com cinco mil garotos. Custa caro e o CT vira um caos por uma semana.',
+ l:{b:'Fazer a peneira',e:[6,-6,7,0],r:'Apareceu um canhoto de 15 anos que joga demais. Valeu cada centavo.',p:.4,alt:{e:[2,-6,-3,0],r:'Cinco mil garotos, nenhum craque e um gramado destruído.'}},
+ r:{b:'Não fazer',e:[-2,0,0,0],r:'Sem peneira este ano. Os garotos do bairro foram tentar a sorte no {rival}.'}},
+finalbase:{w:'base',t:'O técnico do profissional quer seis garotos da base nos treinos, justo na semana da final do torneio sub-20.',
+ l:{b:'Liberar para o técnico',e:[-4,0,5,0],r:'Os garotos treinaram com o profissional. O sub-20 perdeu a final desfalcado.'},
+ r:{b:'Garotos jogam a final',e:[8,0,2,2],r:'Campeões! A taça foi direto para a sala de troféus.',p:.5,alt:{e:[-3,0,-4,0],r:'Perderam nos pênaltis, e o técnico do profissional ficou sem os garotos.'}}},
+escola:{w:'base',t:'Três garotos da base estão para ser reprovados na escola, e a lei exige frequência escolar. O coordenador pede professores de reforço.',
+ l:{b:'Contratar professores',e:[2,-5,2,3],r:'Os três passaram de ano. Um deles descobriu que gosta de matemática.'},
+ r:{b:'Deixar com as famílias',e:[0,0,0,0],r:'Passaram raspando. Desta vez.',p:.5,alt:{e:[-4,0,-3,-6],r:'O Ministério Público abriu um inquérito sobre a base do clube.'}}},
+assedio:{w:'riv',t:'O {rival} está atrás do melhor garoto do seu sub-20 e oferece um salário três vezes maior.',
+ l:{b:'Cobrir a oferta',e:[3,-9,3,0],r:'Ele renovou. Ganha mais que metade do time principal, mas ficou.'},
+ r:{b:'Deixar o garoto decidir',e:[4,0,3,0],r:'Ele ficou: “aqui é a minha casa”. Você quase chorou.',p:.4,alt:{e:[-9,0,-4,-3],r:'Ele aceitou a oferta do {rival}. A estreia dele vai ser contra o {clube}, é claro.'}}},
+joelho:{w:'med',t:'O seu meia titular tem uma lesão no joelho. Dá para operar agora e perder quatro meses, ou tratar sem cirurgia e torcer para dar certo.',
+ l:{b:'Operar agora',e:[0,-4,-7,0],r:'Cirurgia bem-sucedida. Ele volta em quatro meses, novo em folha.'},
+ r:{b:'Tratar sem cirurgia',e:[0,0,4,0],r:'O joelho aguentou. O médico respirou aliviado.',p:.5,alt:{e:[-3,0,-13,-2],r:'O joelho cedeu no primeiro treino forte. Agora são oito meses parado.'}}},
+academia:{w:'med',t:'Os aparelhos da academia do CT são de 2009. O preparador físico quer trocar tudo antes da temporada.',
+ l:{b:'Trocar os aparelhos',e:[0,-10,8,0],r:'Academia nova. Os jogadores agora brigam para treinar, não para escapar.'},
+ r:{b:'Consertar o que dá',e:[0,-2,-4,0],r:'Deram um jeito. A esteira número três continua desligando sozinha.'}},
+madrugar:{w:'med',t:'O fisiologista quer treinos às sete da manhã, para fugir do calor. Os jogadores preferem treinar às dez.',
+ l:{b:'Treino às sete',e:[0,0,7,2],r:'O time voou fisicamente. Até os dorminhocos admitiram que funcionou.',p:.5,alt:{e:[0,0,-6,0],r:'Três chegaram atrasados e um cochilou no vestiário.'}},
+ r:{b:'Manter às dez',e:[0,0,-3,-2],r:'Treino às dez, sol na cabeça. Dois passaram mal no primeiro dia.'}},
+reprovado:{w:'med',t:'O reforço que você anunciou ontem foi reprovado no exame médico. O joelho dele é uma incógnita.',
+ l:{b:'Contratar assim mesmo',e:[3,-6,8,0],r:'O joelho segurou. E ele joga demais.',p:.45,alt:{e:[-5,-6,-5,-5],r:'O joelho estourou no segundo treino. O contrato é de três anos.'}},
+ r:{b:'Cancelar o negócio',e:[-7,0,0,3],r:'Você desanunciou o reforço. A palavra nem existe, mas aconteceu.'}},
+energetico:{w:'pat',t:'Uma marca de energético quer patrocinar o clube, mas exige rebatizar o mascote com o nome do produto.',
+ l:{b:'Rebatizar o mascote',e:[-9,13,0,0],r:'O mascote agora tem nome de bebida. As crianças continuam usando o antigo.'},
+ r:{b:'Recusar',e:[4,-2,0,-4],r:'O mascote manteve o nome e a dignidade.'}},
+calcao:{w:'pat',t:'Apareceu um patrocinador para a parte de trás do calção. Paga razoavelmente bem. É uma marca de pomada para dor nas costas.',
+ l:{b:'Aceitar',e:[-4,9,0,0],r:'Fechado. Toda vez que alguém cai no gramado, a marca aparece em close.'},
+ r:{b:'Recusar',e:[2,-2,0,-3],r:'O calção segue liso. O presidente queria o dinheiro da pomada.'}},
+convencao:{w:'pat',t:'O patrocinador máster quer o elenco inteiro na convenção de vendas da empresa, no sábado à noite, véspera de jogo.',
+ l:{b:'Mandar o elenco',e:[0,8,-8,2],r:'Os jogadores tiraram foto com 400 vendedores e dormiram às duas da manhã.'},
+ r:{b:'Ir só você',e:[0,-4,3,-3],r:'Você foi sozinho. Tirou as 400 fotos e ouviu todas as cornetadas.'}},
+calote:{w:'pat',t:'O patrocinador máster pede para atrasar o pagamento em dois meses. Diz que “o mercado está difícil”.',
+ l:{b:'Aceitar o atraso',e:[0,-9,0,2],r:'Você aceitou. O dinheiro vem em março, segundo eles.'},
+ r:{b:'Cobrar o contrato',e:[0,4,0,0],r:'Pagaram em dia, de cara feia.',p:.5,alt:{e:[-3,-12,0,-4],r:'Eles romperam o contrato. A camisa ficou em branco.'}}},
+provocacao:{w:'riv',t:'O perfil oficial do {rival} fez piada com a sua janela de transferências. A torcida exige uma resposta à altura.',
+ l:{b:'Responder com deboche',e:[9,0,0,-2],r:'A resposta viralizou. O estagiário das redes merece um aumento.',p:.6,alt:{e:[-6,0,0,-5],r:'A piada saiu torta e virou contra o {clube}.'}},
+ r:{b:'Ignorar',e:[-5,0,0,2],r:'Você não respondeu. A torcida respondeu por conta própria, e com menos classe.'}},
+ctrival:{w:'riv',t:'O gramado do seu CT está em reforma. Por educação, o {rival} ofereceu o centro de treinamento deles para o seu jogo-treino.',
+ l:{b:'Aceitar o CT do rival',e:[-8,3,4,0],r:'O treino foi ótimo. A foto do time com o escudo do {rival} ao fundo, nem tanto.'},
+ r:{b:'Alugar outro campo',e:[3,-6,-2,0],r:'Você alugou um campo a 80 km. O ônibus atolou na estrada de terra.'}},
+extecnico:{w:'riv',t:'O técnico que acabou de ser demitido do {rival} está livre no mercado. No papel, ele é melhor que o seu.',
+ l:{b:'Trocar de técnico',e:[-6,-10,9,3],r:'Ele chegou com ideias novas e um passado que a torcida não esquece.'},
+ r:{b:'Manter o atual',e:[2,0,3,-4],r:'O atual fica, agradecido. O presidente queria o outro.'}},
+excursao:{w:'pres',t:'O presidente quer levar doze conselheiros, com as famílias, no voo da delegação. O técnico diz que o jogo vai virar excursão.',
+ l:{b:'Liberar os conselheiros',e:[0,-4,-6,8],r:'Teve conselheiro pedindo foto no vestiário, antes do jogo.'},
+ r:{b:'Vetar a excursão',e:[0,0,4,-9],r:'Vetado. Doze conselheiros agora sabem o seu nome completo.'}},
+guardanapo:{w:'pres',t:'O presidente desenhou uma escalação num guardanapo e quer que você entregue ao técnico.',
+ l:{b:'Entregar o guardanapo',e:[0,0,-8,7],r:'O técnico leu, dobrou e guardou no bolso. Sem dizer uma palavra.'},
+ r:{b:'Perder o guardanapo',e:[0,0,3,-8],r:'“Devo ter perdido, presidente.” Ele desenhou outro, maior.'}},
+oposicao:{w:'pres',t:'A oposição do clube pede os números da janela de transferências. Quer usar na campanha contra o presidente.',
+ l:{b:'Abrir os números',e:[4,0,0,-12],r:'Transparência total. O presidente chamou de traição.'},
+ r:{b:'Não receber a oposição',e:[-3,0,0,6],r:'Porta fechada. A oposição agora faz campanha contra você também.'}},
+aniversario:{w:'pres',t:'O presidente quer uma festa de aniversário do clube com show, fogos e telão. O caixa já viu dias melhores.',
+ l:{b:'Fazer a festa',e:[8,-10,0,6],r:'Festa linda. Os fogos duraram dez minutos; a conta, doze parcelas.'},
+ r:{b:'Propor algo simples',e:[-3,0,0,-7],r:'Bolo e parabéns no CT. O presidente soprou a vela de cara fechada.'}},
+veterinario:{w:'pres',t:'O presidente indicou um amigo de infância para chefiar o departamento médico. O amigo é veterinário.',
+ l:{b:'Aceitar a indicação',e:[-3,0,-8,9],r:'O novo chefe receitou repouso e ração de qualidade.'},
+ r:{b:'Recusar a indicação',e:[0,0,2,-9],r:'Você recusou. O presidente ficou ofendido em nome do amigo.'}},
+titulo:{w:'pres',t:'O presidente quer que você prometa título numa entrevista: “a torcida precisa sonhar”.',
+ l:{b:'Prometer o título',e:[8,0,-3,5],r:'“Vamos ser campeões.” A manchete está pronta, o time nem tanto.',nx:['titulo2',5]},
+ r:{b:'Prometer trabalho',e:[-4,0,2,-6],r:'“Prometo trabalho.” A torcida bocejou, o presidente bufou.'}},
+titulo2:{x:1,w:'set',t:'Você prometeu título, e o time perdeu um jogo-treino para um clube da quarta divisão. O vídeo da promessa voltou a circular.',
+ l:{b:'Manter a promessa',e:[4,0,-4,-2],r:'“Mantenho cada palavra.” O elenco sentiu o peso.'},
+ r:{b:'Recuar',e:[-7,0,2,0],r:'“Fui mal interpretado.” Ninguém interpretou assim.'}},
+horario:{w:'fed',t:'A federação quer passar o seu jogo de estreia para segunda-feira, às 21h30, por causa da TV. A torcida odeia o horário; a cota de TV aumenta.',
+ l:{b:'Aceitar a mudança',e:[-8,10,0,2],r:'Jogo na segunda à noite. Dinheiro na conta e arquibancada pela metade.'},
+ r:{b:'Brigar pela data',e:[6,-3,0,-3],r:'O jogo ficou no domingo à tarde. A TV escalou a equipe reserva para transmitir.'}},
+arbitragem:{w:'fed',t:'Um pênalti absurdo decidiu o jogo-treino contra o {clube}. A torcida quer uma reclamação formal na federação.',
+ l:{b:'Protestar na federação',e:[7,0,0,-4],r:'Protesto registrado. A federação respondeu com um ofício de três linhas.'},
+ r:{b:'Deixar para lá',e:[-6,0,0,2],r:'“Era só jogo-treino.” A torcida acha que você não tem sangue nas veias.'}},
+vencimento:{w:'jur',t:'O jurídico avisa: o contrato do seu lateral titular acaba em uma semana e ninguém tinha percebido. Ele já pode assinar com qualquer clube.',
+ l:{b:'Renovar às pressas',e:[0,-9,4,2],r:'Renovado, com um belo aumento. Ele estava com a faca e o queijo na mão.'},
+ r:{b:'Deixar o contrato acabar',e:[-5,3,-8,-3],r:'Ele saiu de graça. O conselho quer saber quem cuidava dos contratos.'}},
+suspeita:{w:'jur',t:'Um jogador do elenco foi citado numa investigação sobre manipulação de resultados. Por enquanto, é só suspeita.',
+ l:{b:'Afastar até esclarecer',e:[3,0,-6,4],r:'Afastado por precaução. O vestiário ficou dividido.'},
+ r:{b:'Manter jogando',e:[0,0,3,0],r:'O caso foi arquivado. Ele agradeceu a confiança.',p:.6,alt:{e:[-9,0,-4,-7],r:'A suspeita virou denúncia. O clube inteiro foi parar no noticiário.'}}},
+cozinheira:{w:'fun',t:'A cozinheira do CT, querida pelo elenco há vinte anos, recebeu proposta de outro clube.',
+ l:{b:'Dobrar o salário dela',e:[0,-4,6,0],r:'Ela ficou. O feijão está garantido por mais uma temporada.'},
+ r:{b:'Deixar ir',e:[-2,0,-8,0],r:'Ela foi embora. O elenco ameaça greve de fome.'}},
+funcionarios:{w:'fun',t:'Os funcionários do CT estão com dois meses de salário atrasado e ameaçam parar na semana da estreia.',
+ l:{b:'Pagar os funcionários',e:[2,-9,3,0],r:'Salários em dia. O porteiro voltou a dar bom-dia.'},
+ r:{b:'Pedir mais uma semana',e:[0,0,0,0],r:'Eles toparam esperar. Gente boa demais.',p:.5,alt:{e:[-5,0,-7,-3],r:'Greve. Os jogadores lavaram o próprio uniforme, e saiu no jornal.'}}},
+prazo2:{x:1,w:'emp',t:'Faltam três dias para a janela fechar. Há um veterano livre, pronto para assinar hoje, e uma aposta mais jovem que depende de papelada de última hora.',
+ l:{b:'Assinar com o veterano',e:[3,-6,6,0],r:'O veterano assinou em dez minutos. Já chegou dando bronca no treino.'},
+ r:{b:'Esperar a aposta jovem',e:[9,-8,11,2],r:'A papelada saiu a dez minutos do fim. Que reforço!',p:.5,alt:{e:[-8,0,0,-5],r:'A papelada não saiu. A vaga no elenco ficou vazia.'}}},
+prazo3:{x:1,w:'ext',t:'Faltam três dias para a janela fechar e chegou uma proposta enorme pelo seu melhor jogador. Não dá tempo de contratar um substituto.',
+ l:{b:'Vender mesmo assim',e:[-12,22,-14,3],r:'Vendido. O caixa está cheio e o time, sem o seu craque.'},
+ r:{b:'Recusar a proposta',e:[8,0,3,-6],r:'Proposta recusada. O craque fica; o presidente sonha com o dinheiro até hoje.'}},
+fim2:{x:1,w:'tec',t:'Último dia da janela. O técnico entra na sua sala: “Me dá só mais um zagueiro e eu prometo brigar lá em cima”.',
+ l:{b:'Buscar o zagueiro',e:[5,-13,9,0],r:'Contratado a duas horas do fim. O técnico te deu um abraço desajeitado.'},
+ r:{b:'Fechar como está',e:[-5,4,-6,5],r:'Janela fechada. O técnico já tem a desculpa pronta para o ano inteiro.'}},
+fim3:{x:1,w:'tor',t:'Último dia da janela. A torcida lotou a porta do CT esperando um anúncio final. Você não tem nenhum.',
+ l:{b:'Contratação relâmpago',e:[10,-14,6,0],r:'Você fechou com um atacante em quatro horas. A porta do CT virou festa.'},
+ r:{b:'Sair e falar a verdade',e:[5,0,0,3],r:'Você explicou as contas, olho no olho. Aplaudiram a honestidade.',p:.5,alt:{e:[-10,0,0,-3],r:'A sinceridade não colou. Voou copo de plástico.'}}},
+prazo:{x:1,w:'emp',t:'Faltam três dias para a janela fechar. Um empresário garante um atacante “pronto”, mas só manda a papelada no último minuto.',
+ l:{b:'Esperar a papelada',e:[10,-10,12,2],r:'Registrado às 23h58. A torcida soltou fogos.',p:.5,alt:{e:[-10,0,0,-6],r:'O documento chegou à 0h03. Não vale.'}},
+ r:{b:'Desistir do negócio',e:[-5,2,0,0],r:'Você desistiu. O atacante foi oferecido ao {rival}.'}},
+fim:{x:1,w:'pres',t:'Último dia da janela. O presidente pergunta: “Vamos fechar no azul ou como campeões do mercado?”',
+ l:{b:'No azul',e:[-8,8,0,6],r:'Janela fechada, contas em dia. Faltou o tempero.'},
+ r:{b:'Campeões do mercado',e:[10,-14,8,0],r:'Anúncio aos 45 do segundo tempo. Teve buzinaço.'}}
+};
+const djShuf=a=>{for(let i=a.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[a[i],a[k]]=[a[k],a[i]]}return a};
+const djRum=(k,club)=>R.find(r=>r.k===k&&r.st<3&&(r.to===club||r.fr===club));
+function djNew(club,seen){
+  const rum=djShuf(R.filter(r=>r.st<3&&(r.to===club||r.fr===club))).slice(0,2),days=djShuf([5,6,7,8,9]).slice(0,1).concat(djShuf([15,16,17,18,19]).slice(0,1));
+  // cartas que não saíram nas últimas partidas vão para o começo do baralho; os dias 27 e 30 sorteiam uma de três variações
+  const old=new Set(seen||[]),deck=djShuf(Object.keys(DJC).filter(k=>!DJC[k].x)),pick=a=>a[Math.floor(Math.random()*a.length)];deck.sort((a,b)=>old.has(a)-old.has(b));
+  const run={club,day:1,m:[50,50,50,50],deck,q:[],rad:rum.map((r,i)=>[days[i],r.k,0]),pz:pick(['prazo','prazo2','prazo3']),fm:pick(['fim','fim2','fim3']),cur:'',last:null,end:null};
+  djDraw(run);return run;
+}
+function djDraw(run){
+  const d=run.day;
+  if(d>=DJN){run.cur=run.fm||'fim';return}
+  if(d===DJN-3){run.cur=run.pz||'prazo';return}
+  const i=run.q.findIndex(x=>x[1]<=d);
+  if(i>=0){run.cur=run.q.splice(i,1)[0][0];return}
+  const rd=run.rad.find(x=>x[0]<=d&&!x[2]);
+  if(rd){rd[2]=1;if(djRum(rd[1],run.club)){run.cur='@'+rd[1];return}}
+  run.cur=run.deck.shift()||'churrasco';
+}
+function djCard(run){
+  if(run.cur[0]!=='@')return DJC[run.cur]||DJC.churrasco;
+  const r=djRum(run.cur.slice(1),run.club);if(!r)return DJC.churrasco;
+  const pos=r.pos.toLowerCase(),v=run.day%2;
+  return r.to===run.club?{w:'radar',rk:r,t:v?`O Radar marca ${r.cf}% de confiança para ${r.p} (${pos}) no {clube}. Em todo post do clube, a torcida comenta: “anuncia logo”.`:`${r.p} (${pos}) aparece no Radar com ${r.cf}% de confiança para reforçar o {clube}. O empresário dele ligou: é fechar agora ou perder a vez.`,
+    l:{b:'Fechar negócio',e:[10,-12,9,0],r:`${r.p} assinou. Teve torcedor no aeroporto de madrugada.`},
+    r:{b:'Esfriar a conversa',e:[-8,3,0,2],r:'Você pisou no freio. A torcida, não.'}}
+  :{w:'radar',rk:r,t:v?`O Radar marca ${r.cf}% de confiança para a saída de ${r.p} (${pos}) do {clube}. Destino provável: ${cl(r.to).n}.`:`${r.p} (${pos}) pode deixar o {clube}: o Radar marca ${r.cf}% de confiança. Destino provável: ${cl(r.to).n}. O presidente quer saber a sua posição.`,
+    l:{b:'Liberar a saída',e:[-6,12,-9,0],r:'Negócio fechado. O dinheiro entrou, o buraco no time também.'},
+    r:{b:'Segurar o jogador',e:[5,-5,4,-3],r:`${r.p} fica. O presidente já contava com o dinheiro.`}};
+}
+const djTxt=(s,club)=>s.replace(/\{clube\}/g,CM[club].n).replace(/\{rival\}/g,DJR[club]);
+// a pressão cresce com os dias: o que desce, desce mais
+const djK=day=>1+Math.max(0,day-DJK0)*DJK1;
+function djChoose(run,side){
+  const c=djCard(run),o=c[side],out=o.alt&&Math.random()>=o.p?o.alt:o,k=djK(run.day);
+  const dl=out.e.map(v=>Math.round(v<0?v*k:v));
+  run.m=run.m.map((v,i)=>Math.max(0,Math.min(100,v+dl[i])));
+  if(out.nx)run.q.push([out.nx[0],run.day+out.nx[1]]);
+  run.last={d:run.day,b:o.b,r:djTxt(out.r,run.club),dl};
+  let z=-1;run.m.forEach((v,i)=>{if(v<=0&&(z<0||dl[i]<dl[z]))z=i});
+  if(z>=0)run.end={w:0,z};else if(run.day>=DJN)run.end={w:1};else{run.day++;djDraw(run)}
+}
+// nota de 0 a 10: média dos quatro medidores, com 63 ou mais valendo 10
+const djNota=m=>Math.min(10,Math.round(m.reduce((a,b)=>a+b,0)/4*1.6)/10);
+const djFmt=n=>n.toFixed(1).replace('.',',');
+const DJF=[['Derrubado pela arquibancada','A organizada cercou o CT, o presidente olhou pela janela e entregou a sua cabeça.'],['Quebrou o clube','O clube não pagou a folha. Veio a proibição de registrar jogadores e, junto com ela, a sua demissão.'],['Perdeu o vestiário','Faltou gente até para o coletivo. O técnico pediu o boné e levou você junto.'],['Demitido por áudio','O presidente te demitiu por mensagem de voz. Tinha onze minutos, e você ouviu até o fim.']];
+const djRank=n=>n>=8?['Campeão do mercado','Torcida feliz, contas em dia, elenco forte e presidente sorrindo. Isso não existe, mas você conseguiu.']:n>=6.5?['Janela de respeito','Você fechou a janela com o clube de pé e o emprego garantido. Já tem conselheiro te chamando de gênio.']:n>=5?['Dever cumprido','Não foi bonito, mas foi. O clube chegou inteiro ao fim da janela, e você também.']:['Escapou por um triz','Você sobreviveu aos 30 dias. Ninguém sabe como, nem você.'];
+const DJI={pres:'<path d="M9.5 3h5l-1.2 4 2.2 9.5L12 21l-3.5-4.5L10.7 7z"/>',
+emp:'<path d="M6.5 3h3.2l1.6 4.3-2.1 1.5a11.5 11.5 0 0 0 6 6l1.5-2.1 4.3 1.6v3.2a2 2 0 0 1-2 2A16.5 16.5 0 0 1 4.5 5a2 2 0 0 1 2-2z"/>',
+tec:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M8.5 10l3 3M11.5 10l-3 3"/><circle cx="15" cy="16" r="1.6"/>',
+tor:'<path d="M4 10v4h3l7 4.5v-13L7 10H4zM17.5 9a4.5 4.5 0 0 1 0 6"/>',
+set:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7"/>',
+fin:'<circle cx="12" cy="12" r="9"/><path d="M14.8 9.2c-.5-1-1.5-1.6-2.8-1.6-1.6 0-2.8.8-2.8 2.1 0 1.4 1.3 1.9 2.8 2.3s2.8.9 2.8 2.3c0 1.3-1.2 2.1-2.8 2.1-1.3 0-2.4-.6-2.9-1.6M12 6v1.6M12 16.4V18"/>',
+cap:'<path d="M8.5 3.5L12 5.5l3.5-2 5 3.5-2.5 4-2.5-1.5V20.5h-7V9.5L6 11 3.5 7z"/>',
+base:'<path d="M12 21v-8M12 13c0-4-2.5-6.5-7-6.5C5 10.5 7.5 13 12 13zM12 15.5c0-3.5 2.5-5.5 7-5.5 0 3.5-2.5 5.5-7 5.5z"/>',
+med:'<path d="M9.5 3.5h5v6h6v5h-6v6h-5v-6h-6v-5h6z"/>',
+pat:'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>',
+riv:'<path d="M5 4h14v7c0 5-3 8-7 10-4-2-7-5-7-10zM9.5 9l5 5M14.5 9l-5 5"/>',
+ext:'<path d="M3.5 11.5l17-7.5-6 16.5-3.2-6.8zM11.3 13.7L20.5 4"/>',
+mkt:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7l1.5-3h4l1.5 3"/><circle cx="12" cy="13.5" r="3.5"/>',
+jur:'<path d="M12 4v16M7.5 20h9M5.5 7h13M5.5 7L3 13a2.5 2.5 0 0 0 5 0zM18.5 7L16 13a2.5 2.5 0 0 0 5 0z"/>',
+fed:'<path d="M6 21V4M6 5h11l-2.5 3.5L17 12H6"/>',
+fun:'<circle cx="8" cy="15.5" r="4"/><path d="M11 12.5L19.5 4M16 7.5l2.5 2.5M13.5 10l2 2"/>',
+radar:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6.3-6.3"/><circle cx="16" cy="15.5" r="1" fill="currentColor"/>'};
+const djIco=(k,z)=>`<svg width="${z}" height="${z}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${DJI[k]}</svg>`;
+const DJMI=['tor','fin','cap','pres'];
+S.dj={club:null,run:null,n:0,w:0,bd:0,bn:0,rec:[],...(S.dj&&typeof S.dj==='object'?S.dj:{})};if(!Array.isArray(S.dj.rec))S.dj.rec=[];
+if(S.dj.run&&(!CM[S.dj.run.club]||!Array.isArray(S.dj.run.m)||!Array.isArray(S.dj.run.deck)))S.dj.run=null;
+const djClub=()=>CM[S.dj.club]?S.dj.club:(S.fav||'fla');
+const gSwitch=k=>`<nav class="gsw" aria-label="Jogos do Radar"><a href="#jogo"${k==='jogo'?' aria-current="page"':''}>Chute o Craque</a><a href="#diretor"${k==='diretor'?' aria-current="page"':''}>Diretor de Futebol</a></nav>`;
+let djBusy=false,djFresh=false,djPrev=null;
+function vDiretor(){
+  const run=S.dj.run,on=run&&!run.end;
+  return `<section class="ph${on?' djph':''}"><div class="wrap" style="padding-bottom:26px">${gSwitch('diretor')}<span class="lbl">Jogo · bastidores do mercado</span><h1>Diretor de Futebol</h1>${on?'':'<p class="lede">Você assume o futebol do seu clube nos 30 dias da janela de transferências. Todo dia cai um problema na sua mesa, e você decide para que lado vai. Cuide da torcida, do caixa, do elenco e da diretoria: se um deles zerar, é demissão.</p>'}</div></section>
+<div class="wrap sec dj" id="dj"></div>`;
+}
+const djMeters=(m,dl)=>`<div class="djm">${m.map((v,i)=>`<div class="djmt${v<=20?' lo':''}${dl&&dl[i]>0?' up':dl&&dl[i]<0?' dn':''}"><div class="djmh"><span class="djmi">${djIco(DJMI[i],18)}</span><b>${DJM[i]}</b><i class="djdot"></i></div><div class="djmb" role="meter" aria-label="${DJM[i]}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}"><i style="width:${v}%"></i></div></div>`).join('')}</div>`;
+const djStats=()=>{const D=S.dj;return D.n?`<div class="kp djst"><div><b>${D.n}</b><span>${D.n===1?'Janela jogada':'Janelas jogadas'}</span></div><div><b>${D.w}</b><span>Fechadas sem demissão</span></div><div><b>${D.bd}</b><span>Recorde de dias no cargo</span></div><div><b>${D.bn?djFmt(D.bn):'–'}</b><span>Melhor nota</span></div></div>`:''};
+const DJNOTE='<p class="note">As situações e os personagens do jogo são inventados, só para divertir. As cartas com o selo do Radar usam negociações de verdade acompanhadas pelo site, mas o que acontece depois da sua escolha é ficção.</p>';
+function drawDir(){
+  const el=$('#dj');if(!el)return;
+  const D=S.dj,run=D.run,c=CM[run?run.club:djClub()];
+  el.style.setProperty('--hc',c.hc);el.style.setProperty('--ac',c.ac);
+  if(!run){
+    el.innerHTML=`<div class="djp"><div class="djp-a">${crest(c,120)}</div><div class="djp-b"><span class="lbl">Contrato assinado</span><h2>Você é o novo diretor de futebol do ${c.n}</h2><p>São 30 dias de janela e uma decisão por dia. Cada escolha mexe em até quatro medidores:</p><ul class="djrl">${[['Torcida','quer reforço, ídolo e ingresso barato.'],['Caixa','paga a folha. Quando tem.'],['Elenco','precisa de gente boa, salário em dia e paz no vestiário.'],['Diretoria','o presidente e os conselheiros, que mandam em você.']].map(([a,b],i)=>`<li><span class="djmi">${djIco(DJMI[i],18)}</span><span><b>${a}:</b> ${b}</span></li>`).join('')}</ul><div class="djgo"><label class="djcl"><span>Seu clube</span><select class="fld" id="djclub">${C.map(x=>`<option value="${x.id}"${x.id===c.id?' selected':''}>${x.n}</option>`).join('')}</select></label><button class="btn pri" data-dj="start">Assumir o cargo</button></div></div></div>${djStats()}${DJNOTE}`;
+  }else if(run.end){
+    const w=run.end.w,nota=djNota(run.m),T=w?djRank(nota):DJF[run.end.z],L=run.last;
+    el.innerHTML=`<div class="djp end ${w?'won':'lost'}"><div class="djp-a">${crest(c,120)}</div><div class="djp-b"><span class="lbl">${w?`Janela fechada · nota ${djFmt(nota)}`:`Demitido no dia ${run.day} de ${DJN}`}</span><h2>${T[0]}</h2><p>${T[1]}</p>${L?`<p class="djfin"><b>Última decisão:</b> “${L.b}”. ${L.r}</p>`:''}${djMeters(run.m)}<div class="gbt"><button class="btn pri" data-dj="again">Jogar de novo</button><button class="btn" data-dj="share">Copiar resultado</button><button class="btn ghost" data-dj="menu">Trocar de clube</button></div><p class="gcp" id="djcp" aria-live="polite"></p></div></div>${djStats()}${DJNOTE}`;
+  }else{
+    const card=djCard(run),L=run.last,rk=card.rk;
+    const av=rk&&PH[rk.k]?`<img src="fotos/${rk.k}.jpg" alt="">`:djIco(card.w,30);
+    const last=L?`<small>Dia ${L.d} · você escolheu “${L.b}”</small><p>${L.r}</p><div class="djchs">${L.dl.map((v,i)=>v?`<span class="djch ${v>0?'up':'dn'}">${v>0?'▲':'▼'} ${DJM[i]}</span>`:'').join('')||'<span class="djch">Nada mudou</span>'}</div>`:'<small>Como jogar</small><p>Arraste a carta para um lado ou use os botões. Antes de soltar, os pontos ao lado dos medidores mostram no que aquela escolha mexe: ponto grande, mexe muito.</p>';
+    el.innerHTML=`<div class="djg"><div class="djb"><div class="djtop"><div class="djwho">${crest(c,36)}<div><b>${c.n}</b><small>Diretor de futebol</small></div></div><div class="djday"><span><b>Dia ${run.day}</b> de ${DJN}</span><div class="pbar"><i style="width:${(run.day-1)/DJN*100}%"></i></div></div></div>${djMeters(run.m,djFresh&&L?L.dl:null)}<div class="djlast" role="status">${last}</div></div>
+<div class="dja"><div class="djstage"><article class="djcard${rk?' rk':''}" id="djcard" aria-label="Decisão do dia ${run.day}"><header><span class="djav">${av}</span><div><small>${DJW[card.w]}${rk?' · negociação real':''}</small><b>Dia ${run.day}</b></div>${crest(c,44)}</header><p>${djTxt(card.t,run.club)}</p><span class="djstamp l" aria-hidden="true">← ${card.l.b}</span><span class="djstamp r" aria-hidden="true">${card.r.b} →</span></article></div>
+<div class="djbtn"><button class="djbt" data-dj="l"><i aria-hidden="true">←</i><span>${card.l.b}</span></button><button class="djbt" data-dj="r"><span>${card.r.b}</span><i aria-hidden="true">→</i></button></div>
+<p class="djtip"><span>Arraste a carta, toque nos botões ou use as setas do teclado.</span><button class="djquit" data-dj="menu">Abandonar o cargo</button></p></div></div>`;
+    if(djFresh&&djPrev){const bs=el.querySelectorAll('.djmb i');bs.forEach((b,i)=>{b.style.transition='none';b.style.width=djPrev[i]+'%'});void el.offsetWidth;bs.forEach((b,i)=>{b.style.transition='';b.style.width=run.m[i]+'%'})}
+    djBind();
+  }
+  djFresh=false;
+}
+function djPeek(side){
+  const run=S.dj.run;if(!run||run.end)return;
+  const o=side?djCard(run)[side]:null;
+  document.querySelectorAll('#dj .djmt').forEach((m,i)=>{const v=o?Math.max(Math.abs(o.e[i]),o.alt?Math.abs(o.alt.e[i]):0):0;m.dataset.pk=v>=10?2:v>0?1:0});
+  document.querySelectorAll('#dj .djbt').forEach(b=>b.classList.toggle('pk',b.dataset.dj===side));
+}
+function djBind(){
+  const card=$('#djcard');if(!card)return;
+  document.querySelectorAll('#dj .djbt').forEach(b=>{const s=b.dataset.dj;b.onpointerenter=b.onfocus=()=>djPeek(s);b.onpointerleave=b.onblur=()=>djPeek(null)});
+  let x0=0,dx=0,drag=false;
+  const set=()=>{card.style.transform=dx?`translateX(${dx}px) rotate(${dx/22}deg)`:'';const a=Math.min(1,Math.abs(dx)/80);card.style.setProperty('--sl',dx<0?a:0);card.style.setProperty('--sr',dx>0?a:0);djPeek(Math.abs(dx)>24?(dx<0?'l':'r'):null)};
+  card.onpointerdown=e=>{if(djBusy||e.button>0)return;drag=true;x0=e.clientX;dx=0;card.classList.add('drag');try{card.setPointerCapture(e.pointerId)}catch(err){}};
+  card.onpointermove=e=>{if(!drag)return;dx=e.clientX-x0;set()};
+  card.onpointerup=()=>{if(!drag)return;drag=false;card.classList.remove('drag');if(Math.abs(dx)>=80)djGo(dx<0?'l':'r');else{dx=0;set()}};
+  card.onpointercancel=()=>{drag=false;dx=0;card.classList.remove('drag');set()};
+}
+function djGo(side){
+  const D=S.dj,run=D.run;if(djBusy||!run||run.end)return;djBusy=true;
+  const card=$('#djcard');
+  const fin=()=>{djBusy=false;if(D.run!==run)return;djPrev=[...run.m];const was=run.cur;djChoose(run,side);djFresh=true;if(DJC[was]&&!DJC[was].x)D.rec=[...D.rec.filter(k=>k!==was),was].slice(-100);
+    if(run.end){D.n++;D.bd=Math.max(D.bd,run.end.w?DJN:run.day-1);if(run.end.w){D.w++;D.bn=Math.max(D.bn,djNota(run.m))}}
+    save();if(run.end){route();djTop()}else drawDir()};
+  if(card&&!matchMedia('(prefers-reduced-motion:reduce)').matches){card.classList.add(side==='l'?'gol':'gor');setTimeout(fin,230)}else fin();
+}
+const djTop=()=>{const t=$('#dj');if(t)window.scrollTo(0,Math.max(0,t.getBoundingClientRect().top+window.scrollY-(innerWidth<=900?66:150)))};
+function djShare(){
+  const run=S.dj.run,c=CM[run.club],w=run.end.w,n=djNota(run.m);
+  const url=/^https?:/.test(location.protocol)?`\n${location.origin}${location.pathname}#diretor`:'';
+  return `Diretor de Futebol · Radar do Brasileirão\n${c.n}: ${w?`fechei a janela de ${DJN} dias com nota ${djFmt(n)} (${djRank(n)[0]})`:`demitido no dia ${run.day} de ${DJN} (${DJF[run.end.z][0]})`}\n${run.m.map((v,i)=>`${DJM[i]} ${v}`).join(' · ')}${url}`;
+}
+function djAct(a){
+  const D=S.dj;
+  if(a==='l'||a==='r')djGo(a);
+  else if(a==='start'||a==='again'){D.club=D.run?D.run.club:djClub();D.run=djNew(D.club,D.rec);djPrev=null;save();route();djTop()}
+  else if(a==='menu'){D.run=null;save();route();djTop()}
+  else if(a==='share'&&D.run&&D.run.end){const txt=djShare(),cp=$('#djcp');const ok=()=>{if(cp)cp.textContent='Resultado copiado. É só colar no grupo!'};const no=()=>{if(!cp)return;cp.innerHTML='<textarea readonly rows="5" style="width:100%;margin-top:8px;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px"></textarea>';const ta=cp.querySelector('textarea');ta.value=txt;ta.focus();ta.select()};try{navigator.clipboard.writeText(txt).then(ok,no)}catch(err){no()}}
+}
+
 function drawTable(){const tb=$('#tb');if(!tb)return;tb.innerHTML=standings(S.ss).map(tblRow).join('')}
 function head(v,club){
   $('#strip').innerHTML=`<div><small>Série A 2027</small><b>Pré-temporada</b><small>20 clubes</small></div><div><small>Mercado</small><b>${R.length}</b><small>negociações<span class="xh"> · ${R.filter(r=>r.tp===0).length} quentes</span></small></div>`;
@@ -1013,10 +1751,11 @@ function route(){
   else if(h==='tabela'){v='tabela';html=vTabela(false)}
   else if(h==='simulador'){v='simulador';html=vTabela(true)}
   else if(h==='jogo'){v='jogo';html=vJogo()}
+  else if(h==='diretor'){v='jogo';html=vDiretor()}
   else html=vHome();
   $('#view').innerHTML=html;head(v,club);
   if(v==='simulador')document.querySelectorAll('.tabbar [data-v=tabela]').forEach(a=>a.setAttribute('aria-current','page'));
-  mGrid();drawTable();drawGame();heroInit();
+  mGrid();drawTable();drawGame();drawDir();heroInit();
 }
 const ov=$('#ov');
 const openPick=()=>{ov.hidden=false;ov.querySelector('#pg button').focus()};
@@ -1024,7 +1763,7 @@ const closePick=()=>{ov.hidden=true;S.seen=true;save()};
 $('#pg').innerHTML=C.map(c=>`<button data-fav="${c.id}">${crest(c,52)}${c.n}</button>`).join('');
 const goals=s=>{let k=0,p=1;const L=Math.exp(-(.6+s*1.4));do{k++;p*=Math.random()}while(p>L);return k-1};
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-go],[data-f],[data-fav],[data-pick],[data-close],[data-scroll],[data-setf],[data-clear],[data-rd],[data-simr],[data-sima],[data-clrr],[data-clra],[data-guess],[data-gm],[data-hint],[data-share],[data-new],[data-give],[data-eslot],[data-ef],[data-er]');
+  const t=e.target.closest('[data-go],[data-f],[data-fav],[data-pick],[data-close],[data-scroll],[data-setf],[data-clear],[data-rd],[data-simr],[data-sima],[data-clrr],[data-clra],[data-guess],[data-gm],[data-hint],[data-share],[data-new],[data-give],[data-eslot],[data-ef],[data-er],[data-dj]');
   if(!e.target.closest('.gin')){const gb=$('#gsug');if(gb&&!gb.hidden){gb.hidden=true;$('#gq').setAttribute('aria-expanded','false')}}
   if(!t){if(e.target===ov)closePick();return}
   const d=t.dataset;
@@ -1041,6 +1780,7 @@ document.addEventListener('click',e=>{
   else if('clrr' in d){rdGames(S.rd).forEach(f=>delete S.ss[f.k]);save();drawFx();drawTable()}
   else if('clra' in d){S.ss={};save();drawFx();drawTable()}
   else if('guess' in d)gGuess(+d.guess);
+  else if('dj' in d)djAct(d.dj);
   else if('gm' in d){S.g.m=d.gm;save();route();window.scrollTo(0,0)}
   else if('hint' in d){const m=gMode(),j=+d.hint;let v=1;if(j===0){const a=gAns(),seen=new Set(m.gs.flatMap(i=>GPL[i].cl)),nw=a.cl.filter(k=>!seen.has(k));v=nw.length?(nw.includes(a.cl[1])?a.cl[1]:nw[0]):1}m.hr[j]=v;save();drawGame()}
   else if('give' in d){S.g.t.gv=1;save();drawGame();window.scrollTo(0,0)}
@@ -1058,8 +1798,8 @@ document.addEventListener('input',e=>{
   else if(t.id==='q'){S.q=t.value;if(location.hash!=='#mercado')location.hash='mercado';else{const q2=$('#q2');if(q2)q2.value=S.q;mGrid()}}
   else if(t.id==='q2'){S.q=t.value;$('#q').value=S.q;mGrid()}
 });
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.es){const id=$('#esc').dataset.club,L=escCur(id),k=t.dataset.es,i=+t.dataset.i,n=t.value,o=L[k][i],T=[...L.t],Rs=[...L.r];const X={t:T,r:Rs};if(n){const a=T.indexOf(n),b=Rs.indexOf(n);if(a>=0&&!(k==='t'&&a===i))T[a]=o;else if(b>=0&&!(k==='r'&&b===i))Rs[b]=o}X[k][i]=n;S.esc[id]={f:L.f,t:T,r:Rs};save();drawEsc();const s=document.querySelector(`[data-es="${k}"]`);if(s)s.focus()}else if(t.id==='rdsel'){S.rd=+t.value;save();drawFx()}else if(t.id==='fclub'){S.club=t.value;save();mGrid()}else if(t.id==='fsort'){S.sort=t.value;save();mGrid()}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closePick();if(e.target.id==='gq'){const box=$('#gsug');if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!gSug.length)return;e.preventDefault();gAct=(gAct+(e.key==='ArrowDown'?1:-1)+gSug.length)%gSug.length;gDrawSug()}else if(e.key==='Enter'){e.preventDefault();if(gSug.length&&!box.hidden)gGuess(gSug[gAct].i)}else if(e.key==='Escape'){box.hidden=true;e.target.setAttribute('aria-expanded','false')}}});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.es){const id=$('#esc').dataset.club,L=escCur(id),k=t.dataset.es,i=+t.dataset.i,n=t.value,o=L[k][i],T=[...L.t],Rs=[...L.r];const X={t:T,r:Rs};if(n){const a=T.indexOf(n),b=Rs.indexOf(n);if(a>=0&&!(k==='t'&&a===i))T[a]=o;else if(b>=0&&!(k==='r'&&b===i))Rs[b]=o}X[k][i]=n;S.esc[id]={f:L.f,t:T,r:Rs};save();drawEsc();const s=document.querySelector(`[data-es="${k}"]`);if(s)s.focus()}else if(t.id==='rdsel'){S.rd=+t.value;save();drawFx()}else if(t.id==='fclub'){S.club=t.value;save();mGrid()}else if(t.id==='fsort'){S.sort=t.value;save();mGrid()}else if(t.id==='djclub'){S.dj.club=t.value;save();drawDir()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closePick();if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&ov.hidden&&$('#djcard')&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)){e.preventDefault();djGo(e.key==='ArrowLeft'?'l':'r')}if(e.target.id==='gq'){const box=$('#gsug');if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!gSug.length)return;e.preventDefault();gAct=(gAct+(e.key==='ArrowDown'?1:-1)+gSug.length)%gSug.length;gDrawSug()}else if(e.key==='Enter'){e.preventDefault();if(gSug.length&&!box.hidden)gGuess(gSug[gAct].i)}else if(e.key==='Escape'){box.hidden=true;e.target.setAttribute('aria-expanded','false')}}});
 window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
 const boot=d=>{if(d&&d.S)Object.assign(S,d.S);route();if(!S.fav&&!S.seen)openPick()};
 window.claude?.hot?.snapshot?.(()=>({S}));
