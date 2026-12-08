@@ -6,7 +6,7 @@ import { G, word, toD, bbox, skew, move, rect, poly } from './geo.mjs';
 
 export const MARCAS = {
   mercado: { pasta: 'marca/', nome: 'Radar do Mercado', sub: 'DO MERCADO', l2: 'MERCADO', hz: 31.5 },
-  brasileirao: { pasta: 'marca-brasileirao/', nome: 'Radar do Brasileirão', sub: 'DO BRASILEIRÃO', l2: 'BRASILEIRÃO', hz: 29 },
+  brasileirao: { pasta: 'marca-brasileirao/', nome: 'Radar do Brasileirão', sub: 'DO BRASILEIRÃO', l2: 'BRASILEIRÃO', hz: 36, hzPad: 9 },
 };
 export const M = MARCAS[process.env.RADAR_MARCA || 'mercado'];
 const OUT = new URL('../../' + M.pasta, import.meta.url);
@@ -43,7 +43,7 @@ function wordmark() {
 function horizontal() {
   const r = { W: RDEF.W, bh: RDEF.bh };
   const w = word('RADAR', H, T, { track: 8, per: { 0: r, 4: { ...r, blip: 6.2, waves: WAVES } } });
-  const wx = bbox(w.acc).x1, pad = 13, h = M.hz, ts = h * 0.22, lg = H - 2 * pad - 2 * h;
+  const wx = bbox(w.acc).x1, pad = M.hzPad ?? 13, h = M.hz, ts = h * 0.22, lg = H - 2 * pad - 2 * h;
   const l2 = word(M.l2, h, ts, { track: 4.5 });
   const l1 = word('DO', h, ts, { track: 4.5 });
   const xb = wx + 10, bw = l2.w + 2 * pad;
