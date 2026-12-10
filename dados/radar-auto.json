@@ -1,5 +1,5 @@
 {
- "now": 1796866421532,
+ "now": 1796921454833,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -207,6 +207,24 @@
    "net": "Portal",
    "url": "https://umdoisesportes.com.br/",
    "c": "#15803d"
+  },
+  "otempo.com.br": {
+   "h": "otempo.com.br",
+   "n": "O Tempo",
+   "w": 30,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://otempo.com.br/",
+   "c": "#0891b2"
+  },
+  "maisgoias.com.br": {
+   "h": "maisgoias.com.br",
+   "n": "Mais Goiás",
+   "w": 26,
+   "role": "Portal de notícias de Goiás",
+   "net": "Portal",
+   "c": "#166534",
+   "url": "https://www.maisgoias.com.br/esportes/"
   }
  },
  "neg": [
@@ -228,6 +246,13 @@
      "st": 1,
      "t": "Palmeiras fez proposta por Danilo, do Botafogo.",
      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNam02V1hOU1R4a196Q3k4STJGdU5Nd3hJQ2JCNDhwX3h5aEhaTGdiZkxHNHNMWmo0akNEVnVVa09YU3RTTGJSYzdHVXVVQ0ZDVjYwcGVuVTdzTmhQYTUyRzc4cFNQTGFIRmFoUlZ4VDA5ZEpYamhWb01XMFpXYTdjMTItYlhGX0tsSFpacjZuV2didXFXd3ZXbjBLcDNIRDc4N29v?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1796901280000,
+     "st": 2,
+     "t": "Palmeiras encaminha o acerto com Danilo, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUtBbzJ5S3BORUhXVHoyTUFwOEpYSHFDTXhKZzZwTzRHbElFU0hpal9uOUJjUndOeGpwYWNvVVllTzdWVFNJWnQ5VXYyYkFwZlZnSjdnemRwUUxyZko5YlZMZkFYLW9NRmgwQTRKeUhNUGhfa2lCRE9NaUpxUnRmaA?oc=5"
     }
    ]
   },
@@ -630,6 +655,13 @@
      "st": 1,
      "t": "Vasco fez proposta por Kaio César, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb29LVmtRaWxxZ3lMRE4taS04bkVEemZUTFJGMHJENlZVajR2QzJrWTJhbk9NZmJQOVpBOUdpbG80Mm5PY2ZmZEtIUEw1X2RPQ0dWcXZSNnFTQUx1bGZ5NEFzVWd1cmFYQUhqVUpmV3hBZEJvQWV6VFYyRjNVVEx1VjAxdllRRGRJTmJacFdBemc0Nk9zdzRMOGhpanVXajNRNUHSAacBQVVfeXFMT0gzWHE4aHZ3TXdPbGJHOVhvRS1lSVo5V2M5LXl4N3hkQmM3c0dLbVNDd3Q0UEdrSWdmbEtadzZiamJtVmpVbzZNdEFSajRvQlVIWHpDbnFzcTJwUDJIRXVSUXlpX2ZpRkFPcGUyN2Z6Y2JpV1R4Yks5bkFqbFdUNnlaQ0d0RTZTTU5ValB6Q0RHN3hLVWxTQm1QbmtCRHFLOHVtbHBibms?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1796853720000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Kaio César, do Corinthians. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2lvQXhKanRENDRudGFxRWVSNDhEUHNKU2FYTnFyeldaX1NGalpsX3k3bXNMX3ZwaE5ybVhETWxORXRtUEkzZmd1STBGYnlkd2xlMm9ZX3h6WEpHdGJ4SmxMQ0pGZWs5M0FtQWp6RzB6aHFyVEJGaTdIbFFDaUw4LVFZMlQwNUczRzQ3QkZPbnBlZE5kcHJzZHZkaUI0a1p2YVctZ3M4SHg?oc=5"
     }
    ]
   },
@@ -691,6 +723,13 @@
      "st": 0,
      "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHNHZjRTTFoxV08zNHZweGJwRkJqTUc1cFlxbF85MDMta3Z6by1zYmY2RlE3Z2NUN2hUb19TOVVIRU5CLXpYbVRoczdjcnJsRTdYTkh2VU5GOVhLQXNJaU4wS2JjMzBsUUZtMDVrampaemlxM1ZBZ3RGVDJHcXJJNTN0NWE3V3IweE5PRjZiLUZLSjlHbkQyR0VRQmZveGRy0gGmAUFVX3lxTFBPTHlSbFhJay1rUkFNZE1iaHdnVVZGZ3pzeFpjbEtRcG1EQnoxN3JDdWVHV1ZQVXhwZGIycjBZM2tlMzBLS2xibGdCMEVpeXFtRU41Z1ZObTFGMFpuVHExZFVvenVlOUtXa05pNW9lYTF0QXFyM1Y5LXBQenJQaTY2Q1ZtZUlWb1IyVE93eGNHdUJtY2RHMjdvQmZGMjZ4ams0LVFyLXc?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1796841556000,
+     "st": 0,
+     "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGhwbEZ4dTF6aG5BWldSbU9XTjhBOUJ6a0huUV95MzFoZXo4bEgtZXBtMkZGUGVxcHFoSldsWG4zdWNhUHNmZlFaRUhFV1dNYnpTUzVJbldvUGtzWG5WYVpZdXdzTWdMbWE2Ym1MS0pEQ3M2eUFYUzdETml0eXoxV3lQYTRXN1B1MnBLQjh1a2JDeS1yTTVQSVZyQkp4U01UZ3A1dmRhRFdJSEhZUkM4cjJEX3UwWHpt?oc=5"
     }
    ]
   },
@@ -847,6 +886,20 @@
      "st": 0,
      "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
      "u": "https://www.tupi.fm/esportes/vila-nova-tenta-contratar-dudu-atletico-mg/"
+    },
+    {
+     "h": "otempo.com.br",
+     "d": 1796828336000,
+     "st": 1,
+     "t": "Vila Nova negocia a contratação de Dudu, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWHJpYUtydUo3eXRXVjhPbFQyNjNmWjJKbzF6RU9oX2JBYVB6MmhvYVloQ0s0cDZ0ZEZjR21uS0pmRG9yWU1MdXpQTFFham9MdG5YbWl1T2Q3dC0zcWVhS3ViaTNDNXk0dnVGLWM1NGd4QnVqeGVyU2w5VTBENVRpbnhmV3VNdllHNkdjTWE4VnJ2R0hNNC1sYVJGVTZ0a0JUdUpNVU1GSm85dDkxeGdYR0g3cXVFa0xia1d5enJNUURZdjlBcS04U1FWVEVzT2dQbzl1RFRkTmlrVWl3?oc=5"
+    },
+    {
+     "h": "maisgoias.com.br",
+     "d": 1796846863000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd3VhOHNTVWdBcTVmSWxDY0hiWGpBVndmT3ltM2pUWk1qQm40eDZobFVzVXZSTGlBb0Y4U3BUbFUtZmctZzJOT09SYldSUG5wVm5zN09Lc0ZRbTVPc2FhM2dGeks1SFpFV0VqSEpPclJsUXVJOXB1YV9lWVd4UmNScmg4TExReTUxTnF5RjA1UHRGRktrSGdJdndKbkE0MmJfQWpudlVuVDFCUWY5WGNxbGZUSUotamNLeUFfZEhsTDItRDJ4MVhGTHpnTVdUVDZVWmdaejZia3k?oc=5"
     }
    ]
   },
@@ -874,6 +927,13 @@
      "st": 0,
      "t": "Grêmio tem interesse em Jair, do Vasco.",
      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3V4VGVLVGcxbENQNGNrNXRVQTRlWjkxWGFuc2dCTWNTa3RmZmNna3pKTGRKU2J3ekFVZllYZTBmQk1NcGJDODNWV2QxT2NMZDdBRVZzdWp0QmVydmNLclB3aEpMQWpyVkJxOHhTaGh4dFdfM3dzRjJ2Z3hwVmJGeVZDcnhFQ3JETGVHY3NVT3FualE5Vy1YSXJaQjk4S2p1MkZtcVRwY9IBrAFBVV95cUxPbGwxd1hCVG1kZjg5R0NGaEF0ejROa3JaOTlWUlpIV1V1cEc5cjhLYzM4VWl2b0RmTERTR2xWdlA3bDljN0lPQ3RHQW8zbDE0Tm1GdmVsYzFrZTVoZG9YYzJxRklHV2h3VG1sWHZCTms2VVhPaTBpWWlhcDhxU1FpZlpYUG80UUNZbWRZQ09RT3FPZ1hKWDV5OUVxcThCOHdrMXRoTVdQZC1HUVhU?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796871240000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Jair, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFl2Rjl6SVBCc0Jhb3VYTUhoalhwS2pSMkctcXVnUXlCMjVCalRiWHpIQ0VsSDlYNTBrWm5tcDVlUDI5d0t6RjFwY1hYWE5ZN0o0U3BEWklBLVRCczB3UGZkQlN2eXl4RHNZVktQZGNiXzBpNE1VeTVWS3BhQTBPQkRHWE92VEZMVFB3OFFkMlZuWjFh?oc=5"
     }
    ]
   },
@@ -915,6 +975,61 @@
      "st": 1,
      "t": "Napoli negocia a contratação de Pedro Morisco, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NZ0F4Q0JkX1JkcjNHUTBhTkNBX3pVT1RQVGd6Rm4yNGRHUnNpMktlNFh1SVJVdXhPa0hYVm1VUEJodW9QUFZWZFpB0gGcAUFVX3lxTE50V2hGZEFuUmMyc0hhSXFPNUpLV2JpQ19acE5hb0VUUFRxUVQwc2UwS0xTeDNSQTNBZWw3UTFRNV9yUHdBLVpPVjJFR2x0bHd0QnhVLXFxcTAzbFNfeTZUVXVBeWZIREdtc2JFeVdaSEdQX0VzNkR2bUtQcEFxajA4bC1HQ2R0NjExcW9fQ2lhRm1XYXJJVDZmODA3Zg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "bru>vas",
+   "k": "bru",
+   "to": "vas",
+   "novo": {
+    "p": "Fabrício Bruno",
+    "pos": "Defensor",
+    "fr": "cru",
+    "to": "vas",
+    "v": "€ 8 mi"
+   },
+   "src": [
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1796884860000,
+     "st": 1,
+     "t": "Vasco fez proposta por Fabrício Bruno, do Cruzeiro.",
+     "u": "https://1news.correiobraziliense.com.br/noticia/915745/esportes/cruzeiro-recebe-proposta-do-vasco-por-fabricio-bruno-e-resposta-nao-agrada-aos-cariocas-10122026"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796783160000,
+     "st": 1,
+     "t": "Vasco fez proposta por Fabrício Bruno, do Cruzeiro. Valor citado: € 8 mi.",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc0t2Y09GZDBrU1RndEoyeVJNUVJpTkdXd1pPSVFRcHBZcXZBbk9IQVhvNUJIaDZIWnJXbnpKOWg5cFdZX0hjaWpHb08wNjhZd05FM3JBcXcybDdZdWZYU29FWU52OVVXaGRuazJMRXg3Uk5ncFFaaDVFWDlhZ2VBOWY0aFU5UjBobTEya1g4RER6MWNUR0F4NS16VEQ0ZkxDUlhuZDlaTmZZbnFRWkNDNEdLRmxJQThLcGRRTjhrcXVqeFBHNnhJOEp1NXRpVTlIVUxST09Tc1JnTDh5emZNMTF3OWFFOWs?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "cla>san",
+   "k": "cla",
+   "to": "san",
+   "novo": {
+    "p": "Claudinho",
+    "pos": "Jogador",
+    "fr": "Al-Sadd",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796919060000,
+     "st": 2,
+     "t": "Santos encaminha o acerto com Claudinho, do Al-Sadd.",
+     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdFQ5cHY0R19lOXpLc3IzNGd6d2w0bU5CdXp5bjJMOGNXV2RCSlg0TVpDcUp6U0RIQ0Z0WTdsM1Bfc1RsUkpiYVF1UHdiYnhwMzJJYWZLQ0NkZlUtU0ozNWc2RGlITkVscnVraFljaUMtdHhFNkhtNWZ5NjRTamtIWXQzbWoyWVhKLVFIcU54X210ajItekJYb2UxMzQtMVFoNXc2SEdyYnBtOHZJd01GZU54dUVDUXJDdFBPd0g3c1dFczE5NVFQTzNab2xXYl9tNXdoN3BiNUxoY3k3Tk5rb0pxWFR6ZlVBS1ZGa0lB?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1796890080000,
+     "st": 2,
+     "t": "Santos encaminha o acerto com Claudinho, do Al-Sadd.",
+     "u": "https://jogada10.com.br/santos-acerta-bases-com-claudinho-e-negocia-liberacao-junto-ao-al-sadd/"
     }
    ]
   }
@@ -977,6 +1092,16 @@
    "Foto oficial",
    "Coritiba",
    "https://www.coritiba.com.br/elenco/masculino-profissional"
+  ],
+  "bru": [
+   "Foto oficial",
+   "Cruzeiro",
+   "https://www.cruzeiro.com.br/categoria/masculino?tab=elenco"
+  ],
+  "cla": [
+   "Reprodução",
+   "Jogada10",
+   "https://jogada10.com.br/santos-acerta-bases-com-claudinho-e-negocia-liberacao-junto-ao-al-sadd/"
   ]
  }
 }
