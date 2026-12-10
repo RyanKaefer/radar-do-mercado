@@ -1,5 +1,5 @@
 {
- "now": 1796815002488,
+ "now": 1796866421532,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -153,6 +153,60 @@
    "net": "Revista",
    "c": "#16a34a",
    "url": "https://placar.com.br/"
+  },
+  "nsctotal.com.br": {
+   "h": "nsctotal.com.br",
+   "n": "NSC Total",
+   "w": 30,
+   "role": "Portal de notícias de SC",
+   "net": "Portal",
+   "c": "#0e7490",
+   "url": "https://www.nsctotal.com.br/esportes"
+  },
+  "eotimedopovo.com.br": {
+   "h": "eotimedopovo.com.br",
+   "n": "É o Time do Povo",
+   "w": 20,
+   "role": "Site de notícias do Corinthians",
+   "net": "Portal",
+   "c": "#27272a",
+   "url": "https://eotimedopovo.com.br/"
+  },
+  "gauchazh.clicrbs.com.br": {
+   "h": "gauchazh.clicrbs.com.br",
+   "n": "GZH",
+   "w": 30,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://gauchazh.clicrbs.com.br/",
+   "c": "#6d28d9"
+  },
+  "correiobraziliense.com.br": {
+   "h": "correiobraziliense.com.br",
+   "n": "Correio Braziliense",
+   "w": 30,
+   "role": "Jornal de Brasília",
+   "net": "Jornal",
+   "c": "#1d4ed8",
+   "url": "https://www.correiobraziliense.com.br/"
+  },
+  "odia.ig.com.br": {
+   "h": "odia.ig.com.br",
+   "n": "O Dia",
+   "w": 30,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://odia.ig.com.br/",
+   "c": "#6d28d9"
+  },
+  "umdoisesportes.com.br": {
+   "h": "umdoisesportes.com.br",
+   "n": "UmDois Esportes",
+   "w": 30,
+   "role": "Portal esportivo",
+   "net": "Portal",
+   "url": "https://umdoisesportes.com.br/",
+   "c": "#15803d"
   }
  },
  "neg": [
@@ -188,6 +242,20 @@
      "st": 0,
      "t": "Santos tem interesse em Paulo Henrique Ganso, do Fluminense.",
      "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/04/em-fim-de-contrato-com-o-fluminense-ganso-admite-possibilidade-de-voltar-ao-santos-neymar-quer-conversar.ghtml"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1796854560000,
+     "st": 1,
+     "t": "Santos fez proposta por Paulo Henrique Ganso, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2hZdkpsMmQtVTVTdDNTcUNpNk9Rb2NyVFZUZ1hkbktXX2dHZEFqYUQ2WVpaT0I3c1BPOVBGQVdkc2N1cFpINXh2RTJ5YmlVNGZMX1MweXhfeXhJeVF1dFhmbXN0eHhJWUg0UjNwUzFyR1JaMzNBaXRRWjJKYlM0dEtiMGp6UXRtTHpoYWE1YkMxaVhV0gGUAUFVX3lxTE1raFl2SmwyZC1VNVN0M1NxQ2k2T1FvY3JUVlRnWGRuS1dfZ0dkQWphRDZZWlpPQjdzUE85UEZBV2RzY3VwWkg1eHZFMnliaVU0ZkxfUzB5eF95eEl5UXV0WGZtc3R4eElZSDRSM3BTMXJHUlozM0FpdFFaMkpiUzR0S2IwanpRdG1MemhhYTViQzFpWFU?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1796854560000,
+     "st": 1,
+     "t": "Santos fez proposta por Paulo Henrique Ganso, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeUJCSng0eWlrTEhSYVpBbUhvakF5bllQaGd1UENCQUVkSkpnYlR0S2Y4M0NvempyNzJSb2FxdFZNNFBkS1dkOGppaVhMb09aYm1wOUREYXNfT3pzdWVWMDJCa0ZDWVo0TVVrNlRMZ3VjMG1qcHJmdmhGVEFUZ19rNFI3SWVmVEU0SFlOMGdhLWlxcGxWTUNsdjkwLXByZmdIOFBZUHladER1dzd2cl9VYm5tUU1OY1VrY1hqWEZHTlNoRHVudnVKenNtTjNPSVFFdjFuTlFZYXVyNFBsbEZvcmhJNlVUaFVQbkJMWnJIOGF1SnBfbjlyRw?oc=5"
     }
    ]
   },
@@ -307,6 +375,13 @@
      "st": 1,
      "t": "Vasco fez proposta por Cuiabano, do Nottingham Forest.",
      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3RGZmMxQ3BtT1hsSUJjMVRwbXlXYmFqeEMzTWhsQkhEOWZhSDU4aFR1VGJla043SmxZbno4MVByRnVMMWpxYnlTRUtUeHp0QkJRMk1tQkVBWUZTMDJTblNHRkVHekVZS1ZhYnpKRVV0UkZRMkh0T0NJcDBPVjRTZTJRYVFuVDVuaVRKT1RSMUZzN09tM2REZ09jclR3dXF6M2QtN3o3dHBlcDV0YXfSAbMBQVVfeXFMTkw3ZDNGSDBib3ptQVI1V2NMWWU4VDlIbENXODQtWjlzQm5YUHJIdVc0b1hVcU5xemt6QXppTGdia0ZCVlZXVUxDVFZ5WXQwek5TdW5jN0ExTGl6ejdDZnV2aW5pOXd6bFBndkFieTN4aWRFbHpTU0UtcGVGQTBpZnJaZVRSWjZwZUowVjBrd19vcFRqeGV2VlE5MTNzU0ZfNFhCTTk2Y2pvNzlKRE1mcmhhaVE?oc=5"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1796809560000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Cuiabano, do Nottingham Forest.",
+     "u": "https://www.tupi.fm/sentinelas/vasco-avanca-para-comprar-cuiabano-junto-ao-nottingham/"
     }
    ]
   },
@@ -534,6 +609,27 @@
      "st": 1,
      "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnp4WUJlMTB4VG42Mk5DYU5FZm9tTDVWVXBka1lhRk94NGZjdnR2SF8tb0s5S2wwZlhKVGJNNWNNU0h4dWpQamFTZ1QxZENWNG16ZVRZMHNhOWUtRkZfMkJxVDBIWnZVY3ZVbE45NlpjX2VNNW1zanFydjBHdUY5NldETGp4Z9IBiwFBVV95cUxPYUxFUGhNOWZpSGhkYUFhcTYyQXRoVkVsa2RJdXg0d21tdjJlYlRkYXVEcHJLX1R5X00xTnJFTFlrT0EzYnlLREdIZ0YxNjU0YWp5b0l6YUFONlY2c3dMQW4xQlJpVU5Zb05DRi1fSHlsUi1xUUtnNGRseU5qMG50Y3lKYWZ4V2FaODRR?oc=5"
+    },
+    {
+     "h": "nsctotal.com.br",
+     "d": 1796839255000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWVcwamNvNGRZQUxrLUpzVm84SjRIQ3JoUHVQR2d5MjRNM1NGbkw3Mm4xeFJUczNXMHdheHRXd3Z3SW03WUxSSVpuWXhtX0FwTk9Wa1JrNmhEOG94UlpZQXB3Q0x6eGVrUnlZNE54ZjA0d3o4OFBtRHIxUjN0cG01NEVSaElkcjdadkRZRm5SY3l1S2htSldlRWstQm1QdE1KdTc5cUp0cEhoUzhHUE5ySGE4dW91OGU5ZTdFbHREQTFMSVkzNTZ0Q1VMWmM0Qlp6WHhFQlB2YUpLVEVyTHpZamhfSmJoQQ?oc=5"
+    },
+    {
+     "h": "eotimedopovo.com.br",
+     "d": 1796845549000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1dlVU56SllrRXRwaHRJRmNnV040dy15M2xuN2llM3dURWg3emZ1UlNYQnJzY04xUW56dGtGVWpRTko3c1F5OUdSNmM2OUJUWk5rT1JLWEVfQ0ZoX3VrUXlzTjJMT1M2ZDl0aS1VdXRnWjNvcUNreUhwMkZnSURnLURPRnFILVdjdFU3YjM2aw?oc=5"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1796850631000,
+     "st": 1,
+     "t": "Vasco fez proposta por Kaio César, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb29LVmtRaWxxZ3lMRE4taS04bkVEemZUTFJGMHJENlZVajR2QzJrWTJhbk9NZmJQOVpBOUdpbG80Mm5PY2ZmZEtIUEw1X2RPQ0dWcXZSNnFTQUx1bGZ5NEFzVWd1cmFYQUhqVUpmV3hBZEJvQWV6VFYyRjNVVEx1VjAxdllRRGRJTmJacFdBemc0Nk9zdzRMOGhpanVXajNRNUHSAacBQVVfeXFMT0gzWHE4aHZ3TXdPbGJHOVhvRS1lSVo5V2M5LXl4N3hkQmM3c0dLbVNDd3Q0UEdrSWdmbEtadzZiamJtVmpVbzZNdEFSajRvQlVIWHpDbnFzcTJwUDJIRXVSUXlpX2ZpRkFPcGUyN2Z6Y2JpV1R4Yks5bkFqbFdUNnlaQ0d0RTZTTU5ValB6Q0RHN3hLVWxTQm1QbmtCRHFLOHVtbHBibms?oc=5"
     }
    ]
   },
@@ -669,11 +765,168 @@
      "st": 0,
      "t": "Vasco tem interesse em Lyanco, do Atlético-MG.",
      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3NpR2s3bmFxeDcxNWp2RTVQZ201U3RhQnUtM3JOWGMzaV92TjJnN2M4WEx0WDhvY250OTk1ZEd5MXkyV0FuVlZleUlLQjlBWGtwN2VRRDFkc0FaSUczOGo2OEhBTjE4QnFSRktudHg2SVEtSnNoeFBZRy1XN3BleGtIaV84RWkybHZWaFdNLXF4NWFDQnl4MzYtbmNhZkV5dnVJaFhWcFVtVk5hZmRHNzZTRmRINndjd2hrWXFCTmxUbFFCaHA0elhJQUVSMHRZUEJtNjdIMURKcXlNdUVINzJGLTNLTnM3VzZZZGFR?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796833980000,
+     "st": 0,
+     "t": "Vasco tem interesse em Lyanco, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVlpOFMycHZBZTJpQTYxbFBIYXctTzN1dVNYRmNBTXF6NzBHWGVQX2ZERHB1WG5XWm9GRlE0QTFzVlN5SjZqSkFjWDR3TFI0d3c1SXM0TERWZGJkSElGX2FYbmNPWDFnZkpqSF8wNzJnV0VEekhaWmZmNDZNaTl0R1J1Q3VmbXhrSkljQjdvd2FZdEZ3WXlGSHgxNA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "mdc>gre",
+   "k": "mdc",
+   "to": "gre",
+   "src": [
+    {
+     "h": "gauchazh.clicrbs.com.br",
+     "d": 1796851227000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Mandaca, do Juventude.",
+     "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTEs1M0hPaGFoNWRZa0F2Tjc5SFFvNEdJdWdiYkZIM3k1S01uYW9vM2c1REFLVlZ2ejVBNkNEdnN5Y2JkUTh6dC02OXowYlVvZ0V0R2Q0VWJ3SUtDTlYwT0NqOEl0Nzhwc2NyUFVGem1pRHpkUE5kd0lpTk5mRVRONVNJcWZuN3VYMEdyeldnb2Uwd05mTEZiUHk2LTNnazYtZzJ3NndLdEtoSjMyVS1ZZGZnVVdZeU5rSTUyeWpxTVQ1VG5Hdk5IMjdmWk5zMjJCTnp1Nk4xUGMxampGSjhlLVh1MjdsdmxLQ0dROWZXek5KV1NBR3JYU1pDYw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ceb>vas",
+   "k": "ceb",
+   "to": "vas",
+   "novo": {
+    "p": "Everton Cebolinha",
+    "pos": "Atacante",
+    "fr": "san",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1796850510000,
+     "st": 1,
+     "t": "Vasco fez proposta por Everton Cebolinha, do Santos.",
+     "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSnpzcFpENERtemJsbUNjaVh1dm0xSkM1U3doWnprNHliSVl1SmMxV1FBblpKd3FmR2NKWWQ0Y3RDMXMtWnBMX21WXzlmZTNhVmVRb203YklIaW1EeEN1cHZVaEVsaWE1QjhuVUF6QWlmZWstY3c4Vmtxb2Jma2s4OGFUcmRtSWpCTXFRVUl2NG5SNVpHUzhBV3ljc0pxd2xuRFcwcUtvRVRodi01b3VqVW1tYUx3eVJKbjhqenR2U0JqYzhydDBIcGIwcVVuR1dtZ0dRbG9nc1R5VXowZEpNNDlVT2VHbUs4cUpVUHMyeTJ0OXVxNzRtSGN5ZDV2UEdQZ3pRQmJMTQ?oc=5"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1796799300000,
+     "st": 1,
+     "t": "Vasco fez proposta por Everton Cebolinha, do Santos.",
+     "u": "https://www.tupi.fm/esportes/vasco-oferece-contrato-de-dois-anos-a-everton-cebolinha-e-aguarda-resposta-do-atacante/"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1796843307000,
+     "st": 1,
+     "t": "Vasco fez proposta por Everton Cebolinha, do Santos.",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdDBzSTVDQ2hyNVJUUFMxWkpkN0dPY3hzYzlkbVV6dUlmSGVxdzNWNVdaMHRDUjQ4UkdNQlRGZ1Yza1RaX21lUGxoNmV5emRoTjNlZzJjaGZXaGVHQ3B6bE9JaV9Jc3hxdkJhRlBITkstYWVKelVVX2R1eTdsaUZIb3loQUh5dkxsZ3QwN1FBYUthWknSAZgBQVVfeXFMTjdvRXA4eWVQMllDaS1jU2dFNUZZVWNCZzhQQXBvbk9VcDhMZ2tuNUhQMXpSTWFNRHdtTFU2WGdpbXVuWlpfSUxZUENNdXoxOHBDLUtxYlJ5a2VWdDludERhOURvWlpYU1c1eXJUNGJ5YURqMTFjRTN5eEU0Z2N6UnRTRlkxN1hEOEloNWVVS1IxclB5SDhrVF8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "dud>vno",
+   "k": "dud",
+   "to": "vno",
+   "novo": {
+    "p": "Dudu",
+    "pos": "Atacante",
+    "fr": "cam",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1796828635000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaVhGMndjSkpQM1RpRkotU19BT2dIeHFUZkJIbUl2eFIyUDVrb2pqN1NoZTc3aGJEaEF2THpfMEx6V3YwUzh0NUs3cnNfNkpYLW1IU2JfTlRfd3FSeTRFZTlPTFBESmNLT3E4aDZkeTRsRnYwNmVCZklHR0RKcUVsNDBhSEY5ZzZ6Z3Z0QmNpWDVSaWwtTE5NdWY0QktvZ0F1VDh2c2lzMzFjMkxwNkpVQmtFWVprcEFvX0ZZaHV5RmVqLUd5ZEFpaWV6UmZvTFpmeDhwRkM2SzhhdkprT0phVTV3MW3SAfMBQVVfeXFMTThxNWIzajFaemdoXy03SG1QMVZEVU9vOFVzNWRUUE5QRTVkUlRZRGR6cS1CdkNwZzBySGlCenc1MjZaNUloYUxfal8zV2Q3NUwxM1o5cGhiSms2SjZmTWhsenpNY0dJMmxDUWdkYi1WbEdmSkV5bWVPWlhHMS12eGFDNGpHNEplMWw1bWR3akFVQk5PZUgxWmtUZGhSY2JocXI3TDVCWWl3aEFqQzd2LUdJYlVyazBlcDQtakNYYWRiX0RZdFBrazVEV3V2R1dzSG1CWUU2RkFPY0J5UXowWGhXTmw0a3J6Mk92MFhsdjRnVzVB?oc=5"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1796804400000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
+     "u": "https://www.tupi.fm/esportes/vila-nova-tenta-contratar-dudu-atletico-mg/"
+    }
+   ]
+  },
+  {
+   "id": "jai>gre",
+   "k": "jai",
+   "to": "gre",
+   "novo": {
+    "p": "Jair",
+    "pos": "Volante",
+    "fr": "vas",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1796842980000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Jair, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPampaTlRrWm82czh6c3dhTmZGYUxtNHBjYXpXYzNHMXdha2d5TXNhVlVPOGRWMXhwclNaZXNzeFBHS0VVNmgzRWoySzR1SDlnei04UmkzOVFKS3BValJwcVNGQTg1ZDJTR1NpWThpNWtueGxNeG9XUkR2akVfbXRwSjJJdGxydi1fSDdGaTFfb2VqR0xFUFZTX2pqcw?oc=5"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1796851920000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Jair, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3V4VGVLVGcxbENQNGNrNXRVQTRlWjkxWGFuc2dCTWNTa3RmZmNna3pKTGRKU2J3ekFVZllYZTBmQk1NcGJDODNWV2QxT2NMZDdBRVZzdWp0QmVydmNLclB3aEpMQWpyVkJxOHhTaGh4dFdfM3dzRjJ2Z3hwVmJGeVZDcnhFQ3JETGVHY3NVT3FualE5Vy1YSXJaQjk4S2p1MkZtcVRwY9IBrAFBVV95cUxPbGwxd1hCVG1kZjg5R0NGaEF0ejROa3JaOTlWUlpIV1V1cEc5cjhLYzM4VWl2b0RmTERTR2xWdlA3bDljN0lPQ3RHQW8zbDE0Tm1GdmVsYzFrZTVoZG9YYzJxRklHV2h3VG1sWHZCTms2VVhPaTBpWWlhcDhxU1FpZlpYUG80UUNZbWRZQ09RT3FPZ1hKWDV5OUVxcThCOHdrMXRoTVdQZC1HUVhU?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "mor>Napoli (ITA)",
+   "k": "mor",
+   "to": "Napoli (ITA)",
+   "novo": {
+    "p": "Pedro Morisco",
+    "pos": "Goleiro",
+    "fr": "cfc",
+    "to": "Napoli (ITA)"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796854380000,
+     "st": 1,
+     "t": "Napoli negocia a contratação de Pedro Morisco, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcFFBZUtPMDlYV3Z1c2VBWEZBRHZMRFhLWkI5SVhhYzRmYXA4dFhRUlc0YXN5YU0tZWUwSVJBcW55Vl9JS2dGa2VDTHFYX0VVTl9Za1ZwSXpCZHVVMmpMcmJyVm5EeUVrbjNBdkhvdUpMQkc5T2pFLXJ3WWRyNm9KSVVkN0VyamdIMEhoX1BUMnpLcW15YUVGVmVWTm5BVHVFUUx6OGFsa216UXE2QjIxNDJIai0zREEtbUtqVWxCbU1LdFBtQVhNMm9lNGh0M3Vpb2hFX1dyR0dnaXhLY2tVREREclB6LUlpTmg3Qg?oc=5"
+    },
+    {
+     "h": "umdoisesportes.com.br",
+     "d": 1796850137000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com Pedro Morisco, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3hFa05qTF9IMm5hLXBiaDZFU1pCOXRCNnk3R0JhYUZFNlphWmhfTTdJX1BQQkhLNG9ZMWo5MlFZWFpJN0xKNk95OWMyLUNWbVBRYlVrYWRYaGxreTF6dDN5eEt3ci1QYno0eDlBeUZlUFdtdFU0LTh1LTJZdmdMczktMVBnb21rbUdLRGVkQl9GOVhpQ29ISkZ3V19kUQ?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1796852475000,
+     "st": 1,
+     "t": "Napoli negocia a contratação de Pedro Morisco, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSE11eFhxMTNOY1BUOWRmdmZRNGpfVHljVHJRejBuSTVqbW1TSTVULW91UFdqZi1UOGtGcERudFNHa1JNdEN6U1kwRlhfRVNwSjA2aGFOclRPc3hBTlBoa0xFMjhsN0w2RTM1YUxySnlxck51S2lKMDAxalFwd0VRR2FqT3ZJZ1R2QlJuMHdfMExFU2k1?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1796854515000,
+     "st": 1,
+     "t": "Napoli negocia a contratação de Pedro Morisco, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NZ0F4Q0JkX1JkcjNHUTBhTkNBX3pVT1RQVGd6Rm4yNGRHUnNpMktlNFh1SVJVdXhPa0hYVm1VUEJodW9QUFZWZFpB0gGcAUFVX3lxTE50V2hGZEFuUmMyc0hhSXFPNUpLV2JpQ19acE5hb0VUUFRxUVQwc2UwS0xTeDNSQTNBZWw3UTFRNV9yUHdBLVpPVjJFR2x0bHd0QnhVLXFxcTAzbFNfeTZUVXVBeWZIREdtc2JFeVdaSEdQX0VzNkR2bUtQcEFxajA4bC1HQ2R0NjExcW9fQ2lhRm1XYXJJVDZmODA3Zg?oc=5"
     }
    ]
   }
  ],
- "fora": {},
+ "fora": {
+  "and>Napoli (ITA)": {
+   "d": 1796838350000,
+   "h": "uol.com.br",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb1loeXNGd3puY2VVOVpkbVZDc2NZVm5Ud0dHbXJVQ0pNTk9aSk9OMHE5dVZJejVfelR1clpOMXhERmhuQU1NaFR4dWxxd1YyUWhQU1g0dWxRRjduSGF0VmlYTzh5ZGVjbXUxSkZyeXIxOGkxeTZqM1YwTXhhQnNKZEIwZlRSQkN6THlhNkNCaFZhUnVkODFUSWxwRnhOelJzbEVreGNrekNUZGpiVDhn?oc=5",
+   "p": "André"
+  }
+ },
  "fotos": {
   "ara": [
    "Foto oficial",
@@ -704,6 +957,26 @@
    "Foto oficial",
    "Atlético-MG",
    "https://atletico.com.br/futebol/masculino/elenco/"
+  ],
+  "ceb": [
+   "Foto oficial",
+   "Santos",
+   "https://www.santosfc.com.br/masculino/"
+  ],
+  "dud": [
+   "Foto oficial",
+   "Atlético-MG",
+   "https://atletico.com.br/futebol/masculino/elenco/"
+  ],
+  "jai": [
+   "Foto oficial",
+   "Vasco",
+   "https://vasco.com.br/elenco/profissional-masculino"
+  ],
+  "mor": [
+   "Foto oficial",
+   "Coritiba",
+   "https://www.coritiba.com.br/elenco/masculino-profissional"
   ]
  }
 }
