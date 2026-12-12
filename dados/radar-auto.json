@@ -1,5 +1,5 @@
 {
- "now": 1796977953889,
+ "now": 1797042464219,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -252,6 +252,15 @@
    "net": "Portal",
    "url": "https://colunadofla.com/",
    "c": "#15803d"
+  },
+  "r7.com": {
+   "h": "r7.com",
+   "n": "R7",
+   "w": 30,
+   "role": "Portal nacional",
+   "net": "Portal",
+   "url": "https://r7.com/",
+   "c": "#475569"
   }
  },
  "neg": [
@@ -315,6 +324,13 @@
      "st": 1,
      "t": "Santos fez proposta por Paulo Henrique Ganso, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeUJCSng0eWlrTEhSYVpBbUhvakF5bllQaGd1UENCQUVkSkpnYlR0S2Y4M0NvempyNzJSb2FxdFZNNFBkS1dkOGppaVhMb09aYm1wOUREYXNfT3pzdWVWMDJCa0ZDWVo0TVVrNlRMZ3VjMG1qcHJmdmhGVEFUZ19rNFI3SWVmVEU0SFlOMGdhLWlxcGxWTUNsdjkwLXByZmdIOFBZUHladER1dzd2cl9VYm5tUU1OY1VrY1hqWEZHTlNoRHVudnVKenNtTjNPSVFFdjFuTlFZYXVyNFBsbEZvcmhJNlVUaFVQbkJMWnJIOGF1SnBfbjlyRw?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797022135000,
+     "st": 2,
+     "t": "Santos encaminha o acerto com Paulo Henrique Ganso, do Fluminense.",
+     "u": "https://www.gazetaesportiva.com/times/fluminense/ganso-deixa-fluminense-e-pode-retornar-ao-santos-com-apoio-de-neymar/"
     }
    ]
   },
@@ -343,6 +359,13 @@
      "st": 1,
      "t": "Napoli fez proposta por André, do Corinthians. Valor citado: € 15 mi.",
      "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/05/corinthians-recebe-proposta-do-napoli-por-andre-de-15-milhoes-de-euros.ghtml"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1796993431000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com André, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkJiamYzVkxYM0xDV3ZOVm8yc05yQUhPM2xIMnY2YnZiV1RCcm1tUkt5RDJyTmhDdjJXaDh6RTdYRG1PZHJGSUcyandJVWpxVWZONzRQblR2SjVGVi1GTURhUi1XNVJGOVJSQXFIUVBzTWVWNzRXNld5MmdoMWE5a0htVy0zc2R0QnV1STQ1WmNSWFZmOGxMa1BvSnlJRTNwelkxY0lB?oc=5"
     }
    ]
   },
@@ -399,6 +422,27 @@
      "st": 1,
      "t": "Vasco negocia a contratação de Henry Mosquera, do Bragantino.",
      "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMk5LQ3FYNVI5dl9UWTBlTGRKN1dQV2Z6RGtwNEZOa3g4cmtlUk82YzFxbm5BS19VaXctMFROczQwamkzNzBqWC1HRkMxS2ZiekRpa2hUVWpQdUNkNTItTlZiTlMzei04d1BkdGJqSFF4QWFENXAwRXotdzhRVFY2QXFLcEFYLWdPNUY4RFFqVGw5SHFNNlVJSjFGWTJudTdHTGFHckxRVWdKTTdQS2RhbjkwTXRENndlS0tOODE2VkJKdkZIdEdiVEJzNEgzTE50eWVTSjEzRHNuX0RsajZxUQ?oc=5"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1796971020000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Henry Mosquera, do Bragantino. Valor citado: R$ 28 mi.",
+     "u": "https://www.tupi.fm/esportes/vasco-fica-perto-de-contratar-henry-mosquera-por-r-28-milhoes-empresario-confirma-desejo-do-atacante/"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1796978940000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Henry Mosquera, do Bragantino.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/vasco/vasco-se-acerta-com-mosquera-e-negocia-termos-com-rb-bragantino-por-reforco/"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796951400000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Henry Mosquera, do Bragantino.",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0FpREhTU0hYYUNfTUZJejhpOXdlLXIyU3NoQ1dTZXQ4X1AzNG1weDZoZ2RySEVOZVppcFN3NDRuOXJ0cTRrcHRVdVJkOUh2X1d4N0swQkJHT3ZPN1QzaGw3VGsyQjFoTzFPWUozOUFLYjU4Z3EwTElRV28xYXJvY0FUZWxBVHRnSk95ZjZMNnpHckQzazhOV21kUVlJeDZXX1E?oc=5"
     }
    ]
   },
@@ -490,6 +534,13 @@
      "st": 0,
      "t": "Palmeiras tem interesse em Bruno Gomes, do Internacional.",
      "u": "https://jogada10.com.br/palmeiras-monitora-bruno-gomes-do-inter-para-reforcar-elenco-em-2027/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797004497000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Bruno Gomes, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTHFkbmxKbGJueWJMYmJRai1mdUVfT0JRakY2Y3pUUHFDYVpvcUk4VmtuZUs2c2tMeW9nSWhMbzdWZm9wZVpXS3ExT3dubXNhckFVa0JnMGI3WWgxcVJGdlprSTlfQjVodnY4TE9rUURkbVJkcnMyZUZOV19WWnp6QVJWUGphdXVrcjBrNm9zMkVnOGNKRGFfQUtlQkFReXBNNklDQlJYVmV4OE9tdDF5d19EcmlaWnF0X2RwdTE4Z3NHLW9qZ1lMa3J2RnZZZ3c1TnJVLTdNRE1yZGt0ajM5UDRwNWtwZEs0QkY3RFdmTEtNY09lTGNvT21LdFc5bkZIS0E?oc=5"
     }
    ]
   },
@@ -738,6 +789,13 @@
      "st": 2,
      "t": "Cruzeiro encaminha o acerto com Bruno Rodrigues, do Palmeiras.",
      "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWlhDUnVkUXZhMjFCa1NDMUE3T2RZdFB3dVRCOHlKN2xKYXlodW10ZmdodWZFTWZ4Z2Z4SGptYkh0RDJaWHA5QXNyVWlmMHJrQmg0MmVqci0tYllsbEhTeHJRZ1JDQWRSUl96Q3B4U3QtQVFHUDlGcV9NOGlHZnJpZElQYWhNdTd0M1VKTDNsdEF3cFZKaGwxOU55d21xWGl5R1VTZHdOSnZLRjYtV3JqczZBT2ctTVFWYjBhOXY4X1A0Xy1YbURyTU11LVRFRG1DMGZucGMyTFJCVkx5dXpaUlJhQWN3cTBxU3EtcTNzV09FRUY2YUNaVFlrQUVPNkJuOGU2YmczZl8?oc=5"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1796993400000,
+     "st": 1,
+     "t": "Cruzeiro negocia a contratação de Bruno Rodrigues, do Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0xmMmZidGhVeFduVmtxeFVNM2d0Vi1HVEplT1ZFTXFBandmaGxEOEk4TU9FSUJqb2lHcE9seWtXaGJLZU56TEtBY3BuX0VxaHRHUFRmUldDUWtvV0t1anItVXYtSVh1S21JWkphTnZHcnNNRUJNM2JXT2Y5N19rOGYxd1BBMkdzMldfSnFPZmwwWVZoNmk3aDh1Z2wtdHhVRGstaEFPTlJ3SHRSRDRQWnpXQU5ZSGhVLW9Ha3Q4bWI?oc=5"
     }
    ]
   },
@@ -1163,16 +1221,183 @@
      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdXQzSWNXZEF0OUdwaHlMU3lUWlBhTnc5NTVCdzBoU3JuQUwwT1oyMHJ6YVFIUlh3NkF0eVhFUUhGUXd1T2xYYW5TaXBxMzFGbUd3M3NFcW43TV9JM1JjeDRycHhES3oyVzRDYUtQZlI5V1d6RkdSY0RMNGtad2JOem01Qnd2MzliQTlXMzZUQjMtZmlObXJRTl8weDNPOUJhU3RRU2NZLTdkMjU0bVVDS09QSmkwQllzNi1SaDctQlJYcTZ6alBsOTVkd1dMOUZQVWtvZ2lnZ2h4UGNp?oc=5"
     }
    ]
+  },
+  {
+   "id": "vei>pal",
+   "k": "vei",
+   "to": "pal",
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1796999902000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Raphael Veiga, do América.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/11/abel-diz-que-veiga-voltara-pede-atencao-com-mamelodi-e-elogia-palmeiras-foi-ao-limite.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "vit>cru",
+   "k": "vit",
+   "to": "cru",
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1796989239000,
+     "st": 0,
+     "t": "Cruzeiro tem interesse em Vitinho, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeC1iVktySU9MdXU0bEcyT050X05SVXZ3WmIyaHpqYkNoNWhRQmVSNmd2elk3ZmFSQ3RjYTIxRjlSdWZDa1hBY2Flc1lLTUhURzZiNmlhYmlkN2JxMFJBazM1ZlY0UWVSeEtfdS1fSFhfT0xZM3d6RDZxVlZFNTVZZWVUWXAtNmRNWFBMblFpWmx5WXNCR3FSR0o5NlNKeFFlbnp0OTMyQWhUcGZTUDZYVmpXTkJTUQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "mar>pal",
+   "k": "mar",
+   "to": "pal",
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1797018600000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbktuRnd3XzE2VlRnQnVsZ2E2Smp4QnhZV0RNYlpZeGhJRHRwckpHOWhqeGJacnBRSnE4NUlJTlpGRnNyaHVnMlhZY3N4VjdoZWoxb0Y2Z21vbEdoUWFKNlhoU09xVVVtOUFMNEhFVUFvZWtLVmphU19MNlNzTnZja3BGbm9CYllLd1BiN1J2dk5WWHhNOXp4RzRpYXVSUDJRVkdLVjFSLVR2V0JiT0ZGdElOZldvVTU5d3NaQ3pJcHoyR1N6ZU16a0hqRGNCdw?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797023880000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Martinelli, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaTRoN01sc01EalBQVlhOR2FyaVh1WXdJaktKYVI5bkhWaExLamdjXy1YdzVOXzQ4OTBjSDhEM1lZUlEtTFNJei1LblNIRXlLbks0Z09JVzZPeGtBSUwzeUtNZzB1LW1VUFF3WE16MGdZckt1REF5WFVRejMyLWpPVXpMcEltaW13bzQtNzhzbkRjUXl0LUhrOXBEVTZFSmpDS3BZbDByWk11dDFvMF80RUpzaFdIVTVPNmVxbWQ3dS01TEcya085ckMxcG9NQkh6S3RKTnBfZjhUYmlJSk1hanFPdlV6eUhkYnlMTHBEV0ptQzhWV3pJ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "yur>fla",
+   "k": "yur",
+   "to": "fla",
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797021000000,
+     "st": 1,
+     "t": "Flamengo negocia a contratação de Yuri Alberto, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc21sZjJ6NlAxelNRZTlLLWxKNGlZSHdfZFB4a1ktd2FkNjd3ZVFyaEV6eksyNUdIaGtiLUZ5V1BsWjl3MTZqdm0zYVhJUWFOOXhibzFUZzVmdHQtcHZtcTFKUi1GaWFJQlNKN2w4MHZ3d3BzaVE3a3pmbUh4SVFPRXlJVWRxWXhfTHIyTGV5SjF5dVFfdmpMZjV1TUh6bHRPN1FzeTBCX0VyLWRPVmJ3TEVzZ1d2ZTZUS0JCTFk5MktuTklLS05UMC11S2R4N3l0UVF4azU1Rmt1SWN1QXRMNFgzS0htNG54SEx0R3hFUVgtYnMz?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "rod>vas",
+   "k": "rod",
+   "to": "vas",
+   "novo": {
+    "p": "Lucas Rodrigues",
+    "pos": "Volante",
+    "fr": "vit",
+    "to": "vas",
+    "v": "R$ 28 mi"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796952660000,
+     "st": 1,
+     "t": "Vasco fez proposta por Lucas Rodrigues, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM2xwN2RSR2RQYnRPWnZxY1pwb3dsQXBpQVlyU2pjZ3BlNDYyTVc3N3VzV3hjOTB6Wl8zYWhjMEQ2N295c3BFeE5waHlIal92eW5JMHY3cTJGOGRyRk5fcEtteFVEaDhySDBWWm9ERm1aZFNLQnl0VEllQldpSzl5Mk5GeVBtMmFhUTRrRl9SOUQwX2RyYnUxMVB1V0JsN1plNHBSVklFRU1SZk9wQ01WN0NBeFZOTUczcmF2Q1NkZndOcDlDRGVodHluZ3V6VWpEQW80VWhZZGNCck1uMWRRd1N2TzY5QkFnNEpYcQ?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797003831000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/11/vasco-encaminha-contratacao-de-lucas-rodrigues-volante-do-goias.ghtml"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1797009720000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNekxvMDg3SWJmR3QxdlFfdUVRaXVLamIxRjVoc2djazJEaXQ0RTdFT0VRWnZpWFNzNmtxZVNTZXp1VWcwdXgyZ2Q3VXdxM01ORkU1U2RpVnBhMXVHcmVDSzRzM29YazNmc3hnRWd2amZad25kTWs3RzdHSG1mRU9uSnJyeFFuNjVkazlzdlI5bWVYTDdkaGFiMGg1dTdwVWZ0eW1IZnpHdzF1UnE0eml5ak0tZzNuc3d1dkUwMQ?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1797021374000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnF0VURPTkpPaFhBRFFlN3lERGg3QVBJZFQ3elRqYXQ4WEtoZk5RQ1BtYXkyRV83dFlBQ2xUU09ZTS04VjJYS0p0cGtYSl9jZ1RLUlF1MmdRZlE1TS1vclY0TXNYa2luQzVEUnZTX012Zmh6eDJUZURxcm4ydjZBREpFWlhwQzYxT3J2emc4SWVlOUZvdnZNNnZRYkN1UHI0YUE?oc=5"
+    },
+    {
+     "h": "maisgoias.com.br",
+     "d": 1796915520000,
+     "st": 1,
+     "t": "Vasco fez proposta por Lucas Rodrigues, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd05GOFc1S082MlpmVjVTSFdQM2VjZktQd0E2YUxWa3FuRVNWWXRxV1F4ZkFUUzBxSWZ2aFRPbG9rUGF2SC1fS2FHMExuM3NWeGNMUGNoRmtNYWVNWHB0c2lqZlR2MVV3MlJobktRMTR1aXpwTU1FMmQ5TDVUM0l3elJpSE9pUGY1V1d0Q1MtUlhqTDJVU3hFQVpoaXFLWUY0TUNwTm04MmRDWUk4cHZNWEdXclVNdUJfcHFWSFdzeHFJTmhZY3ZoT0YtdTlRQ2Jxb2tib08ydFY5a1dBeXRKQkxpZEhwckt5bTRtYTVtZDNMV3llS2s5UVdHSkM?oc=5"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1796969640000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória. Valor citado: R$ 28 mi.",
+     "u": "https://www.tupi.fm/esportes/vasco-acerta-contratacao-de-lucas-rodrigues-por-r-28-milhoes-e-supera-concorrencia-de-quatro-clubes/"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797007135000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hVEktVVllUTBJX0d2ZmlkVE42cXR0MkNJcV9HY2E4NmQ2OGFUYUVIYVdIamRfYU4xNDRZdzBOQzBfVDA3UXNUMk5FLUZYYmgweDZWTmdhYXpNNkkzcktZdVBzaU5PeUU?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1796919540000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd3ZZTnRBb3ZtX0lJeFZRVEM4eGczb21oT096RzVJNTlMek1UUmRQVGlWTm9OT2M1QWlhd1hnOV9wZG44c2I5UENSX2xuUXRta1dqV1A5SWdqTDYxYkZDa19kbEllRWUwZXNEMHoxdzFLLW5QZHJuWUZ2Y21pbUxXSXVubEQtY3FROWNpNjExN21VV0pJczBzSXF5SHB3cmVycnMyZ0dOQkJ4SW5rR3NKb1dNeFFVZExjeVBYUHBIT2FsN204SE9lZTh5em5wUFBScUZJVEpsbXZjd3hCanNXT2d3RUo?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "rau>vno",
+   "k": "rau",
+   "to": "vno",
+   "novo": {
+    "p": "Pedro Raul",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796987280000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vila-nova-deseja-a-contratacao-de-pedro-raul-do-corinthians,42dfd96e61614cce0add676be5c5dccdk3p4bzmb.html"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797009481000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
+     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/11/vila-nova-demonstra-interesse-e-tenta-viabilizar-contratacao-de-pedro-raul-do-corinthians.ghtml"
+    },
+    {
+     "h": "r7.com",
+     "d": 1796992560000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
+     "u": "https://esportes.r7.com/jogada-10/pedro-raul-do-corinthians-entra-na-mira-do-vila-nova-11122026/"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1796987160000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
+     "u": "https://jogada10.com.br/vila-nova-deseja-a-contratacao-de-pedro-raul-do-corinthians/"
+    }
+   ]
   }
  ],
- "fora": {
-  "and>Napoli (ITA)": {
-   "d": 1796838350000,
-   "h": "uol.com.br",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb1loeXNGd3puY2VVOVpkbVZDc2NZVm5Ud0dHbXJVQ0pNTk9aSk9OMHE5dVZJejVfelR1clpOMXhERmhuQU1NaFR4dWxxd1YyUWhQU1g0dWxRRjduSGF0VmlYTzh5ZGVjbXUxSkZyeXIxOGkxeTZqM1YwTXhhQnNKZEIwZlRSQkN6THlhNkNCaFZhUnVkODFUSWxwRnhOelJzbEVreGNrekNUZGpiVDhn?oc=5",
-   "p": "André"
-  }
- },
+ "fora": {},
  "fotos": {
   "ara": [
    "Foto oficial",
@@ -1238,6 +1463,16 @@
    "Foto oficial",
    "São Paulo",
    "https://www.saopaulofc.net/esporte/futebol-masculino-profissional/"
+  ],
+  "rod": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/11/vasco-encaminha-contratacao-de-lucas-rodrigues-volante-do-goias.ghtml"
+  ],
+  "rau": [
+   "Foto oficial",
+   "Corinthians",
+   "https://www.corinthians.com.br/futebol/profissional/elenco"
   ]
  }
 }

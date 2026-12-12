@@ -1,69 +1,72 @@
-Rodada de 11/12/2026, 05:32:33
+Rodada de 11/12/2026, 23:27:44
 
-Coleta: 61 de 61 feeds responderam, 2233 itens.
+Coleta: 61 de 61 feeds responderam, 2234 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 122 manchetes de mercado em fonte confiável. Fora: 620 antigas, 1071 já vistas, 214 de fonte não confiável, 139 sem relação com negociação.
-+ ATUALIZA  Carlos Vinícius → Vasco [acerto] Gazeta Esportiva: "Acertado com o Vasco, Carlos Vinícius publica post de adeus ao Grêmio"
-+ ATUALIZA  Pedro Morisco → Napoli [acerto] Super Rádio Tupi: "Napoli avança para contratar Pedro Morisco e prepara acordo até 2032"
-+ ATUALIZA  Henry Mosquera → Vasco [negociação] Jogada10: "Vasco avança pela contratação de Henry Mosquera, do Bragantino"
-+ ATUALIZA  Everton Cebolinha → Vasco [sondagem] NetVasco: "Vasco teria oferecido contrato de 2 anos a Everton Cebolinha"
-+ ATUALIZA  Thiaguinho → Juventude [acerto] ge: "Juventude acerta contratação de atacante Thiaguinho, do CRB"
-+ ATUALIZA  Danilo → Palmeiras [negociação] Band: "Botafogo define valor por Danilo, mas Palmeiras tenta negociar"
-+ ATUALIZA  Pedro Morisco → Napoli [negociação] Bem Paraná: "Venda de Morisco para o Napoli avança: contrato, valor recorde e semestre no Brasil"
-+ ATUALIZA  Henry Mosquera → Vasco [negociação] NetVasco: "Vasco acerta salários e tempo de contrato com Henry Mosquera e negocia com o Red Bull Bragantino"
-+ ATUALIZA  Fabrício Bruno → Vasco [sondagem] Coluna do Fla: "Vasco sonha com contratação de Fabrício Bruno, ex-Flamengo"
-+ ATUALIZA  Henry Mosquera → Vasco [negociação] Terra: "Vasco avança pela contratação de Henry Mosquera, do Bragantino"
-+ ATUALIZA  Amuzu → Vasco [negociação] NetVasco: "Grêmio ofereceu a Amuzu, especulado no Vasco, redução de 20% no salário, para cerca R$ 650 mil"
-… AGUARDA  Gabriel Bontempo: Santos → Corinthians: só jornalcruzeiro.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Jemmes: Fluminense → São Paulo: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Artur: São Paulo → Botafogo: só odia.ig.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Lucas Rodrigues: Vitória → Vasco: sem foto do jogador ainda.
+Filtro: 147 manchetes de mercado em fonte confiável. Fora: 640 antigas, 796 já vistas, 362 de fonte não confiável, 190 sem relação com negociação.
++ ATUALIZA  Raphael Veiga → Palmeiras [negociação] ge: "Abel diz que Veiga voltará, pede atenção com Mamelodi e elogia Palmeiras: "Foi ao limite""
++ ATUALIZA  Paulo Henrique Ganso → Santos [acerto] Gazeta Esportiva: "Fluminense anuncia saída de Ganso, que pode retornar ao Santos em 2027"
++ ATUALIZA  Henry Mosquera → Vasco [acerto] Super Rádio Tupi: "Vasco fica perto de contratar Henry Mosquera por R$ 28 milhões; empresário confirma desejo do atacante"
++ ATUALIZA  Henry Mosquera → Vasco [acerto] Rádio Itatiaia: "Vasco se acerta com Mosquera e negocia termos com RB Bragantino por reforço"
++ ATUALIZA  Henry Mosquera → Vasco [acerto] NetVasco: "Vasco e Red Bull Bragantino chegam a acordo verbal por Mosquera"
++ ATUALIZA  Vitinho → Cruzeiro [sondagem] Bolavip: "Botafogo não pretende dificultar saída de Vitinho, alvo do Cruzeiro"
++ ATUALIZA  Bruno Rodrigues → Cruzeiro [negociação] ESPN: "Cruzeiro negocia permanência de Bruno Rodrigues com o Palmeiras"
+↺ VOLTA AO SITE André → Napoli: notícia nova em Placar.
++ ATUALIZA  André → Napoli [acerto] Placar: "Corinthians tem ‘acordo de cavalheiros’ com Napoli e ameaça ir à Justiça por André"
++ ATUALIZA  Bruno Gomes → Palmeiras [sondagem] Terra: "Internacional define valor para negociar Bruno Gomes; Palmeiras estuda proposta"
++ ATUALIZA  Martinelli → Palmeiras [sondagem] ESPN: "Palmeiras intensifica contatos e reforça interesse em Martinelli para 2027"
++ ATUALIZA  Yuri Alberto → Flamengo [negociação] Terra: "Flamengo avança por Yuri Alberto após saída do Corinthians"
++ ATUALIZA  Martinelli → Palmeiras [negociação] Terra: "Palmeiras intensifica conversas por Martinelli, do Fluminense"
+★ NOVA      Lucas Rodrigues: Vitória → Vasco [acerto] 8 fontes: "Vasco avança por Lucas Rodrigues com proposta milionária e empréstimos"
+★ NOVA      Pedro Raul: Corinthians → Vila Nova [sondagem] 4 fontes: "Vila Nova deseja a contratação de Pedro Raul, do Corinthians"
+… AGUARDA  Lucas Barbosa: Bragantino → Palmeiras: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Tiago Volpi: Bragantino → Vasco: só placar.com.br noticiou; espero uma segunda fonte.
-★ NOVA      Danielzinho: São Paulo → Athletico-PR [negociação] 1 fonte: "Athletico-PR faz consulta por Danielzinho do São Paulo"
 … AGUARDA  Ângelo: Al-Nassr → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Artur: São Paulo → Botafogo: só odia.ig.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Santos: Athletico-PR → Santos: só bandab.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Alan Patrick: Internacional → Fluminense: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-79 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Credor do Corinthians pede que Fifa seja avisada de interferência da Justiça em transfer ban"
-   (sem clube de origem) ge: "Massis assinará ofício para Portugal Gouvêa iniciar transição oficial no São Paulo"
-   (sem clube de destino) Gazeta Esportiva: "Cruzeiro anuncia saída do lateral Fagner"
-   (sem clube de destino) Gazeta Esportiva: "Aston Martin anuncia Jonathan Wheatley como diretor para temporada 2027 da F1"
-   (não identifiquei o jogador) Gazeta Esportiva: "Osasco vence e vai à semi do Mundial; Sesi Bauru perde, mas também avança"
-   (não identifiquei o jogador) UmDois Esportes: "Paraná Clube acerta com ex-Flamengo e amplia pacotão para 2027"
-   (não identifiquei o jogador) Lance!: "Vasco faz sondagem por jogador do Corinthians, em meio a pedido de rescisão"
-   (não identifiquei o jogador) Rádio Itatiaia: "Mercado da bola do Palmeiras para 2027: reforços, saídas e negociações do clube"
-   (não identifiquei o jogador) Lance!: "Com ex-jogadores de Flamengo e Botafogo, Mirassol anuncia barca com oito saídas para 2027"
-   (não identifiquei o jogador) Lance!: "Furia Novorizontino confirma interesse em destaque do Náutico revelado pelo Palmeiras"
-   (não identifiquei o jogador) Furacao.com: "A pedido de Odair, Athletico-PR mira zagueiro de R$ 22 milhões"
-   (não identifiquei o jogador) Rádio Itatiaia: "Atacante ex-Atlético fica livre no mercado e deve assinar com clube do Peru, diz jornal"
-   (sem clube de destino) ge: "CRB contrata lateral Léo Maia, ex-Figuerense"
-   (não identifiquei o jogador) Terra: "Rival do Palmeiras na semifinal contrata veterano atacante em Mundiais"
-   (não identifiquei o jogador) Terra: "Vasco aumenta proposta e se aproxima de contratação"
-   (não identifiquei o jogador) UOL: "Vasco oferece R$ 28 milhões e dois jogadores por volante revelação do Goiás"
-   (sem clube de origem) UOL: "São Paulo fecha acordo com Rafael Guanaes para comandar time em 2027"
-   (não identifiquei o jogador) Terra: "Vasco estabelece estratégia para contratar companheiro de Messi"
-   (não identifiquei o jogador) Terra: "Santos encaminha contratação de campeão da Eurocopa"
-   (não identifiquei o jogador) ESPN: "Vasco faz acordo verbal e deve fechar com atacante do RB Bragantino para 2027"
-   (assunto de técnico, dirigente ou fora de campo) UmDois Esportes: "Ceará anuncia pacote de reforços para o técnico Alex com bicampeão da Série B e ex-Operário"
-   (sem clube de destino) Jogada10: "Martinelli entra na mira de europeus, mas Fluminense veta saída"
-   (não identifiquei o jogador) CNN Brasil: "Lenda da Seleção Brasileira, Cristiane desperta interesse do Cruzeiro"
-   (sem clube de origem) NetVasco: "Atlético-MG não faz contato por Rodrigo Caetano e Vasco segue como principal interessado"
-   (sem clube de origem) Portal Salvador FM: "Vitória monitora Marcelinho, lateral do Remo"
-   (assunto de técnico, dirigente ou fora de campo) Arena Rubro-Negra: "De saída do Vitória, Lucas Silva é alvo de time paulista para 2027 - Arena Rubro-Negra"
-   (sem clube de destino) UOL: "Clube russo faz proposta de R$ 92 milhões por Carrascal, do Flamengo"
-   (não identifiquei o jogador) UOL: "Governo e Congresso acertam corte menor em emendas em PEC do ajuste, mas votação é adiada"
-   (sem clube de destino) Jogada10: "Juventus e Roma fazem sondagem por Samuel Lino, do Flamengo"
+95 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Atlético-MG assina acordo de R$ 271 milhões com a PGFN e coloca Cidade do Galo como garantia"
+   (assunto de técnico, dirigente ou fora de campo) ge: "Técnico do Mamelodi quer camisa de Evangelista e elogia Palmeiras: "Não tem muitas fraquezas""
+   (assunto de técnico, dirigente ou fora de campo) ge: "Flamengo anuncia contratações do técnico Joaquín Papa e do coordenador Eduardo Barroca"
+   (sem clube de destino) ge: "Kaio César recebe propostas de clubes europeus em meio à indefinição com o Corinthians"
+   (sem clube de origem) ge: "Fluminense anuncia saída de Ganso"
+   (sem clube de origem) ge: "Palmeiras acerta a venda de Micael para o Inter Miami, dos Estados Unidos"
+   (não identifiquei o jogador) ge: "São Paulo contrata empresa de headhunter para escolher CEO e diretores"
+   (assunto de técnico, dirigente ou fora de campo) ge: "Flamengo costurou acordo rápido com Joaquín Papa, trará auxiliares e espera técnico no Rio para assinar"
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "“Sofredor de Carteirinha”: Íbis lança programa inédito de sócio-torcedor e quer atrair até rivais"
+   (sem clube de origem) Gazeta Esportiva: "Ex-Flamengo, meia Carlos Alcaraz entra na mira do Vasco para 2027"
+   (não identifiquei o jogador) Gazeta Esportiva: "Palmeiras treina de olho na semifinal contra o Mamelodi Sundowns"
+   (não identifiquei o jogador) Gazeta Esportiva: "São Paulo firma novo acordo e assegura gestão do CT da Barra Funda por 20 anos"
+   (não identifiquei o jogador) Gazeta Esportiva: "Goleiro francês Hugo Lloris, campeão mundial em 2018, anuncia aposentadoria"
+   (não identifiquei o jogador) Gazeta Esportiva: "No radar de clubes paulistas, Rodrigo Caetano e Cícero Souza deixam a CBF"
+   (não identifiquei o jogador) Gazeta Esportiva: "Presidente do Cuiabá acusa Textor de prejudicar negociações entre clubes brasileiros e MLS"
+   (não identifiquei o jogador) O Dia: "Vasco chega a acordo verbal por atacante de time da Série A"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Flamengo dispensa atacante e Vasco encaminha contratação de atacante"
+   (não identifiquei o jogador) Correio do Povo: "Racing faz proposta por atacante do Grêmio"
+   (não identifiquei o jogador) A Tarde: "Bahia demonstra interesse em meio-campista de clube da Série A"
+   (sem clube de destino) ge: "Princesa do Solimões anuncia retorno de Jonas Moreira e contratação de Jackson Pereira para 2027"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Abel Ferreira confirma 1º reforço do Palmeiras para 2027; Santos acerta saída"
+   (não identifiquei o jogador) Banda B: "Coritiba pode perder atacante e negocia chegada de argentino do Vasco"
+   (sem clube de destino) ge: "Cruzeiro-AL contrata o atacante Argentino"
+   (não identifiquei o jogador) Terra: "São Paulo busca acerto com zagueiro do Fluminense"
+   (não identifiquei o jogador) Terra: "Vasco Encaminha Contratação Milionária de Jovem Volante Que Despertou Interesse do Flamengo"
+   (sem clube de destino) UOL: "Mirassol anuncia permanência de Reinaldo para 2027"
+   (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série B anuncia contratação de multicampeão pelo Palmeiras"
+   (não identifiquei o jogador) GZH: "Juventude demonstra interesse em meia que atuou por Santos e São Paulo"
+   (não identifiquei o jogador) Terra: "Palmeiras intensifica conversas para contratar volante do Fluminense"
    (não identifiquei o jogador) ge: "Paraná avança na montagem do elenco com volante do Bragantino"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Vasco tenta contratar ex-Flamengo; Botafogo acerta transferência"
-   (não identifiquei o jogador) O Dia: "Boca Juniors faz sondagem pela contratação de atacante do Flamengo"
-   (não identifiquei o jogador) Banda B: "Athletico mira reforços estrangeiros, mas terá novo desafio com regra do Brasileirão"
-   (sem clube de destino) Jornal Cruzeiro do Sul: "Cruzeiro aceita proposta de R$ 216 milhões para vender Kaio Jorge"
-   (sem clube de destino) O Dia: "Após rejeitar proposta saudita, Vasco quer renovar com Thiago Mendes"
-   (não identifiquei o jogador) UOL: "Destaque no Toluca, Helinho já teve proposta de R$ 85 milhões recusada"
-   (não identifiquei o jogador) UmDois Esportes: "Coritiba retoma interesse em volante com passagem pelo futebol europeu"
-   (sem clube de destino) ge: "Volta Redonda anuncia contratação do atacante Luiz Filipe, ex-Athletic"
-   (não identifiquei o jogador) Gazeta Esportiva: "Ex-Cruzeiro é oficializado como reforço de time europeu"
-   (sem clube de origem) ge: "Paranavaí contrata atacante Éberth, ex-Coritiba, para 2027"
+   (sem clube de destino) UOL: "Remo anuncia contratação de Eduardo Baptista após rebaixamento com o Inter"
+   (sem clube de destino) ge: "Avaí fecha com Bernardo Franco para comandar a equipe em 2027"
+   (sem clube de destino) ge: "Juventude acerta com goleiro Jandrei e chega a 10 renovações do elenco do acesso"
+   (sem clube de destino) Vasco Notícias: "Vasco tem dois laterais no radar em caso de saída de Paulo Henrique"
+   (sem clube de destino) ge: "Goiás encaminha contratação do diretor de futebol Lucas Drubscky"
+   (sem clube de destino) ge: "Portuguesa anuncia Caíque Calito para reforçar o ataque"
+   (não identifiquei o jogador) UmDois Esportes: "Paraná Clube acerta com ex-Flamengo e amplia pacotão para 2027"
+   (não identifiquei o jogador) ge: ""Proposta do Arsenal por Breno Sales balança o Vasco", diz Bruno Murito"
+   (não identifiquei o jogador) Furacao.com: "A pedido de Odair, Athletico-PR mira zagueiro de R$ 22 milhões"
+   (sem clube de destino) ge: "CRB contrata lateral Léo Maia, ex-Figuerense"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (13), galaticosonline.com (10), supervasco.com (9), brasileirao.com.br (8), ogol.com.br (7), futebolinterior.com.br (5), tufutbolero.com (5), opopular.com.br (5), tnsul.com (4), bahianoticias.com.br (4), jornalopiniao.net (4), tvsimbrasil.com.br (4), fatopaulista.com.br (3), diariodopeixe.com.br (3), netflu.com.br (3), sucessofm.com (3), futebolnews.com.br (3), tmc.com.br (2), soutigrao.com (2), tvfoco.uai.com.br (2), bahiaeconomica.com.br (2), diariodegoias.com.br (2), vavel.com (2), remistas.com.br (2), bh24horas.com.br (2)
+Fontes fora da lista de confiáveis (ignoradas): supervasco.com (14), esporte.ig.com.br (13), galaticosonline.com (11), tufutbolero.com (11), tvfoco.uai.com.br (10), futebolinterior.com.br (7), bahiaeconomica.com.br (6), netfla.com.br (6), netflu.com.br (6), m.supervasco.com (5), netlusa.com.br (5), vascaino.net (5), explosaotricolor.com.br (5), bahiacomenta.com.br (5), spfc.net (4), bnews.com.br (4), bahianoticias.com.br (4), somosfanaticos.fans (4), esportenewsmundo.com.br (4), gremionews.com.br (4), tribunahoje.com (3), brasileirao.com.br (3), diarioceleste.com.br (3), zeiro.com.br (3), jornalmassa.com.br (3)
 
-Resultado: 1 negociações novas, 11 atualizações, 0 retiradas, 6 aguardando.
+Resultado: 2 negociações novas, 12 atualizações, 0 retiradas, 6 aguardando.
