@@ -1,5 +1,5 @@
 {
- "now": 1797147215828,
+ "now": 1797205599423,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1193,6 +1193,13 @@
      "st": 0,
      "t": "Vasco tem interesse em Fabrício Bruno, do Cruzeiro.",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVdfNjVHYUUzTi0yeXlOaFdBQ0VVMWs1UFc2eHFoZHlybURPQnhnQ0xzQzhxTll2SDNxbUVLckZNcVRUOHZwSU44LU9YYTVBM1VOQUdpcHpMcy1DOUFhM3JiOGkyQTAyMk1fUzJ1aFBmeVFxLWFTSE45NjRkTzNLUWsxNUp2eWdfMTlib0JwLTBzOUFO?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797114180000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Fabrício Bruno, do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUDRLTkVnMFVpSmlyWjAzYnhCNzZBYkNVaS1qazc5QnJoTWU1UHFnVnBzRDJoSkI4akdDblRsekNpZnBWZ3VpU3pyR3dMOHBxTXo2RnVsZkZFMDQzS3Z4YWFKaU5DeklxWWlnUXRVc01hcW9HZzk1VmRWTFd1d3RweV9hMmNRU2tXLVEyUklJYXFuRmdwM19wdnZ4N3B3Q2o4bFpTYkUtS09NemdwZTMxS3h2cWZXQ2JfdUcteW5EeVZjV3o3RFFDS2hlTnBCajN5LWRLV3Z4YmRFaWxyTXZFaHRINlI?oc=5"
     }
    ]
   },
@@ -1456,11 +1463,59 @@
      "st": 1,
      "t": "Vila Nova negocia a contratação de Pedro Raul, do Corinthians. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaFhMSzkxYUZvSHJrLUpFR3NEQkkyRzJpYTFJdUZLR1FTbVhZQUVWNlF6LVpBWG9YTDk2dXhUX2RyQmpRNlRFWVZoaHdGQ0YzRTA5ei14NW9LQ0swRDVDaldzUFBQcFJ3c2otYUZMZlVUQ2stRjAxTnpfeC1QMkx1ZmpWX3BiblNyenNlUVlkSS1CWmdLYjcwNHYzR3FiYVRscllKQXU5azJhamF1dG9NM0FPWFJwY2lHYUh0X1VfR1lpS0lZWVU1ZktoQllSRXF4MDdCbHpDZzVLRmdBMDJtVXdDbzUwRE9uaEZBSnV6VzM0SV9P?oc=5"
+    },
+    {
+     "h": "maisgoias.com.br",
+     "d": 1797182168000,
+     "st": 0,
+     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ29lZHkybXp6eW8wc29BNl9BWG14SlJLUkYtbTlyNmdYYmV0Ri1TQ1ZXbmZxTVlYckhQdnB4OG05cHg4RW9SN2R6OFdIZEEtdlVqdWhLUU50SEljbTk4SmtHNmZ0dC1hSnR0NGZHZHNySkpIanhzdV9iTW4xR2FsaTFTdkMyOEd3WU5EVWZQUVRIbnE3M0VDMk9VWW1kTnZMcEhRdHFRWVZwcVF5NHU1MHJDejNWdEo0M0JfYU9YNnA0bTdEb2g3NkQtdEd5WFpjdHdzVDJn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "gab>san",
+   "k": "gab",
+   "to": "san",
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797035329000,
+     "st": 2,
+     "t": "Santos encaminha o acerto com Gabigol, do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NQXhmOURzOWg2OVJwLVpkcTB0RENqdC1WRHBiVXJSQnVfOWpUMjlISllJU1BzU19wQmc3QzAxTk9QQ2V0S1RXSTJfbEJzWHAyc1BCb2tCVHNCQkNnRTJ4ZVVDSmNiUUd1WFg5YTA5cFROeF93eXFMcg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "jai>flu",
+   "k": "jai",
+   "to": "flu",
+   "novo": {
+    "p": "Jair",
+    "pos": "Volante",
+    "fr": "vas",
+    "to": "flu"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797143100000,
+     "st": 0,
+     "t": "Fluminense tem interesse em Jair, do Vasco.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-perde-jair-e-fluminense-mira-volante-no-mercado,c6fb2b253f365225c0642bc5e6a46c35ixbm5mlz.html"
     }
    ]
   }
  ],
- "fora": {},
+ "fora": {
+  "yur>fla": {
+   "d": 1797186960000,
+   "h": "terra.com.br",
+   "u": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdURaa05kcjJNZjRmV2Q4LWxzUzlTbDBubVdKM1h0UFZhVmxxaGY0SDI3dFhzOWdTZ3ZGd1FYei1SWXRSVUNWN1hMRllhaDkxMnhwVEdPUnpINGZpQ2FJVUZuQjMxR2k2UUVJN1RrSzRhMW9NbUN0NGZDOWtwd2FpNW4wZk8xTFBTNmJoNWVHTmRHLTh1MllSbmxTakNKX0d2RTVCc3p2aF93MThOcnd4TS03dE9wclpYS1lJRnZSR19udEU1THNvZEtTWUdwbi0wcW1GZURBbXRvN0R1WEZqemtEeHgwaER0LW43Zk9reV9mWUYzeW8tNW03dzJVdk1MMzV2TmJNcHppYVY1dkdsZGozejNrNlRNYnF2c3RHTVlTYWpLWFJXQi05enNjYmM?oc=5",
+   "p": "Yuri Alberto"
+  }
+ },
  "fotos": {
   "ara": [
    "Foto oficial",
