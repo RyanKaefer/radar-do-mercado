@@ -1,5 +1,5 @@
 {
- "now": 1797205599423,
+ "now": 1797256782040,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -261,6 +261,24 @@
    "net": "Portal",
    "url": "https://r7.com/",
    "c": "#475569"
+  },
+  "nossopalestra.com.br": {
+   "h": "nossopalestra.com.br",
+   "n": "Nosso Palestra",
+   "w": 20,
+   "role": "Site de notícias do Palmeiras",
+   "net": "Portal",
+   "url": "https://nossopalestra.com.br/",
+   "c": "#15803d"
+  },
+  "futebolbaiano.com.br": {
+   "h": "futebolbaiano.com.br",
+   "n": "Futebol Baiano",
+   "w": 20,
+   "role": "Site de futebol da Bahia",
+   "net": "Portal",
+   "c": "#b45309",
+   "url": "https://futebolbaiano.com.br/"
   }
  },
  "neg": [
@@ -296,6 +314,27 @@
      "st": 1,
      "t": "Palmeiras negocia a contratação de Danilo, do Botafogo.",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdVB3RXV3VDE5Y3A4UEp4RWNXenBTRVVKMGNiUkRNUzlDTXZESkZPZUVOb0lxQ3ctY2tpRmdBOEc2aF9MT3N2OHU3NTlicDgzY2dNSFFIY1BzZTZnc0l2aldnRzRIVjRvaG5tYkEzdG82ZWFvVlotUmZ5OGdCRC0wTFhHVUZld25OSFpTSmZiakVqREVDUWdzdy1saWNUSmZYT0xLV0dBUkZqU2tUUUhBeDBKRXMtQ1EwRXc?oc=5"
+    },
+    {
+     "h": "nossopalestra.com.br",
+     "d": 1797246744000,
+     "st": 2,
+     "t": "Palmeiras encaminha o acerto com Danilo, do Botafogo. Valor citado: € 20 mi.",
+     "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYk9aZUJteVUwY0NIS21renFfTjAySU90eC1tWmUzeTNpMHphdXkyNE5GcjdydXMzU1I5OGJaelR5VmpORUdvZ1RqMWtNY2k3R1RPZzdVbDlhTXZaWnJlWEVqY0pRRk1RWDdscEx5TVVaaHhVaDVFUWV6dlZUbGxkclFPVzl5dVhGajNyQXp4dmdDVjM2SmlGd2pzTVdzQkNuQUF2OExkMEI3NElNdGlsaC1wVlpreGdTMGdydE9HZllUSVZaUHZrd2xVd1lQak1m?oc=5"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1797251032000,
+     "st": 2,
+     "t": "Palmeiras encaminha o acerto com Danilo, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMUdpQ3d4NlpMaG5kVDZjYWxBbzB5UjE2ZXAyT05lRjBzLTZWLUVaQU44X0lHb3ZFVVdQXzFJS0JlSDhQM1JSdmdWbDd2NVhKSDhLZ2tKRWRrcHZOSFZfTk5fcjFEaUlOcjZRaGozbF84TElFRXRyUW1JMFBjOTdvbEtKN0wxbzlidVo4dlhmRlkzYkw1UGdoQURFLUxwUDRxZHc?oc=5"
+    },
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1797256373000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Danilo, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMjB6Yko3cnQ0SVlkb3A3b21icTJmTG9WR2VkUUd0bXF0VUtlQTlMSXBWYTlqWUNtR1Y5SDVKQ25ObEgxbWVyeDJyOG9VM0VyX0k4clhWUWVmMlVIaTdHdHB5WXhLYUctZVZMRnRrVXBjYjlqcUhMVHlOZDVybXNQSU9RZzdrMEZUdERzX2laUkdPRUNac3FiR0hzZ0pEMXdmMzVLOHpxU205ZWpkZjhBVmx4RkRTb2xSODlycjBpRWsxb3RsRElzYW9YOW00RmNIakN0bTh0a2Nvb2xkcVprMEpVakRSSjhfVGhwQnJxS0lldw?oc=5"
     }
    ]
   },
@@ -1504,6 +1543,40 @@
      "st": 0,
      "t": "Fluminense tem interesse em Jair, do Vasco.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-perde-jair-e-fluminense-mira-volante-no-mercado,c6fb2b253f365225c0642bc5e6a46c35ixbm5mlz.html"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1797237000000,
+     "st": 0,
+     "t": "Fluminense tem interesse em Jair, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVZNZXRvYUhNcTZlbTZZbEdNUHVwMUk2LUtQZkcwa1hBWGhUSXVuYTFyRnlsdEJrWHdVeWY1X0F5aVYwOEw0ckw4ZnJHMFhHLWtTLS1Cd1FwX1gxNVRxWDFQVnd2c1ViWFh4dFYzNVNpTjIwdTR2M2NacmFBNGtsTC1BSjlueWJRSmVOdTRhSW44SDZIZFdMbmRHaEhMcUdmbDBUSVJHblhtdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ter>vit",
+   "k": "ter",
+   "to": "vit",
+   "novo": {
+    "p": "Carlos Terán",
+    "pos": "Zagueiro",
+    "fr": "cap",
+    "to": "vit"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797241976000,
+     "st": 2,
+     "t": "Vitória encaminha o acerto com Carlos Terán, do Athletico-PR.",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVzBGaEV4a1JGeXBLVXFmcm0xalNHdnRhTjZ2YkUyS2c1ekpremppMmxlM0ZKWURtaE9ZeHNmVjBGN1VJOHRxSy0xMGlHZjB1Y2lEeURDSlkzQmFUR0M2QTd0OVFUMHdHZ2VXUzYta2o0dFFIU0Y0QkpRSDNVMWpKa2xadHlaa1pyYzlIZDJ5RndrWVRiZm5MaEdlVk1hdXltSFFYYXZ1TdIBtgFBVV95cUxNMXY3R1Z5em13YTJCbm0tNjhZRHlqeGZqS0hFMzY1TVpSX29FVWlCRU9YS1BEdkJ0UW5Qdnp4aFQ3UTM0OFpDZDJVR1dOd29iQ2ZmcElFOUZfZldKNkxWSEkxbkhtY2ZRU3dWNk1SaThRTktjNUFYWFl0QkFrR3lCX1dXRkhqYlBCdEpTNXFNaGNxczVBUnZwYmEzUnJOMU0zYWJjMmc2cWpkU1E3M1NnSzZXZlF5Zw?oc=5"
+    },
+    {
+     "h": "futebolbaiano.com.br",
+     "d": 1797111600000,
+     "st": 2,
+     "t": "Vitória encaminha o acerto com Carlos Terán, do Athletico-PR.",
+     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHFNdFBlN0hwcUxlSUR4ckhvNFRBSTN6RmxyQTdueTdlM21JcHotT25PNUNWUVJiWVQ3Zzd6SHZGYWg3aUR4aDdfTU1faThZbTZpUVNHYzBscXJGeU9sVjdiSFdMazR2SlBpMUhKR2NIdGdmNXlnaEd2ZjUydmdtNG5TUVl5dGQwQWQyYkJIdGQ4UnFuaXRCS0hGZFM3eHVsdTBiVXNUaw?oc=5"
     }
    ]
   }
@@ -1591,6 +1664,11 @@
    "Foto oficial",
    "Corinthians",
    "https://www.corinthians.com.br/futebol/profissional/elenco"
+  ],
+  "ter": [
+   "Foto oficial",
+   "Athletico-PR",
+   "https://www.athletico.com.br/equipe/principal/"
   ]
  }
 }
