@@ -1,5 +1,5 @@
 {
- "now": 1797400549280,
+ "now": 1797441137809,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -288,6 +288,24 @@
    "net": "Portal",
    "url": "https://meutimao.com.br/",
    "c": "#0f766e"
+  },
+  "mixvale.com.br": {
+   "h": "mixvale.com.br",
+   "n": "Mixvale",
+   "w": 20,
+   "role": "Portal de notícias",
+   "net": "Portal",
+   "c": "#a16207",
+   "url": "https://www.mixvale.com.br/"
+  },
+  "tnh1.com.br": {
+   "h": "tnh1.com.br",
+   "n": "TNH1",
+   "w": 26,
+   "role": "Portal de notícias de Alagoas",
+   "net": "Portal",
+   "c": "#9333ea",
+   "url": "https://www.tnh1.com.br/"
   }
  },
  "neg": [
@@ -358,6 +376,13 @@
      "st": 0,
      "t": "Palmeiras tem interesse em Danilo, do Botafogo.",
      "u": "https://esportes.r7.com/lance/palmeiras-prepara-nova-proposta-por-danilo-prioridade-para-2027-14122026/"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797399960000,
+     "st": 1,
+     "t": "Palmeiras fez proposta por Danilo, do Botafogo. Valor citado: R$ 92 mi.",
+     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/palmeiras-oferece-romulo-e-mais-r-92-milhoes-ao-botafogo-por-danilo.ghtm"
     }
    ]
   },
@@ -456,6 +481,13 @@
      "st": 1,
      "t": "Napoli negocia a contratação de André, do Corinthians.",
      "u": "https://www.meutimao.com.br/noticias-do-corinthians/546138/napoli-retoma-negociacoes-com-o-corinthians-por-andre-luiz-diz-jornalista-italiano"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1797283711000,
+     "st": 1,
+     "t": "Napoli fez proposta por André, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZDBDbk40Y1huWnN4OGtZc0RCM1JRbWVvcEhrUHd0d0VrYkRGb1ZtS25rUHp4Sld1S2xjU0ZFU2hoV3V2WmJ3MlR3Rk50TXg0T3dVYlNJeGF1RjByYy1LX05VbTc5VnFkOHN3TVppMl9oWFQxMHlabTc1eGVKZWVfbFFNYU1HQlhvc1Ita1dSNm8tbERRWWoxNjdaYlA3ckhYbFFKMTVJczVubmvSAbABQVVfeXFMTm05QXdnbFdHMVVkUjlZYk1JWG1nQXBJV1U2eVZJQUFFc3lDRFNnLWpESkdNbWxlOTdLVVQtNkxYZy1WMGU2eVZjQXRzenhrenk0T0FIcUMzWmU4Z1pYYVF4MTQzSVNYeVRBYjZFb2c2aUoxZE1yOU5uS1FpRkQxa3hORm9WdlNrRHQtNkdxdEF5aTlNRVNTcGNlM2M0OHhyUWpHM1R5SnNZcDhxTHBhZWI?oc=5"
     }
    ]
   },
@@ -722,6 +754,13 @@
      "st": 2,
      "t": "Juventude encaminha o acerto com Thiaguinho, do CRB.",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOFRMa2VHVjFmdk51ajYxcmVXSmFjMDNRSVdVSDZyVjhGbFdBeFVkd2RYZFBmTHlpSmV4MEVqS3Zac2JHUWRXVGJUcWxlaFpEOUhjaU9LcXhOM1hvQjAzSldMNzJEaUcwX2d2dzRCek5tc01PT0JzQm1fMnctTldfdXQ4Y1RQMndrSlpNMUYtMDhmcFVtR1NuN3lCY0VjdVAxN3hZSmM1c21fZDFLYWV6NUl1OXlIQkdEUWtfbHpneHlPMUdVMTE4bmdLWdIB2gFBVV95cUxONlJMSHFfRTdLVmdlSzQwMjB4a1R5VE5ONk9wYlN2UVdLcUdXRURGTVVnNUhpVnJtOUFURWtqZmtHZ0ZGa1hIY2lIYzhHd3kwQUdFdTU3NHFLTEFMaWtmbUdsUHU3MmV5N1hfaGVmelFUaFZUTkpYek5hcUFmTlNmVmFxN2RnREU1TUt4a2RLeHM3WWZTcVhyVmt0NnhBcld3SG1SYmI0WGl2cC1STGdsX2ZibnQyaGw0bG5GYUk2TmE1dVhULVRxdEV3UEpZc2oteC1UaXQ2b01ZZw?oc=5"
+    },
+    {
+     "h": "tnh1.com.br",
+     "d": 1797369935000,
+     "st": 1,
+     "t": "Juventude negocia a contratação de Thiaguinho, do CRB.",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGF0ZEI5cnN3anMwbFIyeWpKb2FVQkhFOWxCb2dPSUxqbXVCUVFiVUgzdkRRaFNuaV9YUnk5ZXgwazlXVlQ3S0ttZ1NOM0dpelBxZFFuMkJoanByajJCUXh2VlJDYkc1VXkwc3VUVmQ1TEkzbDVXLTl5dTMtcTRPS1hsUEwwWWlTMlNnM09NeHR1VnpkX1JJUHc4VXVWYjJSQm85cTF3RGlaeEpiTDVUSkdfUFBxMlcyN0FmT1ZUaG5BZ9IBvAFBVV95cUxOd21kNmRUenltX3JEN1VBX0VpNlBzUW5fTGhmVGhaSEl5OHN0ZW5OdkdjLXV2dzgtc0R2RTBseFhuMlZHWjlLR2ptSUk1QUswbmc5Vm43TnlJQ3dfczlhdlVJa25mMmF0UDdPRThZTlBEbWgzS0lFbzRiZTdQMEhoblFBY1lScjdsUzY2RUlEbDIyNDh3YVU5YXNBaGhOa045by1fWHlucURTd1lzTVFrMm55TlJOaTNOeDNWaw?oc=5"
     }
    ]
   },
@@ -1400,6 +1439,13 @@
      "st": 1,
      "t": "Cruzeiro negocia a contratação de Vitinho, do Botafogo.",
      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdVQ2NTRvMGR5S2hQT3pWVkdaY3VwaF9jeEplazk3UVplalFxUEtnYjY2dThmek9lYlIzcy1fY1pxR3J6NDREY3RYMklKeVA3VUk1QnV2TkNYbGdNRXhJUU5CVUt3N2p4aW5oaU5uc2Q0cl9KUno4V0tLSE5SSEU3Q2dvR2xaZUxMQ1FVYW9kQmJoSmozUHYxQV9jQ21PbjRQbVptSUtiV2NnTGlUYWdFSHJ6WllkMExOTENpVk85WV9oOEw4bldEeDFnLVg5WE5GMnpja05lTlZnSHRlbElDSDIwMnF2Z0VzRjRnRg?oc=5"
+    },
+    {
+     "h": "otempo.com.br",
+     "d": 1797340719000,
+     "st": 2,
+     "t": "Cruzeiro encaminha o acerto com Vitinho, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT1lsb2N6Z2l4bGJjckdybVc2RGowcTYyRlVEZTRoYzZTUWZBLXJNMy1EQW1kcWRGbVF2VmgtRi1QYUY1eHVNdWFyQTktVTdtVTVkUkR2YjA2LVBSV3oxdTlDNUJOUDFnRDRiZFhMbzlFUWQ0NnNOdmFSektSd29aeThDTWhzNmlhQVRwN3FGSU9CemNzaHYxREhkdFFILW9KNDAwdU1Fbm1BYldMNnZGUW5JVkdDeTZTc2dRcHNkN042bWRXMUhuREdrM2tfUm5IcGptOFpEMnZUWWFMNXBSUA?oc=5"
     }
    ]
   },
@@ -1428,6 +1474,20 @@
      "st": 0,
      "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWQwVmd0c1NlbWR3eURlMV94WnlWaVptODBQUkNhN1lJNlc5RWR1VVZ1ZG5ZOFdpcDI3WU1oRTBCSFN5SlNuSS1QWlRpSXI0ZXN3VWJTY0YyUHJ6NFlBRGNHMVlBN0w5Rl92Y09NeFdDZDVjNmxhaXhOZm1OS0VQUmE1M1J6MThSLUJWNVVnSE9uZk16VGxMQkpB?oc=5"
+    },
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1797407940000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
+     "u": "https://1news.correiobraziliense.com.br/noticia/916246/esportes/troca-do-palmeiras-com-o-fluminense-ganha-forca-negociacao-por-martinelli-pode-envolver-jogadores-do-verdao-16122026"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797423784000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWMtZThvQkdLZnRzTlk4bnJTNmMybHdzMVJNWG1vYkx6TVdIZGRNZkF1a3dMYnF3QUYyTkx6Nnoyd1pVZUc5QVdrS0s5YzMtM3VRYktKTDA4eE1sQVZUNnd1bWhaRkhkd2RUaUlXbHNXSHdmTlVYazRjS0FkLUlqaFBfQTJMTVZZb01FYzAyU1N5a3N3ZGpCeHp1ZTE1THZJeS1hSmxBVEFUZlVPc2dOM0p5UHk3dw?oc=5"
     }
    ]
   },
@@ -1744,6 +1804,102 @@
      "st": 1,
      "t": "Novorizontino negocia a contratação de Perotti, do Sport.",
      "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-negocia-a-contratacao-do-atacante-perotti-do-sport.ghtml"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797409080000,
+     "st": 3,
+     "t": "Perotti é confirmado como reforço do Novorizontino.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/16/novorizontino-oficializa-a-contratacao-do-atacante-perotti-ex-sport.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "cma>vno",
+   "k": "cma",
+   "to": "vno",
+   "src": [
+    {
+     "h": "boainformacao.com.br",
+     "d": 1797400500000,
+     "st": 3,
+     "t": "César Martins é confirmado como reforço do Vila Nova.",
+     "u": "https://boainformacao.com.br/2026/12/vila-nova-contrata-zagueiro-cesar-martins-para-a-serie/"
+    },
+    {
+     "h": "otempo.com.br",
+     "d": 1797404400000,
+     "st": 3,
+     "t": "César Martins é confirmado como reforço do Vila Nova.",
+     "u": "https://www.otempo.com.br/sports/futebol-nacional/2026/12/16/vila-nova-anuncia-contratacao-do-zagueiro-cesar-martins-ex-flamengo-para-a-serie-a"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797431400000,
+     "st": 3,
+     "t": "César Martins é confirmado como reforço do Vila Nova.",
+     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmlHVF94R19Kd09DYkVfNlc4OGwydFJhcU9KOElESjlUdlpBT0tUbXBEZkJfMDE2b25hSHJVZnJtVG5JdjBLMHN2YVZLOUJrYjJEbkVSZTkzZ3NDNXhRMF9XT0w2aWg2RkE4dW1SY2ozSWJ6bzRTMUhVYXc4dG1OWlZJM2IyRFhfWkExd3F0Q2JLVVNXWktVLUh0clNETWZXRk1WVDIzYVBubkc2OW9JSGRmNG15OXYycFRWdGNZaWdHMXhzUXpUejN5d9IB2gFBVV95cUxOQm9tYVF6NHBWYkVOb3NRcTlYN19rc2xSdWtpVEFvaTBybmY5bk1NcGsxbVJ6MExMSTRjRUlpemgwZ1cxR1ZuV0lMSjFBOC1EeUV1SDF3TXFMRzljMDJUMlJhb2RKb2hZUVRuYk1kSjQyNDUtLS1IM0E4NW9LRUtKbHJmT05OdEJmdDk5ZG5udjZ2LUU4NVZna3Q4WTdBM3lWNG5iMjVHUGhhanQ1ZjA0N05KaEUyQ25OM0dWSUg2XzVTbl9ISGNSdEllVXZTc2NUUUNxNEt6NFhMdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ldn>nov",
+   "k": "ldn",
+   "to": "nov",
+   "src": [
+    {
+     "h": "boainformacao.com.br",
+     "d": 1797350704000,
+     "st": 3,
+     "t": "Léo Naldi é confirmado como reforço do Novorizontino.",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVI5RDVOVEIwSXNqakU3dlZXQmpLU0lOdEVObW9CeFBOTlU5cjJ0YkFLNHJTd2ZnMUJUMnRCWGhSWUgwd3NLd1JXendHY0RZZllnX0ZzWmx0VU9OcG1WX1I0SHZvQkZsNkRWSy1PM1oxR1JhMEJSX3BUeU5SdnBKNzBjbVRKYzgwRVF2U1AtSzhBZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "dud>gre",
+   "k": "dud",
+   "to": "gre",
+   "novo": {
+    "p": "Dudu",
+    "pos": "Atacante",
+    "fr": "cam",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797388200000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Dudu, do Atlético-MG.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-renato-portaluppi-pede-a-contratacao-de-dudu-do-atletico-mg,1f1d54454e88acee17af37f0796fff28rbfnb28i.html"
+    }
+   ]
+  },
+  {
+   "id": "nun>san",
+   "k": "nun",
+   "to": "san",
+   "novo": {
+    "p": "Nuno Moreira",
+    "pos": "Atacante",
+    "fr": "vas",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1797357111000,
+     "st": 1,
+     "t": "Santos negocia a contratação de Nuno Moreira, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFlGVjZ4ZHNxMVVzblNiN3VjVjhyWktjanpTTDlaUDg5ZmdLc1kwVWZwNUpWeHoyRG5pLW1NS0ZkNDR6VTM5ZEo3YzR5aEpFQ1FscmdUeWlPdFdpMk1pbllhbDBuaU9iYUFjWmRRampZc2laV08wc2NQaExQQWNMbXg1V3VPaTNmN19WVTBmN3hScW9mc3NzQzdfRl8xQdIBowFBVV95cUxPRktrVzJmNTVIYm1Nc3Zkb0l1ejM0UzlPY2FlOGRUVTBJbjhfcEh0MkhsdnlfRHVpTzh2cnFUcEF4Zk1NdDR5cV9OVFQ0T1BFRkxsV0FqMVVSekZ1X2VtNElaY1NXQ0diRWJKRVZuZ3JvMGR0ZVd5X0ZlTUdEcWt4SEkxeEFCamNvNjN0M1FkVDdRcDJxdjJnZHI0LW1Md0V0ZlBJ?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1797426000000,
+     "st": 1,
+     "t": "Santos fez proposta por Nuno Moreira, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbURxR2ZUdmVvWTdoN3BpOEVGYkE3ZlZTdW12VlVzdE8zek1KNG4xUkoxeERzVEloZUY3Q0tuc0NmS2c1SVVNNTNVTEJhZTA1QXlVUHlqa3pKN2JoTUZrcThoc0gxeWhOZlR4Zmlqb3pITEhBa3QzUUwwelRzWjhzV3RXYjBNQ0V1WG85NG5WOWdLalk4a1dIZS1GWkpXN09yc1E?oc=5"
     }
    ]
   }
@@ -1754,6 +1910,24 @@
    "h": "terra.com.br",
    "u": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOdURaa05kcjJNZjRmV2Q4LWxzUzlTbDBubVdKM1h0UFZhVmxxaGY0SDI3dFhzOWdTZ3ZGd1FYei1SWXRSVUNWN1hMRllhaDkxMnhwVEdPUnpINGZpQ2FJVUZuQjMxR2k2UUVJN1RrSzRhMW9NbUN0NGZDOWtwd2FpNW4wZk8xTFBTNmJoNWVHTmRHLTh1MllSbmxTakNKX0d2RTVCc3p2aF93MThOcnd4TS03dE9wclpYS1lJRnZSR19udEU1THNvZEtTWUdwbi0wcW1GZURBbXRvN0R1WEZqemtEeHgwaER0LW43Zk9reV9mWUYzeW8tNW03dzJVdk1MMzV2TmJNcHppYVY1dkdsZGozejNrNlRNYnF2c3RHTVlTYWpLWFJXQi05enNjYmM?oc=5",
    "p": "Yuri Alberto"
+  },
+  "gab>san": {
+   "d": 1797408018000,
+   "h": "gazetaesportiva.com",
+   "u": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-quarteto-gabigol-2027/",
+   "p": "Gabigol"
+  },
+  "gan>san": {
+   "d": 1797296700000,
+   "h": "odia.ig.com.br",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnQ1cG1XX3VEUlRMU0doNVlfX0Nxb0J0b1JEMDVHQ3hhSm1LN0lCRGpKRzdIenBqZXQ4RkttOVMxRW1Md1FNSnluc3NTVGFDbnJRQnZnXzFLQllEaGg4X0ZiTzRrbno1bVFVMzRPbFVqXzQteDFNZmFwamVhcnlpdWI0NnJJMFVtclBMbF9CRU8zTXh1am1PaGRNUUdZRmNzdHFGczhkMUF1bDdtbTdR0gG0AUFVX3lxTE5tdUc4azRocjkxMDNvc1UwTWtXSEw5WDJUTkh0bWRkQWQ3ckxsV1U1Q2R4WGNqbmx6dWZZRFVnSDNFYjVXM2c2WmlvdWxBSm9SWTZCbXVCbUVwejR2OS1iQkZSM25IbVByRzlEM3Z0bHE3RWs4Z0F3aEwzU0RyYkxBa3FFZWs5ZF9Dc2JfY205S3BpSElEemxuaExYTDZkUUQzbzdqNnd5TmFYQWtNVFJuN1BzQw?oc=5",
+   "p": "Paulo Henrique Ganso"
+  },
+  "jac>san": {
+   "d": 1797419100000,
+   "h": "umdoisesportes.com.br",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM29PN3lSSTY0ZHZwVjAzSEhLR2pXbG1fNGJHZnJpSmZXZ285alNBZHRDbVVqU0tmbWpDam1uQ0IzZjgtRVYxRWJRZEJzcWM1TTM1TXpMaHVjdkEzNVJobTRraGM4UldTRzBVV3hNQWU4bmpVdjluOTZfRE1NUUFEbW1NWnlic3E0Slc3bk84dVprcGpkVWo5RUgxbWVlUjEyS3lPQg?oc=5",
+   "p": "Jacy"
   }
  },
  "fotos": {
@@ -1846,6 +2020,11 @@
    "Reprodução",
    "ge",
    "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-negocia-a-contratacao-do-atacante-perotti-do-sport.ghtml"
+  ],
+  "nun": [
+   "Foto oficial",
+   "Vasco",
+   "https://vasco.com.br/elenco/profissional-masculino"
   ]
  }
 }
