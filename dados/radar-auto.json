@@ -1,5 +1,5 @@
 {
- "now": 1797441137809,
+ "now": 1797463569270,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1164,6 +1164,13 @@
      "st": 1,
      "t": "Vasco fez proposta por Everton Cebolinha, do Santos.",
      "u": "https://colunadofla.com/2026/12/vasco-faz-proposta-por-everton-cebolinha-ex-flamengo/"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797413700000,
+     "st": 0,
+     "t": "Vasco tem interesse em Everton Cebolinha, do Santos.",
+     "u": "https://odia.ig.com.br/esporte/vasco/2026/12/7332343-vasco-tem-interesse-em-everton-cebolinha-e-disputa-contratacao.html"
     }
    ]
   },
@@ -1811,6 +1818,13 @@
      "st": 3,
      "t": "Perotti é confirmado como reforço do Novorizontino.",
      "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/16/novorizontino-oficializa-a-contratacao-do-atacante-perotti-ex-sport.ghtml"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797441798000,
+     "st": 3,
+     "t": "Perotti é confirmado como reforço do Novorizontino.",
+     "u": "https://www.gazetaesportiva.com/times/gremio-novorizontino/novorizontino-contrata-pedro-perotti-ex-sport/"
     }
    ]
   },
@@ -1839,6 +1853,13 @@
      "st": 3,
      "t": "César Martins é confirmado como reforço do Vila Nova.",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSmlHVF94R19Kd09DYkVfNlc4OGwydFJhcU9KOElESjlUdlpBT0tUbXBEZkJfMDE2b25hSHJVZnJtVG5JdjBLMHN2YVZLOUJrYjJEbkVSZTkzZ3NDNXhRMF9XT0w2aWg2RkE4dW1SY2ozSWJ6bzRTMUhVYXc4dG1OWlZJM2IyRFhfWkExd3F0Q2JLVVNXWktVLUh0clNETWZXRk1WVDIzYVBubkc2OW9JSGRmNG15OXYycFRWdGNZaWdHMXhzUXpUejN5d9IB2gFBVV95cUxOQm9tYVF6NHBWYkVOb3NRcTlYN19rc2xSdWtpVEFvaTBybmY5bk1NcGsxbVJ6MExMSTRjRUlpemgwZ1cxR1ZuV0lMSjFBOC1EeUV1SDF3TXFMRzljMDJUMlJhb2RKb2hZUVRuYk1kSjQyNDUtLS1IM0E4NW9LRUtKbHJmT05OdEJmdDk5ZG5udjZ2LUU4NVZna3Q4WTdBM3lWNG5iMjVHUGhhanQ1ZjA0N05KaEUyQ25OM0dWSUg2XzVTbl9ISGNSdEllVXZTc2NUUUNxNEt6NFhMdw?oc=5"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1797446106000,
+     "st": 3,
+     "t": "César Martins é confirmado como reforço do Vila Nova.",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTdCME91YVB2SUNhVTVvcl9iNEFtT2gzQmpWaHptOUtodC1VZGdQUVdGalZnQndCckhMeGUyRENVT0owRklKWENDWVpyQUVldm1HZllVejRjNWtqS0xCbE83Y0NjZ1FCTzZiZ0phaWhrbWRwRlVKVXZ6UzhDVG5UZE1kQ1RpUEFET3NSa3N6bHM3RS11a05GVHhsQ0NQdXFNN2RFNlRiR3pxNUlTVlE?oc=5"
     }
    ]
   },
@@ -1900,6 +1921,46 @@
      "st": 1,
      "t": "Santos fez proposta por Nuno Moreira, do Vasco.",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbURxR2ZUdmVvWTdoN3BpOEVGYkE3ZlZTdW12VlVzdE8zek1KNG4xUkoxeERzVEloZUY3Q0tuc0NmS2c1SVVNNTNVTEJhZTA1QXlVUHlqa3pKN2JoTUZrcThoc0gxeWhOZlR4Zmlqb3pITEhBa3QzUUwwelRzWjhzV3RXYjBNQ0V1WG85NG5WOWdLalk4a1dIZS1GWkpXN09yc1E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "neg>Internacional (Série B)",
+   "k": "neg",
+   "to": "Internacional (Série B)",
+   "novo": {
+    "p": "Gui Negão",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "Internacional (Série B)"
+   },
+   "src": [
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797455327000,
+     "st": 1,
+     "t": "Internacional negocia a contratação de Gui Negão, do Corinthians. O negócio é por empréstimo.",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/internacional-negocia-gui-negao-corinthians-emprestimo/"
+    }
+   ]
+  },
+  {
+   "id": "pau>pal",
+   "k": "pau",
+   "to": "pal",
+   "novo": {
+    "p": "Caio Paulista",
+    "pos": "Defensor",
+    "fr": "gre",
+    "to": "pal"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797444180000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Caio Paulista, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1hNd1hQSzNpLUpyTElxNGR2QzR2Y0JhLVNTQk51VjNNRFdsY3FWZVVHS1A3Nnh6QXBaNUkzVzBnMGpkcFdNaHYzN3RaVWNiYzI3VUVUZG9lYi0yVFBnNDhPeE1LSF9BUkpBWFdvSW11OTFoUHR3ZjFsWi1oMkJQWUFGYUtXRm52S000ZHpDVVlmeXFSS3IwQm9FVkt3ZjBUOVB6VXo2NHA1ZDVOS1NabDNTa3ZLNHhOcDNLd3RwdWsxcHFSb2Q4d3NiWjNEZ2JYWXZLVlZNdVhUd0xsTmVxR2ZVVQ?oc=5"
     }
    ]
   }
@@ -2025,6 +2086,16 @@
    "Foto oficial",
    "Vasco",
    "https://vasco.com.br/elenco/profissional-masculino"
+  ],
+  "neg": [
+   "Foto oficial",
+   "Corinthians",
+   "https://www.corinthians.com.br/futebol/profissional/elenco"
+  ],
+  "pau": [
+   "Foto oficial",
+   "Grêmio",
+   "https://gremio.net/futebol/profissional"
   ]
  }
 }
