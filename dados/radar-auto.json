@@ -1,5 +1,5 @@
 {
- "now": 1797333953386,
+ "now": 1797400549280,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -279,6 +279,15 @@
    "net": "Portal",
    "c": "#b45309",
    "url": "https://futebolbaiano.com.br/"
+  },
+  "meutimao.com.br": {
+   "h": "meutimao.com.br",
+   "n": "Meu Timão",
+   "w": 20,
+   "role": "Site de notícias do Corinthians",
+   "net": "Portal",
+   "url": "https://meutimao.com.br/",
+   "c": "#0f766e"
   }
  },
  "neg": [
@@ -433,6 +442,20 @@
      "st": 1,
      "t": "Napoli fez proposta por André, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2JCLXFEdVJYV2R0dHpubWVQc29zUGZJck9IRUlSaXM5NE5qTG9mdElmWXJPMldNcjItUG9uLVQ2MTFvWkxwWHJCSjFpdVJzZDMtcFJIUXBhWjh6WThVRW0zdlR2YmNhSlJ4M0N5UnRwcmJtN2JfZzYyYWE1dnI4Y1FtQXlNVDE4Y1ZkMzNVOW0yVHpLZld4SDBlMlVPdFJwWU9qX0dOOE9Bei0xZFBrLTdTVW1ueTlDTWfSAboBQVVfeXFMTnNiQi1xRHVSWFdkdHR6bm1lUHNvc1BmSXJPSEVJUmlzOTROakxvZnRJZllyTzJXTXIyLVBvbi1UNjExb1pMcFhyQkoxaXVSc2QzLXBSSFFwYVo4elk4VUVtM3ZUdmJjYUpSeDNDeVJ0cHJibTdiX2c2MmFhNXZyOGNRbUF5TVQxOGNWZDMzVTltMlR6S2ZXeEgwZTJVT3RScFlPal9HTjhPQXotMWRQay03U1Vtbnk5Q01n?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797356613000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com André, do Corinthians.",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/15/la-coruna-entra-na-disputa-com-napoli-por-andre-corinthians-tem-esperanca-em-acordo.ghtml"
+    },
+    {
+     "h": "meutimao.com.br",
+     "d": 1797359940000,
+     "st": 1,
+     "t": "Napoli negocia a contratação de André, do Corinthians.",
+     "u": "https://www.meutimao.com.br/noticias-do-corinthians/546138/napoli-retoma-negociacoes-com-o-corinthians-por-andre-luiz-diz-jornalista-italiano"
     }
    ]
   },
@@ -1703,6 +1726,26 @@
      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjlJektoNzF1REEzQkxnTURkSGc2UlpJdkN0R1pKQ2ptc01JNUhoSWhsdTB3aHRrY3BTZUczLThPYlpiZ2JMQXYtczBaajA2dkJZZUd5eW1zTG9oTXhtaGhOTXRpTE9zU3oyUHFKTE5lck9lNGlFbXRwSFFBWlJmUm5CWU1IUHlvRUhYbnNqTXh0aEVxOUNRaG4tVnVERzJIOGR4RFg3QWdSQjNtRm1GY0pfdGtQRmE0aERPanVScnJ5UXJuMDlXM3pydUlmNFZDLVZFYUVNT1ktYnVxc2szcjZYYmY3b2tFR29LanQ3Q0RaRTJRaEYxMUtTbmp6eExQanfSAYICQVVfeXFMT045SXpLaDcxdURBM0JMZ01EZEhnNlJaSXZDdEdaSkNqbXNNSTVIaElobHUwd2h0a2NwU2VHMy04T2JaYmdiTEF2LXMwWmowNnZCWWVHeXltc0xvaE14bWhoTk10aUxPc1N6MlBxSkxOZXJPZTRpRW10cEhRQVpSZlJuQllNSFB5b0VIWG5zak14dGhFcTlDUWhuLVZ1REcySDhkeERYN0FnUkIzbUZtRmNKX3RrUEZhNGhET2p1UnJyeVFybjA5VzN6cnVJZjRWQy1WRWFFTU9ZLWJ1cXNrM3I2WGJmN29rRUdvS2p0N0NEWkUyUWhGMTFLU25qenhMUGp3?oc=5"
     }
    ]
+  },
+  {
+   "id": "per>nov",
+   "k": "per",
+   "to": "nov",
+   "novo": {
+    "p": "Perotti",
+    "pos": "Atacante",
+    "fr": "Sport",
+    "to": "nov"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797312120000,
+     "st": 1,
+     "t": "Novorizontino negocia a contratação de Perotti, do Sport.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-negocia-a-contratacao-do-atacante-perotti-do-sport.ghtml"
+    }
+   ]
   }
  ],
  "fora": {
@@ -1798,6 +1841,11 @@
    "Foto oficial",
    "Mirassol",
    "https://mirassolfc.com.br/blogs/elenco"
+  ],
+  "per": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-negocia-a-contratacao-do-atacante-perotti-do-sport.ghtml"
   ]
  }
 }

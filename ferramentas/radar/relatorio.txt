@@ -1,69 +1,61 @@
-Rodada de 15/12/2026, 08:25:53
+Rodada de 16/12/2026, 02:55:49
 
 · Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 49 de 61 feeds responderam, 1553 itens.
+Coleta: 49 de 61 feeds responderam, 1541 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 93 manchetes de mercado em fonte confiável. Fora: 701 antigas, 341 já vistas, 216 de fonte não confiável, 146 sem relação com negociação.
-+ ATUALIZA  Cuiabano → Vasco [acerto] ge: "Vasco acerta valores com clube inglês e avança na compra de Cuiabano"
-+ ATUALIZA  Carlos Terán → Vitória [assinado] Boa Informação: "Vitória contrata zagueiro Carlos Terán do Athletico-PR"
-+ ATUALIZA  Danilo → Palmeiras [sondagem] Lance!: "Palmeiras prepara oferta por Danilo e tem meia do Botafogo como Plano A"
-+ ATUALIZA  Gabigol → Santos [negociação] R7: "Santos ambicioso. Comprará Gabigol. Fez oferta por Claudinho. Sonda Danilo. Direção vê favoritismo no Paulista. O magoado Cuca resolveu ficar. Renovou"
-+ ATUALIZA  Danilo → Palmeiras [sondagem] R7: "Palmeiras prepara nova proposta por Danilo, prioridade para 2027"
-+ ATUALIZA  Jair → Fluminense [sondagem] Bolavip: "Fluminense coloca Jair, do Vasco, na mira para 2027"
-+ ATUALIZA  Carlos Terán → Vitória [assinado] O Tempo: "Vitória fecha contratação do zagueiro colombiano Carlos Terán, ex-Athletico"
-+ ATUALIZA  Claudinho → Santos [negociação] Bolavip: "Santos formaliza proposta de empréstimo por Claudinho, do Al-Sadd"
-+ ATUALIZA  André → Napoli [negociação] Lance!: "Napoli retira proposta por André, e Corinthians busca evitar prejuízo"
-+ ATUALIZA  André → Napoli [negociação] É o Time do Povo: "Napoli retira proposta por André, e Mendonça diz que Corinthians terá de ceder - É o Time do Povo"
-+ ATUALIZA  Vitinho → Cruzeiro [negociação] Rádio Itatiaia: "No radar do Cruzeiro: o que o Botafogo pretende para negociar Vitinho"
-★ NOVA      Carlos Eduardo: Mirassol → Palmeiras [assinado] 1 fonte: "Ex-Palmeiras e Mirassol, Carlos Eduardo é anunciado pela Fúria Novorizontino"
+Filtro: 117 manchetes de mercado em fonte confiável. Fora: 693 antigas, 393 já vistas, 169 de fonte não confiável, 120 sem relação com negociação.
++ ATUALIZA  André → Napoli [acerto] ge: "La Coruña entra na disputa com o Napoli por André; Corinthians tem esperança em acordo"
++ ATUALIZA  André → Napoli [negociação] Meu Timão: "Napoli retoma negociações com o Corinthians por André Luiz, diz jornalista italiano"
 … AGUARDA  Kaio Pantaleão: Botafogo → Vasco: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Tetê: Grêmio → Fluminense: só br.bolavip.com noticiou; espero uma segunda fonte.
-★ NOVA      Carlos Eduardo: Mirassol → Novorizontino [assinado] 2 fontes: "Novorizontino anuncia contratação de Carlos Eduardo, ex-Palmeiras e Mirassol"
+★ NOVA      Perotti: Sport → Novorizontino [negociação] 1 fonte: "Novorizontino negocia a contratação do atacante Perotti, do Sport"
+… AGUARDA  Nuno Moreira: Vasco → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Kike Olivera: Bahia → Grêmio: só sougremio.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fagner: Cruzeiro → Botafogo: só correiobraziliense.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Raniele: Corinthians → Athletico-PR: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-53 manchetes de mercado ficaram de fora por falta de dado:
-   (assunto de técnico, dirigente ou fora de campo) ge: "Corinthians pausa negociação com a Caixa pela dívida da Arena à espera do novo presidente"
-   (sem clube de destino) Gazeta Esportiva: "Viveros é reprovado nos exames médicos do CSKA Moscou e retorna ao Athletico-PR"
-   (sem clube de destino) Gazeta Esportiva: "Ceará anuncia Luan Polli e define programação da pré-temporada para 2027"
-   (não identifiquei o jogador) A Tarde: "Campeão nacional com o Vitória é anunciado por gigante do Nordeste"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atacante do Fluminense é alvo de rivais; Vasco quer goleiro gringo"
-   (não identifiquei o jogador) Rádio Caxias: "Juventude confirma interesse em atacante do Santos"
-   (não identifiquei o jogador) Terra: "Flamengo encaminha contratação de dois reforços para a temporada 2027"
-   (não identifiquei o jogador) O Dia: "Clube da Série A negocia com algoz do Flamengo na Libertadores de 2021"
-   (não identifiquei o jogador) Rádio Itatiaia: "Coritiba acerta com zagueiro da Chapecoense como primeiro reforço para 2027"
-   (não identifiquei o jogador) Terra: "Santos define prioridade no mercado e tenta avançar por reforço europeu"
-   (sem clube de origem) ge: "Novorizontino anuncia contratação do zagueiro Jefferson Maciel, ex-Avaí"
-   (sem clube de destino) Mais Goiás: "Goiás acerta contratação de meia que estava no Avaí"
-   (não identifiquei o jogador) Rádio Itatiaia: "Campeão da Série B, Novorizontino anuncia primeiro reforço para 2027"
-   (sem clube de origem) Boa Informação: "Noroeste contrata lateral Weverton que passou por Bragantino e Ponte Preta"
-   (sem clube de destino) ge: "Noroeste contrata o lateral-direito Weverton, ex-Londrina"
-   (sem clube de origem) Terra: "Novorizontino anuncia contratação de zagueiro com passagens por Botafogo e Ceará"
-   (sem clube de origem) Terra: "Grêmio avança na negociação para renovar contrato com Renato"
-   (não identifiquei o jogador) Rádio Itatiaia: "Clube do Mineiro anuncia 'pacotão' com jogadores de Atlético, América e Cruzeiro"
-   (não identifiquei o jogador) Terra: "Ex-Palmeiras, Deyverson negocia com time da Série A"
-   (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série A anuncia contratação de atacante ex-Palmeiras e Athletico-PR"
-   (sem clube de destino) Terra: "Se vender Vitor Roque, Palmeiras já sabe quem quer contratar"
-   (não identifiquei o jogador) Terra: "Corinthians cogita medida para não jogar a Série B em 2027, aponta jornalista"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atlético-MG acerta saída de volante; Cruzeiro contrata ex-São Paulo"
-   (não identifiquei o jogador) Bolavip: "Vitão entra na mira do Arsenal e Atlético fica de olho em negócio milionário"
-   (não identifiquei o jogador) ge: "Marcílio Dias anuncia lateral-esquerdo ex-Santa Cruz para 2027"
-   (não identifiquei o jogador) Lance!: "Vitória fecha contratação de jogador do Athletico-PR"
-   (não identifiquei o jogador) Terra: "Vasco avança no mercado e mantém negociações por reforços"
-   (não identifiquei o jogador) Banda B: "Coritiba fecha acerto com nova fornecedora de uniformes a partir de 2027"
-   (não identifiquei o jogador) bahia.ba: "Vitória fecha contratação de zagueiro do Athletico-PR"
-   (sem clube de origem) ge: "Vila Nova negocia contratação do atacante Deyverson"
-   (sem clube de destino) Lance!: "Clube promovido à Série A negocia a contratação de Deyverson"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Palmeiras negocia com atleta do Corinthians; Santos negocia com novo camisa 10"
-   (sem clube de destino) Diário do Nordeste: "A pedido de Alex, Ceará acerta com goleiro Luan Polli para 2027"
-   (sem clube de destino) Placar: "Clube da Série A negocia contratação de Deyverson para 2027"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "De última hora, Flamengo tentou chapéu no São Paulo"
-   (não identifiquei o jogador) Lance!: "Ex-Vasco e Santos anuncia saída de clube da Série A e fica livre no mercado"
-   (não identifiquei o jogador) Correio Braziliense: "Pedrinho dá aval e Vasco aceita pagar R$ 30 milhões por atacante destaque do futebol brasileiro"
-   (não identifiquei o jogador) Terra: "Palmeiras mira contratação de atacante de 50 milhões para atender pedido de Abel Ferreira"
-   (não identifiquei o jogador) Bolavip: "Vitinho entra no radar do Atlético-MG e pode deixar o Botafogo"
-   (sem clube de destino) Rádio Itatiaia: "Kevin Viveros reprova em exames médicos no CSKA e retorna ao Athletico-PR"
+83 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Corinthians negocia Ryan Evaristo com a Portuguesa e mantém 20% dos direitos do atacante"
+   (não identifiquei o jogador) ge: "Vasco faz acordo e deve estrear na temporada 2027 em Manaus, pelo Carioca"
+   (não identifiquei o jogador) ge: "Dono do Del Valle revela tentativa de contratar lateral do Atlético-MG e da seleção equatoriana"
+   (sem clube de destino) ge: "Globo fecha acordo para transmissão do Campeonato Mineiro 2027"
+   (assunto de técnico, dirigente ou fora de campo) ge: "De olho no Paulista, Palmeiras vai antecipar reapresentação de grupo de jogadores da base"
+   (sem clube de destino) ge: "Corinthians recorre na Justiça e pede derrubada de liminar concedida a Yuri Alberto"
+   (sem clube de destino) ge: "Nuno Moreira, do Vasco, negocia com Santos Laguna, do México"
+   (sem clube de origem) Gazeta Esportiva: "Corinthians anuncia retorno de André Jorge para comandar área de saúde e performance"
+   (sem clube de destino) Gazeta Esportiva: "Com objetivo de voltar à elite, Inter anuncia contratação de Jair Ventura"
+   (sem clube de destino) Gazeta Esportiva: "Arboleda pede para sair, e São Paulo não deve dificultar rescisão"
+   (não identifiquei o jogador) Gazeta Esportiva: "Rooney pede “limpa” no Manchester United e critica medalhões do elenco"
+   (sem clube de destino) Gazeta Esportiva: "Vitória anuncia saída de Marinho após segunda passagem pelo clube"
+   (sem clube de destino) Gazeta Esportiva: "Comitê Olímpico quer “continuar o diálogo” com União Europeia sobre atletas russos"
+   (não identifiquei o jogador) Lance!: "Renato envia contraproposta e fica perto de renovar com o Grêmio"
+   (não identifiquei o jogador) Rádio Caxias: "Juventude encaminha contratação de atacante de clube da Polônia"
+   (não identifiquei o jogador) Correio: "Aos 31 anos, ex-volante do Bahia negocia com time da Série A para voltar ao futebol brasileiro"
+   (não identifiquei o jogador) Correio Braziliense: "Renato Portaluppi vai gostar: Grêmio parte para cima e deseja contratar zagueiro ex-Flamengo"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Fluminense mira jogador do Corinthians; Santos quer zagueiro de 4 milhões de euros"
+   (sem clube de destino) UOL: "SBT contrata Mara Luquet, ex-comentarista da Globo, para reforçar canal de notícias"
+   (não identifiquei o jogador) Placar: "Vitória avalia contratos e planeja elenco para 2027"
+   (não identifiquei o jogador) Correio Braziliense: "Cruzeiro entra em acordo para contratar titular do Botafogo e agora negocia direto com o clube carioca"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Palmeiras encaminha contratação; Corinthians assina com atacante"
+   (não identifiquei o jogador) R7: "Furia Novorizontino anuncia ex-Palmeiras e zagueiro como primeiros reforços para a Série A de 2027"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "São Paulo negocia saída de zagueiro; Palmeiras escolhe jogador para vender"
+   (não identifiquei o jogador) Rádio Itatiaia: "Atacante ex-Atlético e Palmeiras fica livre no mercado para assinar com clube da Série A"
+   (não identifiquei o jogador) Terra: "FURIA Novorizontino oficializa contratação de zagueiro ex-Goiás para temporada 2027"
+   (não identifiquei o jogador) Rádio Itatiaia: "Clube que estava na Série A anuncia contratação de ex-lateral do Cruzeiro para 2027"
+   (não identifiquei o jogador) CNN Brasil: "Multicampeão pelo Atlético-MG, ex-Chelsea é anunciado por clube da Série C"
+   (não identifiquei o jogador) Correio Braziliense: "Com passagem pela Europa, jogador pode deixar o Atlético-MG; clube confirmou interesse no reforço"
+   (não identifiquei o jogador) Rádio Itatiaia: "Clube do Campeonato Mineiro anuncia contratação de goleiro com passagem pelo Cruzeiro"
+   (assunto de técnico, dirigente ou fora de campo) O Tempo: "Novorizontino anuncia contratação de zagueiro ex-Internacional e Seleção Brasileira de base"
+   (não identifiquei o jogador) Placar: "Coritiba encaminha renovaçãocom líder de assistências do Brasileirão"
+   (assunto de técnico, dirigente ou fora de campo) TNH1: "Internacional anuncia a contratação do técnico Jair Ventura, ex-Vitória"
+   (não identifiquei o jogador) Mais Goiás: "Após não renovar com o Goiás, zagueiro é anunciado pelo Fúria Novorizontino"
+   (sem clube de destino) ge: "Avaí contrata volante Neto Paraíba e atacante Vinícius Barata"
+   (assunto de técnico, dirigente ou fora de campo) GZH: "Executivo de futebol do Juventude atualiza negociações para a vinda de reforços pro clube"
+   (não identifiquei o jogador) Jogada10: "Santos acelera conversas para renovar com “quarteto estrelado”"
+   (não identifiquei o jogador) R7: "Vagner Mancini renova e mira título com Bragantino: 'Expectativas altíssimas'"
+   (assunto de técnico, dirigente ou fora de campo) Rádio Itatiaia: "Técnico do Mirassol, Mozart confirma contratação de zagueiro do Athletico-PR"
+   (sem clube de destino) Coluna do Fla: "Os valores milionários da nova proposta do Besiktas por Léo Pereira, zagueiro do Flamengo"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (8), futebolinterior.com.br (8), bahianoticias.com.br (6), netfla.com.br (6), bnews.com.br (5), noticiasaominuto.com.br (5), bahiaeconomica.com.br (5), tufutbolero.com (5), ogol.com.br (4), atleticomg.net (4), galaticosonline.com (4), supervasco.com (3), spacemoney.com.br (3), noataque.com.br (3), bh24horas.com.br (3), diariodoestadogo.com.br (3), m.dongqiudi.com (3), instagram.com (3), cartacapital.com.br (3), empregosnabahia.com.br (3), brasileirao.com.br (2), leonino.pt (2), caririesporte.com.br (2), temporealrj.com (2), spfc.net (2)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (6), ogol.com.br (6), futebolinterior.com.br (6), jornalopiniao.net (5), tufutbolero.com (5), netfla.com.br (5), brasileirao.com.br (4), instagram.com (4), folhadecuritiba.com.br (4), bahianoticias.com.br (3), pensarpiaui.com (3), paponacolina.com.br (3), noataque.com.br (3), bahiacomenta.com.br (3), atleticomg.net (3), diariodegoias.com.br (2), msn.com (2), tribunadejundiai.com.br (2), spacemoney.com.br (2), diarioceleste.com.br (2), brasilemfolhas.com.br (2), flashscore.pt (2), obairrista.news (2), portaldogremista.com.br (2), tmc.com.br (2)
 
-Resultado: 2 negociações novas, 11 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 1 negociações novas, 2 atualizações, 0 retiradas, 6 aguardando.
