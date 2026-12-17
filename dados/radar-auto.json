@@ -1,5 +1,5 @@
 {
- "now": 1797463569270,
+ "now": 1797486551250,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1894,6 +1894,13 @@
      "st": 1,
      "t": "Grêmio negocia a contratação de Dudu, do Atlético-MG.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-renato-portaluppi-pede-a-contratacao-de-dudu-do-atletico-mg,1f1d54454e88acee17af37f0796fff28rbfnb28i.html"
+    },
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1797472219000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Dudu, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUk04eGg1RzQ4TFFKVHJUOGhVeEQzZlFNY3pDRlh1aFAtWWVZUl9EYWxJb0JRWjVzelNrZGYzNHBmTi10MHR5dkhVMnEzTzJELS1KM2wyYWJZOW5fUWJFWFVtYlJ5NXpvX2RTTXNtUGpUZWM4Y3U3NWt5UTI3bWVUWWRyV1ZibDN4TFR2b0RKVENTaG94OXhqT2ZmQ1FIS1czTDB0NDJZeV91aWRJclFnUHZINVdHN0FyeExGS0ZGdnJUQW1Ncng2MUdqOU9HZlBTVF84MlRVdy1RLXp2WTVKMmVpdHZieFdhekd6cU1ZWnVwSG9XdzFfVlp6eUMtRDUw?oc=5"
     }
    ]
   },
@@ -1961,6 +1968,53 @@
      "st": 1,
      "t": "Palmeiras negocia a contratação de Caio Paulista, do Grêmio.",
      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1hNd1hQSzNpLUpyTElxNGR2QzR2Y0JhLVNTQk51VjNNRFdsY3FWZVVHS1A3Nnh6QXBaNUkzVzBnMGpkcFdNaHYzN3RaVWNiYzI3VUVUZG9lYi0yVFBnNDhPeE1LSF9BUkpBWFdvSW11OTFoUHR3ZjFsWi1oMkJQWUFGYUtXRm52S000ZHpDVVlmeXFSS3IwQm9FVkt3ZjBUOVB6VXo2NHA1ZDVOS1NabDNTa3ZLNHhOcDNLd3RwdWsxcHFSb2Q4d3NiWjNEZ2JYWXZLVlZNdVhUd0xsTmVxR2ZVVQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "pel>mir",
+   "k": "pel",
+   "to": "mir",
+   "novo": {
+    "p": "Léo Pelé",
+    "pos": "Zagueiro",
+    "fr": "cap",
+    "to": "mir"
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1797429600000,
+     "st": 2,
+     "t": "Mirassol encaminha o acerto com Léo Pelé, do Athletico-PR.",
+     "u": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/16/mirassol-acerta-contratacao-de-zagueiro-ex-vasco-e-sao-paulo.htm"
+    }
+   ]
+  },
+  {
+   "id": "hen>vas",
+   "k": "hen",
+   "to": "vas",
+   "novo": {
+    "p": "Gustavo Henrique",
+    "pos": "Defensor",
+    "fr": "cor",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1797431280000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Gustavo Henrique, do Corinthians.",
+     "u": "https://1news.correiobraziliense.com.br/noticia/916284/esportes/vasco-faz-proposta-para-contratar-gustavo-henrique-de-forma-imediata-e-corinthians-bate-o-martelo-16122026"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1797474480000,
+     "st": 0,
+     "t": "Vasco tem interesse em Gustavo Henrique, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN1dzLUdZVWdvNXRzVzRTei12TGVUZmdyRkF3SnRTSVhqMzNqak5CSXU1dmJHN1YyTFZ6a2tmYThjblNlbWhOUDRQTDNkNkRkaWRLek5ZQUtDTzROeFdzazV2TmFSdGNlRk9QOFZJWncxY3pEazQycVJadDNZMWRDWF9WNno3UERLSHNyeUZ6QmRvbjdSTnY4QjNHOVQ0dmZ4dTNlc0tVUHlvQUZPX09FZnFibEQyb1YxWFpvbzVVTGJGMjF0R1ZxUVFmV2RsQkR2T2dGY3AxVFEzZWZPR3JyaHNlcTNoMHhCSEVEZjFMN3VWeHM?oc=5"
     }
    ]
   }
@@ -2096,6 +2150,16 @@
    "Foto oficial",
    "Grêmio",
    "https://gremio.net/futebol/profissional"
+  ],
+  "pel": [
+   "Foto oficial",
+   "Athletico-PR",
+   "https://www.athletico.com.br/equipe/principal/"
+  ],
+  "hen": [
+   "Foto oficial",
+   "Corinthians",
+   "https://www.corinthians.com.br/futebol/profissional/elenco"
   ]
  }
 }
