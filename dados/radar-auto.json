@@ -1,5 +1,5 @@
 {
- "now": 1797512338498,
+ "now": 1797531956413,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -306,6 +306,15 @@
    "net": "Portal",
    "c": "#9333ea",
    "url": "https://www.tnh1.com.br/"
+  },
+  "portalsalvadorfm.com.br": {
+   "h": "portalsalvadorfm.com.br",
+   "n": "Portal Salvador FM",
+   "w": 20,
+   "role": "Portal de notícias de Salvador",
+   "net": "Portal",
+   "c": "#0891b2",
+   "url": "https://www.portalsalvadorfm.com.br/esportes/"
   }
  },
  "neg": [
@@ -2031,6 +2040,88 @@
      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZUmdmcXptdGtBQ1c3SHBzMVE3WTQwVnFGZE1tdTFuUjFLT002Ti1FUkkwVFBSUXRud1pJaUZEU3UwUnV2WWhzd1Y5SmRLeTVQa29TcVBzQV9EYnJBcWtCNUQtVVNJRnJ2WGhyNHJLSV9Mb1dadXRKdw?oc=5"
     }
    ]
+  },
+  {
+   "id": "spi>mir",
+   "k": "spi",
+   "to": "mir",
+   "novo": {
+    "p": "Spinelli",
+    "pos": "Jogador",
+    "fr": "vas",
+    "to": "mir"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797528249000,
+     "st": 1,
+     "t": "Mirassol fez proposta por Spinelli, do Vasco. O negócio é por empréstimo.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/mirassol-faz-proposta-de-emprestimo-por-spinelli-do-vasco.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "bar>pal",
+   "k": "bar",
+   "to": "pal",
+   "novo": {
+    "p": "Lucas Barbosa",
+    "pos": "Atacante",
+    "fr": "rbb",
+    "to": "pal"
+   },
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1797496320000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
+     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650975/palmeiras-interesse-lucas-barbosa-bragantino"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797500280000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-mira-a-contratacao-de-lucas-barbosa-do-bragantino,c878d47db98a0ac34dd4a55f54734083herznh72.html"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1797500280000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
+     "u": "https://jogada10.com.br/palmeiras-mira-a-contratacao-de-lucas-barbosa-do-bragantino/"
+    }
+   ]
+  },
+  {
+   "id": "bgo>bah",
+   "k": "bgo",
+   "to": "bah",
+   "novo": {
+    "p": "Bruno Gomes",
+    "pos": "Jogador",
+    "fr": "Internacional (Série B)",
+    "to": "bah",
+    "v": "R$ 24 mi"
+   },
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1797519960000,
+     "st": 1,
+     "t": "Bahia negocia a contratação de Bruno Gomes, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXBWMF90MWdKY3hOc2JsRElRU0dnVUFtaER5ZUpkRlptZVl5eXBXQUNjamNJTXVwTzhwaDViSFk1TUdJYnVJeEowbmFHWkNzOEI5LS1NRXVRNFV4X0JfV2JiM2VEanBWR2doTlpUN0thTGNoVEV0WWlwSmtSQ2F6dWxndDJXRmxCNVdNbkxrVmJaTEs5b0RDdC1oUndSb3cxQ2o5M1JuUnZTcGtR?oc=5"
+    },
+    {
+     "h": "portalsalvadorfm.com.br",
+     "d": 1797453275000,
+     "st": 1,
+     "t": "Bahia fez proposta por Bruno Gomes, do Internacional. Valor citado: R$ 24 mi.",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGJ0NnJldFdKUU5SMTVnS0x2STdfVVljM2Vsc3RIQUs4U2tid3duaUY3eGQ0eHV3Ukd3YXJLQlQwSXdpOXF3TTZQaFNBQzRtV21CT1V0Y0dPdW5pTFlxZmQ1RjFvZ3ZmVWp1bzFyeERWMnZPemJYaGM5X0J6OF9ZbzdXTlBRcnBNcG5vN1pud2taSUFsby1JYVJ0N3prWDNDV2RZRFZLblZkc21JUlM2ejZRZDZrT1dLWHFJ?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -2168,6 +2259,16 @@
    "Foto oficial",
    "Corinthians",
    "https://www.corinthians.com.br/futebol/profissional/elenco"
+  ],
+  "spi": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/mirassol-faz-proposta-de-emprestimo-por-spinelli-do-vasco.ghtml"
+  ],
+  "bar": [
+   "Foto oficial",
+   "Bragantino",
+   "https://www.redbullbragantino.com/br-pt/jogadores"
   ]
  }
 }
