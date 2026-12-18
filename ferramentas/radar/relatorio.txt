@@ -1,73 +1,60 @@
-Rodada de 18/12/2026, 13:14:21
+Rodada de 18/12/2026, 17:32:31
 
-Coleta: 61 de 61 feeds responderam, 2358 itens.
+· feed fora do ar (google cam): HTTP 503
+· feed fora do ar (google bah): HTTP 503
+· feed fora do ar (google cap): HTTP 503
+· feed fora do ar (google cor): HTTP 503
+· feed fora do ar (google rbb): HTTP 503
+· feed fora do ar (google cfc): HTTP 503
+· feed fora do ar (google cru): HTTP 503
+· feed fora do ar (google fla): HTTP 503
+· feed fora do ar (google flu): HTTP 503
+· feed fora do ar (google for): HTTP 503
+· feed fora do ar (google juv): HTTP 503
+· feed fora do ar (google gre): HTTP 503
+· feed fora do ar (google mir): HTTP 503
+· feed fora do ar (google pal): HTTP 503
+· feed fora do ar (google nov): HTTP 503
+· feed fora do ar (google san): HTTP 503
+· feed fora do ar (google sao): HTTP 503
+· feed fora do ar (google vas): HTTP 503
+· feed fora do ar (google vno): HTTP 503
+· feed fora do ar (google vit): HTTP 503
+Coleta: 41 de 61 feeds responderam, 1121 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 81 manchetes de mercado em fonte confiável. Fora: 651 antigas, 1306 já vistas, 166 de fonte não confiável, 70 sem relação com negociação.
-+ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] ge: "Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Nosso Palestra: "Palmeiras abre conversas com Red Bull Bragantino por Lucas Barbosa"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [sondagem] UOL: "Palmeiras mira Lucas Barbosa, do Bragantino, e pode fechar antes de Danilo"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [assinado] ESPN: "Palmeiras oficializa oferta por Lucas Barbosa, do Red Bull Bragantino"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Jogada10: "Palmeiras negocia com Bragantino para contratar Lucas Barbosa"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Terra: "Palmeiras negocia com Bragantino para contratar Lucas Barbosa"
-+ ATUALIZA  Luan Cândido → Athletico-PR [acerto] ge: "De olho na Libertadores, Athletico acerta a contratação de Luan Cândido para 2027"
-✗ SAI DO SITE  Everton Cebolinha → Grêmio: desmentido/recuo em GZH. "Os bastidores da recusa de Cebolinha ao Grêmio e da renovação com o Santos"
-+ ATUALIZA  Bruno Gomes → Palmeiras [negociação] ESPN: "Palmeiras faz proposta por Bruno Gomes, mas se irrita após Inter recusar abater dívidas em negociação"
-✗ SAI DO SITE  Danilo → Palmeiras: desmentido/recuo em Placar. "Palmeiras atinge teto e descarta aumentar proposta por Danilo"
-+ ATUALIZA  Santos → Santos [negociação] Terra: "Santos tem salários e 13° atrasados enquanto negocia permanência de estrelas"
-★ NOVA      Patrick: Novorizontino → São Paulo [negociação] 2 fontes: "São Paulo negocia a contratação do zagueiro Patrick, do Novorizontino"
-… AGUARDA  Jorginho: Flamengo → Vasco: só jornalcruzeiro.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Richarlison: Tottenham → Vasco: só nsctotal.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Everton Felipe: Sport → São Paulo: sem foto do jogador ainda.
-… AGUARDA  Pedro Lima: São Paulo → Cruzeiro: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Lorenzo: Cuiabá → Cruzeiro: sem foto do jogador ainda.
-… AGUARDA  Gui Negão: Corinthians → Novorizontino: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Matheus Mendes: Alverca → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Gustavo Scarpa: Atlético-MG → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  João Klauss: Los Angeles Galaxy → Grêmio: sem foto do jogador ainda.
-… AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só furacao.com noticiou; espero uma segunda fonte.
+Filtro: 39 manchetes de mercado em fonte confiável. Fora: 662 antigas, 321 já vistas, 37 de fonte não confiável, 41 sem relação com negociação.
++ ATUALIZA  Patrick → São Paulo [negociação] Gazeta Esportiva: "São Paulo abre conversas com o Novorizontino pelo zagueiro Patrick"
++ ATUALIZA  Patrick → São Paulo [negociação] UOL: "São Paulo faz proposta por Patrick, mas Novorizontino tem mais ofertas"
+✗ SAI DO SITE  Bruno Rodrigues → Cruzeiro: desmentido/recuo em Rádio Itatiaia. "Permanência no Cruzeiro esfria, e Bruno Rodrigues pode defender outro time da Série A"
+… AGUARDA  Bruno Rodrigues: Cruzeiro → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
+… AGUARDA  Hércules: Fluminense → Palmeiras: só jogada10.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Alan Franco: Atlético-MG → Boca Juniors: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-42 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Pedro Raul é sondado pelo Inter e discute futuro no Corinthians"
-   (não identifiquei o jogador) Gazeta Esportiva: "Nova gestão do São Paulo apresenta orçamento para 2027 e prevê austeridade financeira"
-   (não identifiquei o jogador) Gazeta Esportiva: "Bastidores: Jurrien Timber assina novo contrato com o Arsenal"
-   (sem clube de destino) Terra: "Internacional acerta a contratação de seu primeiro reforço para 2027"
-   (sem clube de destino) O Tempo: "Band prepara nova aposta para 2027 e negocia contratação de Geraldo Luís"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atacante do Vasco recebe proposta do futebol paulista; Inter tenta jogador do Botafogo"
-   (não identifiquei o jogador) UmDois Esportes: "Athletico procura zagueiro do Atlético-MG, mas encaminha acerto com outro alvo"
-   (sem clube de destino) Boa Informação: "Amazonas contrata zagueiro Bryan Christian que atuou no Desportivo Brasil"
-   (sem clube de destino) O Povo: "Ceará anuncia contratação do zagueiro Kaique Rocha para a temporada de 2027"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Corinthians busca atacante; Palmeiras estuda assinar com goleiro"
-   (sem clube de origem) NSC Total: "Ex-Palmeiras e Cruzeiro, atacante Willian Bigode é anunciado em novo clube aos 40 anos"
-   (não identifiquei o jogador) NSC Total: "Renato Gaúcho perde contratação dos sonhos e atleta acerta com rival da Série A"
-   (sem clube de destino) Terra: "Além de Gui Negão, Inter quer contratar mais um jogador do Corinthians"
-   (sem clube de origem) Diário do Nordeste: "Ceará anuncia contratação do zagueiro Kaique Rocha, ex-Inter e Athletico-PR"
-   (não identifiquei o jogador) Terra: "Vila Nova anuncia zagueiro com passagens por Flamengo e futebol europeu"
-   (sem clube de destino) Bolavip: "Rival do Corinthians quer contratar Raniele no mercado da bola"
-   (não identifiquei o jogador) Gazeta Esportiva: "“Perdemos dois pontos”, avalia Aguirre após empate contra o Corinthians"
-   (não identifiquei o jogador) Terra: "Vila Nova anuncia a contratação de ex-Mirassol para 2027"
-   (sem clube de origem) Bolavip: "Grêmio monitora Melk, destaque do Ceará que tenta rescindir contrato na CNRD"
-   (não identifiquei o jogador) O Tempo: "Ex-Cruzeiro fica próximo de reforçar time da Série A"
-   (não identifiquei o jogador) Terra: "Time do exterior abre negociações para contratar atacante do Vasco"
-   (não identifiquei o jogador) ge: "Não é só Rômulo: quem o Palmeiras pode negociar em saídas para 2027"
-   (não identifiquei o jogador) Terra: "Mercado da bola: Flamengo negocia contratação de ex-xodó de Filipe Luís"
-   (sem clube de destino) Band: "Marinho revela conversa com Jair Ventura no Vitória e projeta futuro"
-   (não identifiquei o jogador) Terra: "Bahia de Rogério Ceni oficializa proposta por alvo do Palmeiras"
-   (não identifiquei o jogador) Banda B: "Petraglia vira chefão de associação de clubes que negocia direitos de transmissão"
-   (não identifiquei o jogador) TNH1: "Zagueiro posta foto em avião e fica perto de ser anunciado pelo CRB"
-   (sem clube de destino) Bolavip: "Empresário de Pedro confirma negociação e CSKA vai oferecer "bolada" ao Flamengo"
-   (sem clube de origem) Terra: "Palmeiras encaminha contratação de atacante aprovado por Abel"
-   (não identifiquei o jogador) Terra: "Empresário de ídolo do Flamengo confirma proposta de gigante europeu"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR acerta contratação de defensor com passagem pelo futebol alemão"
+23 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Cruzeiro tem interesse em repatriar lateral do Borussia Dortmund"
+   (não identifiquei o jogador) Gazeta Esportiva: "Brasileiro de 16 anos é anunciado pela Trident para disputar a F4 Italiana em 2027"
+   (não identifiquei o jogador) Gazeta Esportiva: "Corinthians oficializa primeiro contrato profissional de Miguel Moscardo"
+   (não identifiquei o jogador) Gazeta Esportiva: "Marta sonha com título mundial em casa e revela o que a emociona pela Seleção"
+   (não identifiquei o jogador) Jogada10: "Em busca de reforços para defesa, São Paulo sonda zagueiro do Novorizontino"
    (não identifiquei o jogador) ESPN: "São Paulo oficializa proposta por zagueiro do Novorizontino após aval de Guanaes"
    (não identifiquei o jogador) ESPN: "Grêmio negocia contratação de centroavante brasileiro da MLS"
-   (não identifiquei o jogador) Lance!: "Guanaes pede, e São Paulo faz proposta por zagueiro campeão em 2026"
-   (sem clube de destino) Banda B: "Athletico acerta compra de Dantas e encaminha contratação de mais um defensor"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "São Paulo negocia compra de zagueiro; Palmeiras quer atacante de R$ 73 milhões"
-   (sem clube de destino) Mixvale: "CSKA negocia com Pedro e prepara até R$ 90 milhões ao Flamengo"
-   (não identifiquei o jogador) GZH: "Renato pede a permanência de dois “operários” no Grêmio para a próxima temporada"
-   (sem clube de origem) ESPN: "Grêmio negocia contratação de atacante brasileiro que joga com Marco Reus no LA Galaxy"
-   (sem clube de destino) É o Time do Povo: "Corinthians faz proposta para Yuri Alberto e impõe condição para saída"
+   (não identifiquei o jogador) O Dia: "Vasco monitora zagueiros e busca reforço para ser titular"
+   (sem clube de origem) O Dia: "Palmeiras tem interesse na contratação de Hércules"
+   (não identifiquei o jogador) Bem Paraná: "Athletico contrata “lateral-zagueiro” e avalia meia do Palmeiras que já jogou no Coxa"
+   (sem clube de origem) Super Rádio Tupi: "Vasco estuda oferecer R$ 37 milhões por Richarlison e prepara proposta por 50% dos direitos do atacante"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Cruzeiro quer lateral do futebol alemão; atacante do Atlético na mira da Premier League"
+   (sem clube de origem) Bolavip: "Flamengo faz proposta pela contratação do lateral Nicolás Tagliafico"
+   (assunto de técnico, dirigente ou fora de campo) Meu Timão: "Ex-zagueiro da base do Corinthians acerta com time universitário dos Estados Unidos"
+   (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série B anuncia contratação de campeão olímpico e mais reforços"
+   (sem clube de origem) Correio Braziliense: "Vasco prepara nova investida por Richarlison, mas impõe condição para fechar contratação"
+   (não identifiquei o jogador) Correio Braziliense: "Cruzeiro parte para contratar lateral-esquerdo de time da Champions League"
+   (não identifiquei o jogador) Banda B: "Londrina contrata campeão da Libertadores para buscar retorno à Série B"
+   (não identifiquei o jogador) Terra: "Vila Nova anuncia retorno de volante com passagem no arquirrival"
+   (não identifiquei o jogador) Correio Braziliense: "Flamengo envia proposta por lateral campeão do mundo com a Argentina"
+   (não identifiquei o jogador) Terra: "Cruzeiro planeja contratar lateral do Borussia Dortmund"
+   (não identifiquei o jogador) UOL: "Palmeiras encaminha 1º reforço para 2027 e costura cláusula à la Real"
+   (não identifiquei o jogador) Meu Timão: "Atacante em fim de contrato com o Bahia é oferecido ao Corinthians; clube não se empolga"
 
-Fontes fora da lista de confiáveis (ignoradas): esportenewsmundo.com.br (6), esporte.ig.com.br (5), dgabc.com.br (4), tmc.com.br (4), futebolinterior.com.br (4), cartacapital.com.br (4), jornalopiniao.net (4), 365scores.com (4), ogol.com.br (3), soufortaleza.com (3), ptd.verdao.net (3), diarioceleste.com.br (3), boca.com.br (3), noticiasaominuto.com.br (3), galaticosonline.com (3), avantemeutricolor.com.br (3), t.co (3), fogaonet.com (3), nossoflu.com.br (3), supervasco.com (2), spfc.net (2), tribunadejundiai.com.br (2), glorioso1904.pt (2), revistaoeste.com (2), spacemoney.com.br (2)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (3), esportenewsmundo.com.br (3), msn.com (3), abcdoabc.com.br (2), tribunadejundiai.com.br (2), soufortaleza.com (2), vavel.com (2), thefootball.com.br (2), pensarpiaui.com (2), perrenguematogrosso.com (1), soutigrao.com (1), exame.com (1), ogol.com.br (1), osaogoncalo.com.br (1), gazetadoparana.com.br (1), zonamista.com.br (1), imprensa24h.com.br (1), diariodorio.com (1), futebolinterior.com.br (1), folhape.com.br (1), portaldogremista.com.br (1), zeiro.com.br (1), agazeta.com.br (1), brasileirao.com.br (1), prensamercosur.org (1)
 
-Resultado: 1 negociações novas, 9 atualizações, 2 retiradas, 10 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 1 retiradas, 3 aguardando.

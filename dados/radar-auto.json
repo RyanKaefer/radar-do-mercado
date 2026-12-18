@@ -1,5 +1,5 @@
 {
- "now": 1797610461106,
+ "now": 1797625951614,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2363,6 +2363,20 @@
      "st": 1,
      "t": "São Paulo fez proposta por Patrick, do Novorizontino.",
      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNHZRV2U2TFVFVGJVVmRXUDZ4eHVtanJMR29RX2ZKbGtxNEJtVDViTkhMNWxGZlpBRkFpcGNBcEdSUGFPQmwwT1FabS0yZjg0QU5YWjFyWF9GRElZUGEzbnNuZzEtMVF6bDBYcGpMWGMxUFZfZktiOWYtRWxON2JTcUg3bTNOOXdOM3BRR3BKbk5SYUlhUXZxQkZzM1ZaUQ?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797615489000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Patrick, do Novorizontino.",
+     "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-negociacao-novorizontino-patrick/"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797593220000,
+     "st": 1,
+     "t": "São Paulo fez proposta por Patrick, do Novorizontino.",
+     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/sao-paulo-faz-proposta-por-patrick-mas-novorizontino-tem-mais-ofertas.ghtm"
     }
    ]
   }
@@ -2397,6 +2411,12 @@
    "h": "placar.com.br",
    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjBuR3FqYUROWUswTzUzbW51clh6aHVfdlhNVzhSOURiN2VIdnZFU1NnYjluVThjOWFqT0ZEZGV0SXR0NGNNN1pmd0htWXhBcTdIaDRZYV9MNG53Q2QwU1ptTkRDUmFudzFNazQ0bHZLRWdhX29meUlXc1pKMEJ3RFlubUNacDdhY1ZJb0xqOWg4UzM4a0VoOE8tNHBlZVFQR0E?oc=5",
    "p": "Danilo"
+  },
+  "bro>cru": {
+   "d": 1797595560000,
+   "h": "itatiaia.com.br",
+   "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/permanencia-no-cruzeiro-esfria-e-bruno-rodrigues-pode-defender-outro-time-da-serie-a/",
+   "p": "Bruno Rodrigues"
   }
  },
  "fotos": {
