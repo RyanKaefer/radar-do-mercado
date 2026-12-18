@@ -1,5 +1,5 @@
 {
- "now": 1797547722549,
+ "now": 1797560247108,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -315,6 +315,15 @@
    "net": "Portal",
    "c": "#0891b2",
    "url": "https://www.portalsalvadorfm.com.br/esportes/"
+  },
+  "sougremio.com.br": {
+   "h": "sougremio.com.br",
+   "n": "SouGremio",
+   "w": 20,
+   "role": "Site de notícias do Grêmio",
+   "net": "Portal",
+   "c": "#0369a1",
+   "url": "https://sougremio.com.br/"
   }
  },
  "neg": [
@@ -504,6 +513,13 @@
      "st": 2,
      "t": "Napoli encaminha o acerto com André, do Corinthians.",
      "u": "https://www.gazetaesportiva.com/times/corinthians/corinthians-napoli-nova-proposta-andre-negociacao/"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797524455000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com André, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVVtcG45Q2NvcnlHelphendtX25lbzFDeGxnZkhCR0tiQ1hzcGRXY3JVZnFaOFRTLXRmeGh5MC1lUlpSSnZ2ZDZiRVFjSThybzJZdVEtTDU1SWJma2ZsbFY4bEdUcFVPWWp4TWNEUWxma0FiYnUwWGlKMjljTFBKUkx4V1Q4OUdUZVBRd1F6NGVxRldRc0hsaXoxVTBvVEFROFo2eDJpODZ6TWRWLWY0aUdwWktxTngxSHlic3N4QVE0QQ?oc=5"
     }
    ]
   },
@@ -2134,6 +2150,13 @@
      "st": 0,
      "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
      "u": "https://jogada10.com.br/palmeiras-mira-a-contratacao-de-lucas-barbosa-do-bragantino/"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1797532200000,
+     "st": 0,
+     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1haUGVySWplMXl4Qk9YV3k0bUFCTjIyYWRFZ003cXBzSHZEOVhENTl0V0VsbEtvcWxTNnpaTnY0VERYZndSRGhiRHpvNy1iQnI1OTRiUVowS3pxRkZOT0VWRGpoUm1DaVowbTdJTXNSTERYb0JXRndLNEpZQW5GQzFYRXZDN2NKTTFmYmRUMnBCbkVPc3Y0?oc=5"
     }
    ]
   },
@@ -2189,6 +2212,60 @@
      "st": 2,
      "t": "Athletico-PR encaminha o acerto com Luan Cândido, do Vitória.",
      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNFFuZndHanFnY0dBVjA1RmFSbU5GeW1sQ1VFVlpmY0dVaUprVmJCakJZZjNMaWJDOUF0LWRfLWpfQzI0aFBsU1J4c0x0LTZ3cFBIMklEaFFwLVJISjU0U3JfRUpJWER2OHZqZGFfUGNvV3c3b0R1aEJCampBOC1uMU1WNXotdVpiRkJmb1dadlZhVTUtV0FGcjNDNjJJc0p5U1pYaEtfQjIySVFLdHVwQ2VzMDRCbEt0Rm9rdXN6TGRrTW5HcGRxaXg3NWxyTDlUSmJR?oc=5"
+    },
+    {
+     "h": "portalsalvadorfm.com.br",
+     "d": 1797510420000,
+     "st": 2,
+     "t": "Athletico-PR encaminha o acerto com Luan Cândido, do Vitória.",
+     "u": "https://www.portalsalvadorfm.com.br/esportes/ex-vitoria-luan-candido-encaminha-acerto-com-athletico-pr/"
+    }
+   ]
+  },
+  {
+   "id": "san>san",
+   "k": "san",
+   "to": "san",
+   "novo": {
+    "p": "Santos",
+    "pos": "Goleiro",
+    "fr": "cap",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797492261000,
+     "st": 0,
+     "t": "Santos tem interesse em Santos, do Athletico-PR.",
+     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTVrVXVJR2JCZHYySjk0SDdzTTE3b1hhUGljaUJycDhNTWJYUVU2eUhEMy1xSDhMVXd5RnVJRnEtd0h5NVJpUDU3cWtyWEo0dUVWQnNlQ2xpQzZFVmM1NjVYVWMwWlg5STBrQXZkSzk4a3NHN1p4ZlBGUFBacUlVZlRhUGc0X2NNeG9STnppcXd5RkpVS20yT3kyeXNJUl9vMFd2aU04cDZncXBrVmtsSWV3MmRsZ1Nub2fSAboBQVVfeXFMUC01a1V1SUdiQmR2Mko5NEg3c00xN29YYVBpY2lCcnA4TU1iWFFVNnlIRDMtcUg4TFV3eUZ1SUZxLXdIeTVSaVA1N3FrclhKNHVFVkJzZUNsaUM2RVZjNTY1WFVjMFpYOUkwa0F2ZEs5OGtzRzdaeGZQRlBQWnFJVWZUYVBnNF9jTXhvUk56aXF3eUZKVUttMk95MnlzSVJfbzBXdmlNOHA2Z3Fwa1ZrbElldzJkbGdTbm9n?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ceb>gre",
+   "k": "ceb",
+   "to": "gre",
+   "novo": {
+    "p": "Everton Cebolinha",
+    "pos": "Meio-campista",
+    "fr": "san",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797543402000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Everton Cebolinha, do Santos.",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeU9YNktPODVPQzJMZWt6VjM1eWRTRlJrZW40ZlBFbG5Yb1dYeFBpQUx5TWU4VHZseWVDZVRDbFpGZ2tIQW56aDVUTGhmR2JQcTEway1TRmJ2WXEwTWswd2V5M2w4T0c2dDJiV2RJQktKbE9nam4yclctZ0hCREFQSkxSVjFYY2lZaXBVU0ZVLWx1SjBZbHk3WlpReVBBbnI4RGZLMTNyMFQ2Z2lpcGp2aEZnODJINHdvWHdBVWlKRmFfc1JNZHFxRENJMVLSAdsBQVVfeXFMTTV5SFB1bkdrLVBmcU1YMmVGLVRoalc1ZXFuLUc0RkpxUTgwXy0yanNEdVlhaFI1ekc3UkExVS1uN0NwSVV5b2RUWndhUEVxQzJNR0x0X1lqT3doZ0NCbm41VGpKOFh6czFDYmZtc0I4ZnRCS3hmenZLUTBLTWVuUGVuWEpVNjM2Wk5idUhQaTlxdkxtWVJhWk1PSmFZbnNrTVFubW44ZWx5MWRBNDVPN3lNMkE0NXJJRDZLMlphN0c0d3AwYnVLc3duR0VLbV9jSmYyQWR6Qk5rOVRV?oc=5"
+    },
+    {
+     "h": "sougremio.com.br",
+     "d": 1797531840000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Everton Cebolinha, do Santos.",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzJEeTA1ZVBCQ2Jfem82cXJrNWRNcWo4dHYwTURvWGVOSW16alZMWWJCbWlyY1RPMTNET3QydjNMQ1pDZzd5SlB1QndRMWhPQU5pdTVVSG9BZFNFak5nQ1l3a05HVGFHZk53Y2tMUG5OTWJmZnlUTmhOZFJXR2pFSks4NURyeE9CT3FTN09B?oc=5"
     }
    ]
   }
@@ -2343,6 +2420,11 @@
    "Foto oficial",
    "Vitória",
    "https://ecvitoria.com.br/elenco/masculino/"
+  ],
+  "san": [
+   "Foto oficial",
+   "Athletico-PR",
+   "https://www.athletico.com.br/equipe/principal/"
   ]
  }
 }
