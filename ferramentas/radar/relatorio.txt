@@ -1,32 +1,73 @@
-Rodada de 18/12/2026, 06:32:31
+Rodada de 18/12/2026, 13:14:21
 
-Coleta: 61 de 61 feeds responderam, 2295 itens.
+Coleta: 61 de 61 feeds responderam, 2358 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 25 manchetes de mercado em fonte confiável. Fora: 644 antigas, 1540 já vistas, 49 de fonte não confiável, 29 sem relação com negociação.
-+ ATUALIZA  Spinelli → Mirassol [negociação] NetVasco: "Mirassol faz proposta de empréstimo por Spinelli"
+Filtro: 81 manchetes de mercado em fonte confiável. Fora: 651 antigas, 1306 já vistas, 166 de fonte não confiável, 70 sem relação com negociação.
++ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] ge: "Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino"
++ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Nosso Palestra: "Palmeiras abre conversas com Red Bull Bragantino por Lucas Barbosa"
++ ATUALIZA  Lucas Barbosa → Palmeiras [sondagem] UOL: "Palmeiras mira Lucas Barbosa, do Bragantino, e pode fechar antes de Danilo"
++ ATUALIZA  Lucas Barbosa → Palmeiras [assinado] ESPN: "Palmeiras oficializa oferta por Lucas Barbosa, do Red Bull Bragantino"
++ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Jogada10: "Palmeiras negocia com Bragantino para contratar Lucas Barbosa"
++ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Terra: "Palmeiras negocia com Bragantino para contratar Lucas Barbosa"
++ ATUALIZA  Luan Cândido → Athletico-PR [acerto] ge: "De olho na Libertadores, Athletico acerta a contratação de Luan Cândido para 2027"
+✗ SAI DO SITE  Everton Cebolinha → Grêmio: desmentido/recuo em GZH. "Os bastidores da recusa de Cebolinha ao Grêmio e da renovação com o Santos"
++ ATUALIZA  Bruno Gomes → Palmeiras [negociação] ESPN: "Palmeiras faz proposta por Bruno Gomes, mas se irrita após Inter recusar abater dívidas em negociação"
+✗ SAI DO SITE  Danilo → Palmeiras: desmentido/recuo em Placar. "Palmeiras atinge teto e descarta aumentar proposta por Danilo"
++ ATUALIZA  Santos → Santos [negociação] Terra: "Santos tem salários e 13° atrasados enquanto negocia permanência de estrelas"
+★ NOVA      Patrick: Novorizontino → São Paulo [negociação] 2 fontes: "São Paulo negocia a contratação do zagueiro Patrick, do Novorizontino"
+… AGUARDA  Jorginho: Flamengo → Vasco: só jornalcruzeiro.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Richarlison: Tottenham → Vasco: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Everton Felipe: Sport → São Paulo: sem foto do jogador ainda.
 … AGUARDA  Pedro Lima: São Paulo → Cruzeiro: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Lorenzo: Cuiabá → Cruzeiro: sem foto do jogador ainda.
 … AGUARDA  Gui Negão: Corinthians → Novorizontino: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Jorginho: Flamengo → Vasco: só jornalcruzeiro.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Matheus Mendes: Alverca → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Gustavo Scarpa: Atlético-MG → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
+… AGUARDA  João Klauss: Los Angeles Galaxy → Grêmio: sem foto do jogador ainda.
+… AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só furacao.com noticiou; espero uma segunda fonte.
 
-12 manchetes de mercado ficaram de fora por falta de dado:
+42 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Pedro Raul é sondado pelo Inter e discute futuro no Corinthians"
+   (não identifiquei o jogador) Gazeta Esportiva: "Nova gestão do São Paulo apresenta orçamento para 2027 e prevê austeridade financeira"
+   (não identifiquei o jogador) Gazeta Esportiva: "Bastidores: Jurrien Timber assina novo contrato com o Arsenal"
+   (sem clube de destino) Terra: "Internacional acerta a contratação de seu primeiro reforço para 2027"
+   (sem clube de destino) O Tempo: "Band prepara nova aposta para 2027 e negocia contratação de Geraldo Luís"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atacante do Vasco recebe proposta do futebol paulista; Inter tenta jogador do Botafogo"
+   (não identifiquei o jogador) UmDois Esportes: "Athletico procura zagueiro do Atlético-MG, mas encaminha acerto com outro alvo"
+   (sem clube de destino) Boa Informação: "Amazonas contrata zagueiro Bryan Christian que atuou no Desportivo Brasil"
+   (sem clube de destino) O Povo: "Ceará anuncia contratação do zagueiro Kaique Rocha para a temporada de 2027"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Corinthians busca atacante; Palmeiras estuda assinar com goleiro"
+   (sem clube de origem) NSC Total: "Ex-Palmeiras e Cruzeiro, atacante Willian Bigode é anunciado em novo clube aos 40 anos"
+   (não identifiquei o jogador) NSC Total: "Renato Gaúcho perde contratação dos sonhos e atleta acerta com rival da Série A"
+   (sem clube de destino) Terra: "Além de Gui Negão, Inter quer contratar mais um jogador do Corinthians"
+   (sem clube de origem) Diário do Nordeste: "Ceará anuncia contratação do zagueiro Kaique Rocha, ex-Inter e Athletico-PR"
+   (não identifiquei o jogador) Terra: "Vila Nova anuncia zagueiro com passagens por Flamengo e futebol europeu"
+   (sem clube de destino) Bolavip: "Rival do Corinthians quer contratar Raniele no mercado da bola"
+   (não identifiquei o jogador) Gazeta Esportiva: "“Perdemos dois pontos”, avalia Aguirre após empate contra o Corinthians"
+   (não identifiquei o jogador) Terra: "Vila Nova anuncia a contratação de ex-Mirassol para 2027"
+   (sem clube de origem) Bolavip: "Grêmio monitora Melk, destaque do Ceará que tenta rescindir contrato na CNRD"
+   (não identifiquei o jogador) O Tempo: "Ex-Cruzeiro fica próximo de reforçar time da Série A"
+   (não identifiquei o jogador) Terra: "Time do exterior abre negociações para contratar atacante do Vasco"
    (não identifiquei o jogador) ge: "Não é só Rômulo: quem o Palmeiras pode negociar em saídas para 2027"
-   (sem clube de destino) Gazeta Esportiva: "Corinthians se aproxima do estafe de Yuri Alberto e busca acordo para encerrar disputa judicial"
-   (não identifiquei o jogador) Gazeta Esportiva: "Atacante do Nacional-SP desperta interesse de clubes europeus aos 17 anos"
-   (não identifiquei o jogador) Lance!: "Mauro Cézar comenta sobre interesse do Vasco em Richarlison: 'Não dá'"
-   (sem clube de destino) O Dia: "Internacional tem interesse na contratação de Tiquinho Soares"
-   (não identifiquei o jogador) Terra: "São Paulo se movimenta para contratar três reforços"
-   (sem clube de destino) Jogada10: "Internacional abre negociação para contratar goleiro Tadeu, do Goiás"
-   (não identifiquei o jogador) Jogada10: "Palmeiras encaminha a contratação de meia-atacante, ex-Cruzeiro"
-   (não identifiquei o jogador) Terra: "Atacante manda recado após acertar com o Atlético-MG"
-   (não identifiquei o jogador) Jogada10: "Em busca de reforços para defesa, São Paulo sonda zagueiro do Novorizontino"
-   (sem clube de origem) Terra: "Aprovado por Renato Gaúcho, Grêmio negocia com atacante brasileiro da MLS"
-   (não identifiquei o jogador) Terra: "Internacional se movimenta para assinar com atacante do Corinthians"
+   (não identifiquei o jogador) Terra: "Mercado da bola: Flamengo negocia contratação de ex-xodó de Filipe Luís"
+   (sem clube de destino) Band: "Marinho revela conversa com Jair Ventura no Vitória e projeta futuro"
+   (não identifiquei o jogador) Terra: "Bahia de Rogério Ceni oficializa proposta por alvo do Palmeiras"
+   (não identifiquei o jogador) Banda B: "Petraglia vira chefão de associação de clubes que negocia direitos de transmissão"
+   (não identifiquei o jogador) TNH1: "Zagueiro posta foto em avião e fica perto de ser anunciado pelo CRB"
+   (sem clube de destino) Bolavip: "Empresário de Pedro confirma negociação e CSKA vai oferecer "bolada" ao Flamengo"
+   (sem clube de origem) Terra: "Palmeiras encaminha contratação de atacante aprovado por Abel"
+   (não identifiquei o jogador) Terra: "Empresário de ídolo do Flamengo confirma proposta de gigante europeu"
+   (não identifiquei o jogador) Furacao.com: "Athletico-PR acerta contratação de defensor com passagem pelo futebol alemão"
+   (não identifiquei o jogador) ESPN: "São Paulo oficializa proposta por zagueiro do Novorizontino após aval de Guanaes"
+   (não identifiquei o jogador) ESPN: "Grêmio negocia contratação de centroavante brasileiro da MLS"
+   (não identifiquei o jogador) Lance!: "Guanaes pede, e São Paulo faz proposta por zagueiro campeão em 2026"
+   (sem clube de destino) Banda B: "Athletico acerta compra de Dantas e encaminha contratação de mais um defensor"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "São Paulo negocia compra de zagueiro; Palmeiras quer atacante de R$ 73 milhões"
+   (sem clube de destino) Mixvale: "CSKA negocia com Pedro e prepara até R$ 90 milhões ao Flamengo"
+   (não identifiquei o jogador) GZH: "Renato pede a permanência de dois “operários” no Grêmio para a próxima temporada"
+   (sem clube de origem) ESPN: "Grêmio negocia contratação de atacante brasileiro que joga com Marco Reus no LA Galaxy"
+   (sem clube de destino) É o Time do Povo: "Corinthians faz proposta para Yuri Alberto e impõe condição para saída"
 
-Fontes fora da lista de confiáveis (ignoradas): supervasco.com (3), ogol.com.br (2), jornalopiniao.net (2), brasileirao.com.br (2), esporte.ig.com.br (2), nn1.com.br (2), bnews.com.br (2), rtiesporte.com.br (2), gcmais.com.br (2), diariodotransporte.com.br (1), samiabomfim.com.br (1), onefootball.com (1), imprensa24h.com.br (1), agendadopoder.com.br (1), alagoas24horas.com.br (1), zonamista.com.br (1), revistaoeste.com (1), avantemeutricolor.com.br (1), portaldozacarias.com.br (1), canalflunews.com.br (1), vitoria.es.gov.br (1), saopaulo.blog (1), flaviopintonews.com.br (1), explosaotricolor.com.br (1), jornalmassa.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): esportenewsmundo.com.br (6), esporte.ig.com.br (5), dgabc.com.br (4), tmc.com.br (4), futebolinterior.com.br (4), cartacapital.com.br (4), jornalopiniao.net (4), 365scores.com (4), ogol.com.br (3), soufortaleza.com (3), ptd.verdao.net (3), diarioceleste.com.br (3), boca.com.br (3), noticiasaominuto.com.br (3), galaticosonline.com (3), avantemeutricolor.com.br (3), t.co (3), fogaonet.com (3), nossoflu.com.br (3), supervasco.com (2), spfc.net (2), tribunadejundiai.com.br (2), glorioso1904.pt (2), revistaoeste.com (2), spacemoney.com.br (2)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 8 aguardando.
+Resultado: 1 negociações novas, 9 atualizações, 2 retiradas, 10 aguardando.
