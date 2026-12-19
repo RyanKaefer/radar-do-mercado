@@ -1,10 +1,12 @@
-Rodada de 19/12/2026, 03:10:58
+Rodada de 19/12/2026, 09:00:05
 
-Coleta: 61 de 61 feeds responderam, 2306 itens.
+Coleta: 61 de 61 feeds responderam, 2317 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 42 manchetes de mercado em fonte confiável. Fora: 660 antigas, 1482 já vistas, 66 de fonte não confiável, 35 sem relação com negociação.
+Filtro: 39 manchetes de mercado em fonte confiável. Fora: 668 antigas, 1486 já vistas, 54 de fonte não confiável, 45 sem relação com negociação.
++ ATUALIZA  Hércules → Palmeiras [sondagem] Bolavip: "Hércules, do Fluminense, entra no radar do Palmeiras para 2027"
+✗ SAI DO SITE  Everton Cebolinha → Vasco: desmentido/recuo em ge. "Central do Mercado: Santos negocia renovação de Cebolinha; Vasco e Grêmio têm interesse"
++ ATUALIZA  Santos → Santos [acerto] Bolavip: "Mattos manda a real sobre Neymar pai no Santos e celebra acordo com Cebolinha"
 … AGUARDA  Alan Franco: Atlético-MG → Boca Juniors: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Lorenzo: Cuiabá → Cruzeiro: sem foto do jogador ainda.
 … AGUARDA  Gui Negão: Corinthians → Novorizontino: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Jorginho: Flamengo → Vasco: só jornalcruzeiro.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Matheus Mendes: Alverca → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
@@ -14,24 +16,24 @@ Filtro: 42 manchetes de mercado em fonte confiável. Fora: 660 antigas, 1482 já
 … AGUARDA  Thiago Borbas: Atlético-MG → Corinthians: só br.bolavip.com noticiou; espero uma segunda fonte.
 
 17 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Super Rádio Tupi: "Vasco estuda oferecer R$ 37 milhões por Richarlison e prepara proposta por 50% dos direitos do atacante"
-   (sem clube de origem) Placar: "Cruzeiro avalia volta de Kauã Prates por empréstimo, diz portal"
-   (não identifiquei o jogador) Jogada10: "Cruzeiro planeja contratar lateral do Borussia Dortmund"
-   (não identifiquei o jogador) O Tempo: "Pode cravar: Londrina contrata oposta francesa Fanta Fofana"
-   (não identifiquei o jogador) Gazeta Esportiva: "Mantuan exalta trabalho no Corinthians e mira briga na parte de cima da tabela"
-   (sem clube de destino) Bolavip: "Flamengo faz exigências para vender Pedro e atacante negocia com o CSKA Moscou"
-   (não identifiquei o jogador) Terra: "São Paulo se movimenta para contratar três reforços"
-   (não identifiquei o jogador) Terra: "Com aval de Guanaes, São Paulo faz proposta por zagueiro"
-   (não identifiquei o jogador) Placar: "Londrina anuncia a contratação de ex-Palmeiras para 2027"
-   (sem clube de origem) Mais Goiás: "Ele voltou: Vila Nova anuncia retorno de Lourenço após temporada no Goiás"
-   (não identifiquei o jogador) Bem Paraná: "Athletico contrata “lateral-zagueiro” e avalia meia do Palmeiras que já jogou no Coxa"
-   (não identifiquei o jogador) O Tempo: "São Paulo faz proposta por zagueiro do Novorizontino"
-   (não identifiquei o jogador) O Dia: "Novorizontino encaminha contratação de ex-jogador do Botafogo"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Palmeiras acerta a primeira contratação para 2027"
-   (sem clube de destino) UOL: "Juventus negocia com prefeitura de SP para reverter penhora da Rua Javari"
-   (não identifiquei o jogador) GZH: "Conheça a história de Donnians Oliveira, atleta do badminton do Recreio da Juventude que mira os Jogos Olímpicos de Los Angeles"
-   (não identifiquei o jogador) O Globo: "Alemanha avança em proposta para proibir partido de extrema direita AfD"
+   (não identifiquei o jogador) ge: "Com cinco reforços para 2027, Vasco tenta promover saídas para virar o ano com elenco menos inchado"
+   (não identifiquei o jogador) Gazeta Esportiva: "Abel mira recorde da Libertadores e marca de Felipão no Palmeiras para 2027"
+   (não identifiquei o jogador) Super Rádio Tupi: "Cruzeiro avalia três nomes para reforçar a lateral esquerda em 2027"
+   (não identifiquei o jogador) Lance!: "Palmeiras acerta contratação do primeiro reforço para 2027"
+   (não identifiquei o jogador) Meu Timão: "Últimas do Corinthians: atacante oferecido, porcentagem de volante e posse provisória"
+   (não identifiquei o jogador) Terra: "Grêmio avança em negociação para contratar centroavante"
+   (não identifiquei o jogador) Vasco Notícias: "Spinelli também interessa a clubes do Uruguai e da Argentina"
+   (sem clube de destino) Bolavip: "Breno Bidon, do Corinthians, está no radar do Fenerbahçe e mais um clube do Brasil"
+   (não identifiquei o jogador) Meu Timão: "Atacante em fim de contrato com o Bahia é oferecido ao Corinthians; clube não se empolga"
+   (não identifiquei o jogador) Terra: "Palmeiras encaminha chegada de meia em negócio de 73 milhões"
+   (não identifiquei o jogador) UOL: "São Paulo abre mercado sob nova gestão e mira soluções para crise da zaga"
+   (não identifiquei o jogador) Lance!: "Atacante do São Paulo recebe proposta da Europa e toma decisão"
+   (sem clube de destino) O Tempo: "São Paulo: Gustavo Santana recebe proposta de clube italiano e define futuro"
+   (não identifiquei o jogador) Terra: "Atlético-MG pode acertar mais uma saída nos próximos dias"
+   (não identifiquei o jogador) GZH: "Cinco goleiros experientes para o Inter contratar em 2027"
+   (assunto de técnico, dirigente ou fora de campo) Meu Timão: "Corinthians negocia 'acordo amigável' para evitar dívida milionária com Yuri Alberto e Zenit"
+   (não identifiquei o jogador) O Tempo: "Palmeiras acerta contratação de atacante do Red Bull Bragantino"
 
-Fontes fora da lista de confiáveis (ignoradas): agoralitoral.com.br (4), msn.com (3), ogol.com.br (2), netfla.com.br (2), esporte.ig.com.br (2), bh24horas.com.br (2), jornalopiniao.net (2), zeiro.com.br (1), abcdoabc.com.br (1), dgabc.com.br (1), gremionovorizontino.com.br (1), spacemoney.com.br (1), arede.info (1), ofutebolero.com.br (1), diariodaregiao.com.br (1), tribunadoreconcavo.com (1), obairrista.news (1), somosfanaticos.fans (1), torcidabahia.com (1), rtiesporte.com.br (1), zonamista.com.br (1), jornaldeangola.ao (1), urbnews.com.br (1), spfc.net (1), ba.gov.br (1)
+Fontes fora da lista de confiáveis (ignoradas): jornalgrandebahia.com.br (3), brasileirao.com.br (2), boca.com.br (2), fatopaulista.com.br (2), ogol.com.br (2), t.co (2), netflu.com.br (2), record.pt (2), tvprefeito.com (2), paponacolina.com.br (1), jornalcorreiodonorte.com.br (1), informa.life (1), diarioceleste.com.br (1), esporte.ig.com.br (1), esbrasil.com.br (1), costanorte.com.br (1), jornalopiniao.net (1), sindipetroba.org.br (1), bahiaeconomica.com.br (1), bahiacomenta.com.br (1), bnews.com.br (1), tmc.com.br (1), jornalfolhadoestado.com (1), portaldocase.com.br (1), zonamista.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 9 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 1 retiradas, 8 aguardando.
