@@ -1,5 +1,5 @@
 {
- "now": 1797711319794,
+ "now": 1797721470215,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -324,6 +324,15 @@
    "net": "Portal",
    "c": "#0369a1",
    "url": "https://sougremio.com.br/"
+  },
+  "correiodopovo.com.br": {
+   "h": "correiodopovo.com.br",
+   "n": "Correio do Povo",
+   "w": 30,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://correiodopovo.com.br/",
+   "c": "#1e40af"
   }
  },
  "neg": [
@@ -992,6 +1001,13 @@
      "st": 1,
      "t": "Cruzeiro negocia a contratação de Bruno Rodrigues, do Palmeiras.",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0xmMmZidGhVeFduVmtxeFVNM2d0Vi1HVEplT1ZFTXFBandmaGxEOEk4TU9FSUJqb2lHcE9seWtXaGJLZU56TEtBY3BuX0VxaHRHUFRmUldDUWtvV0t1anItVXYtSVh1S21JWkphTnZHcnNNRUJNM2JXT2Y5N19rOGYxd1BBMkdzMldfSnFPZmwwWVZoNmk3aDh1Z2wtdHhVRGstaEFPTlJ3SHRSRDRQWnpXQU5ZSGhVLW9Ha3Q4bWI?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797708075000,
+     "st": 2,
+     "t": "Cruzeiro encaminha o acerto com Bruno Rodrigues, do Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNzI0NGgteWdIMTR1WkRuWkVOYlh6NEcwRmo0Z0RVTzV0cURjeDVTZjRHYlhFQ2h6LTdFaUlYS0hRRFhOUVc1aHJ0cnFVV0dIVjF6MGJXQXVjanlxNG1Zblp0SzlnQ3UxWkhzenNsNTgxZ25hODhnRkplcHRZMWNpTlY5WmJrZUxVdmhxYlhXWnhKd2NiWVZkTklzLThVWjJDTnB1ZGVOd1FFc2UzQUJUeTI2TzRFVXFFQ1M1VGtHQ1FVWVJNZ0JJVkhHajRwRV8tZGE3SGthS1ZkSm1TSHhnRVdIUjRZMUpBblNnSXBjQTdoZDFQUUk1TU93?oc=5"
     }
    ]
   },
@@ -2440,6 +2456,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino.",
      "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/19/sao-paulo-encaminha-contratacao-de-patrick-do-furia-novorizontino.htm"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1797705882000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino.",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GbDJmWFBuWklZdDBPR04xT0dic1c4YzBXZjVWOXppWEJucmpjVnlwWFdvdG5BeTdJTXdPU0VOU0o4OGZGZjNVU1Z4TUhxd3N6aGZXZWplbDVaMTFQaVE?oc=5"
     }
    ]
   },
@@ -2495,6 +2518,34 @@
      "st": 2,
      "t": "Grêmio encaminha o acerto com Bruno Rodrigues, do Cruzeiro.",
      "u": "https://ge.globo.com/rs/futebol/noticia/2026/12/19/gremio-acerta-a-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml"
+    },
+    {
+     "h": "correiodopovo.com.br",
+     "d": 1797680580000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Bruno Rodrigues, do Cruzeiro.",
+     "u": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/gremio-acerta-contratacao-do-atacante-bruno-rodrigues-1.1774400"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797687000000,
+     "st": 3,
+     "t": "Bruno Rodrigues é confirmado como reforço do Grêmio.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-fecha-acordo-com-palmeiras-e-contrata-atacante-bruno-rodrigues,b5440bb93b94bef8a0b7cf7185d8cfd94m2jsnz0.html"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797690360000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Bruno Rodrigues, do Cruzeiro.",
+     "u": "https://www.uol.com.br/esporte/colunas/mercado-da-bola/2026/12/19/gremio-avanca-pela-contratacao-de-bruno-rodrigues-do-palmeiras.htm"
+    },
+    {
+     "h": "gauchazh.clicrbs.com.br",
+     "d": 1797716145000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Bruno Rodrigues, do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNejVfWFd0aFRiVW5jOGl3Y09ZdXo1Yi05UVY0YXNONDlpWXNVSHFqNGo1djlzLUNDbmlITEdhb25qemE5T2dpb0NBYUoyZGd2UnJ1WTFWQjBUS3hMbktOcUZyMFdSNGVFU0VJaGJsMi1KZmdZeXgxWm5vZGw3VWx6STc1UmprMC1zWjZIdTY0TzVyQ0h6c3ZaQ0pPX2xCc29xLUh6ODhXRFRQbVNWNTFFUjF1b0ZUWXZKcF9Wano4WkFzdTI5Wkl5bjFtcnhBUGtpNm11bnZFRzFTWkJadDVoc0tIOUdIU3doYms3Sw?oc=5"
     }
    ]
   },
@@ -2569,6 +2620,108 @@
      "st": 2,
      "t": "Internacional encaminha o acerto com Pedro Raul, do Corinthians. O negócio é por empréstimo.",
      "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-encaminha-emprestimo-de-pedro-raul-ao-internacional.ghtml"
+    },
+    {
+     "h": "boainformacao.com.br",
+     "d": 1797702604000,
+     "st": 1,
+     "t": "Internacional negocia a contratação de Pedro Raul, do Corinthians. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTJOSmJuSmxNanFZekxha2VwU0xGTlNwdDloM2EwcDBmTk9TNFJNOUY5OHFGQmVtYkVTUUp6Y3Z5MHM1SE9NSkpvOWdRVDl3MWtGZjlZQTYwd3o1T3ZjdkpPaFBiSE1ybmdjYmVPTzhkZXlzQ3JBYnJLdnFVOXplSmt6YlgtcXItRTludTRWYy04TzFOSzNpN0xGeUVTV2ZZbF9wWWltQkRhNk4y?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797703367000,
+     "st": 2,
+     "t": "Internacional encaminha o acerto com Pedro Raul, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5R0JTbko3eHdqQlEydWpydUFMdW1QNUw1TDBLZmJicG1VOXhwME5XYnRKNUowdjRISndNbDRTVUxQdnFTMmZuT1pWRjQ3VEVoV0s5US1jUG9rdEh1T0dxNmRTV0U4Vjd3MzktOVMtVFdNYlAzZXc?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "fra>Boca Juniors (ARG)",
+   "k": "fra",
+   "to": "Boca Juniors (ARG)",
+   "novo": {
+    "p": "Alan Franco",
+    "pos": "Volante",
+    "fr": "cam",
+    "to": "Boca Juniors (ARG)"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797627900000,
+     "st": 0,
+     "t": "Boca Juniors tem interesse em Alan Franco, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXpDUWgzdHl2MnhYMGUzM2NnTHBQWEVUQVRsMTZ6Q19mX3RTM1ZyMHJVTklqSk00VkExbHJtSFdocjdvUkJaN1FIMGJHeThpMnB1MVdDYmpCaGdBd0ZQQ2FELWRtb2xia04zenQzZ0lOWHhGemtBUHNQekFBZUlkcEw0cmJPS3dDcFhyM2hUakh3Y0FaQnZsS2k4SDd1dDd3bkJKM2lXMU50WERTdmRMSHRBOUVXNlBpV1R2T0NKUzB6RUJXUy1fc0R0d2EwV1FVN1pqYW5DOTNKU0UtNkE?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797590460000,
+     "st": 0,
+     "t": "Boca Juniors tem interesse em Alan Franco, do Atlético-MG.",
+     "u": "https://br.bolavip.com/mercado-da-bola/boca-juniors-alan-franco-atletico-mg"
+    }
+   ]
+  },
+  {
+   "id": "ara>gre",
+   "k": "ara",
+   "to": "gre",
+   "novo": {
+    "p": "Luiz Araújo",
+    "pos": "Atacante",
+    "fr": "fla",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1797712740000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUpjUThESUVMTmgyajZUdVpMTncwZkprek5OWDhQMU5sS2RuR28wS0NLeU9KWmtzbXJpRzhBUFZ2Q05VWmVVZGpCZlFqTWNLV1pPTmxRbm05MlpIOUNfMXVPRDFEbGFJLVdweEt6aVhBcGNoTUc0VE1JeEliZXR6WVJJUHhJZ0lSRkRWVkRDQmkzUVNqUzB1WDREaFhyOUxLRldlMWNCSUJsd1BW?oc=5"
+    },
+    {
+     "h": "gauchazh.clicrbs.com.br",
+     "d": 1797717374000,
+     "st": 1,
+     "t": "Grêmio fez proposta por Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLUxITDBUVGd4U3RhaHdvcUtQajhQWnJ5SUtYNzlvcml6bUZmZ3Q0Q3F3X251dFpLNFNvZ2hLR18xZnJ3eEJVMWVWWU1HYkFibGE1aEVFLWZfR0pERXFLay03TXpqYnZkUG5DalBOdk1zUzQtc08tT25TdDdoeTRJczRURFczRW9ZVzdnMWFtUHJ0eGNGVk5OajVxUGNCLXF5SWk1QW1IRFVaQ09WbVNHSFRpNE01SEN3NEdJbnV6NmhKSE5oRlp1TmFGV1JhMjNzZmpPdHVNelVTOHBpTW93TGxiUEM4TElCaGdpMXR4bEtHblNLdHJhMWZoNTJpUVBQRnVFWU9CUmtScVpFTjdnQ1BIeFhUc25JS1Vr?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1797664920000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
+     "u": "https://jogada10.com.br/gremio-e-mais-um-interessado-em-luiz-araujo-do-flamengo/"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797690631000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHdQZGNyMnA2a3E2MjZmc1A3T3VPNG9hSDJ1aURfcE9wazdJUEJvXzN5YUdxS2xZa0piRllmQTByVFRrQnVzMEh4eU5fX19kc3ZHOGRPNHN5V2FEMUZPTjlsLW5zOUJoTHNuM1YzTklBQWpSOGxwWmE1RnNGZFN3QzQwYmw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "bba>sao",
+   "k": "bba",
+   "to": "sao",
+   "novo": {
+    "p": "Baralhas",
+    "pos": "Volante",
+    "fr": "vit",
+    "to": "sao"
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1797715034000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Baralhas, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnZPR2RBczdpNW5IQXhpY2JVdTNLVmZEV0Vjb1cxV3BNek92MWpOZ0ZJOE45bXVpbmk4Z1pMeGVUOVRja1A0c25GWjFENk8tZldzcnpDWUpNenl6UVpDZ2s2VGpwdF9NaFlreVU0dWxKaWVmSVpNN21oOTlaNTBFZ3VHMVFkbXF5dlpFaC1GOHhaRXdwU1VYQnNZYWU0QU11QVNBV2pHRFdMczA3NFlLQ3ppOGFVU2UzRlVSWE5R?oc=5"
     }
    ]
   }
@@ -2603,12 +2756,6 @@
    "h": "placar.com.br",
    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjBuR3FqYUROWUswTzUzbW51clh6aHVfdlhNVzhSOURiN2VIdnZFU1NnYjluVThjOWFqT0ZEZGV0SXR0NGNNN1pmd0htWXhBcTdIaDRZYV9MNG53Q2QwU1ptTkRDUmFudzFNazQ0bHZLRWdhX29meUlXc1pKMEJ3RFlubUNacDdhY1ZJb0xqOWg4UzM4a0VoOE8tNHBlZVFQR0E?oc=5",
    "p": "Danilo"
-  },
-  "bro>cru": {
-   "d": 1797595560000,
-   "h": "itatiaia.com.br",
-   "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/permanencia-no-cruzeiro-esfria-e-bruno-rodrigues-pode-defender-outro-time-da-serie-a/",
-   "p": "Bruno Rodrigues"
   },
   "ceb>vas": {
    "d": 1797527898000,
@@ -2767,6 +2914,16 @@
    "Foto oficial",
    "Mirassol",
    "https://mirassolfc.com.br/blogs/elenco"
+  ],
+  "fra": [
+   "Foto oficial",
+   "Atlético-MG",
+   "https://atletico.com.br/futebol/masculino/elenco/"
+  ],
+  "bba": [
+   "Foto oficial",
+   "Vitória",
+   "https://ecvitoria.com.br/elenco/masculino/"
   ]
  }
 }
