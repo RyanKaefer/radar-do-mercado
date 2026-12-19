@@ -1,32 +1,38 @@
-Rodada de 19/12/2026, 14:01:38
+Rodada de 19/12/2026, 17:15:19
 
+· feed fora do ar (google cam): HTTP 503
+· feed fora do ar (google bah): HTTP 503
+· feed fora do ar (google cap): HTTP 503
+· feed fora do ar (google cor): HTTP 503
+· feed fora do ar (google rbb): HTTP 503
+· feed fora do ar (google cfc): HTTP 503
+· feed fora do ar (google cru): HTTP 503
+· feed fora do ar (google fla): HTTP 503
+· feed fora do ar (google flu): HTTP 503
+· feed fora do ar (google for): HTTP 503
+· feed fora do ar (google gre): HTTP 503
 · Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 45 de 61 feeds responderam, 1339 itens.
+· feed fora do ar (google juv): HTTP 503
+Coleta: 41 de 61 feeds responderam, 1115 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 25 manchetes de mercado em fonte confiável. Fora: 673 antigas, 544 já vistas, 46 de fonte não confiável, 45 sem relação com negociação.
-+ ATUALIZA  Santos → Santos [assinado] Boa Informação: "Ituano contrata zagueiro Jhonnathan ex-Figueirense e Santos"
-★ NOVA      Pedro Raul: Corinthians → Internacional [acerto] 1 fonte: "Corinthians encaminha empréstimo de Pedro Raul ao Internacional"
+Filtro: 19 manchetes de mercado em fonte confiável. Fora: 666 antigas, 376 já vistas, 21 de fonte não confiável, 20 sem relação com negociação.
++ ATUALIZA  Bruno Rodrigues → Grêmio [acerto] ge: "Grêmio acerta a contratação de Bruno Rodrigues, do Palmeiras"
++ ATUALIZA  Patrick → São Paulo [acerto] UOL: "São Paulo encaminha contratação de Patrick, do Furia Novorizontino"
 … AGUARDA  Alan Franco: Atlético-MG → Boca Juniors: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Luiz Araújo: Flamengo → Grêmio: só jogada10.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Matheus Mendes: Alverca → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Gustavo Scarpa: Atlético-MG → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só furacao.com noticiou; espero uma segunda fonte.
-… AGUARDA  Thiago Borbas: Atlético-MG → Corinthians: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Kevin Serna: Fluminense → Athletico-PR: só odia.ig.com.br noticiou; espero uma segunda fonte.
 
-11 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Athletico-PR retoma trabalhos de forma online de olho na temporada de 2027"
-   (não identifiquei o jogador) Banda B: "Londrina contrata campeão da Libertadores para buscar retorno à Série B"
-   (não identifiquei o jogador) O Tempo: "Palmeiras acerta contratação de atacante do Red Bull Bragantino"
-   (sem clube de destino) UOL: "Corinthians aceita perder dinheiro com André para não ficar sem nada"
-   (não identifiquei o jogador) Terra: "Cruzeiro intensifica busca por reforço e monitora três jogadores"
-   (não identifiquei o jogador) Meu Timão: "Gaviões da Fiel pede apuração de possíveis prejuízos ao Corinthians em negociação de André Luiz"
-   (sem clube de destino) Meu Timão: "Corinthians encaminha acordo por André com novo percentual e faz exigências"
-   (não identifiquei o jogador) Meu Timão: "Últimas do Corinthians: atacante oferecido, porcentagem de volante e posse provisória"
-   (assunto de técnico, dirigente ou fora de campo) ge: "Sport acerta a contratação do técnico Fábio Matias, que estava no CRB"
-   (assunto de técnico, dirigente ou fora de campo) CNN Brasil: "Corinthians tenta acordo com Yuri Alberto para evitar dívida de R$ 162 milhões"
-   (sem clube de origem) GZH: "Inter acerta a contratação de atacante do Corinthians"
+10 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Amuzu diz que está longe de renovar com o Grêmio e revela interesse de outros três clubes"
+   (sem clube de destino) R7: "Grêmio quer retirar bônus do contrato de Amuzu para renovar com o atacante"
+   (sem clube de destino) Terra: "Na mira de outros clubes, Luiz Araújo recebe salário milionário no Flamengo"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atlético-MG mira lateral da Europa; Ex-Cruzeiro acerta ida para o Palmeiras"
+   (sem clube de destino) Boa Informação: "Ferroviária contrata lateral Lucas Lovat que atuou na Europa"
+   (sem clube de destino) Lance!: "CRB acerta a contratação do volante Breno, ex-Botafogo, para a próxima temporada"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Grêmio quer dois jogadores do Atlético-MG"
+   (não identifiquei o jogador) Mais Goiás: "Ex-Grêmio e Atlético-MG, zagueiro é oferecido ao Atlético, que estuda contratação"
+   (não identifiquei o jogador) Terra: "Corinthians encaminha empréstimo de atacante pouco utilizado ao Internacional"
+   (sem clube de destino) O Tempo: "CRB acerta a contratação do volante Breno, ex-Botafogo, para a próxima temporada"
 
-Fontes fora da lista de confiáveis (ignoradas): pensarpiaui.com (3), msn.com (2), galaticosonline.com (2), tvfoco.uai.com.br (2), fatopaulista.com.br (2), tufutbolero.com (2), portalhortolandia.com.br (2), ofutebolero.com.br (1), supervasco.com (1), agendadopoder.com.br (1), paraibaonline.com.br (1), zeiro.com.br (1), tribunadejundiai.com.br (1), mancheteesportiva.com.br (1), maisqueumjogo.com.br (1), noticiasaominuto.com.br (1), flashscore.pt (1), ecbahia.com (1), spacemoney.com.br (1), brasileirao.com.br (1), tribuna.com (1), zonamista.com.br (1), somosfanaticos.fans (1), obairrista.news (1), agenciasertao.com (1)
+Fontes fora da lista de confiáveis (ignoradas): tribunadejundiai.com.br (3), abcdoabc.com.br (2), dragaogoiano.com (1), supervasco.com (1), gazetaweb.com (1), msn.com (1), portaldogremista.com.br (1), bahianoticias.com.br (1), 40graus.com.br (1), arede.info (1), spfc.net (1), ogol.com.br (1), tnsul.com (1), futebolinterior.com.br (1), zonamista.com.br (1), portalimpactto.com.br (1), pensarpiaui.com (1), paponacolina.com.br (1)
 
-Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 7 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.

@@ -1,5 +1,5 @@
 {
- "now": 1797699698199,
+ "now": 1797711319794,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2433,6 +2433,13 @@
      "st": 1,
      "t": "São Paulo fez proposta por Patrick, do Novorizontino.",
      "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/sao-paulo-faz-proposta-por-patrick-mas-novorizontino-tem-mais-ofertas.ghtm"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797679860000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino.",
+     "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/19/sao-paulo-encaminha-contratacao-de-patrick-do-furia-novorizontino.htm"
     }
    ]
   },
@@ -2481,6 +2488,13 @@
      "st": 1,
      "t": "Grêmio negocia a contratação de Bruno Rodrigues, do Cruzeiro.",
      "u": "https://br.bolavip.com/mercado-da-bola/gremio-contratacao-bruno-rodrigues"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797709514000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Bruno Rodrigues, do Cruzeiro.",
+     "u": "https://ge.globo.com/rs/futebol/noticia/2026/12/19/gremio-acerta-a-contratacao-de-bruno-rodrigues-do-palmeiras.ghtml"
     }
    ]
   },
