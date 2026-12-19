@@ -1,16 +1,8 @@
-Rodada de 18/12/2026, 21:28:19
+Rodada de 19/12/2026, 03:10:58
 
-Coleta: 61 de 61 feeds responderam, 2315 itens.
+Coleta: 61 de 61 feeds responderam, 2306 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 122 manchetes de mercado em fonte confiável. Fora: 650 antigas, 1137 já vistas, 224 de fonte não confiável, 94 sem relação com negociação.
-+ ATUALIZA  Santos → Santos [assinado] Gazeta Esportiva: "Santos apresenta documentos à Prefeitura e prevê retomada de obras na Vila"
-+ ATUALIZA  Santos → Santos [assinado] Rádio Itatiaia: "Cria do Santos e ex-América: clube da Série B anuncia mais duas contratações"
-+ ATUALIZA  Bruno Gomes → Bahia [negociação] NetVasco: "Bahia oferece R$ 24 milhões ao Inter pelo cria Bruno Gomes; Vasco terá direito a R$ 1,2 milhão"
-+ ATUALIZA  Spinelli → Mirassol [negociação] Terra: "Vasco recebe oferta do Mirassol por Claudio Spinelli"
-+ ATUALIZA  Luan Cândido → Athletico-PR [acerto] Boa Informação: "Athletico encaminha zagueiro Luan Cândido e busca reforços para 2027"
-+ ATUALIZA  Santos → Santos [acerto] Correio Braziliense: "Ex-Santos que fez parte da campanha do rebaixamento está perto de rival paulista"
-★ NOVA      Bruno Rodrigues: Cruzeiro → Grêmio [negociação] 5 fontes: "Grêmio tem interesse em Bruno Rodrigues, do Palmeiras"
-★ NOVA      Hércules: Fluminense → Palmeiras [sondagem] 2 fontes: "Hércules, do Fluminense, entra no radar do Palmeiras como alternativa"
+Filtro: 42 manchetes de mercado em fonte confiável. Fora: 660 antigas, 1482 já vistas, 66 de fonte não confiável, 35 sem relação com negociação.
 … AGUARDA  Alan Franco: Atlético-MG → Boca Juniors: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Lorenzo: Cuiabá → Cruzeiro: sem foto do jogador ainda.
 … AGUARDA  Gui Negão: Corinthians → Novorizontino: só br.bolavip.com noticiou; espero uma segunda fonte.
@@ -19,51 +11,27 @@ Filtro: 122 manchetes de mercado em fonte confiável. Fora: 650 antigas, 1137 j�
 … AGUARDA  Gustavo Scarpa: Atlético-MG → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  João Klauss: Los Angeles Galaxy → Grêmio: sem foto do jogador ainda.
 … AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só furacao.com noticiou; espero uma segunda fonte.
-★ NOVA      Neto Moura: Mirassol → Novorizontino [acerto] 1 fonte: "Recordista de jogos no Mirassol, Neto Moura encaminha acerto com rival Novorizontino"
 … AGUARDA  Thiago Borbas: Atlético-MG → Corinthians: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-69 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Atlético-MG repactua acordo com atacante e evita transfer ban"
-   (sem clube de destino) ge: "Palmeiras anuncia renovações de contrato de Kauan Lima, Larson e Heittor"
-   (sem clube de origem) Gazeta Esportiva: "Flamengo anuncia saída de Cristiane, que fica perto de acerto com o Cruzeiro"
+17 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) Super Rádio Tupi: "Vasco estuda oferecer R$ 37 milhões por Richarlison e prepara proposta por 50% dos direitos do atacante"
+   (sem clube de origem) Placar: "Cruzeiro avalia volta de Kauã Prates por empréstimo, diz portal"
+   (não identifiquei o jogador) Jogada10: "Cruzeiro planeja contratar lateral do Borussia Dortmund"
+   (não identifiquei o jogador) O Tempo: "Pode cravar: Londrina contrata oposta francesa Fanta Fofana"
+   (não identifiquei o jogador) Gazeta Esportiva: "Mantuan exalta trabalho no Corinthians e mira briga na parte de cima da tabela"
+   (sem clube de destino) Bolavip: "Flamengo faz exigências para vender Pedro e atacante negocia com o CSKA Moscou"
+   (não identifiquei o jogador) Terra: "São Paulo se movimenta para contratar três reforços"
+   (não identifiquei o jogador) Terra: "Com aval de Guanaes, São Paulo faz proposta por zagueiro"
    (não identifiquei o jogador) Placar: "Londrina anuncia a contratação de ex-Palmeiras para 2027"
    (sem clube de origem) Mais Goiás: "Ele voltou: Vila Nova anuncia retorno de Lourenço após temporada no Goiás"
+   (não identifiquei o jogador) Bem Paraná: "Athletico contrata “lateral-zagueiro” e avalia meia do Palmeiras que já jogou no Coxa"
+   (não identifiquei o jogador) O Tempo: "São Paulo faz proposta por zagueiro do Novorizontino"
    (não identifiquei o jogador) O Dia: "Novorizontino encaminha contratação de ex-jogador do Botafogo"
    (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Palmeiras acerta a primeira contratação para 2027"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Flamengo quer lateral do futebol europeu; River sonda atleta do Botafogo"
-   (sem clube de destino) Boa Informação: "Inter avalia empréstimo de Pedro Raul ao Corinthians em 2027"
-   (não identifiquei o jogador) O Tempo: "São Paulo faz proposta por zagueiro do Novorizontino"
-   (não identifiquei o jogador) Terra: "Saída de Plata do Flamengo: três gigantes do exterior querem contratar o equatoriano"
-   (não identifiquei o jogador) Gazeta Esportiva: "Corinthians encara o Avenida na Copa do Brasil e Jô pede cautela"
-   (sem clube de destino) Jogada10: "CSKA tem interesse na contratação de Pedro, do Flamengo"
-   (não identifiquei o jogador) Terra: "MLS pode tirar reforço do Botafogo em negociação com Palmeiras"
-   (não identifiquei o jogador) Terra: "Fortaleza tenta acordo com o Grêmio por permanência de volante"
-   (sem clube de destino) É o Time do Povo: "Clube da Série B quer Pedro Raul do Corinthians"
-   (sem clube de destino) ESPN: "Internacional abre conversas para contratar goleiro Tadeu, do Goiás"
-   (não identifiquei o jogador) ge: "Não é só Rômulo: quem o Palmeiras pode negociar em saídas para 2027 | Ge"
-   (não identifiquei o jogador) ge: "Em crise, Manchester United negocia contratação de companheiro de CR7 no Al-Nassr, diz jornal"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Atacante do Vasco recebe proposta do futebol paulista; Inter tenta jogador do Botafogo"
-   (não identifiquei o jogador) UmDois Esportes: "Athletico procura zagueiro do Atlético-MG, mas encaminha acerto com outro alvo"
-   (sem clube de destino) O Povo: "Ceará anuncia pré-contrato com lateral-esquerdo Marlon até fim de 2027"
-   (não identifiquei o jogador) Lance!: "Cristiane deixa o Flamengo e acerta com novo clube para 2027"
-   (sem clube de origem) ge: "Vila Nova acerta contratação de Lourenço, ex-Goiás"
-   (sem clube de origem) ESPN: "Grêmio negocia contratação de atacante brasileiro que joga com Marco Reus no LA Galaxy"
-   (sem clube de destino) O Povo: "Ceará anuncia contratação do zagueiro Kaique Rocha para a temporada de 2027"
-   (sem clube de origem) Diário do Nordeste: "Ceará anuncia contratação do zagueiro Kaique Rocha, ex-Inter e Athletico-PR"
-   (sem clube de destino) ge: "Inter encaminha contratação de Djalma Silva e abre negociação por Tadeu, do Goiás"
-   (não identifiquei o jogador) NSC Total: "Renato Gaúcho perde contratação dos sonhos e atleta acerta com rival da Série A"
-   (não identifiquei o jogador) UmDois Esportes: "Aos 40 anos, Willian Bigode acerta com clube rebaixado para a Série C"
-   (não identifiquei o jogador) ge: "Primeiro reforço da era Textor no Botafogo é anunciado pelo The Strongest, da Bolívia"
-   (não identifiquei o jogador) O Dia: "Vasco monitora zagueiros e busca reforço para ser titular"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR acerta com defensor do Vitória para 2027, diz UOL"
-   (assunto de técnico, dirigente ou fora de campo) Arena Rubro-Negra: "Cruzeiro consulta a situação de lateral do Vitória - Arena Rubro-Negra"
-   (não identifiquei o jogador) Terra: "Atacante do Atlético-MG entra no radar de clubes ingleses"
-   (não identifiquei o jogador) Rádio Itatiaia: "Palmeiras negocia com atacante do Bragantino que estava no radar do Cruzeiro"
-   (sem clube de origem) ge: "Campinense acerta empréstimo do atacante Adriano Bispo, ex-Ceará e Novorizontino"
-   (não identifiquei o jogador) Lance!: "Clube da Série A mira contratação de destaque do futebol equatoriano"
-   (não identifiquei o jogador) Placar: "Ceará oficializa chegada do zagueiro ex-Athletico até 2027"
-   (não identifiquei o jogador) GZH: "Grêmio negocia contratação de atacante do Palmeiras"
+   (sem clube de destino) UOL: "Juventus negocia com prefeitura de SP para reverter penhora da Rua Javari"
+   (não identifiquei o jogador) GZH: "Conheça a história de Donnians Oliveira, atleta do badminton do Recreio da Juventude que mira os Jogos Olímpicos de Los Angeles"
+   (não identifiquei o jogador) O Globo: "Alemanha avança em proposta para proibir partido de extrema direita AfD"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (8), zonamista.com.br (8), cartacapital.com.br (6), explosaotricolor.com.br (6), ogol.com.br (5), esportenewsmundo.com.br (5), netflu.com.br (5), gremionews.com.br (4), spacemoney.com.br (4), netfla.com.br (4), palmeirasonline.com (4), brasileirao.com.br (3), fatopaulista.com.br (3), jornalopiniao.net (3), galaticosonline.com (3), futebolnews.com.br (3), vascaino.net (3), portaldogremista.com.br (3), nacaotricolor.com (3), meuvitoria.com.br (3), msn.com (2), tribunadejundiai.com.br (2), bnewssaopaulo.com.br (2), futebolinterior.com.br (2), meuvozao.com (2)
+Fontes fora da lista de confiáveis (ignoradas): agoralitoral.com.br (4), msn.com (3), ogol.com.br (2), netfla.com.br (2), esporte.ig.com.br (2), bh24horas.com.br (2), jornalopiniao.net (2), zeiro.com.br (1), abcdoabc.com.br (1), dgabc.com.br (1), gremionovorizontino.com.br (1), spacemoney.com.br (1), arede.info (1), ofutebolero.com.br (1), diariodaregiao.com.br (1), tribunadoreconcavo.com (1), obairrista.news (1), somosfanaticos.fans (1), torcidabahia.com (1), rtiesporte.com.br (1), zonamista.com.br (1), jornaldeangola.ao (1), urbnews.com.br (1), spfc.net (1), ba.gov.br (1)
 
-Resultado: 3 negociações novas, 6 atualizações, 0 retiradas, 9 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 9 aguardando.
