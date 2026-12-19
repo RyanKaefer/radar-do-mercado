@@ -1,5 +1,5 @@
 {
- "now": 1797681605384,
+ "now": 1797699698199,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2358,6 +2358,13 @@
      "st": 2,
      "t": "Santos encaminha o acerto com Santos, do Athletico-PR.",
      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oeWh3NDl2Y25LV2dWLThRUFc4WTVGS1JvaHViVTdQMmhVank2VVVkNHhGZ1dIUGZTUDdDNjN5WGwxb191VS1SZWFDdmpReGNBWmV4SWtlUDlNbjNNM1BNNDFIMXFYSGllUGFsc1VZeUpuZ1B4bFpmWXpB?oc=5"
+    },
+    {
+     "h": "boainformacao.com.br",
+     "d": 1797651000000,
+     "st": 3,
+     "t": "Santos é confirmado como reforço do Santos.",
+     "u": "https://boainformacao.com.br/2026/12/ituano-contrata-zagueiro-jhonnathan-ex-figueirense-e-santos/"
     }
    ]
   },
@@ -2528,6 +2535,26 @@
      "st": 2,
      "t": "Novorizontino encaminha o acerto com Neto Moura, do Mirassol.",
      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVW5VbmEtVTJndmFCSGZlX2t6alVuTWZOOUwzQTgzV1R5RHdMSWVRY1FsTGxSVGgtZzJSaHl5LVpSMUNjR1FEcDItbkdaWU1oSWFISDNvbUpPeVZxTldVTGxTdTdRRWlJcW5TWE5oQUdqbk5wbkh2WmVQYnBqVzdXdVk2YmFUZ2ROTXZWeEVpV1VLUE53UnJkRkxEWEpqa0lrWlg1RllkX2VfR1VrdFFCaEVLMDRpWGo4WnhueUt0OVJnSWE0WldvazJSMThaZXFHYUE3Z2tjVll0Sk43cFhXeUI0UWJ0NEnSAfYBQVVfeXFMUFVHNDZBd1dOVmp4b1FVZElFbTZuRFFHRC1RMkswOHh0ZGJyM3k1V2RPTkZNRGprNnVmZU1wcDhpbkVSMF9LdU9BZEtrbkJjTXhWYVY4Q0h4eXh0X3U4ejRBSXlqMl9OTkROMndjTjNXM2FSNFlBdFJnY3hmdzVYZWpRVkNEQ3pCYVlRQmg3ODlYTHpNV2ZDdDk4dHFPUTFtdjFuMXZUQ2RETUpFenNLUjNrTjhDLWxVb2xCamZlZV8ya3pvcnZsMkYwQjFvbVpvb2I1U1hJRkdKblpDWk1rSmxfU3l2ZGJGSFZyY1Qyelk3MGs4UldR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "rau>Internacional (Série B)",
+   "k": "rau",
+   "to": "Internacional (Série B)",
+   "novo": {
+    "p": "Pedro Raul",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "Internacional (Série B)"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797695433000,
+     "st": 2,
+     "t": "Internacional encaminha o acerto com Pedro Raul, do Corinthians. O negócio é por empréstimo.",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/19/corinthians-encaminha-emprestimo-de-pedro-raul-ao-internacional.ghtml"
     }
    ]
   }
