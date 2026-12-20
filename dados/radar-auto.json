@@ -1,5 +1,5 @@
 {
- "now": 1797777060860,
+ "now": 1797794377295,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -883,6 +883,13 @@
      "st": 0,
      "t": "Santos tem interesse em Jacy, do Coritiba.",
      "u": "https://www.uol.com.br/esporte/colunas/bruno-lima/2026/12/17/coritiba-nao-tem-planos-de-negociar-jacy-com-o-santos-e-avalia-valorizacao.htm"
+    },
+    {
+     "h": "umdoisesportes.com.br",
+     "d": 1797791688000,
+     "st": 1,
+     "t": "Santos fez proposta por Jacy, do Coritiba. Valor citado: R$ 15 mi.",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVNYRmhaYTY5Yy1XaEUyS2YyQXg5TDltTlNRY3lHSFZPLWRwZ1FmMmg5dkdqd2VmbktiVEJicnpvczZ3T3hSclQ0c0NTeXZKbnd4a3M4Q1c2Vm5RaTRTeDZOTFN5c0tQaUNGOGFFR0hqT1c4SVE5MUVMOG1EYWFjelRMS1RFUDd6RzlkWlMwcm1QeHpMRHpwTl83NmRFbWlrREdpaFhNd0RlcWY2V1pOYlJtX3RFbHdWRHNGa19aMWRKelFQa0Uw?oc=5"
     }
    ]
   },
@@ -1015,6 +1022,13 @@
      "st": 3,
      "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
      "u": "https://www.gazetaesportiva.com/times/gremio/bruno-rodrigues-se-despede-palmeiras-cruzeiro-anunciado-gremio/"
+    },
+    {
+     "h": "nsctotal.com.br",
+     "d": 1797752160000,
+     "st": 3,
+     "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
+     "u": "https://www.nsctotal.com.br/esportes/ex-palmeiras-e-cruzeiro-atacante-bruno-rodrigues-e-anunciado-em-time-da-serie-a"
     }
    ]
   },
@@ -2780,6 +2794,40 @@
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnZPR2RBczdpNW5IQXhpY2JVdTNLVmZEV0Vjb1cxV3BNek92MWpOZ0ZJOE45bXVpbmk4Z1pMeGVUOVRja1A0c25GWjFENk8tZldzcnpDWUpNenl6UVpDZ2s2VGpwdF9NaFlreVU0dWxKaWVmSVpNN21oOTlaNTBFZ3VHMVFkbXF5dlpFaC1GOHhaRXdwU1VYQnNZYWU0QU11QVNBV2pHRFdMczA3NFlLQ3ppOGFVU2UzRlVSWE5R?oc=5"
     }
    ]
+  },
+  {
+   "id": "edr>vno",
+   "k": "edr",
+   "to": "vno",
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797788062000,
+     "st": 3,
+     "t": "Eduardo Ribeiro é confirmado como reforço do Vila Nova.",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNllzOHA5RDJ3bWdHRHZIUTFHckt6X2hBbEt6SnlIY2p4R1BhUUNsRkl4R3dCcDZaWWZGdkVjNTRwV09kLUNLNjdfdWxodjJJWDN5ZVBjdHFkbjNnenVucTRlWm1WSENxdERVbE91Y09rUHd4X3IzYkZDSmdFTVk3Z2QxanpGNUM2OWlpQ2w4WDJNTEFFWkoyNk51NXhjNlAxVzRrV0I5dHI0MkVIUlJCYmlqSUJ4RHdrb1hRbTFwTHVKS1FfUXRfYVpzS1lzTGJrNGlia0xlSdIB5gFBVV95cUxQaVRHLXo4bWJlbVZ2OHlpTngwWDdCQU9KRl9fYUs2TGxKTTdrUThldjdHVHdXZWpLVWlkNHY3M3ZXM1gyYVBRQWVRSjkzd2RlaTJOak5tVm0xeGpMMzBsUV9Xdm01eUJJRjA2QlhwUzJnbGcwTEtCNE9OeE1uWV83WVlHNTBmY2NVaFB5ZUlvaTFDam0xVm81cTZkeklka1ZCOHFFaGZZUVl3eXZJcHZiQmREY3p4UWFuVllRb2pWUlpVdzlIVldnNHZsblFRYUtHVlFtOVBNVFlESlF1UnF3UzB2ZVlVZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "tch>Botafogo (Série B)",
+   "k": "tch",
+   "to": "Botafogo (Série B)",
+   "novo": {
+    "p": "Tchê Tchê",
+    "pos": "Meio-campista",
+    "fr": "vas",
+    "to": "Botafogo (Série B)"
+   },
+   "src": [
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797634832000,
+     "st": 3,
+     "t": "Tchê Tchê é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1pSbGtmNXBfLTBCVlVEQVNaNVQyNFVyRXByN19TMHRxYkpqUEk2YjJ5X1c2a0pUM3FxbHJ2U3VMMTJxU05RLWxEY3Q0N253R2F6Ni1YRWxraHE2QWhBV1hKOG1fSUxTYkZ1Q3oxNXBlRllhVGoxODZNRXdQdlBKX293dXc5MVpTY18wMGdBSnJlNlRiTk1zQUVkejZ0c0tMR3E0eUR5OW16bk9mLVhwN3lOVmN4Ym9j0gG4AUFVX3lxTE8zWlJsa2Y1cF8tMEJWVURBU1o1VDI0VXJFcHI3X1MwdHFiSmpQSTZiMnlfVzZrSlQzcXFscnZTdUwxMnFTTlEtbERjdDQ3bndHYXo2LVhFbGtocTZBaEFXWEo4bV9JTFNiRnVDejE1cGVGWWFUajE4Nk1Fd1B2UEpfb3d1dzkxWlNjXzAwZ0FKcmU2VGJOTXNBRWR6NnRzS0xHcTR5RHk5bXpuT2YtWHA3eU5WY3hib2M?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -2818,6 +2866,12 @@
    "h": "ge.globo.com",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUjRZODN2RFF6YUpDMnhuRXRLRzRuVVA1cjR0TFBteV8wZ1FYS29fTUZZNG42SFRhQ1h1Sk5wNG9NcTB2cU5GTmd3QkdRYXp3dHZjX3hyYmVTWUlKaXlXTE53R1I3YlRicDdNWTE5VGhFYUZNREFxMl9rVWNlS2I5OEx0SlE3dlM5dkZCeDNHN21zRGM4ZUxOWjU3QUIzUDhvRTFfcHN6ejB1U3VMeTRKQldPN3JOYWdnTmE1QUhLOU9PX0cxVkHSAdQBQVVfeXFMT25Ga1pqblhrZmZFdzdrNFVTdHowTE1PbWp2RWtSX0hCUGxXOVFXY2NvaHhvY21XY2RUS3o3bUp5a2pTYzlPSnZLVGpXS2tMcFpCeHpsNE9BcTdfMTI2MlgzQk1HNkVaQUJnbHcwX3hMSTVlaGRuanJ0Q185eEZoRE5UcUI4LVFjZmNldkwwSlh5bDdPcWk5cHpPWXNjTl9ZZ2szZl9aT2IwS1d3NE9XQktFQXBIZXd5Wk5RU0pfcktCT3dral9hR2k4WWJNS1FwcmtscGs?oc=5",
    "p": "Everton Cebolinha"
+  },
+  "bba>sao": {
+   "d": 1797787620000,
+   "h": "ge.globo.com",
+   "u": "https://ge.globo.com/ba/futebol/noticia/2026/12/20/sao-paulo-faz-consulta-por-baralhas-ao-vitoria-que-descarta-venda.ghtml",
+   "p": "Baralhas"
   }
  },
  "fotos": {
@@ -2980,6 +3034,11 @@
    "Foto oficial",
    "Vitória",
    "https://ecvitoria.com.br/elenco/masculino/"
+  ],
+  "tch": [
+   "Foto oficial",
+   "Vasco",
+   "https://vasco.com.br/elenco/profissional-masculino"
   ]
  }
 }

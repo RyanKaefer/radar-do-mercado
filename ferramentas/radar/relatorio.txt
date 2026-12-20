@@ -1,33 +1,56 @@
-Rodada de 20/12/2026, 11:31:00
+Rodada de 20/12/2026, 16:19:37
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 54 de 61 feeds responderam, 1852 itens.
+Coleta: 61 de 61 feeds responderam, 2296 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 28 manchetes de mercado em fonte confiável. Fora: 688 antigas, 1009 já vistas, 76 de fonte não confiável, 36 sem relação com negociação.
-+ ATUALIZA  Bruno Rodrigues → Cruzeiro [assinado] Gazeta Esportiva: "Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio"
-+ ATUALIZA  Spinelli → Mirassol [negociação] ESPN: "Vasco negocia ida de Spinelli para o Mirassol, mas atacante pede tempo para pensar"
+Filtro: 62 manchetes de mercado em fonte confiável. Fora: 691 antigas, 1220 já vistas, 181 de fonte não confiável, 79 sem relação com negociação.
+✗ SAI DO SITE  Baralhas → São Paulo: desmentido/recuo em ge. "São Paulo faz consulta por Baralhas ao Vitória, que descarta venda"
++ ATUALIZA  Bruno Rodrigues → Cruzeiro [assinado] NSC Total: "Ex-Palmeiras e Cruzeiro, atacante Bruno Rodrigues é anunciado em time da Série A"
++ ATUALIZA  Eduardo Ribeiro → Vila Nova [assinado] ge: "Vila Nova oficializa contratação do lateral-direito Eduardo Ribeiro"
++ ATUALIZA  Jacy → Santos [negociação] UmDois Esportes: "Neymar quer, Santos volta atrás e oferece R$ 15 milhões ao Coritiba pelo zagueiro Jacy"
 … AGUARDA  Thiago Borbas: Atlético-MG → Corinthians: só br.bolavip.com noticiou; espero uma segunda fonte.
+★ NOVA      Tchê Tchê: Vasco → Botafogo [assinado] 1 fonte: "Botafogo se inspira em The Voice para anunciar a contratação de Tchê Tchê"
 … AGUARDA  Kevin Serna: Fluminense → Athletico-PR: só odia.ig.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Douglas Mendes: Vila Nova → Cruzeiro: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-16 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Meu Timão: "Últimas do Corinthians: empréstimo de centroavante, acordo com Yuri Alberto e programação do elenco"
-   (sem clube de destino) Correio Braziliense: "Quase tudo certo! São Paulo avança para contratar ‘substituto’ de Arboleda"
-   (não identifiquei o jogador) O Globo: "TJ da Bahia vê dificuldades em acordo sobre BRB e pede ao STF mais prazo para analisar caso"
-   (não identifiquei o jogador) Meu Timão: "Armando Mendonça detalha negociação de André Luiz e analisa situação financeira do Corinthians"
-   (não identifiquei o jogador) Meu Timão: "Corinthians avança nas negociações para renovar com zagueira titular"
-   (sem clube de destino) Terra: "Amuzu recebe sondagens de três clubes, mas Grêmio tenta renovar"
-   (não identifiquei o jogador) bahia.ba: "Destaque do Vitória em 2026 entra na mira de gigante paulista"
-   (não identifiquei o jogador) Terra: "Jogador do Botafogo aceita proposta do Cruzeiro; time da Europa tenta atravessar negociação"
-   (assunto de técnico, dirigente ou fora de campo) Meu Timão: "Presidente eleito do Corinthians discute proposta milionária para ampliar naming rights da Arena"
-   (não identifiquei o jogador) O Dia: "Vasco aceita oferta do Mirassol, e atacante avalia mudança com família"
-   (sem clube de destino) ge: "Filho de Cristiano Ronaldo negocia primeiro contrato profissional com o Al-Nassr, diz jornal"
-   (assunto de técnico, dirigente ou fora de campo) Correio Braziliense: "R$ 40 milhões/ano: Corinthians tem nova proposta de naming rights para Arena"
-   (não identifiquei o jogador) O Dia: "Flamengo recebe consulta do Grêmio por atacante"
-   (não identifiquei o jogador) Bolavip: "Amuzu revela sondagem do Cruzeiro para a próxima temporada"
-   (não identifiquei o jogador) Band: "Benfica não deve fazer proposta por jogador do Corinthians, diz jornal"
-   (não identifiquei o jogador) SouGremio: "Grêmio negocia com trio do Flamengo"
+37 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Vasco tem interesse em renovar contrato de Puma Rodríguez"
+   (não identifiquei o jogador) ge: "Ex-Grêmio e Atlético-MG é anunciado por clube da Argentina"
+   (não identifiquei o jogador) ge: "Jornal espanhol chama joia do Fluminense de "novo Marcelo" e aponta interesse de gigantes europeus"
+   (não identifiquei o jogador) Gazeta Esportiva: "Com gol brasileiro, Marseille goleia Castanet e avança na Copa da França"
+   (não identifiquei o jogador) Gazeta Esportiva: "Monaco de Filipe Luís goleia Riviera e avança na Copa da França"
+   (sem clube de origem) Bolavip: "Palmeiras negocia com promessa do Grêmio agenciada por Assis, irmão de Ronaldinho"
+   (não identifiquei o jogador) Lance!: "Ex-Grêmio e Atlético-MG, Pavón acerta retorno ao Talleres"
+   (sem clube de origem) NSC Total: "Ex-Grêmio e Atlético-MG, atacante Cristian Pavón é anunciado em novo clube"
+   (não identifiquei o jogador) Rádio Itatiaia: "Coritiba anuncia a contratação de zagueiro como primeiro reforço para 2027"
+   (sem clube de destino) Terra: "Grupo City define proposta por Breno Bidon, do Corinthians"
+   (sem clube de origem) Bolavip: "Palmeiras avança por Almirón, jogador de Copa do Mundo e companheiro de Gómez no Paraguai"
+   (sem clube de origem) Placar: "Cruzeiro avalia volta de Kauã Prates por empréstimo, diz portal"
+   (sem clube de destino) UOL: "Governo fecha acordo para adiar por 2 meses começo da reforma tributária"
+   (sem clube de destino) Jogada10: "Inter encaminha contratação de Tadeu e lateral do Goiás para 2027"
+   (não identifiquei o jogador) Vasco Notícias: "Atacante sondado pelo Vasco fecha com o Grêmio"
+   (não identifiquei o jogador) ge: "São Paulo vai ao mercado em busca de reforços e inicia contatos para contratar jogadores"
+   (não identifiquei o jogador) Bolavip: "Matheus Gonçalves é oferecido ao São Paulo para a próxima temporada"
+   (não identifiquei o jogador) Correio Braziliense: "Palmeiras mira promessa do Grêmio e empresário de Ronaldinho apresenta proposta para tirar jovem do clube"
+   (assunto de técnico, dirigente ou fora de campo) NSC Total: "Ex-Corinthians e Grêmio, técnico Tiago Nunes acerta com novo clube após deixar a LDU"
+   (não identifiquei o jogador) NetVasco: "Boca Juniors fez consulta sobre a situação de Lescano e estuda apresentar proposta, diz site argentino"
+   (sem clube de origem) ESPN: "Palmeiras negocia contratação de joia do Grêmio descoberta por Luís Castro"
+   (sem clube de origem) ESPN: "Palmeiras negocia contratação de joia do Grêmio 'descoberta' por Luís Castro e agenciada por irmão de Ronaldinho Gaúcho"
+   (não identifiquei o jogador) Bolavip: "Pedro Emanuel pede reforços e sugere contratação de novo zagueiro ao Vasco"
+   (não identifiquei o jogador) Terra: "Palmeiras negocia joia do Grêmio agenciada pelo irmão de Ronaldinho Gaúcho"
+   (não identifiquei o jogador) O Dia: "Vasco avalia a contratação de goleiro de clube português"
+   (não identifiquei o jogador) Vasco Notícias: "Boca Juniors consulta Vasco sobre Alan Lescano e estuda proposta"
+   (não identifiquei o jogador) GZH: "Juventude contrata volante campeã pelo Vasco para próxima temporada"
+   (sem clube de origem) GZH: "Ex-atacante do Grêmio é anunciado por clube da Argentina"
+   (sem clube de origem) Band: "Coritiba contrata Vinícius Eduardo por empréstimo da Chapecoense"
+   (não identifiquei o jogador) ge: "Milan segue interessado em Endrick, mas evita nova proposta por respeito ao Real Madrid"
+   (sem clube de destino) NetVasco: "Incluído na negociação por Lucas Rodrigues, Samuel viaja neste domingo para se apresentar ao Goiás"
+   (sem clube de destino) Mixvale: "Boca Juniors estuda proposta por Lescano, com contrato até 2029"
+   (sem clube de origem) O Povo: "Ceará negocia Zanocelo com Mirassol e vê possível saída como solução para transfer ban"
+   (não identifiquei o jogador) Terra: "Sem acerto financeiro com o Grêmio, Pavón é anunciado por time argentino"
+   (não identifiquei o jogador) ge: "Coritiba anuncia zagueiro da Chapecoense como primeiro reforço para temporada 2027"
+   (sem clube de origem) O Dia: "São Paulo tentou contratação de Filipe Luís após saída do Flamengo"
+   (sem clube de destino) Goal: "Corinthians negocia saída de Yuri Alberto para evitar prejuízo milionário após disputa judicial"
 
-Fontes fora da lista de confiáveis (ignoradas): jornalgrandebahia.com.br (3), 365scores.com (3), identidadecorinthiana.com (3), netfla.com.br (3), ofutebolero.com.br (2), bahiacomenta.com.br (2), jornalopiniao.net (2), instagram.com (2), tufutbolero.com (2), dnoticias.pt (2), esportenewsmundo.com.br (2), n3news.com.br (2), sports.sbt.com.br (1), onefootball.com (1), netlusa.com.br (1), tribunadejundiai.com.br (1), portaldozacarias.com.br (1), galaticosonline.com (1), spfc.net (1), ciberjornal.com.br (1), tvfoco.uai.com.br (1), dgabc.com.br (1), pensarpiaui.com (1), ecbahia.com (1), obairrista.news (1)
+Fontes fora da lista de confiáveis (ignoradas): jornalopiniao.net (6), tufutbolero.com (6), netfla.com.br (5), ogol.com.br (4), ofutebolero.com.br (4), bahianoticias.com.br (4), t.co (4), portaldopalestra.com.br (3), saopaulo.blog (3), diariodoestadogo.com.br (3), opopular.com.br (3), tvsimbrasil.com.br (3), instagram.com (3), jornalgrandebahia.com.br (3), paponacolina.com.br (3), spfc.net (3), galaticosonline.com (3), esmeraldino.com (3), onefootball.com (3), tribunadosertao.com.br (3), aratuon.com.br (2), obairrista.news (2), abcdoabc.com.br (2), zonamista.com.br (2), futebolinterior.com.br (2)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 1 negociações novas, 3 atualizações, 1 retiradas, 3 aguardando.
