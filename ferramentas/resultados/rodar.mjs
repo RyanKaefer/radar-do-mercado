@@ -27,4 +27,4 @@ if (muda.length || !fs.existsSync(ARQ)) {
   fs.writeFileSync(ARQ, `${INICIO}${JSON.stringify({ now: agora, j })};\n`);
   for (const k of muda) console.log(`${k}: ${j[k] ? j[k].join(' x ') : 'retirado'}`);
 }
-console.log(`Resultados: ${Object.keys(j).length} jogos encerrados, ${muda.length} mudança(s).`);
+console.log(`::notice::Resultados: ${eventos.length} jogos lidos na fonte, ${Object.keys(j).length} encerrados, ${muda.length} mudança(s).`);

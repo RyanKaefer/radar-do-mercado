@@ -12,10 +12,10 @@ export const CLUBES = {
 // Placar decidido fora de campo (W.O., tribunal) ou errado na fonte. Vale mais que a fonte. Ex.: 'fla-vas': [3, 0]
 export const CORRECOES = {};
 
-/** Meses que já podem ter jogo encerrado: '202701', '202702'... Vazio antes da temporada e um mês depois do fim. */
+/** Meses que já podem ter jogo encerrado: '202701', '202702'... Antes da temporada só confere janeiro, para a falha aparecer cedo; para um mês depois do fim. */
 export function meses(agora) {
   const d = new Date(agora), n = (d.getUTCFullYear() - ANO) * 12 + d.getUTCMonth() + 1;
-  return n < 1 || n > 13 ? [] : Array.from({ length: Math.min(n, 12) }, (_, i) => `${ANO}${String(i + 1).padStart(2, '0')}`);
+  return n > 13 ? [] : Array.from({ length: Math.max(1, Math.min(n, 12)) }, (_, i) => `${ANO}${String(i + 1).padStart(2, '0')}`);
 }
 
 const gols = c => /^\d{1,2}$/.test(String(c?.score ?? '')) ? Number(c.score) : null;

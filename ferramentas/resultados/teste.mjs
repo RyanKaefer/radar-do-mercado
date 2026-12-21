@@ -32,7 +32,7 @@ for (const e of [ev('flu-mir', '', '1'), ev('flu-mir', '2', '1', { date: '2027-0
 assert.deepEqual(ap([ev('flu-mir', '2', '1', { ano: 2026 })]).j, {});
 assert.deepEqual(ap([ev('flu-mir', '2', '1')], {}, { 'flu-mir': [3, 0] }).j, { 'flu-mir': [3, 0] });
 // meses consultados
-assert.deepEqual(meses(Date.UTC(2026, 11, 21)), []);
+assert.deepEqual(meses(Date.UTC(2026, 11, 21)), ['202701']);
 assert.deepEqual(meses(Date.UTC(2027, 1, 1)), ['202701', '202702']);
 assert.equal(meses(Date.UTC(2027, 11, 5)).length, 12);
 assert.equal(meses(Date.UTC(2028, 0, 5)).length, 12);
