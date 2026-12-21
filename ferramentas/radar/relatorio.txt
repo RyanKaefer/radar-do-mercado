@@ -1,22 +1,27 @@
-Rodada de 21/12/2026, 14:05:18
+Rodada de 21/12/2026, 15:05:18
 
-Coleta: 61 de 61 feeds responderam, 2288 itens.
+Coleta: 61 de 61 feeds responderam, 2278 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 713 antigas, 1486 já vistas, 40 de fonte não confiável, 21 sem relação com negociação.
-+ ATUALIZA  Luiz Araújo → Grêmio [negociação] Lance!: "Flamengo negocia troca de Luiz Araújo por joia do Grêmio"
-+ ATUALIZA  Gui Negão → Novorizontino [negociação] Meu Timão: "Corinthians alinha condições com Novorizontino e encaminha empréstimo de Gui Negão"
+Filtro: 18 manchetes de mercado em fonte confiável. Fora: 717 antigas, 1480 já vistas, 34 de fonte não confiável, 15 sem relação com negociação.
++ ATUALIZA  Lucas Barbosa → Palmeiras [acerto] Terra: "Palmeiras fica perto de Lucas Barbosa, mas ainda negocia bases salariais"
++ ATUALIZA  Kaká → Vila Nova [assinado] Mixvale: "Vila Nova anuncia contratação de Kaká para a Série A em 2027"
++ ATUALIZA  Luiz Araújo → Grêmio [sondagem] UOL: "Grêmio tem interesse na contratação de Luiz Araújo, do Flamengo"
+· a manchete fala em troca por Lucas Barbosa, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Telasco Segovia: Inter Miami → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-7 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Após não renovar com o Vasco, Daniel Fuzato acerta com a Portuguesa"
-   (sem clube de origem) ge: "Corinthians encaminha venda de Duda Sampaio ao Kansas City por R$ 6,37 milhões"
-   (não identifiquei o jogador) Bolavip: "Palmeiras retoma interesse em Tuta, do Al-Duhail, e prioriza zagueiro para 2027"
-   (não identifiquei o jogador) Correio Braziliense: "Nada de Vasco ou Inter! Atacante cobiçado no futebol brasileiro é oferecido ao São Paulo para 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "'Cria' do Palmeiras desembarca em Curitiba para assinar com o Athletico-PR"
+10 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Mais Goiás: "Vila Nova encaminha contratação de atacante que disputou a Série A pelo Coritiba"
+   (não identifiquei o jogador) Terra: "Flamengo pode ter que aumentar proposta para garantir seu primeiro reforço"
+   (não identifiquei o jogador) Correio Braziliense: "Vasco define prioridade no mercado e prepara estratégia para contratar ex-jogador do Flamengo"
+   (não identifiquei o jogador) Bolavip: "Corinthians e Yuri Alberto chegam a acordo e atacante publica despedida"
+   (não identifiquei o jogador) CNN Brasil: "Especulado no Vasco, Richarlison acerta com novo clube e se juntará à lenda da Premier League"
+   (sem clube de origem) Lance!: "Vasco prepara nova investida por Matheus Gonçalves, ex-Flamengo"
    (não identifiquei o jogador) Furacao.com: "Lateral chega a Curitiba para assinar com o Athletico-PR"
-   (não identifiquei o jogador) Rádio Itatiaia: "Bahia avança por contratação de titular rebaixado com o Internacional"
+   (não identifiquei o jogador) Furacao.com: "Goleiro do Inter entra na mira do Athletico-PR, mas não é o único interessado"
+   (não identifiquei o jogador) Lance!: "Alvo de proposta milionária do Flamengo, ex-Vasco fala sobre retorno ao Brasil"
+   (sem verbo de mercado sobre esta negociação) Rádio Itatiaia: "Por Lucas Barbosa, Palmeiras deve envolver joia elogiada por Abel que tem multa alta"
 
-Fontes fora da lista de confiáveis (ignoradas): ecbahia.com (3), esportenewsmundo.com.br (2), flashscore.pt (1), tvfoco.uai.com.br (1), lnfoficial.com.br (1), onefootball.com (1), clicportela.com.br (1), esportegoiano.com.br (1), bnewssaopaulo.com.br (1), pensarpiaui.com (1), fatopaulista.com.br (1), tribuna.com (1), jornalopiniao.net (1), abcdoabc.com.br (1), tviplayer.iol.pt (1), instagram.com (1), rtiesporte.com.br (1), 24noticias.sapo.pt (1), olivre.com.br (1), spfc.net (1), cartacapital.com.br (1), identidadecorinthiana.com (1), surgiu.com.br (1), mundoba.com.br (1), n1n.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ecbahia.com (2), 365scores.com (2), gfesporte.com.br (1), somosfanaticos.fans (1), noticiasaominuto.com.br (1), vavel.com (1), futebolinterior.com.br (1), bh24horas.com.br (1), instagram.com (1), diarioceleste.com.br (1), bahiaeconomica.com.br (1), atleticomg.net (1), mirassol.portaldacidade.com (1), futebolnews.com.br (1), ogol.com.br (1), anoticiadoceara.com.br (1), gazetadoparana.com.br (1), ocafezinho.com (1), mancheteesportiva.com.br (1), atl.clicrbs.com.br (1), esportegoiano.com.br (1), bnewssaopaulo.com.br (1), supervasco.com (1), fatopaulista.com.br (1), portalgurupi.com.br (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.

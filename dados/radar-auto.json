@@ -1,5 +1,5 @@
 {
- "now": 1797872718342,
+ "now": 1797876318510,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1791,20 +1791,6 @@
    },
    "src": [
     {
-     "h": "espn.com.br",
-     "d": 1797496320000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
-     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650975/palmeiras-interesse-lucas-barbosa-bragantino"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797500280000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
-     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-mira-a-contratacao-de-lucas-barbosa-do-bragantino,c878d47db98a0ac34dd4a55f54734083herznh72.html"
-    },
-    {
      "h": "jogada10.com.br",
      "d": 1797500280000,
      "st": 0,
@@ -1866,6 +1852,13 @@
      "st": 2,
      "t": "Palmeiras acerta a compra de Lucas Barbosa e cede Erick Belé ao Bragantino. Falta o anúncio.",
      "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-compra-de-lucas-barbosa-do-bragantino.ghtml"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797845760000,
+     "st": 2,
+     "t": "Palmeiras encaminha o acerto com Lucas Barbosa, do Bragantino.",
+     "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html"
     }
    ]
   },
@@ -2301,13 +2294,6 @@
    },
    "src": [
     {
-     "h": "espn.com.br",
-     "d": 1797712740000,
-     "st": 0,
-     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUpjUThESUVMTmgyajZUdVpMTncwZkprek5OWDhQMU5sS2RuR28wS0NLeU9KWmtzbXJpRzhBUFZ2Q05VWmVVZGpCZlFqTWNLV1pPTmxRbm05MlpIOUNfMXVPRDFEbGFJLVdweEt6aVhBcGNoTUc0VE1JeEliZXR6WVJJUHhJZ0lSRkRWVkRDQmkzUVNqUzB1WDREaFhyOUxLRldlMWNCSUJsd1BW?oc=5"
-    },
-    {
      "h": "gauchazh.clicrbs.com.br",
      "d": 1797717374000,
      "st": 1,
@@ -2371,6 +2357,13 @@
      "st": 1,
      "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnVON3labUVxQjlQVlJvTkctNDJlYnd3WWRLMWR1YTRiUnJpZzlfUDRNTVJZaXBMb0hHQUxBUUo5MV9GbVg2M3VSVjBTZ0Z1MVF1Qm1WTTlfN0VkcWc5MGhhSWY0SFBuQzd6QTlMSUxueFRLeHlsYlZ3RUF6cTdfVmFMYUd6bC1TOUplZ2tENzRpVmVHU3N5RUdtOA?oc=5"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797876027000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WckhHRUdvUDhXV25xWTd2ZWxxc2JVbkpQeGhOQTc5OUxfZHg4ZXo2VDU4c3QtdVdQeGsxdVlpMnA2OThEcXdRZEgwMC1LUmwyNzN4UGRIcEFGX3ZjQVZDZ1hwb0pTVzA?oc=5"
     }
    ]
   },
@@ -2496,6 +2489,13 @@
      "st": 3,
      "t": "Vila Nova anuncia o atacante Kaká, que vem do futebol da Paraíba. É o quarto reforço do clube para 2027.",
      "u": "https://diariodegoias.com.br/aposta-que-vem-do-futebol-da-paraiba-e-o-quarto-reforco-do-vila-nova-para-2027/558183/"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1797874311000,
+     "st": 3,
+     "t": "Kaká é confirmado como reforço do Vila Nova.",
+     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUkzWC1wMXhxb24yRFNxbGVEbThwWVJHcnZtMUh0cDRqNnp5UVUzd2syZmRsZHpXU2I0R1RMTmdKTV80ZGhhRUxTMEJXckhnYzFJd0hQVzRQclU0TU1mSFJvMUpkM29hVDNYR1hkNnQwUG1pMzhneDdxWkw3SndNZFBxRlZyNDQzTm92SmU2Z3hCMFFNQnVmUVgtRm5VcnVV?oc=5"
     }
    ]
   },
