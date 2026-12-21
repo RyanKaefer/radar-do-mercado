@@ -8,6 +8,7 @@
 //   ORIGENS               sites extras que podem chamar a API, separados por vírgula (ex.: um domínio próprio)
 //   RESEND_API_KEY        chave do Resend para mandar o e-mail de "Esqueci minha senha" (opcional)
 //   EMAIL_FROM            remetente verificado no Resend, ex.: Radar do Brasileirão <no-reply@seudominio.com.br>
+//   GITHUB_RADAR_TOKEN    chave do GitHub que só aciona as tarefas (Actions) do radar-do-mercado; sem ela, vale só o agendamento do GitHub
 //   PORT                  o Railway define sozinho; no computador é 8787
 
 import http from 'node:http';
@@ -15,6 +16,7 @@ import {fileURLToPath} from 'node:url';
 import {createRemoteJWKSet, jwtVerify} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarApp} from './app.mjs';
+import {criarRadar} from './radar.mjs';
 
 const env = process.env;
 const producao = !!(env.RAILWAY_ENVIRONMENT || env.NODE_ENV === 'production');
@@ -58,10 +60,12 @@ if (env.RESEND_API_KEY) {
 }
 
 const db = await abrirBanco({url: env.DATABASE_URL, pasta: env.DATABASE_URL ? undefined : fileURLToPath(new URL('./dados-local', import.meta.url))});
-const lidar = criarApp({db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail});
+const radar = criarRadar({chave: producao ? (env.GITHUB_RADAR_TOKEN || '').trim() : ''});
+const lidar = criarApp({radar, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail});
 
 http.createServer(lidar).listen(porta, () => {
   console.log(`API das contas no ar na porta ${porta} (${producao ? 'produção' : 'computador'})`);
   console.log(`Sites liberados: ${origens.join(', ')}${producao ? '' : ' e localhost'}`);
+  console.log(`Radar de hora em hora: ${radar.iniciar() ? 'ligado' : 'desligado'}`);
   console.log(`Google: ${googleClientId ? 'ligado' : 'desligado'} · E-mail: ${enviarEmail ? 'ligado' : 'desligado'}`);
 });

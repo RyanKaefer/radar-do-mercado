@@ -143,7 +143,7 @@ const ehDuplicado = e => e && e.code === '23505';
  * @param {(m: {para: string, assunto: string, html: string, texto: string}) => Promise<void>} [o.enviarEmail]
  */
 export function criarApp(o) {
-  const {db, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail} = o;
+  const {db, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, radar} = o;
   const limiteCadastro = o.limiteCadastro ?? 5; // contas novas por conexão, por hora
   const chaveJwt = new TextEncoder().encode(o.segredo);
   const lim = criarLimites();
@@ -212,7 +212,7 @@ export function criarApp(o) {
   // ----- Rotas -----
 
   const rotas = {
-    'GET /saude': async () => ({ok: true}),
+    'GET /saude': async () => ({ok: true, ...(radar ? {radar: radar.estado()} : {})}),
 
     'GET /config': async () => ({google: googleClientId || null, email: !!enviarEmail}),
 

@@ -5,6 +5,7 @@ import {test, before, after} from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import {abrirBanco} from './banco.mjs';
+import {criarRadar, espera} from './radar.mjs';
 import {criarApp, estatisticas, senhaOk, normNome} from './app.mjs';
 
 let srv, base, db;
@@ -252,4 +253,27 @@ test('limite de contas novas por conexão', async () => {
   }
   s2.close();
   assert.deepEqual(st, [200, 200, 200, 200, 200, 429]);
+});
+
+test('radar: chama no minuto 5 de cada hora e tenta de novo se falhar', async () => {
+  const H = 3600000, T0 = Date.UTC(2027, 0, 5, 10, 0);
+  assert.equal(espera(T0), 5 * 60000);
+  assert.equal(espera(T0 + 5 * 60000), H);
+  assert.equal(espera(T0 + 30 * 60000), 35 * 60000);
+  const fila = [], pedidos = [], avisos = []; let resposta = {ok: true, status: 204};
+  const radar = criarRadar({chave: 'segredo-x', agora: () => T0, agendar: (f, ms) => { fila.push({f, ms}); }, diz: m => avisos.push(m),
+    buscar: async (u, o) => { pedidos.push({u, o}); return resposta; }});
+  assert.equal(radar.iniciar(), true);
+  assert.equal(pedidos.length, 0);
+  await fila.shift().f();
+  assert.match(pedidos[0].u, /radar-do-mercado\/actions\/workflows\/radar\.yml\/dispatches$/);
+  assert.deepEqual(JSON.parse(pedidos[0].o.body), {ref: 'main'});
+  assert.equal(radar.estado().ok, true);
+  assert.equal(fila.length, 1);
+  resposta = {ok: false, status: 401};
+  await fila.shift().f();
+  assert.deepEqual(fila.map(x => x.ms), [5 * 60000, 5 * 60000]);
+  assert.match(avisos[0], /401/);
+  assert.ok(!JSON.stringify([avisos, radar.estado()]).includes('segredo-x'));
+  assert.equal(criarRadar({chave: ''}).iniciar(), false);
 });
