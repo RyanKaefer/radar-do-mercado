@@ -342,6 +342,51 @@
    "net": "Portal",
    "url": "https://globo.com/",
    "c": "#c2410c"
+  },
+  "ogol.com.br": {
+   "h": "ogol.com.br",
+   "n": "oGol",
+   "w": 26,
+   "role": "Portal de futebol",
+   "net": "Portal",
+   "url": "https://ogol.com.br/",
+   "c": "#0f766e"
+  },
+  "esportegoiano.com.br": {
+   "h": "esportegoiano.com.br",
+   "n": "Esporte Goiano",
+   "w": 26,
+   "role": "Portal esportivo de Goiás",
+   "net": "Portal",
+   "url": "https://esportegoiano.com.br/",
+   "c": "#0f766e"
+  },
+  "portalgo.com.br": {
+   "h": "portalgo.com.br",
+   "n": "PortalGO",
+   "w": 26,
+   "role": "Portal de Goiás",
+   "net": "Portal",
+   "url": "https://portalgo.com.br/",
+   "c": "#0f766e"
+  },
+  "diariodegoias.com.br": {
+   "h": "diariodegoias.com.br",
+   "n": "Diário de Goiás",
+   "w": 26,
+   "role": "Jornal de Goiás",
+   "net": "Portal",
+   "url": "https://diariodegoias.com.br/",
+   "c": "#0f766e"
+  },
+  "paponacolina.com.br": {
+   "h": "paponacolina.com.br",
+   "n": "Papo na Colina",
+   "w": 30,
+   "role": "Site de notícias do Vasco",
+   "net": "Portal",
+   "url": "https://paponacolina.com.br/",
+   "c": "#0f766e"
   }
  },
  "neg": [
@@ -2101,6 +2146,13 @@
      "st": 2,
      "t": "Mirassol encaminha o acerto com Léo Pelé, do Athletico-PR.",
      "u": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/16/mirassol-acerta-contratacao-de-zagueiro-ex-vasco-e-sao-paulo.htm"
+    },
+    {
+     "h": "ogol.com.br",
+     "d": 1797526800000,
+     "st": 3,
+     "t": "Léo Pelé deixa o Athletico-PR e assina com o Mirassol por empréstimo.",
+     "u": "https://www.ogol.com.br/noticias/leo-pele-deixa-athletico-e-assina-com-mirassol-por-emprestimo/1289680"
     }
    ]
   },
@@ -2879,6 +2931,237 @@
      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1pSbGtmNXBfLTBCVlVEQVNaNVQyNFVyRXByN19TMHRxYkpqUEk2YjJ5X1c2a0pUM3FxbHJ2U3VMMTJxU05RLWxEY3Q0N253R2F6Ni1YRWxraHE2QWhBV1hKOG1fSUxTYkZ1Q3oxNXBlRllhVGoxODZNRXdQdlBKX293dXc5MVpTY18wMGdBSnJlNlRiTk1zQUVkejZ0c0tMR3E0eUR5OW16bk9mLVhwN3lOVmN4Ym9j0gG4AUFVX3lxTE8zWlJsa2Y1cF8tMEJWVURBU1o1VDI0VXJFcHI3X1MwdHFiSmpQSTZiMnlfVzZrSlQzcXFscnZTdUwxMnFTTlEtbERjdDQ3bndHYXo2LVhFbGtocTZBaEFXWEo4bV9JTFNiRnVDejE1cGVGWWFUajE4Nk1Fd1B2UEpfb3d1dzkxWlNjXzAwZ0FKcmU2VGJOTXNBRWR6NnRzS0xHcTR5RHk5bXpuT2YtWHA3eU5WY3hib2M?oc=5"
     }
    ]
+  },
+  {
+   "id": "vin>cfc",
+   "k": "vin",
+   "to": "cfc",
+   "novo": {
+    "p": "Vinícius Eduardo",
+    "pos": "Zagueiro",
+    "age": 21,
+    "fr": "Chapecoense (Série B)",
+    "to": "cfc",
+    "v": "Empréstimo até o fim de 2027"
+   },
+   "src": [
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797786000000,
+     "st": 3,
+     "t": "Coritiba anuncia o zagueiro Vinícius Eduardo, emprestado pela Chapecoense até o fim de 2027. É o primeiro reforço do clube para a temporada.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/coritiba/coritiba-anuncia-a-contratacao-de-zagueiro-como-primeiro-reforco-para-2027/"
+    }
+   ]
+  },
+  {
+   "id": "kak>vno",
+   "k": "kak",
+   "to": "vno",
+   "novo": {
+    "p": "Kaká",
+    "pos": "Atacante",
+    "age": 22,
+    "fr": "Nacional de Patos (PB)",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1795964400000,
+     "st": 2,
+     "t": "Vila Nova acerta com o atacante Kaká, destaque do Atlético de Santa Rita na segunda divisão da Paraíba.",
+     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/29/vila-nova-contrata-atacante-kaka-primeiro-reforco-para-a-serie-a.ghtml"
+    },
+    {
+     "h": "diariodegoias.com.br",
+     "d": 1797703200000,
+     "st": 3,
+     "t": "Vila Nova anuncia o atacante Kaká, que vem do futebol da Paraíba. É o quarto reforço do clube para 2027.",
+     "u": "https://diariodegoias.com.br/aposta-que-vem-do-futebol-da-paraiba-e-o-quarto-reforco-do-vila-nova-para-2027/558183/"
+    }
+   ]
+  },
+  {
+   "id": "lou>vno",
+   "k": "lou",
+   "to": "vno",
+   "novo": {
+    "p": "Lourenço",
+    "pos": "Volante",
+    "age": 29,
+    "fr": "Goiás (Série B)",
+    "to": "vno",
+    "v": "Sem custo (rescindiu com o Goiás)"
+   },
+   "src": [
+    {
+     "h": "portalgo.com.br",
+     "d": 1797624000000,
+     "st": 3,
+     "t": "Vila Nova anuncia o retorno do volante Lourenço, que rescindiu com o Goiás. Ele já tinha jogado no clube em 2023.",
+     "u": "https://portalgo.com.br/esportes/vila-nova-anuncia-retorno-do-volante-lourenco-para-a-temporada-de-2027"
+    }
+   ]
+  },
+  {
+   "id": "als>vno",
+   "k": "als",
+   "to": "vno",
+   "novo": {
+    "p": "André Luís",
+    "pos": "Atacante",
+    "age": 32,
+    "fr": "mir",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797526800000,
+     "st": 3,
+     "t": "Vila Nova anuncia o atacante André Luís, que defendeu o Mirassol em 2026.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-centro-oeste/vila-nova/clube-da-serie-a-anuncia-contratacao-de-atacante-ex-gremio-botafogo-e-mirassol/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797530400000,
+     "st": 3,
+     "t": "Vila Nova confirma a contratação do atacante André Luís, ex-Mirassol.",
+     "u": "https://www.terra.com.br/esportes/vila-nova/vila-nova-anuncia-a-contratacao-de-ex-mirassol-para-2027,85cac743361684d39499a0a3ef25791005ok2tf4.html"
+    }
+   ]
+  },
+  {
+   "id": "mhe>nov",
+   "k": "mhe",
+   "to": "nov",
+   "novo": {
+    "p": "Marcelo Hermes",
+    "pos": "Lateral-esquerdo",
+    "fr": "Criciúma",
+    "to": "nov"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797368400000,
+     "st": 3,
+     "t": "Novorizontino oficializa a contratação do lateral Marcelo Hermes, ex-Criciúma.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-oficializa-a-contratacao-do-lateral-marcelo-hermes-ex-criciuma.ghtml"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1797436800000,
+     "st": 3,
+     "t": "Novorizontino confirma Marcelo Hermes entre os reforços para 2027.",
+     "u": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/16/novorizontino-confirma-mais-tres-reforcos-para-2027.htm"
+    }
+   ]
+  },
+  {
+   "id": "edm>nov",
+   "k": "edm",
+   "to": "nov",
+   "novo": {
+    "p": "Eduardo",
+    "pos": "Meia",
+    "fr": "mir",
+    "to": "nov"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797606000000,
+     "st": 2,
+     "t": "Novorizontino encaminha a contratação de Eduardo, artilheiro do Mirassol em 2026.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/18/novorizontino-encaminha-contratacao-de-eduardo-artilheiro-do-mirassol-em-2026.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "pav>Talleres (ARG)",
+   "k": "pav",
+   "to": "Talleres (ARG)",
+   "novo": {
+    "p": "Cristian Pavón",
+    "pos": "Atacante",
+    "fr": "gre",
+    "to": "Talleres (ARG)",
+    "v": "Sem custo · contrato de três temporadas"
+   },
+   "src": [
+    {
+     "h": "lance.com.br",
+     "d": 1797768000000,
+     "st": 3,
+     "t": "O Talleres anuncia Pavón, revelado no clube, por três temporadas. Ele e o Grêmio não chegaram a acordo pela renovação.",
+     "u": "https://www.lance.com.br/futebol-nacional/ex-gremio-e-atletico-mg-pavon-acerta-retorno-ao-talleres.html"
+    },
+    {
+     "h": "nsctotal.com.br",
+     "d": 1797771600000,
+     "st": 3,
+     "t": "Pavón deixa o Grêmio e tem a contratação oficializada pelo Talleres, da Argentina.",
+     "u": "https://www.nsctotal.com.br/esportes/ex-gremio-e-atletico-mg-atacante-cristian-pavon-e-anunciado-em-novo-clube"
+    }
+   ]
+  },
+  {
+   "id": "nun>Santos Laguna (MEX)",
+   "k": "nun",
+   "to": "Santos Laguna (MEX)",
+   "novo": {
+    "p": "Nuno Moreira",
+    "pos": "Atacante",
+    "fr": "vas",
+    "to": "Santos Laguna (MEX)",
+    "v": "Até € 5 mi"
+   },
+   "src": [
+    {
+     "h": "lance.com.br",
+     "d": 1797364800000,
+     "st": 1,
+     "t": "Santos Laguna, do México, negocia a contratação de Nuno Moreira com o Vasco.",
+     "u": "https://www.lance.com.br/vasco/clube-mexicano-negocia-com-meia-estrangeiro-do-vasco.html"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797606000000,
+     "st": 2,
+     "t": "Vasco encaminha a venda de Nuno Moreira para o futebol mexicano.",
+     "u": "https://odia.ig.com.br/esporte/vasco/2026/12/7332973-vasco-encaminha-venda-de-nuno-moreira-para-clube-mexicano.html"
+    },
+    {
+     "h": "paponacolina.com.br",
+     "d": 1797616800000,
+     "st": 2,
+     "t": "Vasco fica perto de vender Nuno Moreira ao Santos Laguna por até € 5 milhões.",
+     "u": "https://paponacolina.com.br/saida-de-nuno-moreira-santos-laguna-reta-final/"
+    }
+   ]
+  },
+  {
+   "id": "rma>Criciúma",
+   "k": "rma",
+   "to": "Criciúma",
+   "novo": {
+    "p": "Renato Marques",
+    "pos": "Atacante",
+    "age": 23,
+    "fr": "mir",
+    "to": "Criciúma"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797541200000,
+     "st": 2,
+     "t": "Criciúma acerta com o atacante Renato Marques, do Mirassol.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/criciuma-contrata-o-atacante-renato-marques-do-mirassol.ghtml"
+    }
+   ]
   }
  ],
  "fora": {
@@ -2907,37 +3190,55 @@
    "p": "Danilo"
   },
   "ceb>vas": {
-   "d": 1797527898000,
-   "h": "ge.globo.com",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUjRZODN2RFF6YUpDMnhuRXRLRzRuVVA1cjR0TFBteV8wZ1FYS29fTUZZNG42SFRhQ1h1Sk5wNG9NcTB2cU5GTmd3QkdRYXp3dHZjX3hyYmVTWUlKaXlXTE53R1I3YlRicDdNWTE5VGhFYUZNREFxMl9rVWNlS2I5OEx0SlE3dlM5dkZCeDNHN21zRGM4ZUxOWjU3QUIzUDhvRTFfcHN6ejB1U3VMeTRKQldPN3JOYWdnTmE1QUhLOU9PX0cxVkHSAdQBQVVfeXFMT25Ga1pqblhrZmZFdzdrNFVTdHowTE1PbWp2RWtSX0hCUGxXOVFXY2NvaHhvY21XY2RUS3o3bUp5a2pTYzlPSnZLVGpXS2tMcFpCeHpsNE9BcTdfMTI2MlgzQk1HNkVaQUJnbHcwX3hMSTVlaGRuanJ0Q185eEZoRE5UcUI4LVFjZmNldkwwSlh5bDdPcWk5cHpPWXNjTl9ZZ2szZl9aT2IwS1d3NE9XQktFQXBIZXd5Wk5RU0pfcktCT3dral9hR2k4WWJNS1FwcmtscGs?oc=5",
+   "d": 1797537600000,
+   "h": "br.bolavip.com",
+   "u": "https://br.bolavip.com/santos/santos-renova-cebolinha-2029-acordo",
    "p": "Everton Cebolinha"
+  },
+  "bro>cru": {
+   "d": 1803772800000,
+   "h": "gazetaesportiva.com",
+   "u": "https://www.gazetaesportiva.com/times/gremio/bruno-rodrigues-se-despede-palmeiras-cruzeiro-anunciado-gremio/",
+   "p": "Bruno Rodrigues"
+  },
+  "edu>pal": {
+   "d": 1803772800000,
+   "h": "gazetaesportiva.com",
+   "u": "https://www.diariodaregiao.com.br/m/carlos-eduardo-troca-mirassol-por-novorizontino-para-a-temporada-2027.1796265041041",
+   "p": "Carlos Eduardo"
+  },
+  "nun>san": {
+   "d": 1803772800000,
+   "h": "odia.ig.com.br",
+   "u": "https://odia.ig.com.br/esporte/vasco/2026/12/7332973-vasco-encaminha-venda-de-nuno-moreira-para-clube-mexicano.html",
+   "p": "Nuno Moreira"
   }
  },
  "fotos": {
   "ara": [
-   "Foto oficial",
-   "Flamengo",
-   "https://www.flamengo.com.br/futebol/elenco"
+   "Reprodução",
+   "O Globo",
+   "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/gremio-negocia-com-o-flamengo-a-contratacao-de-luiz-araujo.ghtml"
   ],
   "jac": [
-   "Foto oficial",
-   "Coritiba",
-   "https://www.coritiba.com.br/elenco/masculino-profissional"
+   "Reprodução",
+   "Paraná Portal",
+   "https://www.paranaportal.com/esporte-paranaense/santos-desiste-de-contratar-jacy-motivo-seria-o-alto-valor-pedido-pelo-coxa/"
   ],
   "lim": [
-   "Foto oficial",
-   "Santos",
-   "https://www.santosfc.com.br/masculino/"
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/08/santos-nao-exerce-opcao-de-compra-e-lima-deve-se-reapresentar-ao-fluminense.ghtml"
   ],
   "piq": [
-   "Foto oficial",
-   "Palmeiras",
-   "https://www.palmeiras.com.br/elenco/"
+   "Reprodução",
+   "Placar",
+   "https://placar.com.br/futebol-internacional/palmeiras-atualiza-situacao-medica-de-piquerez-no-catar/"
   ],
   "amu": [
-   "Foto oficial",
-   "Grêmio",
-   "https://gremio.net/futebol/profissional"
+   "Reprodução",
+   "BH24Horas",
+   "https://bh24horas.com.br/esportes/cruzeiro/amuzu-revela-contatos-de-cruzeiro-athletico-pr-e-vasco-para-2027/"
   ],
   "lya": [
    "Foto oficial",
@@ -2945,29 +3246,29 @@
    "https://atletico.com.br/futebol/masculino/elenco/"
   ],
   "ceb": [
-   "Foto oficial",
-   "Santos",
-   "https://www.santosfc.com.br/masculino/"
+   "Reprodução",
+   "Placar",
+   "https://placar.com.br/brasileirao/santos-acerta-renovacao-com-everton-cebolinha-veja-tempo-de-contrato/"
   ],
   "dud": [
-   "Foto oficial",
-   "Atlético-MG",
-   "https://atletico.com.br/futebol/masculino/elenco/"
+   "Reprodução",
+   "O Tempo",
+   "https://www.otempo.com.br/sports/atletico/2026/12/16/dudu-pode-deixar-o-atletico-e-ir-para-o-gremio-veja-o-que-sabemos"
   ],
   "jai": [
-   "Foto oficial",
-   "Vasco",
-   "https://vasco.com.br/elenco/profissional-masculino"
+   "Reprodução",
+   "TN Sul",
+   "https://tnsul.com/2026/12/14/jair-encerra-passagem-pelo-vasco-e-pode-reforcar-rival-carioca/"
   ],
   "mor": [
-   "Foto oficial",
-   "Coritiba",
-   "https://www.coritiba.com.br/elenco/masculino-profissional"
+   "Reprodução",
+   "Prensa Mercosur",
+   "https://prensamercosur.org/2026/12/10/brasil-goleiro-pedro-morisco-aparece-como-alvo-do-napoli-mas-coritiba-diz-nao-haver-proposta-oficial/"
   ],
   "bru": [
-   "Foto oficial",
-   "Cruzeiro",
-   "https://www.cruzeiro.com.br/categoria/masculino?tab=elenco"
+   "Reprodução",
+   "BH24Horas",
+   "https://bh24horas.com.br/esportes/cruzeiro/fabricio-bruno-projeta-cruzeiro-na-disputa-por-titulos-em-2027/"
   ],
   "cla": [
    "Reprodução",
@@ -2975,9 +3276,9 @@
    "https://jogada10.com.br/santos-acerta-bases-com-claudinho-e-negocia-liberacao-junto-ao-al-sadd/"
   ],
   "dda": [
-   "Foto oficial",
-   "São Paulo",
-   "https://www.saopaulofc.net/esporte/futebol-masculino-profissional/"
+   "Reprodução",
+   "SPFC.net",
+   "https://spfc.net/news/287431/guanaes-quer-danielzinho-no-sao-paulo-apos-sondagem-do-athletico-pr"
   ],
   "rod": [
    "Reprodução",
@@ -2985,19 +3286,19 @@
    "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/11/vasco-encaminha-contratacao-de-lucas-rodrigues-volante-do-goias.ghtml"
   ],
   "rau": [
-   "Foto oficial",
-   "Corinthians",
-   "https://www.corinthians.com.br/futebol/profissional/elenco"
+   "Reprodução",
+   "Flashscore",
+   "https://www.flashscore.pt/noticias/futebol-serie-a-brasileirao-corinthians-vai-emprestar-pedro-raul-ao-internacional/46GkBol1/"
   ],
   "ter": [
-   "Foto oficial",
-   "Athletico-PR",
-   "https://www.athletico.com.br/equipe/principal/"
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/ba/futebol/noticia/2026/12/14/vitoria-acerta-com-carlos-teran-do-athletico-pr.ghtml"
   ],
   "edu": [
-   "Foto oficial",
-   "Mirassol",
-   "https://mirassolfc.com.br/blogs/elenco"
+   "Reprodução",
+   "Diário da Região",
+   "https://www.diariodaregiao.com.br/m/carlos-eduardo-troca-mirassol-por-novorizontino-para-a-temporada-2027.1796265041041"
   ],
   "per": [
    "Reprodução",
@@ -3005,14 +3306,14 @@
    "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-negocia-a-contratacao-do-atacante-perotti-do-sport.ghtml"
   ],
   "nun": [
-   "Foto oficial",
-   "Vasco",
-   "https://vasco.com.br/elenco/profissional-masculino"
+   "Reprodução",
+   "Papo na Colina",
+   "https://paponacolina.com.br/saida-de-nuno-moreira-santos-laguna-reta-final/"
   ],
   "neg": [
-   "Foto oficial",
-   "Corinthians",
-   "https://www.corinthians.com.br/futebol/profissional/elenco"
+   "Reprodução",
+   "Tribuna de Jundiaí",
+   "https://tribunadejundiai.com.br/mais/esportes/corinthians-negociacao-por-gui-negao-esfria/"
   ],
   "pau": [
    "Foto oficial",
@@ -3020,14 +3321,14 @@
    "https://gremio.net/futebol/profissional"
   ],
   "pel": [
-   "Foto oficial",
-   "Athletico-PR",
-   "https://www.athletico.com.br/equipe/principal/"
+   "Reprodução",
+   "oGol",
+   "https://www.ogol.com.br/noticias/leo-pele-deixa-athletico-e-assina-com-mirassol-por-emprestimo/1289680"
   ],
   "hen": [
-   "Foto oficial",
-   "Corinthians",
-   "https://www.corinthians.com.br/futebol/profissional/elenco"
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/05/gustavo-henrique-do-corinthians-entra-no-radar-de-times-do-exterior.ghtml"
   ],
   "spi": [
    "Reprodução",
@@ -3035,39 +3336,39 @@
    "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/mirassol-faz-proposta-de-emprestimo-por-spinelli-do-vasco.ghtml"
   ],
   "bar": [
-   "Foto oficial",
-   "Bragantino",
-   "https://www.redbullbragantino.com/br-pt/jogadores"
+   "Reprodução",
+   "The Football",
+   "https://thefootball.com.br/palmeiras-tem-tudo-certo-com-lucas-barbosa-do-bragantino-e-mantem-martinelli-do-flu-no-radar/"
   ],
   "can": [
-   "Foto oficial",
-   "Vitória",
-   "https://ecvitoria.com.br/elenco/masculino/"
+   "Reprodução",
+   "Portal Salvador FM",
+   "https://www.portalsalvadorfm.com.br/esportes/ex-vitoria-luan-candido-encaminha-acerto-com-athletico-pr/"
   ],
   "san": [
-   "Foto oficial",
-   "Athletico-PR",
-   "https://www.athletico.com.br/equipe/principal/"
+   "Reprodução",
+   "iG Esporte",
+   "https://esporte.ig.com.br/futebol/2026-12-04/goleiro-santos-nao-aceita-corte-salarial-e-deixa-o-athletico.html"
   ],
   "pat": [
-   "Foto oficial",
-   "Novorizontino",
-   "https://www.gremionovorizontino.com.br/elenco/"
+   "Reprodução",
+   "SPFC.net",
+   "https://spfc.net/news/287671/depois-de-avancar-por-patrick-sao-paulo-define-duas-prioridades-no-mercado"
   ],
   "hhe": [
-   "Foto oficial",
-   "Fluminense",
-   "https://www.fluminense.com.br/o-time/futebol/profissional"
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/mercado-da-bola/hercules-do-fluminense-entra-no-radar-do-palmeiras-para-2027"
   ],
   "mou": [
-   "Foto oficial",
-   "Mirassol",
-   "https://mirassolfc.com.br/blogs/elenco"
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/18/recordista-de-jogos-no-mirassol-neto-moura-encaminha-acerto-com-rival-novorizontino.ghtml"
   ],
   "fra": [
-   "Foto oficial",
-   "Atlético-MG",
-   "https://atletico.com.br/futebol/masculino/elenco/"
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/mercado-da-bola/boca-juniors-alan-franco-atletico-mg"
   ],
   "bba": [
    "Foto oficial",
@@ -3075,9 +3376,49 @@
    "https://ecvitoria.com.br/elenco/masculino/"
   ],
   "tch": [
-   "Foto oficial",
-   "Vasco",
-   "https://vasco.com.br/elenco/profissional-masculino"
+   "Reprodução",
+   "O Dia",
+   "https://odia.ig.com.br/esporte/vasco/2026/11/7324753-fora-dos-planos-tche-tche-deve-deixar-o-vasco-ao-fim-do-contrato.html"
+  ],
+  "kak": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/11/29/vila-nova-contrata-atacante-kaka-primeiro-reforco-para-a-serie-a.ghtml"
+  ],
+  "lou": [
+   "Reprodução",
+   "Esmeraldino",
+   "https://esmeraldino.com/diretor-do-reage-goias/"
+  ],
+  "mhe": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/15/novorizontino-oficializa-a-contratacao-do-lateral-marcelo-hermes-ex-criciuma.ghtml"
+  ],
+  "pav": [
+   "Reprodução",
+   "Zona Mista",
+   "https://zonamista.com.br/arthur-e-carlos-vinicius-deixam-comentarios-em-post-de-pavon/"
+  ],
+  "rma": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/criciuma-contrata-o-atacante-renato-marques-do-mirassol.ghtml"
+  ],
+  "edm": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/18/novorizontino-encaminha-contratacao-de-eduardo-artilheiro-do-mirassol-em-2026.ghtml"
+  ],
+  "vin": [
+   "Reprodução",
+   "Rádio Itatiaia",
+   "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-sul/coritiba/coritiba-anuncia-a-contratacao-de-zagueiro-como-primeiro-reforco-para-2027/"
+  ],
+  "als": [
+   "Reprodução",
+   "Esporte Goiano",
+   "https://esportegoiano.com.br/vila-nova-anuncia-contratacao-atacante-ex-mirassol/"
   ]
  }
 }
