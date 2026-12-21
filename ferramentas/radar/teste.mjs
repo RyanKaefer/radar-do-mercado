@@ -1,5 +1,6 @@
 // Testes do motor de regras. Rodar: node ferramentas/radar/teste.mjs
 import assert from 'node:assert/strict';
+import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
 import { estagio, clubesNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, valor, redigir, chave, posicaoDoTitulo } from './motor.mjs';
 
 let n = 0;
@@ -172,5 +173,18 @@ ok('matéria: nunca aumenta o estágio', () => assert.equal(cf(pg(['O Palmeiras 
 ok('matéria: acento em HTML e lista', () => { const m = lerMateria('<li>Contrata&ccedil;&atilde;o de Alvari&ntilde;o pelo Botafogo-SP</li>'); assert.match(m.frases[0], /Contratação de Alvariño/); });
 ok('matéria: bloqueada, vale a manchete, mas "contrata" cai para acerto', () => { assert.equal(cf({ completa: false }, 1).st, 1); assert.equal(cf({ completa: false }, 3, { fraco: true }).st, 2); });
 ok('texto: oferecido, aceite e cautela', () => { assert.equal(redigir({ st: 0, jogador: 'Yuri Alberto', de: 'Corinthians', para: 'Flamengo', titulo: '', forma: 'oferecido', cautela: true }), 'Yuri Alberto, do Corinthians, foi oferecido ao Flamengo. O clube trata o assunto com cautela.'); assert.equal(redigir({ st: 1, jogador: 'Spinelli', de: 'Vasco', para: 'Mirassol', titulo: '', forma: 'aceite' }), 'Vasco aceita a proposta do Mirassol por Spinelli.'); });
+
+// --- troca de jogadores ---
+const EL = [['Pedro Gabriel', 'D'], ['Marlon', 'D'], ['Caio Paulista', 'D'], ['Amuzu', 'A']];
+const tr = f => acharTroca(f, { jogador: 'Luiz Araújo', elenco: EL });
+ok('troca: manchetes que pedem para abrir a matéria', () => { for (const t of ['Flamengo pede jovem da base do Grêmio para liberar Luiz Araújo', 'Isso ou negócio desfeito: Flamengo exige joia do Grêmio para liberar Luiz Araújo', 'Flamengo pede jogador em troca para liberar Luiz Araújo para o Grêmio', 'Grêmio aceita condição do Flamengo para contratar Luiz Araújo', 'Grêmio inclui jovem em tentativa de tirar Luiz Araújo do Flamengo']) assert.ok(pareceTroca(t), t); assert.ok(!pareceTroca('Grêmio negocia a contratação de Luiz Araújo, do Flamengo')); });
+ok('troca: acha o outro jogador, a posição e o aceite', () => { const x = tr(['Flamengo pede joia para liberar Luiz Araújo', 'O Flamengo solicitou a inclusão do lateral-esquerdo Pedro Gabriel no negócio.', 'A diretoria do Grêmio aceitou os termos.', 'O atacante pediu alguns dias para responder.', 'Marlon e Caio Paulista são os concorrentes na posição.']); assert.deepEqual(x, { nome: 'Pedro Gabriel', letra: 'D', pos: 'Lateral-esquerdo', aceita: true, falta: true }); });
+ok('troca: a manchete sozinha basta quando traz o nome', () => assert.equal(tr(['Grêmio aceita liberar Pedro Gabriel ao Flamengo para contratar Luiz Araújo']).nome, 'Pedro Gabriel'));
+ok('troca: exigência citando os dois nomes', () => assert.equal(tr(['Grêmio aceita exigência do Flamengo por Luiz Araújo e Pedro Gabriel']).nome, 'Pedro Gabriel'));
+ok('troca: pedido sem resposta não vira aceite', () => { const x = tr(['Flamengo pede Pedro Gabriel para liberar Luiz Araújo']); assert.equal(x.aceita, false); assert.equal(x.falta, false); });
+ok('troca: recusa, só citação ou dois nomes não viram troca', () => { assert.equal(tr(['Luiz Araújo interessa.', 'O Grêmio não aceita incluir Pedro Gabriel na negociação.']), null); assert.equal(tr(['Grêmio negocia Luiz Araújo.', 'Pedro Gabriel disputa posição com Caio Paulista.']), null); assert.equal(tr(['Flamengo pede Pedro Gabriel para liberar Luiz Araújo', 'Outra ideia é incluir Caio Paulista na negociação.']), null); });
+ok('troca: nome curto só com a posição', () => { assert.equal(tr(['Luiz Araújo no Grêmio.', 'O Flamengo pediu a inclusão de Marlon Santos.']), null); assert.equal(tr(['Luiz Araújo no Grêmio.', 'O Flamengo pediu a inclusão do lateral Marlon na troca.']).nome, 'Marlon'); });
+ok('troca: texto dos dois cards', () => { const x = redigirTroca({ jogador: 'Luiz Araújo', outro: 'Pedro Gabriel', de: 'Flamengo', para: 'Grêmio', aceita: true, falta: true }); assert.equal(x.principal, 'Flamengo pede Pedro Gabriel para liberar Luiz Araújo, e o Grêmio aceita. Falta a resposta de Luiz Araújo.'); assert.equal(x.outro, 'Flamengo pede Pedro Gabriel, do Grêmio, em troca de Luiz Araújo. O Grêmio aceita. Falta a resposta de Luiz Araújo.'); });
+ok('troca: aceitar a condição não é acerto com o jogador', () => { assert.equal(av('Grêmio aceita condição do Flamengo para contratar Luiz Araújo', 'Luiz Araújo', 'fla', 'gre'), '1'); assert.equal(av('Grêmio aceita liberar Pedro Gabriel ao Flamengo para contratar Luiz Araújo', 'Luiz Araújo', 'fla', 'gre'), '1'); });
 
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);

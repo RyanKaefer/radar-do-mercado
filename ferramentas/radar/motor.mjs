@@ -267,6 +267,8 @@ export function avaliar(titulo, neg, { estrito = false } = {}) {
   if (st === 3 && !/\b(anunci(?:a|ou|am|ado|ada)|oficial\w*|assin(?:a|ou|am)|apresent\w+|confirmad\w+|confirma a (?:contratacao|chegada)|regulariz\w+|bid)\b/.test(x)) fraco = true;
   if (st === 2 && /\b(sinal verde|aval)\b[^,;]{0,25}\b(avaliar|analisar|buscar|negociar|ouvir|sondar)/.test(x)) st = 0;
   if (st === 2 && /\b(busca\w*|buscam|tentando|esperanca|espera\w*|quer\w*|caso|se|por um|falta de|sem) [^,;]{0,45}\b(acordo|acerto|acertar)/.test(x)) st = 1;
+  // comprador aceita a condição do vendedor (troca, compensação): segue em negociação
+  if (st === 2 && /\bdest_ (?:ja )?(?:aceit|top|concord)\w+ (?:a |o |os |as )?(?:condic|exigenc|pedid|termos|liberar|incluir|ceder|inclusao)/.test(x) && !/\b(encaminh|acert|exames)/.test(x)) st = 1;
   // só os clubes se acertaram: o jogador ainda precisa aceitar
   if (st === 2 && /\borig_ (ja )?(aceita|aceitou|libera|da aval)|\b(aval|sinal verde) d[eao] orig_/.test(x) && !/\b(encaminh|acert|perto de|exames)/.test(x)) { st = 1; forma = 'aceite'; }
   if (st >= 2 && /\b(mas|que|jog_|jogador|atacante)\b[^,;]{0,20}\b(ainda (avalia|nao|quer|pensa)|hesita|pede tempo|avalia)\b/.test(x)) st = 1;

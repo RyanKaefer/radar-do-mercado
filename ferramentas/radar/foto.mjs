@@ -98,13 +98,14 @@ export function legendaConfirma(legendas, nome) {
 /**
  * Foto do jogador em campo: imagem de matéria recente sobre ele, de fonte confiável, já no quadro do site.
  * proprias = matérias da própria notícia [{link, fonte, img}], que entram na frente das buscadas.
+ * evitar = outro jogador da mesma notícia (troca): matéria que cita os dois costuma trazer a foto dele.
  * Passa primeiro só as fotos cuja legenda cita o jogador; depois, as sem legenda nenhuma.
  * Devolve {pronto: Buffer JPEG, fonte, link, como} ou null.
  */
-export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias = []) {
+export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias = [], evitar = '') {
   const { enquadrar } = await import('./rosto.mjs');
   const paginas = [];
-  const candidatas = [...proprias, ...(await materiasSobre(nome, clubes, fonteDe, hostDe, rss)).filter(m => !proprias.some(p => p.link === m.link))];
+  const candidatas = [...proprias, ...(await materiasSobre(nome, clubes, fonteDe, hostDe, rss)).filter(m => !proprias.some(p => p.link === m.link) && !(evitar && citaJogador(m.titulo, evitar)))];
   for (const m of candidatas) {
     let f = { img: '', legendas: [] };
     try { f = fotoDaPagina(await rss.baixar(m.link, { ms: 15000 })); } catch { /* matéria fora do ar: fico com a imagem que veio no feed, se veio */ }

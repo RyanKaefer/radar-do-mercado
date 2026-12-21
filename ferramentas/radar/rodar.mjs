@@ -8,9 +8,10 @@ import { lerSite, RAIZ } from './site.mjs';
 import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
-import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
+import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 import { lerMateria, conferirMateria, formasDoClube } from './materia.mjs';
+import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
 
 const SECO = process.argv.includes('--seco');
 const DIA = 86400000;
@@ -156,11 +157,18 @@ async function linkVivo(url) {
   vivos.set(url, ok);
   return ok;
 }
+/** Texto da matéria, lido uma vez por rodada. null se o link não abre para robô. */
+const lidas = new Map();
+async function materia(link) {
+  if (/^https:\/\/(news\.google\.com|x\.com)\//.test(link)) return null;
+  if (!lidas.has(link)) { let m = null; try { m = lerMateria(await baixar(link, { ms: 15000 })); } catch { /* portal bloqueia robô */ } lidas.set(link, m); }
+  return lidas.get(link);
+}
 /** Lê a matéria e confere jogador, clube, data e estágio. Sem acesso ao texto, vale só a manchete. */
 async function conferir(it, a, t) {
   const alvo = { jogador: t.p, para: formasDoClube(t.to, nomeClube(t.to)), st: a.st, fraco: a.fraco, dataFeed: it.data };
   let m = { completa: false };
-  if (!/^https:\/\/(news\.google\.com|x\.com)\//.test(it.link)) { try { m = lerMateria(await baixar(it.link, { ms: 15000 })); } catch { /* portal bloqueia robô */ } }
+  m = await materia(it.link) || m;
   const r = conferirMateria(m, alvo);
   if (!r.ok) diz(`✗ REPROVADA ${t.p} → ${nomeClube(t.to)}: ${r.motivo}. "${it.titulo}"`);
   else if (r.motivo) diz(`  estágio baixou para ${r.st}: ${r.motivo}. "${it.titulo}"`);
@@ -177,6 +185,7 @@ function estagioPermitido(st, fonte, t) {
 // ---------- rodada ----------
 const itens = await coletar();
 const vistosTit = new Set();
+const alertas = [];      // fonte de fora da lista falando em troca: não entra no site, só faz o radar procurar
 const candidatos = [];   // {item, fonte, e, existente?} ou novo
 const cont = { velho: 0, visto: 0, fonte: 0, ruido: 0 };
 const ignoradasFonte = new Map();
@@ -190,15 +199,19 @@ for (const it of itens) {
   if (vistosTit.has(chaveTit)) continue;
   vistosTit.add(chaveTit);
   const fonte = fonteDe(it.host);
+  if (!fonte && pareceTroca(it.titulo)) alertas.push(it);
   if (!fonte) { cont.fonte++; ignoradasFonte.set(it.host, (ignoradasFonte.get(it.host) || 0) + 1); estado.vistos[it.link] = agora; continue; }
   const e = estagio(it.titulo);
-  if (e.ignorar) { cont.ruido++; estado.vistos[it.link] = agora; continue; }
+  if (e.ignorar && !(/sem verbo|ambígua/.test(e.ignorar) && pareceTroca(it.titulo))) { cont.ruido++; estado.vistos[it.link] = agora; continue; }
   candidatos.push({ it, fonte, e });
 }
 diz(`Filtro: ${candidatos.length} manchetes de mercado em fonte confiável. Fora: ${cont.velho} antigas, ${cont.visto} já vistas, ${cont.fonte} de fonte não confiável, ${cont.ruido} sem relação com negociação.`);
 
 const novas = new Map();   // chave -> {nome, to, fr, itens:[]}
-let nAtual = 0, nDesm = 0;
+let nAtual = 0, nDesm = 0, nEspera = 0;
+const suspeitas = new Map();   // id da negociação -> itens cuja manchete fala em troca ou condição
+const suspeitar = (t, i) => { if (!site.ESC[t.to] || auto.fora[t.id] || t.src.some(s => s.st === 3)) return; if (!suspeitas.has(t.id)) suspeitas.set(t.id, { t, itens: [] }); suspeitas.get(t.id).itens.push(i); };
+for (const it of alertas) { const t = negociacaoExistente(it.titulo, todas, nomeClube, it.clube ? [it.clube] : []); if (t) suspeitar(t, { it, fonte: null }); }
 const papelDe = t => ({ jogador: t.p, fr: t.fr, to: t.to, nome: nomeClube });
 
 for (const c of candidatos) {
@@ -207,6 +220,7 @@ for (const c of candidatos) {
   const t = negociacaoExistente(it.titulo, todas, nomeClube, ctx);
   if (t) {
     estado.vistos[it.link] = agora;
+    if (pareceTroca(it.titulo)) suspeitar(t, { it, fonte });
     if (t.src.some(s => s.u === it.link)) continue;
     const a = avaliar(it.titulo, papelDe(t));
     if (a.ignorar) { c.motivo = a.ignorar; continue; }
@@ -220,6 +234,7 @@ for (const c of candidatos) {
       // só derruba negociação aberta, com fonte forte e notícia mais nova que tudo que já temos
       if (maxSt < 3 && fonte.w >= 30 && it.data > ultima && !auto.fora[t.id]) {
         auto.fora[t.id] = { d: it.data, h: fonte.h, u: it.link, p: t.p };
+        for (const n of auto.neg) if (n.troca === t.id && !auto.fora[n.id] && !n.src.some(s => s.st >= 2)) { auto.fora[n.id] = { ...auto.fora[t.id], p: n.novo.p }; diz(`✗ SAI DO SITE  ${n.novo.p}: dependia da troca por ${t.p}.`); }
         nDesm++; diz(`✗ SAI DO SITE  ${t.p} → ${nomeClube(t.to)}: desmentido/recuo em ${fonte.n}. "${it.titulo}"`);
       }
       continue;
@@ -242,7 +257,7 @@ for (const c of candidatos) {
     nAtual++; diz(`+ ATUALIZA  ${t.p} → ${nomeClube(t.to)} [${['sondagem', 'negociação', 'acerto', 'assinado'][st]}] ${fonte.n}: "${it.titulo}"`);
     continue;
   }
-  if (e.desmente) { estado.vistos[it.link] = agora; continue; }
+  if (e.desmente || e.ignorar) { estado.vistos[it.link] = agora; continue; }
 
   // negociação que o site ainda não tem
   if (foraDeCampo(it.titulo)) { c.motivo = 'assunto de técnico, dirigente ou fora de campo'; continue; }
@@ -277,8 +292,58 @@ for (const c of candidatos) {
   const g = novas.get(ch); g.itens.push(c); g.pos = g.pos || pos;
 }
 
+// ---------- trocas: quem mais entra na negociação? ----------
+for (const { t, itens: L } of suspeitas.values()) {
+  const provas = [], pistas = [], abertas = new Set();
+  // fonte de fora da lista dá só a pista do nome; quem prova é fonte confiável
+  const olhar = async ({ it, fonte }) => {
+    if (abertas.has(it.link) || fonte && provas.some(p => p.fonte.h === fonte.h)) return;
+    abertas.add(it.link);
+    const m = await materia(it.link);
+    if (m?.data && agora - m.data > JANELA) return;
+    const x = acharTroca([it.titulo, ...(m?.frases || [])], { jogador: t.p, elenco: site.ESC[t.to].p });
+    // a busca às vezes traz só o dia; a hora certa é a da própria matéria
+    if (x) (fonte ? provas : pistas).push({ ...x, it: { ...it, data: m?.data && m.data <= agora ? m.data : it.data }, fonte });
+  };
+  const bing = q => ({ url: `https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss&setlang=pt-br&cc=BR&qft=${encodeURIComponent('sortbydate="1"')}` });
+  const google = q => ({ url: `https://news.google.com/rss/search?q=${encodeURIComponent(q + ' when:4d')}&hl=pt-BR&gl=BR&ceid=BR:pt-419`, g: true });
+  const buscar = async ({ url, g }, nomes) => {
+    let L = []; try { L = lerFeed(await baixar(url)); } catch { /* busca fora do ar: vale o que já li */ }
+    L = L.filter(i => i.data && agora - i.data <= JANELA && nomes.some(n => nrm(i.titulo).includes(nrm(n))))
+      .map(i => g ? { ...i, titulo: i.titulo.replace(/ - [^-]+$/, ''), host: hostDe(i.fonteUrl) } : { ...i, host: hostDe(i.link) });
+    for (const it of L.slice(0, g ? 20 : 8)) await olhar({ it, fonte: fonteDe(it.host) });
+  };
+  for (const i of L) await olhar(i);
+  const bastam = () => new Set(provas.map(p => p.fonte.h)).size >= 2;
+  if (!bastam()) await buscar(bing(`"${t.p}" ${nomeClube(t.fr)} ${nomeClube(t.to)} troca`), [t.p]);
+  const nomePista = (provas[0] || pistas[0])?.nome;
+  if (nomePista && !bastam()) await buscar(bing(`"${nomePista}" "${t.p}"`), [t.p, nomePista]);
+  if (nomePista && !bastam()) await buscar(google(`"${nomePista}" "${t.p}"`), [t.p, nomePista]);
+  if (!provas.length) { diz(`· a manchete fala em troca por ${t.p}, mas não achei o outro jogador em fonte confiável${nomePista ? ` (pista: ${nomePista})` : ''}.`); continue; }
+  const votos = {}; for (const p of provas) (votos[p.nome] ||= []).push(p);
+  const [nome, P1] = Object.entries(votos).sort((a, b) => b[1].length - a[1].length)[0];
+  if (P1.length < 2 && !P1.some(p => p.fonte.w >= 36)) { diz(`… AGUARDA  troca de ${t.p} por ${nome}: só ${P1[0].fonte.n} noticiou; espero uma segunda fonte.`); for (const i of L) delete estado.vistos[i.it.link]; nEspera++; continue; }
+  const aceita = P1.filter(p => p.aceita).length * 2 >= P1.length, falta = P1.some(p => p.falta);
+  P1.sort((a, b) => (b.aceita === aceita) - (a.aceita === aceita) || b.fonte.w - a.fonte.w || b.it.data - a.it.data);
+  const textos = redigirTroca({ jogador: t.p, outro: nome, de: nomeClube(t.fr), para: nomeClube(t.to), aceita, falta });
+  // card do jogador negociado: registro uma vez, e de novo só se o comprador passar a aceitar
+  const n = autoDe(t);
+  if (!n.src.some(s => s.troca === nome && (s.aceita || !aceita)) && !t.src.some(s => s.st === 3)) {
+    const p = P1[0], ja = n.src.findIndex(s => s.u === p.it.link);
+    const s = { h: p.fonte.h, d: p.it.data, st: 1, t: textos.principal, u: p.it.link, troca: nome, ...(aceita ? { aceita } : {}) };
+    if (ja >= 0) n.src[ja] = { ...s, st: Math.max(1, n.src[ja].st) }; else { abrirEspaco(n.src, MAX_FONTES_AUTO); n.src.push(s); t.src.push({ h: s.h, d: s.d, st: 1, u: s.u }); }
+    auto.fontes[p.fonte.h] = p.fonte; nAtual++;
+    diz(`⇄ TROCA     ${textos.principal} (${P1.map(x => x.fonte.n).join(', ')})`);
+  }
+  // card do outro jogador, no caminho inverso
+  const outra = todas.find(x => x.to === t.fr && x.fr === t.to && nrm(x.p) === nrm(nome));
+  if (outra) continue;
+  const ch = nrm(nome) + '>' + t.fr, pos = P1.map(p => p.pos).find(Boolean) || POS_LETRA[P1[0].letra] || '';
+  novas.set(ch, { nome, fr: t.to, to: t.fr, pos, elenco: t.to, troca: { id: t.id, por: t.p, texto: textos.outro }, itens: P1.map(p => ({ it: p.it, fonte: p.fonte, e: { st: 1 } })) });
+}
+
 // negociações novas: exigem fonte forte ou duas fontes diferentes, e foto
-let nNova = 0, nEspera = 0;
+let nNova = 0;
 const chavesUsadas = new Set([...todas.map(t => t.k), ...fs.readdirSync(P.fotos).map(f => f.replace(/\..*$/, ''))]);
 for (const [ch, g] of novas) {
   const vivosG = [];
@@ -307,8 +372,8 @@ for (const [ch, g] of novas) {
     //  4. retrato do cadastro mesmo com outro clube (último clube conhecido);
     //  5. só em último caso, a miniatura da tira do elenco: ela tem 96 px e ampliada fica borrada.
     const tentar = async o => { if (!o || !(o.img || o.pronto) || !k) return false; try { await salvarFoto(o.img, k, o); credito = o; return true; } catch { return false; } };
-    const proprias = g.itens.filter(c => !/^https:\/\/(x\.com|news\.google\.com)\//.test(c.it.link)).map(c => ({ link: c.it.link, fonte: c.fonte.n, img: c.it.imagem }));
-    let ok = !!k && await tentar(await fotoEmCampo(g.nome, [nomeClube(g.fr), nomeClube(g.to)], fonteDe, hostDe, { baixar, lerFeed, UA }, proprias).catch(() => null));
+    const proprias = g.troca ? [] : g.itens.filter(c => !/^https:\/\/(x\.com|news\.google\.com)\//.test(c.it.link)).map(c => ({ link: c.it.link, fonte: c.fonte.n, img: c.it.imagem }));
+    let ok = !!k && await tentar(await fotoEmCampo(g.nome, [nomeClube(g.fr), nomeClube(g.to)], fonteDe, hostDe, { baixar, lerFeed, UA }, proprias, g.troca?.por).catch(() => null));
     const cad = !ok && k ? await fotoDoClube(g.nome, [nomeClube(g.fr), nomeClube(g.to)], g.pos) : null;
     if (!ok && cad && cad.clubeBate) ok = await tentar({ ...cad, como: `retrato do cadastro, clube atual (${cad.clube})` });
     if (!ok && k) { const w = await fotoDaWikipedia(g.nome); ok = await tentar(w && { ...w, como: 'retrato da Wikipédia' }); }
@@ -319,13 +384,13 @@ for (const [ch, g] of novas) {
     chavesUsadas.add(k);
   }
   const t = { id: `${k}>${g.to}`, k, p: g.nome, fr: g.fr, to: g.to, base: false, src: [] };
-  const n = { id: t.id, k, to: g.to, novo: { p: g.nome, pos: g.pos || 'Jogador', fr: g.fr, to: g.to }, src: [] };
+  const n = { id: t.id, k, to: g.to, novo: { p: g.nome, pos: g.pos || 'Jogador', fr: g.fr, to: g.to, ...(g.troca ? { v: `Troca por ${g.troca.por}` } : {}) }, ...(g.troca ? { troca: g.troca.id } : {}), src: [] };
   g.itens.sort((a, b) => b.fonte.w - a.fonte.w || a.it.data - b.it.data);
   for (const c of g.itens) {
     estado.vistos[c.it.link] = agora;
     if (n.src.some(s => s.h === c.fonte.h)) continue;
     const st = estagioPermitido(c.conf.st, c.fonte, t);
-    const s = { h: c.fonte.h, d: c.it.data, st, t: redigir({ st, jogador: g.nome, de: nomeClube(g.fr), para: nomeClube(g.to), titulo: c.it.titulo, forma: c.e.forma, cautela: c.conf.cautela }), u: c.it.link };
+    const s = { h: c.fonte.h, d: c.it.data, st, t: g.troca ? g.troca.texto : redigir({ st, jogador: g.nome, de: nomeClube(g.fr), para: nomeClube(g.to), titulo: c.it.titulo, forma: c.e.forma, cautela: c.conf.cautela }), u: c.it.link };
     n.src.push(s); t.src.push({ h: s.h, d: s.d, st, u: s.u });
     auto.fontes[c.fonte.h] = c.fonte;
     const v = valor(c.it.titulo); if (v && !n.novo.v) n.novo.v = v;
