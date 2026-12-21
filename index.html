@@ -198,7 +198,7 @@ button{font:inherit;color:inherit}
 .ring b{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:900}
 .ring span{display:block;margin-top:3px;font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--ct)}
 .tick{display:flex;height:84px;overflow:hidden;background:var(--blk);border-block:1px solid var(--line);color:#fff}
-.tkl{position:relative;z-index:1;flex:none;display:grid;align-content:center;gap:5px;padding:0 40px 0 calc(max(0px,(100vw - 1240px)/2) + max(4vw,16px));background:var(--red);color:var(--on);clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%);text-transform:uppercase;font:900 25px/.9 "Sofia Sans Extra Condensed",sans-serif}
+.tkl{position:relative;z-index:1;flex:none;display:grid;align-content:center;gap:5px;padding:0 38px 0 22px;background:var(--red);color:var(--on);clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%);text-transform:uppercase;font:900 25px/.9 "Sofia Sans Extra Condensed",sans-serif}
 .tkl small{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14px;line-height:1;letter-spacing:.06em}
 .tkl small::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;animation:tkp 1.8s ease-in-out infinite}
 @keyframes tkp{50%{opacity:.25}}
@@ -215,7 +215,7 @@ button{font:inherit;color:inherit}
 .tick .tx span{display:flex;align-items:center;gap:7px;color:var(--mut);font-size:14px;line-height:1}
 .tick .cf{margin-left:8px;display:grid;justify-items:end;gap:3px;color:var(--ct);font:900 26px/.9 "Sofia Sans Extra Condensed",sans-serif}
 .tick .cf small{font-weight:800;font-size:13px;line-height:1;text-transform:uppercase;letter-spacing:.04em}
-.tkb{flex:none;align-self:center;display:grid;place-items:center;width:40px;height:40px;margin:0 calc(max(0px,(100vw - 1240px)/2) + max(4vw,16px)) 0 12px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surf);color:#fff;cursor:pointer}
+.tkb{flex:none;align-self:center;display:grid;place-items:center;width:40px;height:40px;margin:0 22px 0 12px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surf);color:#fff;cursor:pointer}
 .tkb:hover{border-color:#ffffff66}
 .tkb .pl,.stop .tkb .pa{display:none}.stop .tkb .pl{display:block}
 @media(max-width:600px){.tick{height:74px}.tkl{padding:0 28px 0 16px;font-size:19px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}.tkl small{font-size:12px}.tick .tr{margin-left:-14px}.tick a{padding:0 16px 0 0;gap:12px}.tick .ph{width:62px}.tick .tx b{font-size:19px}.tick .cf{font-size:22px}.tkb{display:none}}
