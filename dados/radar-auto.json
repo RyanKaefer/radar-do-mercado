@@ -1,5 +1,5 @@
 {
- "now": 1797865523330,
+ "now": 1797869135564,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1341,6 +1341,13 @@
      "st": 0,
      "t": "Por acordo, Yuri Alberto fica no Corinthians até 4 de janeiro e depois sai livre. Foi oferecido ao Flamengo, que avalia com cautela.",
      "u": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/yuri-alberto-no-flamengo-entenda-chances-do-atacante-trocar-de-clube-apos-deixar-o-corinthians.ghtml"
+    },
+    {
+     "h": "colunadofla.com",
+     "d": 1797865415000,
+     "st": 0,
+     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians. Valor citado: R$ 2,2 mi.",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWVUZ0l2bDRkWmtnUGNHN04wSUd1dmhDNmNaQ1NCMTd2NVFjbDJMWl9BQzdiUy1wS3Bjbmx5cFB1NWtEZEhXcG1PR1pNVW5xRjE0SW41MmZ5Vmw3bVJVSFFZY2J4SXFJUHB6eFhRNDJGZXpwb2J3WnRNZEZHUGMwM0h5bGZJV2xvOVZPX3JjaENFczk3ZzduOWZtaTRReklXa3NadkkxZHhFQWdKTzBMVlFZNjh3bmhlZ3BsTHFqenAtQm1QdjBtMzJnYkY?oc=5"
     }
    ]
   },
@@ -2066,6 +2073,13 @@
      "st": 1,
      "t": "São Paulo negocia a contratação de Patrick, do Novorizontino.",
      "u": "https://boainformacao.com.br/2026/12/sao-paulo-negocia-zagueiro-patrick-com-novorizontino-sob-risco-de-divida/"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1797827580000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Patrick, do Novorizontino.",
+     "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-avanca-por-patrick-e-aguarda-acerto-com-novorizontino/"
     }
    ]
   },
@@ -2308,13 +2322,6 @@
      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHdQZGNyMnA2a3E2MjZmc1A3T3VPNG9hSDJ1aURfcE9wazdJUEJvXzN5YUdxS2xZa0piRllmQTByVFRrQnVzMEh4eU5fX19kc3ZHOGRPNHN5V2FEMUZPTjlsLW5zOUJoTHNuM1YzTklBQWpSOGxwWmE1RnNGZFN3QzQwYmw?oc=5"
     },
     {
-     "h": "correiobraziliense.com.br",
-     "d": 1797701100000,
-     "st": 0,
-     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
-     "u": "https://1news.correiobraziliense.com.br/noticia/916546/esportes/recebeu-resposta-gremio-tem-exigencia-do-flamengo-para-contratar-luiz-araujo-19122026"
-    },
-    {
      "h": "correiodopovo.com.br",
      "d": 1797758580000,
      "st": 1,
@@ -2357,6 +2364,13 @@
      "u": "https://1news.correiobraziliense.com.br/noticia/916668/esportes/isso-ou-negocio-desfeito-flamengo-exige-joia-do-gremio-para-liberar-luiz-araujo-21122026",
      "troca": "Pedro Gabriel",
      "aceita": true
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797868958000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
+     "u": "https://www.gazetaesportiva.com/times/gremio/gremio-inclui-jovem-lateral-em-negociacao-com-o-flamengo-por-luiz-araujo/"
     }
    ]
   },
@@ -3690,6 +3704,27 @@
      "u": "https://br.bolavip.com/mercado-da-bola/gremio-aceita-pedido-do-flamengo-e-pedro-gabriel-pode-entrar-em-troca-por-luiz-araujo"
     }
    ]
+  },
+  {
+   "id": "lor>cru",
+   "k": "lor",
+   "to": "cru",
+   "novo": {
+    "p": "Lorenzo",
+    "pos": "Jogador",
+    "fr": "Cuiabá",
+    "to": "cru",
+    "v": "R$ 20 mi"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797868166000,
+     "st": 1,
+     "t": "Cruzeiro fez proposta por Lorenzo, do Cuiabá. Valor citado: R$ 20 mi.",
+     "u": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/21/cruzeiro-faz-investida-de-quase-r-20-milhoes-por-lorenzo-do-cuiaba.ghtml"
+    }
+   ]
   }
  ],
  "fora": {
@@ -4075,6 +4110,11 @@
    "Reprodução",
    "TheSportsDB",
    "https://www.thesportsdb.com/player/34436199"
+  ],
+  "lor": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/21/cruzeiro-faz-investida-de-quase-r-20-milhoes-por-lorenzo-do-cuiaba.ghtml"
   ]
  }
 }
