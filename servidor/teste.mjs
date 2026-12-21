@@ -8,6 +8,7 @@ import {SignJWT} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarRadar, espera} from './radar.mjs';
 import {criarApp, estatisticas, senhaOk, normNome} from './app.mjs';
+import {agrupar, conexao, doCloudflare} from './conexao.mjs';
 
 let srv, base, db;
 const emails = [];
@@ -289,8 +290,8 @@ async function comApi(opcoes, f) {
   const s = http.createServer(criarApp({db, segredo: 'z'.repeat(40), siteUrl: 'https://site.test/', origens: [], producao: true, limiteCadastro: 1000, ...opcoes}));
   await new Promise(r => s.listen(0, r));
   const b = `http://127.0.0.1:${s.address().port}`;
-  const pedir = async (ip, m, p, corpo, token) => {
-    const r = await fetch(b + p, {method: m, headers: {'content-type': 'application/json', 'x-real-ip': ip, ...(token ? {authorization: 'Bearer ' + token} : {})}, body: corpo && JSON.stringify(corpo)});
+  const pedir = async (ip, m, p, corpo, token, cab = {}) => {
+    const r = await fetch(b + p, {method: m, headers: {'content-type': 'application/json', 'x-real-ip': ip, ...(token ? {authorization: 'Bearer ' + token} : {}), ...cab}, body: corpo && JSON.stringify(corpo)});
     return {status: r.status, d: await r.json().catch(() => null)};
   };
   try { await f(pedir); } finally { s.close(); s.closeAllConnections(); }
@@ -342,3 +343,30 @@ test('token de antes desta versão (sem sid) continua entrando e também pode sa
   assert.equal((await api('POST', '/sair', {}, eu.d.token)).status, 200);
   assert.equal((await api('GET', '/eu', null, t)).status, 401, 'sair com o renovado cancela também o antigo');
 });
+
+test('de quem é o pedido: Cloudflare diz o visitante, os outros não podem inventar', () => {
+  const de = h => conexao({headers: h, socket: {remoteAddress: '10.0.0.1'}}, true);
+  assert.deepEqual(de({'x-real-ip': '172.68.1.1', 'cf-connecting-ip': '200.1.2.3'}), {ip: '200.1.2.3', cf: true});
+  assert.deepEqual(de({'x-real-ip': '200.9.9.9', 'cf-connecting-ip': '1.2.3.4'}), {ip: '200.9.9.9', cf: false});
+  assert.deepEqual(de({'x-real-ip': '172.68.1.1'}), {ip: '172.68.1.1', cf: false});
+  assert.deepEqual(de({'x-real-ip': '172.68.1.1', 'cf-connecting-ip': 'lixo'}), {ip: '172.68.1.1', cf: false});
+  assert.deepEqual(de({'x-forwarded-for': '1.1.1.1, 200.8.8.8'}), {ip: '200.8.8.8', cf: false});
+  assert.deepEqual([doCloudflare('::ffff:104.16.0.9'), doCloudflare('2606:4700::1'), doCloudflare('8.8.8.8'), doCloudflare('')], [true, true, false, false]);
+  assert.equal(agrupar('2804:14c:1:2:aaaa::1'), agrupar('2804:014C:0001:0002:bbbb:1:2:3'));
+  assert.notEqual(agrupar('2804:14c:1:2::1'), agrupar('2804:14c:1:3::1'));
+  assert.equal(agrupar('2804::1'), '2804:0:0:0::/64');
+});
+
+test('pelo Cloudflare o limite é por visitante, e trocar de IPv6 na mesma casa não escapa', () => comApi({limiteGeral: 5}, async pedir => {
+  const cf = ip => pedir('172.68.1.1', 'GET', '/ranking', null, null, {'cf-connecting-ip': ip});
+  for (let i = 0; i < 5; i++) assert.equal((await cf('2804:1:2:3::' + (i + 1))).status, 200);
+  assert.equal((await cf('2804:1:2:3::99')).status, 429);
+  assert.equal((await cf('2804:1:2:4::1')).status, 200);
+}));
+
+test('só Cloudflare: quem chega direto é recusado, menos a conferência do Railway', () => comApi({soCloudflare: true}, async pedir => {
+  assert.equal((await pedir('200.1.1.1', 'GET', '/ranking')).status, 403);
+  assert.equal((await pedir('200.1.1.1', 'GET', '/ranking', null, null, {'cf-connecting-ip': '1.2.3.4'})).status, 403);
+  assert.equal((await pedir('172.68.1.1', 'GET', '/ranking', null, null, {'cf-connecting-ip': '1.2.3.4'})).status, 200);
+  assert.equal((await pedir('200.1.1.1', 'GET', '/saude')).status, 200);
+}));

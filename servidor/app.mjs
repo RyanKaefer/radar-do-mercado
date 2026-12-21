@@ -8,6 +8,7 @@ import {createHash, randomBytes} from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import {SignJWT, jwtVerify} from 'jose';
 import {criarSenhas, FilaCheia} from './senhas.mjs';
+import {conexao} from './conexao.mjs';
 
 // ---------- Regras ----------
 
@@ -147,6 +148,7 @@ const ehDuplicado = e => e && e.code === '23505';
  * @param {string} o.siteUrl                 endereço do site, para os links dos e-mails
  * @param {string[]} o.origens               sites que podem chamar a API pelo navegador
  * @param {boolean} [o.producao]
+ * @param {boolean} [o.soCloudflare]         recusa quem chega sem passar pelo Cloudflare
  * @param {(m: {para: string, assunto: string, html: string, texto: string}) => Promise<void>} [o.enviarEmail]
  */
 export function criarApp(o) {
@@ -185,15 +187,7 @@ export function criarApp(o) {
 
   const um = async (sql, p) => (await db.query(sql, p)).rows[0] ?? null;
 
-  function ipDe(req) {
-    if (producao) {
-      const real = req.headers['x-real-ip'];
-      if (real) return String(real);
-      const xff = String(req.headers['x-forwarded-for'] || '').split(',').map(s => s.trim()).filter(Boolean);
-      if (xff.length) return xff[xff.length - 1];
-    }
-    return req.socket.remoteAddress || '?';
-  }
+  const ipDe = req => conexao(req, producao).ip;
 
   // Tudo menos o progresso, que pode ter 200 KB e quase nenhuma rota usa.
   const COLUNAS = 'id, nome, nome_chave, email, email_verificado, senha_hash, google_id, versao_sessao, criado_em, fav, progresso_em';
@@ -247,7 +241,7 @@ export function criarApp(o) {
   // ----- Rotas -----
 
   const rotas = {
-    'GET /saude': async () => ({ok: true, ...(radar ? {radar: radar.estado()} : {})}),
+    'GET /saude': async ({req}) => ({ok: true, cloudflare: conexao(req, producao).cf, ...(radar ? {radar: radar.estado()} : {})}),
 
     'GET /config': async () => ({google: googleClientId || null, email: !!enviarEmail}),
 
@@ -557,7 +551,8 @@ export function criarApp(o) {
       const chave = `${req.method} /${partes[0] || ''}`;
       const rota = rotas[chave];
       if (!rota || (partes.length > 1 && chave !== 'GET /torcedor')) throw new Erro(404, 'Endereço não encontrado.');
-      if (chave !== 'GET /saude') {
+      if (chave !== 'GET /saude') { // o Railway confere /saude por dentro, sem passar pelo Cloudflare
+        if (o.soCloudflare && !conexao(req, producao).cf) throw new Erro(403, 'Atualize a página do Radar para continuar.');
         const kGeral = 'ger:' + ipDe(req);
         if (lim.estourou(kGeral, limiteGeral)) throw new Erro(429, 'Muitos pedidos seguidos. Espere um minuto e tente de novo.');
         lim.contar(kGeral, MIN);
