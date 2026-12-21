@@ -103,4 +103,25 @@ ok('enquadramento: sem rosto, rosto minúsculo ou duas pessoas em destaque não 
 const umaPalavra = await fotoDaWikipedia('Lescano');
 ok('foto: nome de uma palavra só não é buscado', () => assert.equal(umaPalavra, null));
 
+// --- esfriamento ---
+const { trazNovidade, abrirEspaco } = await import('./motor.mjs');
+const { lerSite } = await import('./site.mjs');
+const DD = 86400000, HOJE = Date.UTC(2027, 0, 20, 12);
+const visto = (...src) => {
+  const auto = { now: HOJE, fora: {}, fotos: {}, fontes: { a: { n: 'A', w: 40 }, b: { n: 'B', w: 30 } }, neg: [{ id: 'zzt>gre', k: 'zzt', to: 'gre', novo: { p: 'Teste', pos: 'Meia', fr: 'pal', to: 'gre' }, src: src.map(([h, dias, st]) => ({ h, d: HOJE - dias * DD, st, t: 'x', u: 'https://a/' })) }] };
+  return lerSite(auto).R.find(r => r.k === 'zzt');
+};
+ok('esfria: nota cheia até 7 dias sem notícia', () => { assert.equal(visto(['a', 0, 1]).cf, 58); assert.equal(visto(['a', 7, 1]).cf, 58); });
+ok('esfria: depois disso cai 3 pontos por dia', () => { assert.equal(visto(['a', 8, 1]).cf, 55); assert.equal(visto(['a', 14, 1]).cf, 37); });
+ok('esfria: sondagem e negociação saem com 15 dias', () => { assert.ok(!visto(['a', 15, 1])); assert.ok(!visto(['a', 15, 0])); });
+ok('esfria: acerto aguenta mais e sai com 30 dias', () => { assert.equal(visto(['a', 10, 2]).cf, 70); assert.equal(visto(['a', 12, 2]).cf, 64); assert.ok(visto(['a', 29, 2]).cf >= 5); assert.ok(!visto(['a', 30, 2])); });
+ok('esfria: assinado nunca sai nem perde nota', () => { const r = visto(['a', 60, 3]); assert.equal(r.cf, 100); });
+ok('esfria: notícia nova traz de volta', () => { const r = visto(['a', 40, 1], ['b', 0, 1]); assert.equal(r.st, 1); assert.equal(r.fr0, 0); });
+ok('esfria: estágio desce quando o relato alto é antigo', () => { assert.equal(visto(['a', 12, 2], ['b', 1, 0]).st, 0); assert.equal(visto(['a', 5, 2], ['b', 1, 0]).st, 2); assert.equal(visto(['a', 30, 3], ['b', 1, 1]).st, 3); });
+ok('esfria: o robô continua enxergando a negociação parada', () => assert.ok(lerSite().R.length > lerSite({ now: HOJE + 365 * DD, fontes: {}, neg: [], fora: {}, fotos: {} }).R.length));
+const FT = [{ h: 'a', d: HOJE - 5 * DD, st: 1 }];
+ok('novidade: mesma fonte só conta se o assunto estava parado', () => { assert.ok(trazNovidade(FT, { h: 'a', st: 1, d: HOJE })); assert.ok(!trazNovidade(FT, { h: 'a', st: 1, d: HOJE - 4 * DD })); assert.ok(trazNovidade(FT, { h: 'a', st: 2, d: HOJE - 4 * DD })); assert.ok(trazNovidade(FT, { h: 'b', st: 0, d: HOJE - 4 * DD })); });
+ok('novidade: mesma fonte pode trazer de volta uma retirada', () => { assert.ok(trazNovidade(FT, { h: 'a', st: 1, d: HOJE - 4 * DD }, { d: HOJE - 4.5 * DD })); assert.ok(!trazNovidade(FT, { h: 'a', st: 1, d: HOJE - 4.8 * DD }, { d: HOJE - 4.5 * DD })); });
+ok('novidade: lista cheia perde a mais antiga de fonte repetida', () => { const s = [{ h: 'b', d: 1 }, { h: 'a', d: 2 }, { h: 'a', d: 3 }]; abrirEspaco(s, 3); assert.deepEqual(s.map(x => x.d), [1, 3]); const u = [{ h: 'b', d: 1 }, { h: 'a', d: 2 }]; abrirEspaco(u, 2); assert.deepEqual(u.map(x => x.d), [2]); });
+
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);

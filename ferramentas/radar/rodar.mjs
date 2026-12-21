@@ -8,7 +8,7 @@ import { lerSite, RAIZ } from './site.mjs';
 import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
-import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
+import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, trazNovidade, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 
 const SECO = process.argv.includes('--seco');
@@ -211,10 +211,11 @@ for (const c of candidatos) {
       continue;
     }
     const st = estagioPermitido(e.st, fonte, t);
-    if (t.src.some(s => s.h === fonte.h && s.st >= st)) continue;                 // essa fonte não trouxe nada novo
+    if (!trazNovidade(t.src, { h: fonte.h, st, d: it.data }, fonte.w >= 30 && auto.fora[t.id])) continue;
     if (!await linkVivo(it.link)) { diz(`· link quebrado, ignorado: ${it.link}`); continue; }
     const n = autoDe(t);
-    if (n.src.length >= MAX_FONTES_AUTO) continue;
+    if (n.src.length >= MAX_FONTES_AUTO && st <= maxSt && it.data <= ultima) continue;
+    abrirEspaco(n.src, MAX_FONTES_AUTO);
     if (auto.fora[t.id] && fonte.w >= 30 && it.data > auto.fora[t.id].d) { delete auto.fora[t.id]; diz(`↺ VOLTA AO SITE ${t.p} → ${nomeClube(t.to)}: notícia nova em ${fonte.n}.`); }
     const texto = redigir({ st, jogador: t.p, de: nomeClube(t.fr), para: nomeClube(t.to), titulo: it.titulo });
     const s = { h: fonte.h, d: it.data, st, t: texto, u: it.link };

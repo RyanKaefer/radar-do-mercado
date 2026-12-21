@@ -183,6 +183,25 @@ export function negociacaoExistente(titulo, R, nomeClube, contexto = []) {
   return melhor ? melhor.r : null;
 }
 
+// ---------- vale registrar? ----------
+const DIA = 86400000;
+/**
+ * A notícia acrescenta algo à negociação? Sim se a fonte ainda não deu esse estágio, se o assunto estava
+ * parado há 2 dias ou mais (mostra que segue viva e impede o esfriamento) ou se traz de volta uma negociação retirada.
+ */
+export function trazNovidade(src, { h, st, d }, retirada) {
+  if (!src.some(s => s.h === h && s.st >= st)) return true;
+  if (retirada && d > retirada.d) return true;
+  return d - Math.max(...src.map(s => s.d)) >= 2 * DIA;
+}
+/** Abre espaço na lista cheia: sai a mais antiga de fonte repetida ou, sem repetida, a mais antiga. */
+export function abrirEspaco(src, max) {
+  while (src.length >= max) {
+    const velhas = [...src].sort((a, b) => a.d - b.d);
+    src.splice(src.indexOf(velhas.find(s => src.some(x => x !== s && x.h === s.h && x.d >= s.d)) || velhas[0]), 1);
+  }
+}
+
 // ---------- valor e texto ----------
 export function valor(titulo) {
   const m = titulo.match(/((?:R\$|US\$|€|£)\s?\d+(?:[.,]\d+)?)\s?(milhões|milhão|mi|bilhão|bilhões|mil)\b/i)
