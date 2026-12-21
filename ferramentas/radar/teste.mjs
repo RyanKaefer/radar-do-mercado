@@ -61,7 +61,8 @@ ok('texto não copia manchete', () => { const t = 'Vasco faz proposta de € 6 m
 ok('chave livre', () => assert.equal(chave('Eduardo Ribeiro', new Set(['rib'])), 'edu'));
 
 // --- X (API oficial) ---
-const { consultas, lerResposta, textoDoPost } = await import('./x.mjs');
+const xmod = await import('./x.mjs');
+const { consultas, lerResposta, textoDoPost } = xmod;
 const CONTAS = ['geglobo', 'lancenet', 'SportsCenterBR', 'novaesrocha1', 'futebol_info', 'newscolina', 'fla_infos', 'EuroFootballRu', 'TMtr_news', 'GremioTimeLine', 'venecasagrande', 'jorgenicola', 'UOLEsporte', 'ESPNBrasil', 'gazetaesportiva', 'TNTSportsBR'];
 ok('X: consultas cabem no limite e cobrem todas as contas', () => { const Q = consultas(CONTAS); assert.ok(Q.every(q => q.length <= 480)); for (const c of CONTAS) assert.ok(Q.some(q => q.includes('from:' + c + ' ') || q.includes('from:' + c + ')'))); });
 ok('X: consulta exclui retweet e resposta', () => assert.match(consultas(['geglobo'])[0], /-is:retweet -is:reply$/));
@@ -69,5 +70,37 @@ ok('X: limpa link, emoji e arroba', () => assert.equal(textoDoPost('🚨 Vasco f
 const RESP = { data: [{ id: '2123475210775261539', author_id: '9', created_at: '2026-11-19T18:00:00.000Z', text: 'Vasco fecha a contratação de Carlos Vinícius para 2027 https://t.co/x' }], includes: { users: [{ id: '9', username: 'geglobo', name: 'ge' }] } };
 ok('X: resposta vira item do coletor', () => { const [i] = lerResposta(RESP); assert.equal(i.host, '@geglobo'); assert.equal(i.link, 'https://x.com/geglobo/status/2123475210775261539'); assert.equal(i.tipo, 'x'); assert.equal(estagio(i.titulo).st, 3); assert.deepEqual(clubesNoTitulo(i.titulo), ['vas']); });
 ok('X: resposta vazia', () => assert.deepEqual(lerResposta({ meta: { result_count: 0 } }), []));
+const SEM_CONTAS = { data: RESP.data };
+ok('X: nome da conta vem do estado, sem pedir à API', () => { const [i] = lerResposta(SEM_CONTAS, { 9: 'geglobo' }); assert.equal(i.host, '@geglobo'); assert.equal(i.link, 'https://x.com/geglobo/status/2123475210775261539'); });
+ok('X: post de conta ainda sem nome fica de fora', () => assert.deepEqual(lerResposta(SEM_CONTAS, {}), []));
+ok('X: só pede o nome de conta nova', () => { const { autoresNovos } = xmod; assert.deepEqual(autoresNovos(SEM_CONTAS, {}), ['9']); assert.deepEqual(autoresNovos(SEM_CONTAS, { 9: 'geglobo' }), []); });
+
+// --- foto buscada à parte ---
+const { paginaDeJogador, fotoDaWikipedia } = await import('./foto.mjs');
+const PAG = { title: 'Álex Arce (futebolista)', description: 'futebolista paraguaio', pageimage: 'Alex_Arce.jpg', thumbnail: { source: 'https://upload.wikimedia.org/a/Alex_Arce.jpg?utm_source=x', width: 800 } };
+ok('foto: Wikipédia só se for futebolista com esse nome', () => { assert.ok(paginaDeJogador(PAG, 'Alex Arce')); assert.ok(!paginaDeJogador({ ...PAG, description: 'político paraguaio' }, 'Alex Arce')); assert.ok(!paginaDeJogador({ ...PAG, title: 'Alex Arce Silva' }, 'Alex Arce')); });
+ok('foto: Wikipédia sem imagem ou com imagem que não é foto fica de fora', () => { assert.ok(!paginaDeJogador({ ...PAG, thumbnail: undefined }, 'Alex Arce')); assert.ok(!paginaDeJogador({ ...PAG, thumbnail: { source: 'https://upload.wikimedia.org/a/Bandeira.svg', width: 800 } }, 'Alex Arce')); });
+const { mesmoClube, escolherDoCadastro } = await import('./foto.mjs');
+ok('foto: clube do cadastro bate com o da notícia', () => { assert.ok(mesmoClube('Bragantino', 'Red Bull Bragantino')); assert.ok(mesmoClube('Inter Miami (EUA)', 'Inter Miami CF')); assert.ok(mesmoClube('Avaí', 'Avaí FC')); assert.ok(!mesmoClube('Inter', 'Inter Miami')); assert.ok(!mesmoClube('Goiás', 'Avaí')); });
+const CAD = [{ strSport: 'Soccer', strPlayer: 'Telasco Segovia', strTeam: 'Inter Miami', strPosition: 'Central Midfield', strCutout: 'https://x/c.png', strThumb: 'https://x/t.jpg', idPlayer: '1' }];
+ok('foto: cadastro com clube atual usa o retrato recortado', () => { const e = escolherDoCadastro(CAD, 'Telasco Segovia', ['Inter Miami', 'Vasco'], ''); assert.equal(e.img, 'https://x/c.png'); assert.ok(e.clubeBate && e.recorte); });
+ok('foto: outro clube só vale se a posição conferir', () => { assert.equal(escolherDoCadastro(CAD, 'Telasco Segovia', ['Casa Pia', 'Vasco'], ''), null); assert.equal(escolherDoCadastro(CAD, 'Telasco Segovia', ['Casa Pia', 'Vasco'], 'Goleiro'), null); assert.equal(escolherDoCadastro(CAD, 'Telasco Segovia', ['Casa Pia', 'Vasco'], 'Meia').clubeBate, false); });
+ok('foto: homônimo e outro esporte ficam de fora', () => { assert.equal(escolherDoCadastro([{ ...CAD[0], strPlayer: 'Mato Jajalo' }], 'Jajá', ['Remo'], ''), null); assert.equal(escolherDoCadastro([{ ...CAD[0], strSport: 'Basketball' }], 'Telasco Segovia', ['Inter Miami'], ''), null); assert.equal(escolherDoCadastro([{ ...CAD[0], strCutout: '', strThumb: '' }], 'Telasco Segovia', ['Inter Miami'], ''), null); });
+const { citaJogador, manchetePoucoUtil, maisDeUmJogador, escolherMaterias, fotoDaPagina, legendaConfirma } = await import('./foto.mjs');
+ok('foto em campo: manchete precisa citar o nome inteiro', () => { assert.ok(citaJogador('LDU recusa proposta do Corinthians por Alex Arce', 'Alex Arce')); assert.ok(citaJogador('Andres Gomez perto do Vasco', 'Andrés Gómez')); assert.ok(!citaJogador('Vasco mira venezuelano que é companheiro de Messi', 'Telasco Segovia')); assert.ok(!citaJogador('Alex Arcelino renova', 'Alex Arce')); });
+ok('foto em campo: escalação, ausência e jogo ficam de fora', () => { assert.ok(manchetePoucoUtil('Sem Andrés Gómez e com Colidio no banco, Vasco divulga escalação', 'Andrés Gómez')); assert.ok(manchetePoucoUtil('Bragantino 2x1 Fluminense: melhores momentos, com Tiago Volpi', 'Tiago Volpi')); assert.ok(!manchetePoucoUtil('Vasco abre conversas com Tiago Volpi, do Bragantino', 'Tiago Volpi')); });
+ok('foto em campo: manchete com dois jogadores fica de fora', () => { assert.ok(maisDeUmJogador('Palmeiras define Danilo e David Neres como primeiros alvos', 'David Neres')); assert.ok(maisDeUmJogador('David Neres e Danilo na mira', 'David Neres')); assert.ok(!maisDeUmJogador('Athletico sonda Raphael Veiga, e Palmeiras define futuro do meia', 'Raphael Veiga'));assert.ok(!maisDeUmJogador('Alvo do Palmeiras, David Neres marca e decide', 'David Neres')); });
+const MAT = [{ titulo: 'Alex Arce marca três', link: 'https://a.com/1', data: 5 }, { titulo: 'Alex Arce na mira', link: 'https://a.com/2', data: 9 }, { titulo: 'Alex Arce de novo', link: 'https://desconhecido.com/3', data: 99 }, { titulo: 'LDU vence', link: 'https://a.com/4', data: 99 }];
+ok('foto em campo: só fonte confiável sobre o jogador, a mais nova primeiro', () => assert.deepEqual(escolherMaterias(MAT, 'Alex Arce', h => h === 'a.com' ? { n: 'A', w: 30 } : null, u => new URL(u).hostname).map(m => m.link), ['https://a.com/2', 'https://a.com/1']));
+const HTML = '<meta property="og:image" content="https://cdn.x/fotos/arce-gol.jpg?w=1200"><figure><img src="https://cdn.x/fotos/arce-gol.jpg" alt="Alex Arce comemora"><figcaption>Arce comemora gol pela LDU. <b>Foto: Fulano/LDU</b></figcaption></figure>';
+ok('foto em campo: lê imagem e legenda da matéria', () => { const f = fotoDaPagina(HTML); assert.equal(f.img, 'https://cdn.x/fotos/arce-gol.jpg?w=1200'); assert.ok(f.legendas.some(l => /Arce comemora gol pela LDU/.test(l))); assert.ok(f.legendas.includes('Alex Arce comemora')); });
+ok('foto em campo: legenda confirma pelo nome ou sobrenome longo', () => { assert.ok(legendaConfirma(['Segovia em ação pelo Inter Miami'], 'Telasco Segovia')); assert.ok(legendaConfirma(['Tiago Volpi no treino'], 'Tiago Volpi')); assert.ok(!legendaConfirma(['Leila Pereira, presidente do Palmeiras'], 'David Neres')); assert.ok(!legendaConfirma(['Vera Cruz inaugura estádio'], 'Fausto Vera')); assert.ok(!legendaConfirma([], 'Alex Arce')); });
+const { janela } = await import('./rosto.mjs');
+const R1 = [{ x: 0.70, y: 0.10, w: 0.08, h: 0.20 }];
+ok('enquadramento: foto deitada mantém a altura inteira e segue o jogador', () => { const j = janela(1600, 900, R1); assert.deepEqual([j.top, j.height, j.width], [0, 900, 720]); assert.ok(j.left <= 0.70 * 1600 && j.left + j.width >= 0.78 * 1600); assert.ok(j.left + j.width <= 1600); });
+ok('enquadramento: foto em pé mantém a largura inteira', () => { const j = janela(800, 1600, [{ x: 0.4, y: 0.5, w: 0.2, h: 0.1 }]); assert.deepEqual([j.left, j.width, j.height], [0, 800, 1000]); assert.ok(j.top >= 0 && j.top + j.height <= 1600); });
+ok('enquadramento: sem rosto, rosto minúsculo ou duas pessoas em destaque não servem', () => { assert.equal(janela(1600, 900, []), null); assert.equal(janela(1600, 900, [{ x: 0.5, y: 0.5, w: 0.01, h: 0.02 }]), null); assert.equal(janela(1600, 900, [R1[0], { x: 0.2, y: 0.1, w: 0.07, h: 0.18 }]), null); assert.ok(janela(1600, 900, [R1[0], { x: 0.2, y: 0.1, w: 0.03, h: 0.07 }])); });
+const umaPalavra = await fotoDaWikipedia('Lescano');
+ok('foto: nome de uma palavra só não é buscado', () => assert.equal(umaPalavra, null));
 
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);

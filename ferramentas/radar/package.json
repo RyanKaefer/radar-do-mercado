@@ -7,6 +7,9 @@
     "teste": "node teste.mjs"
   },
   "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "^4.22.0",
+    "@vladmandic/face-api": "^1.7.15",
     "sharp": "^0.35.6"
   }
 }

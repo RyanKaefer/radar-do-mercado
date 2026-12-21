@@ -34,20 +34,38 @@ export function textoDoPost(t) {
     .slice(0, 240);
 }
 
-/** Converte a resposta da API em itens do coletor. */
-export function lerResposta(json) {
-  const usuarios = new Map((json.includes?.users || []).map(u => [u.id, u]));
+/**
+ * Converte a resposta da API em itens do coletor.
+ * autores = { idDaConta: 'usuario' }, guardado no estado. A busca não pede os dados das contas
+ * (a API cobra US$ 0,01 por conta devolvida, o dobro de um post), então o nome vem daqui.
+ */
+export function lerResposta(json, autores = {}) {
+  const usuarios = new Map((json.includes?.users || []).map(u => [u.id, u.username]));
   return (json.data || []).map(p => {
-    const u = usuarios.get(p.author_id) || {};
+    const usuario = usuarios.get(p.author_id) || autores[p.author_id] || '';
     return {
       id: p.id,
       titulo: textoDoPost(p.text),
-      link: `https://x.com/${u.username || 'i'}/status/${p.id}`,
-      host: '@' + (u.username || '').toLowerCase(),
+      link: `https://x.com/${usuario || 'i'}/status/${p.id}`,
+      host: '@' + usuario.toLowerCase(),
       data: Date.parse(p.created_at),
       imagem: '', clube: null, tipo: 'x',
     };
   }).filter(i => i.titulo && i.host.length > 1);
+}
+
+/** Ids de autor que ainda não têm nome guardado. */
+export function autoresNovos(json, autores = {}) {
+  return [...new Set((json.data || []).map(p => p.author_id).filter(id => id && !autores[id]))];
+}
+
+/** Descobre o nome das contas novas. Cobra uma vez por conta; depois fica guardado no estado. */
+async function nomearAutores(ids, autores, token) {
+  const u = new URL('https://api.x.com/2/users');
+  u.searchParams.set('ids', ids.slice(0, 100).join(','));
+  const r = await fetch(u, { headers: { authorization: 'Bearer ' + token } });
+  if (!r.ok) throw new Error('a API respondeu ' + r.status + ' ao identificar contas');
+  for (const c of (await r.json()).data || []) autores[c.id] = c.username;
 }
 
 const maior = (a, b) => (!a || BigInt(b) > BigInt(a)) ? b : a;
@@ -60,7 +78,8 @@ export async function coletarX(estado, contas, diz) {
   const token = process.env.X_BEARER_TOKEN;
   if (!token) { diz('· X: sem chave da API oficial configurada; rodada só com portais.'); return []; }
   const mes = new Date().toISOString().slice(0, 7);
-  const x = estado.x && estado.x.mes === mes ? estado.x : { mes, lidos: 0, desde: (estado.x && estado.x.desde) || {} };
+  const x = estado.x && estado.x.mes === mes ? estado.x : { mes, lidos: 0, desde: (estado.x && estado.x.desde) || {}, autores: (estado.x && estado.x.autores) || {} };
+  x.autores = x.autores || {};
   estado.x = x;
   if (x.lidos >= TETO_MES) { diz(`· X: teto mensal de ${TETO_MES} posts atingido; volto a ler no mês que vem.`); return []; }
   const itens = [];
@@ -70,17 +89,20 @@ export async function coletarX(estado, contas, diz) {
     const u = new URL('https://api.x.com/2/tweets/search/recent');
     u.searchParams.set('query', q);
     u.searchParams.set('max_results', String(Math.max(10, Math.min(100, resta))));
-    u.searchParams.set('tweet.fields', 'created_at,author_id');
-    u.searchParams.set('expansions', 'author_id');
-    u.searchParams.set('user.fields', 'username,name');
+    u.searchParams.set('tweet.fields', 'created_at,author_id');   // sem "expansions": conta devolvida é cobrada à parte
     if (x.desde[q]) u.searchParams.set('since_id', x.desde[q]);
     try {
       const r = await fetch(u, { headers: { authorization: 'Bearer ' + token } });
       if (!r.ok) { diz(`· X: a API respondeu ${r.status}${r.status === 401 ? ' (chave inválida)' : r.status === 402 || r.status === 403 ? ' (sem crédito ou sem permissão)' : r.status === 429 ? ' (limite de consultas)' : ''}.`); if (r.status !== 429) break; continue; }
       const json = await r.json();
-      const novos = lerResposta(json);
       x.lidos += (json.data || []).length;                   // é isso que a API cobra
       resta -= (json.data || []).length;
+      const desconhecidos = autoresNovos(json, x.autores);
+      if (desconhecidos.length) {
+        await nomearAutores(desconhecidos, x.autores, token);   // se falhar, cai no catch e a consulta é refeita na próxima rodada
+        diz(`· X: ${desconhecidos.length} conta(s) identificada(s) pela primeira vez (US$ 0,01 cada, uma vez só).`);
+      }
+      const novos = lerResposta(json, x.autores);
       for (const p of json.data || []) x.desde[q] = maior(x.desde[q], p.id);
       itens.push(...novos);
     } catch (e) { diz(`· X: falha de rede (${e.message}).`); }

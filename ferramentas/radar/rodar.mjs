@@ -7,6 +7,7 @@ import { baixar, lerFeed, UA } from './rss.mjs';
 import { lerSite, RAIZ } from './site.mjs';
 import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
+import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
 import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 
@@ -97,27 +98,26 @@ async function coletar() {
   }
   await Promise.all([trabalhador(), trabalhador(), trabalhador()]);
   diz(`Coleta: ${okFeeds} de ${lista.length} feeds responderam, ${itens.length} itens.`);
-  itens.push(...await coletarX(estado, [...contasX.values()].map(c => c.h.slice(1)), diz));
+  // a API do X entrega cada post uma vez só; os que ficaram aguardando segunda fonte ou foto voltam daqui
+  const guardadosX = (estado.xAguardando || []).filter(i => agora - i.data <= JANELA);
+  if (guardadosX.length) diz(`· X: ${guardadosX.length} post(s) de rodadas anteriores ainda aguardando.`);
+  itens.push(...guardadosX, ...await coletarX(estado, [...contasX.values()].map(c => c.h.slice(1)), diz));
   return itens;
 }
 
 // ---------- foto ----------
-async function imagemDaMateria(url) {
-  if (/news\.google\.com/.test(url)) return '';
-  try {
-    const h = await baixar(url, { ms: 15000 });
-    const m = h.match(/<meta[^>]+(?:property|name)=["']og:image["'][^>]+content=["']([^"']+)["']/i) || h.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["']og:image["']/i);
-    return m ? m[1].replace(/&amp;/g, '&') : '';
-  } catch { return ''; }
-}
-async function salvarFoto(urlImg, k) {
-  const r = await fetch(urlImg, { headers: { 'user-agent': UA } });
+/** fundo: cor para retrato recortado (PNG sem fundo); nesse caso o rosto fica no alto e o corte parte de cima. */
+async function salvarFoto(urlImg, k, { cliente = UA, fundo = '', pronto = null } = {}) {
+  if (pronto) { if (!SECO) fs.writeFileSync(path.join(P.fotos, k + '.jpg'), pronto); return; }   // foto em campo já vem enquadrada
+  const r = await fetch(urlImg, { headers: { 'user-agent': cliente } });
   if (!r.ok || !/^image\//.test(r.headers.get('content-type') || '')) throw new Error('não é imagem');
   let buf = Buffer.from(await r.arrayBuffer());
   if (buf.length < 8000) throw new Error('imagem pequena demais');
   try {
     const sharp = (await import('sharp')).default;   // opcional: recorta em 480x600 focando o rosto
-    buf = await sharp(buf).resize(480, 600, { fit: 'cover', position: 'attention' }).jpeg({ quality: 84 }).toBuffer();
+    buf = fundo
+      ? await sharp(buf).flatten({ background: fundo }).resize(480, 600, { fit: 'cover', position: 'top' }).jpeg({ quality: 86 }).toBuffer()
+      : await sharp(buf).resize(480, 600, { fit: 'cover', position: 'attention' }).jpeg({ quality: 84 }).toBuffer();
   } catch (e) { if (!/Cannot find package|ERR_MODULE_NOT_FOUND/.test(String(e.code) + e.message)) throw e; }
   if (!SECO) fs.writeFileSync(path.join(P.fotos, k + '.jpg'), buf);
 }
@@ -271,16 +271,25 @@ for (const [ch, g] of novas) {
   const jaTem = todas.find(x => (site.PH[x.k] || auto.fotos[x.k]) && (formasDoNome(x.p).some(f => nrm(f) === nrm(g.nome)) || formasDoNome(g.nome).some(f => nrm(f) === nrm(x.p))));
   let k = jaTem ? jaTem.k : null, credito = null;
   if (jaTem) g.nome = jaTem.p;
-  else if (g.elenco && await fotoDoElenco(g.elenco, g.nome, k = chave(g.nome, chavesUsadas))) {
-    // jogador de elenco da Série A: foto oficial do clube (rosto e camisa certos, sem depender da matéria)
-    chavesUsadas.add(k);
-    auto.fotos[k] = ['Foto oficial', nomeClube(g.elenco), site.EF[g.elenco].u];
-  } else {
-    let img = g.itens.map(c => c.it.imagem).find(Boolean); credito = g.itens.find(c => c.it.imagem);
-    if (!img) for (const c of g.itens) { img = await imagemDaMateria(c.it.link); if (img) { credito = c; break; } }
+  else {
     k = chave(g.nome, chavesUsadas);
-    if (!img || !k) { nEspera++; diz(`… AGUARDA  ${rot}: sem foto do jogador ainda.`); continue; }
-    try { await salvarFoto(img, k); } catch (e) { nEspera++; diz(`… AGUARDA  ${rot}: não consegui baixar a foto (${e.message}).`); continue; }
+    // Ordem:
+    //  1. foto dele em campo: imagem da própria notícia ou de matéria recente sobre ele, de fonte confiável,
+    //     com legenda que cita o jogador (a cena fica inteira; só é ajustada ao quadro vertical do site);
+    //  2. retrato dele no cadastro, quando o cadastro o coloca no clube da notícia;
+    //  3. retrato da Wikipédia;
+    //  4. retrato do cadastro mesmo com outro clube (último clube conhecido);
+    //  5. só em último caso, a miniatura da tira do elenco: ela tem 96 px e ampliada fica borrada.
+    const tentar = async o => { if (!o || !(o.img || o.pronto) || !k) return false; try { await salvarFoto(o.img, k, o); credito = o; return true; } catch { return false; } };
+    const proprias = g.itens.filter(c => !/^https:\/\/(x\.com|news\.google\.com)\//.test(c.it.link)).map(c => ({ link: c.it.link, fonte: c.fonte.n, img: c.it.imagem }));
+    let ok = !!k && await tentar(await fotoEmCampo(g.nome, [nomeClube(g.fr), nomeClube(g.to)], fonteDe, hostDe, { baixar, lerFeed, UA }, proprias).catch(() => null));
+    const cad = !ok && k ? await fotoDoClube(g.nome, [nomeClube(g.fr), nomeClube(g.to)], g.pos) : null;
+    if (!ok && cad && cad.clubeBate) ok = await tentar({ ...cad, como: `retrato do cadastro, clube atual (${cad.clube})` });
+    if (!ok && k) { const w = await fotoDaWikipedia(g.nome); ok = await tentar(w && { ...w, como: 'retrato da Wikipédia' }); }
+    if (!ok && cad) ok = await tentar({ ...cad, como: `retrato do cadastro, último clube conhecido (${cad.clube})` });
+    if (!ok && g.elenco && await fotoDoElenco(g.elenco, g.nome, k)) { ok = true; credito = { rotulo: 'Foto oficial', fonte: nomeClube(g.elenco), link: site.EF[g.elenco].u, como: 'miniatura do elenco (baixa resolução, trocar)' }; }
+    if (!ok) { nEspera++; diz(`… AGUARDA  ${rot}: não achei foto do jogador em nenhuma fonte.`); continue; }
+    if (credito.como) diz(`  foto de ${g.nome}: ${credito.como}, ${credito.link}`);
     chavesUsadas.add(k);
   }
   const t = { id: `${k}>${g.to}`, k, p: g.nome, fr: g.fr, to: g.to, base: false, src: [] };
@@ -296,7 +305,7 @@ for (const [ch, g] of novas) {
     const v = valor(c.it.titulo); if (v && !n.novo.v) n.novo.v = v;
   }
   auto.neg.push(n); todas.push(t);
-  if (credito) auto.fotos[k] = ['Reprodução', credito.fonte.n, credito.it.link];
+  if (credito) auto.fotos[k] = [credito.rotulo || 'Reprodução', credito.fonte, credito.link];
   nNova++; diz(`★ NOVA      ${rot} [${['sondagem', 'negociação', 'acerto', 'assinado'][Math.max(...n.src.map(s => s.st))]}] ${plural(n.src.length)}: "${g.itens[0].it.titulo}"`);
 }
 function plural(n) { return n === 1 ? '1 fonte' : n + ' fontes'; }
@@ -312,6 +321,8 @@ if (ignoradasFonte.size) diz(`\nFontes fora da lista de confiáveis (ignoradas):
 // ---------- grava ----------
 for (const f of Object.values(auto.fontes)) if (!f.c) f.c = CORES[[...f.h].reduce((a, c) => a + c.charCodeAt(0), 0) % CORES.length];
 for (const [u, d] of Object.entries(estado.vistos)) if (agora - d > 12 * DIA) delete estado.vistos[u];
+// posts do X que ainda não foram resolvidos (aguardando segunda fonte ou foto) ficam guardados para a próxima rodada
+estado.xAguardando = [...new Map(itens.filter(i => i.tipo === 'x' && !estado.vistos[i.link] && agora - i.data <= JANELA).map(i => [i.link, i])).values()];
 auto.now = agora;
 diz(`\nResultado: ${nNova} negociações novas, ${nAtual} atualizações, ${nDesm} retiradas, ${nEspera} aguardando.${SECO ? '  (modo seco: nada foi gravado)' : ''}`);
 if (!SECO) {
