@@ -29,7 +29,8 @@ if (segredo.length < 32) {
   segredo = 'so-no-computador-segredo-de-teste-nao-usar-no-ar';
 }
 
-const googleClientId = (env.GOOGLE_CLIENT_ID || '').trim();
+// O ID do Google é público (vai para o navegador). Ele só funciona em radardobrasileirao.com.br.
+const googleClientId = (env.GOOGLE_CLIENT_ID || (producao ? '773358222566-8t1lfl0o9lpejg6l46j0lkmqj7o4k5l6.apps.googleusercontent.com' : '')).trim();
 const jwksGoogle = createRemoteJWKSet(new URL('https://www.googleapis.com/oauth2/v3/certs'));
 const verificarGoogle = async cred => (await jwtVerify(cred, jwksGoogle, {
   issuer: ['https://accounts.google.com', 'accounts.google.com'],
