@@ -47,7 +47,17 @@ export async function abrirBanco({url, pasta} = {}) {
     const ssl = /sslmode=require|\.rlwy\.net|\.railway\.app/.test(url) && !/\.railway\.internal/.test(url)
       ? {rejectUnauthorized: false}
       : undefined;
-    db = new pg.Pool({connectionString: url, max: 5, ssl});
+    db = new pg.Pool({connectionString: url, max: 5, ssl, connectionTimeoutMillis: 8000});
+    // Sem isto, uma conexão parada que cai (banco reiniciando) derruba a API inteira.
+    db.on('error', e => console.error('[banco] conexão perdida:', e.message));
+    // O banco pode estar reiniciando junto com a API: tenta por cerca de 1 minuto antes de desistir.
+    for (let i = 1; ; i++) {
+      try { await db.query('SELECT 1'); break; } catch (e) {
+        if (i >= 12) throw e;
+        console.log(`[banco] ainda sem resposta (${e.code || e.message}), tentativa ${i}`);
+        await new Promise(r => setTimeout(r, 5000));
+      }
+    }
   } else {
     const {PGlite} = await import('@electric-sql/pglite');
     db = pasta ? new PGlite(pasta) : new PGlite();
