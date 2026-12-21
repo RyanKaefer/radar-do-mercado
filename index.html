@@ -421,44 +421,94 @@ body{padding-bottom:68px}
 .pbar i{display:block;height:100%;background:var(--red);transition:width .25s}
 .simt h3{margin-bottom:10px;font-size:22px}
 @media(max-width:1060px){.sim .fxw{order:-1}}
-/* jogo */
-.pc.gm{background:#0f2a1b;border-color:#1f6b40;color:#fff}
-.kk{display:inline-block;padding:0 7px;border-radius:5px;color:#fff;font-weight:800}
-.kk.ok{background:#14a452}.kk.near{background:#d99a00;color:#111}.kk.no{background:#b3122f}
-.gm{display:grid;gap:18px;padding-block:28px 56px}
-.gform{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+/* jogo: a figurinha do craque escondido + a ficha que vai sendo preenchida */
+.pc.gm{display:grid;gap:18px;background:#0f2a1b;border-color:#1f6b40;color:#fff}
+.cq{--ok:#10893f;--near:#e0a100;--no:#a8152f;border-bottom:1px solid var(--line);background:radial-gradient(900px 520px at 12% 58%,color-mix(in srgb,var(--red) 20%,transparent),transparent 72%)}
+.cq .wrap{padding-block:32px 44px}
+.cq .gsw{margin-bottom:26px}
+.cqs{display:grid;grid-template-columns:312px minmax(0,1fr) auto;grid-template-areas:"card head seg" "card play play";grid-template-rows:auto 1fr;column-gap:40px;align-items:start}
+.cqh{grid-area:head}
+.cqh h1{font-size:clamp(38px,5vw,64px);font-weight:900;text-wrap:balance}
+.cqh p{margin:8px 0 0;color:var(--mut);font-size:17px;line-height:1.4}
+.cqm{grid-area:seg;display:flex;gap:4px;margin-top:6px;padding:4px;border-radius:12px;background:var(--surf)}
+.cqm button{flex:1 1 auto;min-height:40px;padding:0 14px;border:0;border-radius:9px;background:none;color:var(--mut);font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;cursor:pointer}
+.cqm button:hover{color:var(--ink)}
+.cqm button[aria-pressed=true]{background:#34343b;color:var(--ink)}
+.cqp{grid-area:play;display:grid;gap:14px;margin-top:22px}
+.cqp>div:empty{display:none}
+/* figurinha */
+.fig{--hc:var(--red);grid-area:card;position:relative;container-type:inline-size;aspect-ratio:5/7;border-radius:16px;background:#f3f1ea;box-shadow:0 30px 60px -28px #000;transform:rotate(-1.6deg)}
+.figi{position:absolute;inset:3.4cqw;overflow:hidden;border-radius:9px;background:radial-gradient(circle at 50% 34%,color-mix(in srgb,var(--hc) 62%,#fff) 0%,var(--hc) 46%,color-mix(in srgb,var(--hc) 38%,#000) 100%)}
+.figi::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,#fff0 0 9cqw,#ffffff12 9cqw 18cqw)}
+.fig .sil{position:absolute;left:0;right:0;bottom:15cqw;width:100%;height:auto;filter:drop-shadow(0 0 7cqw #0006)}
+.figq{position:absolute;left:0;right:0;top:27cqw;color:#fff;font:900 62cqw/1 "Sofia Sans Extra Condensed",sans-serif;text-align:center}
+.figt{position:absolute;left:0;top:0;padding:3cqw 5cqw 2.6cqw;border-radius:0 0 4cqw 0;background:#0d0d0f;color:#f2f2f2;font:900 9.5cqw/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.figp{position:absolute;left:0;right:0;bottom:0;display:grid;align-content:center;gap:1.2cqw;min-height:22cqw;padding:3.4cqw 5cqw;background:#0d0d0f;color:#f2f2f2;text-align:center}
+.figp b{font:900 11.5cqw/.95 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.figp small{color:#b9b9c0;font-size:4.6cqw;line-height:1.2}
+.figc{position:absolute;inset:0 0 24cqw;display:grid;place-items:center}
+.figc .crest{width:66cqw;height:66cqw}.figc .crest.sh{width:56cqw;height:56cqw}
+.figc .cbdg{width:50cqw!important;height:50cqw!important;font-size:17cqw!important}
+.fig.open{transform:rotate(-1.6deg);animation:figin .7s cubic-bezier(.2,.8,.25,1) both}
+@keyframes figin{from{transform:rotate(-1.6deg) rotateY(88deg)}to{transform:rotate(-1.6deg)}}
+/* busca */
 .gform[hidden]{display:none}
-.gin{position:relative;flex:1 1 360px;max-width:620px}
-.gin>svg{position:absolute;left:16px;top:17px;color:var(--mut)}
-.gin input{width:100%;height:54px;padding:0 16px 0 44px;border:2px solid var(--line);border-radius:12px;background:var(--surf);color:var(--ink);font:600 18px "Sofia Sans",sans-serif}
+.gin{position:relative}
+.gin>svg{position:absolute;left:18px;top:20px;color:var(--mut)}
+.gin input{width:100%;height:60px;padding:0 110px 0 50px;border:2px solid #45454d;border-radius:14px;background:var(--surf);color:var(--ink);font:600 19px "Sofia Sans",sans-serif}
+.gin input::placeholder{color:var(--mut);opacity:1}
 .gin input:focus{border-color:var(--red);outline:none}
-.gcount{color:var(--mut);font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
-.gsug{position:absolute;left:0;right:0;top:60px;z-index:20;max-height:380px;overflow-y:auto;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 18px 40px #000a}
-.gsi{display:flex;align-items:center;gap:10px;width:100%;padding:8px 10px;border:0;border-radius:8px;background:none;text-align:left;cursor:pointer}
+.gcount{position:absolute;right:18px;top:0;height:60px;display:flex;align-items:center;color:var(--mut);font:800 17px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;pointer-events:none}
+.gsug{position:absolute;left:0;right:0;top:66px;z-index:20;max-height:380px;overflow-y:auto;padding:6px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:0 18px 40px #000a}
+.gsi{display:flex;align-items:center;gap:12px;width:100%;padding:9px 10px;border:0;border-radius:9px;background:none;text-align:left;cursor:pointer}
 .gsi b{display:block;font-size:16px}
 .gsi small{display:block;color:var(--mut);font-size:13px}
-.gsi.act,.gsi:hover{background:var(--surf)}
+.gsi.act,.gsi:hover{background:var(--rt)}
 .gno{margin:0;padding:12px;color:var(--mut)}
 .cbdg{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--a);color:var(--b);border:2px solid var(--b);box-shadow:0 0 0 1px #0006;font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:900;letter-spacing:-.02em;line-height:1}
-.ghs{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
-.gh1{display:grid;gap:2px;min-width:200px;padding:10px 14px;border:1px dashed var(--line);border-radius:10px;background:none;text-align:left;cursor:pointer}
-.gh1 small{color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em}
-.gh1 span{display:flex;align-items:center;gap:8px;font-weight:700}
-.gh1:disabled{cursor:default;opacity:.6}
-.gh1:not(:disabled){border-style:solid;border-color:var(--red)}
-.gh1.on{border-style:solid;border-color:var(--line);background:var(--card);opacity:1}
-.gbig{font:900 28px/1 "Sofia Sans Extra Condensed",sans-serif}
+/* ficha: o que os chutes já revelaram */
+.fch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0}
+.fch div{display:grid;align-content:space-between;gap:6px;min-height:78px;padding:11px 14px;border-radius:12px;background:var(--surf)}
+.fch dt{color:var(--mut);font-size:14px;line-height:1.2}
+.fch dd{display:flex;flex-wrap:wrap;align-items:center;gap:5px;min-height:26px;margin:0;font:800 23px/1.05 "Sofia Sans Extra Condensed",sans-serif}
+.fch .q dd{color:#6d6d76}
+.fch .part{box-shadow:inset 0 0 0 1.5px var(--near)}
+.fch .part dd{color:#ffc94d}
+.fch .sure{background:var(--ok)}
+.fch .sure dt{color:#e3f7ea}
+.fch .sure dd{color:#fff}
+/* dicas */
+.ghs{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch}
+.gh1{flex:1 1 220px;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:2px 12px;min-height:58px;padding:9px 14px;border:1.5px solid var(--line);border-radius:12px;background:none;text-align:left;cursor:pointer}
+.gh1>svg{grid-row:1/3;color:var(--mut)}
+.gh1 small{font-size:15px;font-weight:700;line-height:1.2}
+.gh1 span{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;color:var(--mut);font-size:14px;line-height:1.2}
+.gh1:disabled{cursor:default}
+.gh1:not(:disabled){border-color:var(--red);background:color-mix(in srgb,var(--red) 16%,transparent)}
+.gh1:not(:disabled):hover{background:color-mix(in srgb,var(--red) 28%,transparent)}
+.gh1:not(:disabled)>svg,.gh1:not(:disabled) span{color:var(--ink)}
+.gh1.on small{color:var(--mut);font-size:14px;font-weight:400}
+.gh1.on span{color:var(--ink);font-size:16px}
+.gpp{display:flex;gap:3px;width:100%}
+.gpp i{flex:0 1 16px;height:4px;border-radius:2px;background:#3a3a41}
+.gpp i.on{background:var(--red)}
+.gbig{font:900 24px/1 "Sofia Sans Extra Condensed",sans-serif}
+.ghs .btn{min-height:58px;border-radius:12px}
+/* chutes */
+.wrap.gm{--ok:#10893f;--near:#e0a100;--no:#a8152f;display:grid;gap:28px;padding-block:32px 56px}
+.wrap.gm h2{font-size:30px;font-weight:900}
 .gg{display:grid;gap:6px;perspective:800px}
-.gh,.gr{display:grid;grid-template-columns:minmax(130px,1.5fr) repeat(6,minmax(0,1fr));gap:6px}
-.gh span{padding-bottom:6px;border-bottom:2px solid var(--line);color:var(--mut);font:800 14px/1.1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-align:center}
+.gg>h2{margin-bottom:12px}
+.gh,.gr{display:grid;grid-template-columns:minmax(150px,1.6fr) repeat(6,minmax(0,1fr));gap:6px}
+.gh span{padding-bottom:4px;color:var(--mut);font-size:14px;line-height:1.2;text-align:center}
 .gh span:first-child{text-align:left}
-.gn{display:flex;align-items:center;gap:10px;padding:6px 10px;border-radius:8px;background:var(--surf);font-weight:800;font-size:16px;line-height:1.15}
-.gc{position:relative;display:grid;place-items:center;min-height:74px;padding:6px 4px;border-radius:8px;text-align:center;font-weight:800;font-size:15px;line-height:1.15;overflow:hidden;animation:gflip .5s both;animation-delay:calc(var(--d)*.16s)}
+.gn{display:flex;align-items:center;gap:12px;padding:6px 12px;border-radius:10px;background:var(--surf);font-weight:800;font-size:17px;line-height:1.15}
+.gc{position:relative;display:grid;place-items:center;min-height:76px;padding:6px 4px;border-radius:10px;text-align:center;font-weight:800;font-size:16px;line-height:1.15;overflow:hidden;animation:gflip .5s both;animation-delay:calc(var(--d)*.16s)}
 .gr.old .gc{animation:none}
-.gc.ok{background:#14a452;color:#fff}.gc.near{background:#d99a00;color:#111}.gc.no{background:#b3122f;color:#fff}.gc.unk{background:var(--rt);color:var(--mut)}
+.gc.ok{background:var(--ok);color:#fff}.gc.near{background:var(--near);color:#111}.gc.no{background:var(--no);color:#fff}.gc.unk{background:var(--rt);color:var(--mut)}
 .gc .ar{position:absolute;inset:0;margin:auto;width:80%;height:80%;fill:#00000038}
 .gc>span{position:relative}
-.gcl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:5px;max-width:60px}
+.gcl{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:3px 4px;max-width:72px}
 .gk{display:inline-grid;place-items:center;border-radius:50%;line-height:0}
 .gc.near .gk.hit{background:#fff;box-shadow:0 0 0 2px #fff,0 0 0 4px #0b7a3b}
 .gc.near .gk.miss{opacity:.45;filter:grayscale(1)}
@@ -466,47 +516,98 @@ body{padding-bottom:68px}
 .gmore{font-size:12px}
 .gc .sm{display:none}
 @keyframes gflip{from{transform:rotateX(90deg);opacity:0}to{transform:none;opacity:1}}
-.gwin{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;padding:22px;border:2px solid #14a452;border-radius:16px;background:linear-gradient(135deg,#14a45226,transparent 60%),var(--card)}
-.gwin.lost{border-color:#b3122f;background:linear-gradient(135deg,#b3122f26,transparent 60%),var(--card)}
-.gwt .lbl{display:block;margin-bottom:6px;font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#4fd88a}
-.gwin.lost .gwt .lbl{color:#ff6b7f}
-.gwt h2{font-size:44px}
-.gwt p{margin:6px 0 0;color:var(--mut)}
-.gwcl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 18px;margin:14px 0 0;padding:0;list-style:none}
-.gwcl li{display:flex;align-items:center;gap:9px;min-width:0}
+/* como ler as cores */
+.lgd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px;margin:0;padding:0;list-style:none}
+.lgd li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center}
+.lgd .gc{animation:none}
+.lgd b{display:block;font-size:17px;line-height:1.25}
+.lgd p{margin:2px 0 0;color:var(--mut);font-size:15px;line-height:1.4}
+/* fim de jogo */
+.gwt .lbl{display:block;margin-bottom:4px;color:#4fd88a;font-size:18px;font-weight:700}
+.gwt.lost .lbl{color:#ff8a9a}
+.gwt h2{font-size:clamp(38px,5vw,60px);font-weight:900}
+.gwt p{margin:8px 0 0;color:var(--mut)}
+.gwcl{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px 18px;margin:18px 0 0;padding:0;list-style:none}
+.gwcl li{display:flex;align-items:center;gap:10px;min-width:0}
 .gwcl li>span{display:grid;min-width:0;line-height:1.2}
 .gwcl b{color:var(--ink);font-size:15px}
 .gwcl small{color:var(--mut);font-size:13px}
 .gty{color:var(--mut);font-style:normal;font-weight:600;font-size:14px}
-.gbt{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.gcp{min-height:1em;color:#4fd88a!important;font-weight:700}
-.gst{grid-template-columns:repeat(4,minmax(0,1fr))}
-.gempty{padding:26px 22px;border:2px dashed var(--line);border-radius:14px;text-align:center}
-.gempty p{margin:0 auto;max-width:60ch}
-.kk3{display:flex;justify-content:center;gap:8px;margin:14px 0}
-.kk3 .kk{padding:4px 12px}
-@media(max-width:700px){
-.gh,.gr{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
-.gh span{font-size:11px;letter-spacing:0}
-.gh span:first-child{display:none}
-.gn{grid-column:1/-1;padding:6px 2px 0;background:none;font-size:15px}
-.gn .crest,.gn .cbdg{width:22px;height:22px}
-.gr{margin-top:6px}
-.gc{min-height:56px;padding:4px 2px;font-size:12px;border-radius:6px}
-.gc .lg{display:none}.gc .sm{display:inline}
-.gcl{max-width:50px;gap:5px}
-.gcl .crest,.gcl .cbdg{width:18px;height:18px}
-.gwin{grid-template-columns:minmax(0,1fr);justify-items:start;gap:12px;padding:18px}
-.gwt h2{font-size:34px}
-.gst{grid-template-columns:repeat(2,minmax(0,1fr))}
-.gh1{min-width:0;flex:1 1 140px}
+.gbt{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.gwt .gcp{color:#4fd88a;font-weight:700}
+.gcp:empty{display:none}
+.gst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0 0}
+.gst div{padding:12px 14px;border-radius:12px;background:var(--surf)}
+.gst b{display:block;font:900 32px/1 "Sofia Sans Extra Condensed",sans-serif}
+.gst span{color:var(--mut);font-size:14px;line-height:1.2}
+.cqs.done .cqh h1{font-size:30px}
+.cqs.done .cqh p{display:none}
+.cqs.done .cqp{margin-top:14px}
+/* rodapé do jogo */
+.gft{display:grid;gap:0;max-width:860px}
+.gyd{display:flex;align-items:center;gap:12px;margin:0 0 14px;font-size:17px}
+.gft details{border-top:1px solid var(--line)}
+.gft details:last-child{border-bottom:1px solid var(--line)}
+.gft summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-weight:700;cursor:pointer;list-style:none}
+.gft summary::-webkit-details-marker{display:none}
+.gft summary::after{content:"";width:9px;height:9px;margin-right:4px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+.gft details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.gft details p,.gft details ul{margin:0 0 18px;max-width:70ch;color:var(--mut);font-size:15px}
+.gft details ul{display:grid;gap:6px;padding-left:18px}
+.gft details li b{color:var(--ink)}
+@media(max-width:1060px){
+.cqs{grid-template-columns:230px minmax(0,1fr);grid-template-areas:"card head" "card seg" "card play";grid-template-rows:auto auto 1fr;column-gap:28px}
+.cqm{justify-self:start;margin-top:16px}
+.cqp{margin-top:16px}
+.fch{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lgd{grid-template-columns:minmax(0,1fr)}
 }
-@media(prefers-reduced-motion:reduce){.gc{animation:none}}
+@media(max-width:700px){
+.cq .wrap{padding-block:18px 28px}
+.cq .gsw{margin-bottom:18px}
+.cqs{grid-template-columns:104px minmax(0,1fr);grid-template-areas:"card head" "seg seg" "play play";grid-template-rows:none;column-gap:18px}
+.cqh{align-self:center}
+.cqh p{font-size:15px}
+.cqm{justify-self:stretch;margin-top:18px}
+.cqp{gap:10px;margin-top:12px}
+.fig{border-radius:9px}.figi{border-radius:5px}
+.figt{font-size:14cqw}
+.figp small{display:none}
+.figp b{font-size:14cqw}
+.fig.open .figp{display:none}.fig.open .figc{inset:0}
+.cqs.done .cqh h1{font-size:38px}
+.gin input{height:56px;padding:0 88px 0 44px;font-size:17px}
+.gin>svg{left:15px;top:18px}
+.gcount{right:14px;height:56px}
+.gsug{top:62px}
+.fch{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.fch div{min-height:70px;padding:9px 10px}
+.fch dt{font-size:13px}
+.fch dd{font-size:19px}
+.fch .crest,.fch .cbdg{width:20px!important;height:20px!important}
+.wrap.gm{gap:24px;padding-block:24px 40px}
+.gh,.gr{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.gh span{font-size:12px;line-height:1.1;align-self:end}
+.gh span:first-child{display:none}
+.gn{grid-column:1/-1;gap:8px;padding:6px 0 0;background:none;font-size:16px}
+.gn .crest,.gn .cbdg,.gn .cav{width:24px!important;height:22px!important}
+.gr{margin-top:6px}
+.gc{min-height:58px;padding:4px 2px;font-size:13px;border-radius:8px}
+.gc .lg{display:none}.gc .sm{display:inline}
+.gcl{max-width:50px;gap:3px}
+.gcl .crest,.gcl .cbdg{width:21px!important;height:21px!important}
+.lgd li{grid-template-columns:72px minmax(0,1fr);gap:14px}
+.gst{grid-template-columns:repeat(2,minmax(0,1fr))}
+.gh1{flex:1 1 150px;gap:4px 10px;padding:9px 11px}
+.gh1>svg{display:none}.gh1 small,.gh1 span{grid-column:1/-1}
+.ghs .btn{flex:1 1 100%;min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){.gc,.fig.open{animation:none}}
 .cav{flex:none;display:inline-grid;place-items:center;border-radius:50%;background:var(--rt);color:var(--mut)}
 .cav svg{width:62%;height:62%}
 .gn>span{display:grid;gap:1px;min-width:0}
 .gn small{color:var(--mut);font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:700px){.gn>span{display:flex;align-items:baseline;gap:8px}.gn small{font-size:12px}}
+@media(max-width:700px){.gn>span:not(.cav,.cbdg){display:flex;align-items:baseline;gap:8px}.gn small{font-size:12px}}
 .esc{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:36px;align-items:start}
 .pitch{position:relative;aspect-ratio:68/96;border-radius:16px;overflow:hidden;background:repeating-linear-gradient(180deg,#1d7a3c 0 10%,#186b34 10% 20%);box-shadow:0 10px 30px rgba(0,0,0,.35)}
 .pitch .ln{position:absolute;inset:0;width:100%;height:100%}
@@ -1328,9 +1429,9 @@ const hFmt=h=>h?(h/100).toFixed(2).replace('.',',')+' m':'?';
 function grow(i,fresh){
   const g=GPL[i],a=gAns(),c=gCmp(g,a),more=g.cl.length>4?`<small class="gmore">+${g.cl.length-4}</small>`:'';
   const hit=g.cl.filter(k=>c.sa.has(k)),shown=new Set([...hit,...g.cl.filter(k=>!c.sa.has(k))].slice(0,4));
-  const cls=g.cl.filter(k=>shown.has(k)).map(k=>`<i class="gk ${c.sa.has(k)?'hit':'miss'}">${gcrest(k,22)}</i>`).join('');
+  const cls=g.cl.filter(k=>shown.has(k)).map(k=>`<i class="gk ${c.sa.has(k)?'hit':'miss'}">${gcrest(k,28)}</i>`).join('');
   const ctip=c.club==='near'?`<span class="sr"> Em comum: ${hit.map(k=>gclub(k).n).join(', ')}.</span>`:'';
-  return `<div class="gr${fresh?'':' old'}"><div class="gn">${curAv(g,28)}<span><b>${g.n}</b><small>${curTxt(g)}</small></span></div>${gcell(c.club,`<span class="gcl">${cls}${more}</span>${ctip}`,'',1)}${gcell(c.pos,g.ps.map(x=>`<span class="lg">${POSN[x]}</span><span class="sm">${POSS[x]}</span>`).join('<br>'),'',2)}${gcell(c.nat,NATS[g.na][0],'',3)}${gcell(c.uf,g.uf||'Exterior','',4)}${gcell(c.yr,g.y,c.ay,5)}${gcell(c.ht,hFmt(g.h),c.ah,6)}</div>`;
+  return `<div class="gr${fresh?'':' old'}"><div class="gn">${curAv(g,34)}<span><b>${g.n}</b><small>${curTxt(g)}</small></span></div>${gcell(c.club,`<span class="gcl">${cls}${more}</span>${ctip}`,'',1)}${gcell(c.pos,g.ps.map(x=>`<span class="lg">${POSN[x]}</span><span class="sm">${POSS[x]}</span>`).join('<br>'),'',2)}${gcell(c.nat,NATS[g.na][0],'',3)}${gcell(c.uf,g.uf||'Exterior','',4)}${gcell(c.yr,g.y,c.ay,5)}${gcell(c.ht,hFmt(g.h),c.ah,6)}</div>`;
 }
 const gNum=()=>dnum(S.g.d.k)-D0+1;
 function gShare(){
@@ -1339,31 +1440,65 @@ function gShare(){
   const n=m.gs.length,head=S.g.m==='t'?'Chute o Craque (treino)':`Chute o Craque #${gNum()}`;
   return `${head} · Radar do Brasileirão\n${gWon()?`Acertei em ${n} chute${n>1?'s':''}`:'Desisti'}\n${rows.slice(0,8).join('\n')}${rows.length>8?`\n+${rows.length-8}`:''}`;
 }
+// ficha do craque: junta o que as cores de todos os chutes já provaram
+function gFicha(){
+  const m=gMode(),a=gAns(),cl=new Set(a.cl.includes(m.hr[0])?[m.hr[0]]:[]);
+  let ps=null,po=0,na=null,no=0,uf=null,uo=0;
+  const Y=[-1/0,1/0],H=[-1/0,1/0];
+  const lim=(R,g,c,ar)=>{if(c==='ok'){R[0]=R[1]=g;return}const [lo,hi]=c==='near'?[1,3]:[4,1/0];if(ar==='up'){R[0]=Math.max(R[0],g+lo);R[1]=Math.min(R[1],g+hi)}else{R[1]=Math.min(R[1],g-lo);R[0]=Math.max(R[0],g-hi)}};
+  m.gs.forEach(i=>{const g=GPL[i],c=gCmp(g,a);
+    g.cl.forEach(k=>{if(c.sa.has(k))cl.add(k)});
+    if(c.pos==='ok'){ps=g.ps;po=1}else if(c.pos==='near'&&!po&&(!ps||g.ps.length<ps.length))ps=g.ps;
+    if(c.nat==='ok'){na=NATS[g.na][0];no=1}else if(c.nat==='near'&&!no)na=CONT[NATS[g.na][1]];
+    if(c.uf==='ok'){uf=g.uf||'Exterior';uo=1}else if(c.uf==='near'&&!uo)uf=RGNN[RGN[g.uf]];
+    lim(Y,g.y,c.yr,c.ay);if(c.ht!=='unk')lim(H,g.h,c.ht,c.ah)});
+  const rg=([lo,hi],f)=>lo===hi?[f(lo),1]:lo>-1/0&&hi<1/0?[`${f(lo)} a ${f(hi)}`,0]:lo>-1/0?[`${f(lo)} ou mais`,0]:hi<1/0?[`até ${f(hi)}`,0]:null;
+  const mf=h=>(h/100).toFixed(2).replace('.',','),cs=[...cl];
+  const L=[['Clubes no Brasil',cs.length?[cs.slice(0,5).map(k=>gcrest(k,30)).join('')+(cs.length>5?`+${cs.length-5}`:''),cs.length===a.cl.length&&gDone()]:null],['Posição',ps&&[ps.map(x=>POSN[x]).join(po?' e ':' ou '),po]],['País',na&&[na,no]],['Estado natal',uf&&[uf,uo]],['Nascimento',rg(Y,x=>x)],['Altura',rg(H,mf)]];
+  return `<dl class="fch" aria-label="O que você já descobriu">${L.map(([l,x])=>`<div class="${x?x[1]?'sure':'part':'q'}"><dt>${l}</dt><dd>${x?x[0]:'<span aria-hidden="true">?</span><span class="sr">ainda não descoberto</span>'}</dd></div>`).join('')}</dl>`;
+}
+const RGNN={N:'Região Norte',NE:'Nordeste',CO:'Centro-Oeste',SE:'Sudeste',S:'Região Sul'};
+const SILH='<svg class="sil" viewBox="0 0 300 330" aria-hidden="true"><path fill="#0d0d0f" d="M150 18c-37 0-58 25-58 62 0 9 1 17 2 24-7 0-9 9-6 20 3 10 8 15 13 14 5 17 14 30 24 38v27c-8 13-29 20-55 28-37 12-56 34-62 99h284c-6-65-25-87-62-99-26-8-47-15-55-28v-27c10-8 19-21 24-38 5 1 10-4 13-14 3-11 1-20-6-20 1-7 2-15 2-24 0-37-21-62-58-62z"/></svg>';
+// figurinha: escondida até o fim; depois mostra o escudo do clube brasileiro onde o craque ficou mais tempo
+function gFig(){
+  const a=gAns(),t=S.g.m==='t',tag=t?'Treino':`Nº ${gNum()}`;
+  if(!gDone())return `<div class="figi">${SILH}<span class="figq" aria-hidden="true">?</span><span class="figt">${tag}</span><div class="figp"><b>Quem é ele?</b></div></div>`;
+  const k=a.cl.reduce((b,c)=>gSea(a,c)>gSea(a,b)?c:b,a.cl[0]);
+  return `<div class="figi" style="--hc:${CM[k]?CM[k].hc:GCX[k][2]}"><div class="figc">${CM[k]?crest(CM[k],160):gcrest(k,160)}</div><span class="figt">${tag}</span><div class="figp"><b>${a.n}</b><small>${a.ps.map(x=>POSN[x]).join(' e ')}</small></div></div>`;
+}
 function vJogo(){
   gInit();const t=S.g.m==='t';
-  return `<section class="ph"><div class="wrap">${gSwitch('jogo')}<span class="lbl">Jogo · história do Brasileirão</span><h1>Chute o Craque</h1><p class="lede">Adivinhe o jogador que passou pela Série A. A cada chute, as cores mostram o que bate: <b class="kk ok">verde</b> é igual, <b class="kk near">amarelo</b> chega perto e <b class="kk no">vermelho</b> não tem nada a ver. As setas dizem se o ano e a altura são maiores ou menores.</p><nav class="stabs" aria-label="Modo de jogo"><button data-gm="d" aria-pressed="${!t}">Desafio do dia</button><button data-gm="t" aria-pressed="${t}">Modo treino</button></nav></div></section>
-<div class="wrap sec gm"><div id="gtop"></div>
-<div class="gform" id="gform"><div class="gin"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gq" type="text" placeholder="Digite o nome de um jogador" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="gsug" aria-label="Nome do jogador"><div id="gsug" class="gsug" role="listbox" hidden></div></div><span class="gcount" id="gcount"></span></div>
-<div id="ghint"></div><div class="gg" id="gg"></div><div id="gfoot"></div></div>`;
+  return `<section class="cq"><div class="wrap">${gSwitch('jogo')}<div class="cqs" id="gtop"><div class="fig" id="gfig"></div>
+<div class="cqh"><h1>Chute o Craque</h1><p>Descubra qual jogador da história da Série A está nesta figurinha.</p></div>
+<div class="cqm" role="group" aria-label="Modo de jogo"><button data-gm="d" aria-pressed="${!t}">Desafio do dia</button><button data-gm="t" aria-pressed="${t}">Modo treino</button></div>
+<div class="cqp"><div id="gres"></div><div id="gfch"></div>
+<div class="gform" id="gform"><div class="gin"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="gq" type="text" placeholder="Nome do jogador" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="gsug" aria-label="Nome do jogador"><span class="gcount" id="gcount"></span><div id="gsug" class="gsug" role="listbox" hidden></div></div></div>
+<div id="ghint"></div></div></div></div></section>
+<div class="wrap gm"><div class="gg" id="gg"></div><div class="gft" id="gfoot"></div></div>`;
 }
+const ICO_LOCK='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.5" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>',ICO_BULB='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17.5h6M10 21h4M12 3a6.5 6.5 0 0 0-3.8 11.8c.6.5.8 1.2.8 2.7h6c0-1.5.2-2.2.8-2.7A6.5 6.5 0 0 0 12 3z"/></svg>';
 function drawGame(){
   if(!$('#gg'))return;
   const m=gMode(),a=gAns(),done=gDone(),won=gWon(),t=S.g.m==='t',n=m.gs.length;
+  $('#gtop').classList.toggle('done',!!done);
+  const fg=$('#gfig');fg.classList.toggle('open',!!done);fg.innerHTML=gFig();
   $('#gform').hidden=!!done;
-  $('#gcount').innerHTML=n?`${n} chute${n>1?'s':''}`:(t?'Jogador aleatório':`Desafio nº ${gNum()}`);
+  $('#gcount').textContent=`${n+1}º chute`;
   let top='';
   if(done){const st=S.g.st;
-    top=`<div class="gwin${won?'':' lost'}"><div class="gwc">${curAv(a,72)}</div><div class="gwt"><span class="lbl">${won?`Acertou em ${n} chute${n>1?'s':''}!`:'Você desistiu. Era ele:'}</span><h2>${a.n}</h2><p>${a.ps.map(x=>POSN[x]).join(' e ')} · ${NATS[a.na][0]} · nascido em ${a.y} · ${curTxt(a)}</p><ul class="gwcl">${a.cl.map(k=>`<li>${gcrest(k,24)}<span><b>${gclub(k).n}</b><small>${gTen(a,k)}</small></span></li>`).join('')}</ul><div class="gbt"><button class="btn pri" data-share>Copiar resultado</button>${t?'<button class="btn" data-new>Novo jogador</button>':'<button class="btn" data-gm="t">Jogar no modo treino</button>'}</div><p class="gcp" id="gcp" aria-live="polite"></p>${t?'':`<p class="sub">Um novo craque aparece todo dia à meia-noite, no horário de Brasília.</p>`}</div></div>
-${t?'':`<div class="kp gst"><div><b>${st.w}</b><span>Desafios vencidos</span></div><div><b>${st.cur}</b><span>Sequência atual</span></div><div><b>${st.max}</b><span>Melhor sequência</span></div><div><b>${st.w?(st.sum/st.w).toFixed(1).replace('.',','):'–'}</b><span>Média de chutes</span></div></div>`}`;
+    top=`<div class="gwt${won?'':' lost'}"><span class="lbl">${won?(n===1?'Acertou de primeira!':`Acertou em ${n} chutes!`):'Você desistiu. Era ele:'}</span><h2>${a.n}</h2><p>${a.ps.map(x=>POSN[x]).join(' e ')} · ${NATS[a.na][0]} · nascido em ${a.y} · ${curTxt(a)}</p><ul class="gwcl">${a.cl.map(k=>`<li>${gcrest(k,28)}<span><b>${gclub(k).n}</b><small>${gTen(a,k)}</small></span></li>`).join('')}</ul>${t?'':`<div class="gst"><div><b>${st.w}</b><span>Desafios vencidos</span></div><div><b>${st.cur}</b><span>Sequência atual</span></div><div><b>${st.max}</b><span>Melhor sequência</span></div><div><b>${st.w?(st.sum/st.w).toFixed(1).replace('.',','):'–'}</b><span>Média de chutes</span></div></div>`}<div class="gbt"><button class="btn pri" data-share>Copiar resultado</button>${t?'<button class="btn" data-new>Novo jogador</button>':'<button class="btn" data-gm="t">Jogar no modo treino</button>'}</div><p class="gcp" id="gcp" aria-live="polite"></p>${t?'':`<p class="sub">Um novo craque aparece todo dia à meia-noite, no horário de Brasília.</p>`}</div>`;
   }
-  $('#gtop').innerHTML=top;
+  $('#gres').innerHTML=top;
+  $('#gfch').innerHTML=done?'':gFicha();
   const hk=a.cl.includes(m.hr[0])?m.hr[0]:a.cl[a.cl.length>1?1:0];
-  const H=[[5,'Um dos clubes',()=>`${gcrest(hk,26)}<b>${gclub(hk).n}</b>${gPer(a,hk)?`<em class="gty">${gPer(a,hk)}</em>`:''}`],[9,'Inicial do nome',()=>`<b class="gbig">${a.n[0]}</b>`]];
-  $('#ghint').innerHTML=done?'':`<div class="ghs">${H.map(([k,l,f],j)=>{const open=m.hr[j],can=n>=k;return `<button class="gh1${open?' on':''}" data-hint="${j}"${can&&!open?'':' disabled'}><small>Dica ${j+1} · ${l}</small>${open?`<span>${f()}</span>`:can?'<span>Toque para ver</span>':`<span>Libera em ${k-n} chute${k-n>1?'s':''}</span>`}</button>`}).join('')}${t&&n?'<button class="btn ghost" data-give>Desistir</button>':''}</div>`;
-  $('#gg').innerHTML=n?`<div class="gh"><span>Jogador</span><span>Clubes no Brasil</span><span>Posição</span><span>País</span><span>Estado natal</span><span>Nascimento</span><span>Altura</span></div>${m.gs.map((i,j)=>({i,j})).reverse().map(({i,j})=>grow(i,j===gFresh)).join('')}`:`<div class="gempty"><p>Comece com qualquer jogador: ídolos antigos, craques de hoje ou aquele centroavante que você nem lembrava.</p><div class="kk3"><span class="kk ok">Igual</span><span class="kk near">Perto</span><span class="kk no">Diferente</span></div><p class="sub">Clubes ficam verdes quando o craque passou por todos os clubes mostrados no chute (ele pode ter outros além desses); se só alguns batem, a casa fica amarela e os escudos em comum aparecem destacados, com contorno verde. Posição fica amarela quando parte bate. País fica amarelo no mesmo continente. Estado natal fica amarelo na mesma região. Ano e altura ficam amarelos quando a diferença é de até 3.</p></div>`;
+  const H=[[5,'um dos clubes',()=>`${gcrest(hk,24)}<b>${gclub(hk).n}</b>${gPer(a,hk)?`<em class="gty">${gPer(a,hk)}</em>`:''}`],[9,'inicial do nome',()=>`<b class="gbig">${a.n[0]}</b>`]];
+  $('#ghint').innerHTML=done?'':`<div class="ghs">${H.map(([k,l,f],j)=>{const open=m.hr[j],can=n>=k;return `<button class="gh1${open?' on':''}" data-hint="${j}"${can&&!open?'':' disabled'}>${open||can?ICO_BULB:ICO_LOCK}<small>Dica: ${l}</small>${open?`<span>${f()}</span>`:can?'<span>Toque para ver</span>':`<span>Libera em ${k-n} chute${k-n>1?'s':''}<i class="gpp" aria-hidden="true">${Array.from({length:k},(_,x)=>`<i${x<n?' class="on"':''}></i>`).join('')}</i></span>`}</button>`}).join('')}${t&&n?'<button class="btn ghost" data-give>Desistir</button>':''}</div>`;
+  $('#gg').innerHTML=n?`<h2>${done?'Seus chutes':'Chutes até agora'}</h2><div class="gh"><span>Jogador</span><span>Clubes no Brasil</span><span>Posição</span><span>País</span><span>Estado natal</span><span>Nascimento</span><span>Altura</span></div>${m.gs.map((i,j)=>({i,j})).reverse().map(({i,j})=>grow(i,j===gFresh)).join('')}`:`<h2>Como ler as cores</h2><ul class="lgd"><li>${gcell('ok','Brasil','',0)}<div><b>Verde é igual</b><p>O craque é do mesmo país do jogador que você chutou.</p></div></li><li>${gcell('near','1990','up',0)}<div><b>Amarelo chega perto</b><p>A seta diz para onde ir: aqui, o craque nasceu até 3 anos depois.</p></div></li><li>${gcell('no','Goleiro','',0)}<div><b>Vermelho não bate</b><p>O craque joga em outra posição.</p></div></li></ul>`;
   gFresh=-1;
-  const y=dkey(dnum(S.g.d.k)-1);
-  $('#gfoot').innerHTML=`<p class="note">${t?'':`O craque de ontem era <b>${GPL[dailyAns(y)].n}</b>. `}O escudo ao lado do nome é o clube onde o jogador está hoje; "Clubes no Brasil" mostra, em ordem, todos os clubes da base por onde ele passou (inclusive o atual). A base tem ${GPL.length} jogadores que passaram por 39 clubes com história na Série A (os 20 de 2027 e outros 19). "Clubes no Brasil" conta só esses clubes. No resultado, o tempo de clube conta do primeiro ao último ano de cada passagem (1989 a 1994 são 6 anos). Clubes, tempo de clube, posição, nascimento, altura e estado natal vêm da <a href="https://pt.wikipedia.org/" target="_blank" rel="noopener">Wikipédia</a> e do <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>.</p>`;
+  const y=GPL[dailyAns(dkey(dnum(S.g.d.k)-1))],dt=[...document.querySelectorAll('#gfoot details')].map(x=>x.open);
+  $('#gfoot').innerHTML=`${t?'':`<p class="gyd">${curAv(y,32)}<span>O craque de ontem era <b>${y.n}</b>.</span></p>`}
+<details${dt[0]?' open':''}><summary>Regras de cada coluna</summary><ul><li><b>Clubes no Brasil:</b> verde quando o craque passou por todos os clubes mostrados no chute (ele pode ter outros além desses). Amarelo quando só alguns batem; os escudos em comum ganham contorno verde.</li><li><b>Posição:</b> amarelo quando parte bate.</li><li><b>País:</b> amarelo no mesmo continente.</li><li><b>Estado natal:</b> amarelo na mesma região.</li><li><b>Nascimento e altura:</b> amarelo quando a diferença é de até 3 anos ou 3 centímetros. A seta para cima quer dizer que o craque é mais novo ou mais alto.</li><li><b>Escudo ao lado do nome:</b> o clube onde o jogador está hoje.</li></ul></details>
+<details${dt[1]?' open':''}><summary>De onde vêm os dados</summary><p>A base tem ${GPL.length} jogadores que passaram por 39 clubes com história na Série A (os 20 de 2027 e outros 19). "Clubes no Brasil" conta só esses clubes, em ordem, inclusive o atual. No resultado, o tempo de clube conta do primeiro ao último ano de cada passagem (1989 a 1994 são 6 anos). Clubes, tempo de clube, posição, nascimento, altura e estado natal vêm da <a href="https://pt.wikipedia.org/" target="_blank" rel="noopener">Wikipédia</a> e do <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>.</p></details>`;
 }
 function gSuggest(){
   const inp=$('#gq'),box=$('#gsug');if(!inp)return;
