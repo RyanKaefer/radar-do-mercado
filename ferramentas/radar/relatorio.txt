@@ -1,30 +1,23 @@
-Rodada de 21/12/2026, 16:05:19
+Rodada de 21/12/2026, 17:05:35
 
-Coleta: 61 de 61 feeds responderam, 2271 itens.
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 50 de 61 feeds responderam, 1610 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 22 manchetes de mercado em fonte confiável. Fora: 720 antigas, 1445 já vistas, 43 de fonte não confiável, 26 sem relação com negociação.
-+ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] Rádio Itatiaia: "Em negociação avançada com Palmeiras, Lucas Barbosa treina em separado no Bragantino"
-+ ATUALIZA  Gabigol → Santos [negociação] Bolavip: "Gabigol confirma conversas entre os clubes, mas não crava permanência no Santos"
-· a manchete fala em troca por Jacy, mas não achei o outro jogador em fonte confiável.
-· a manchete fala em troca por Lucas Rodrigues, mas não achei o outro jogador em fonte confiável.
-… AGUARDA  Telasco Segovia: Inter Miami → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
+Filtro: 17 manchetes de mercado em fonte confiável. Fora: 718 antigas, 831 já vistas, 29 de fonte não confiável, 13 sem relação com negociação.
++ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] CNN Brasil: "Lucas Barbosa treina em separado no Bragantino; negociação avança com Palmeiras"
++ ATUALIZA  Kaio Jorge → Manchester United [sondagem] Lance!: "Manchester United faz sondagem por Kaio Jorge, do Cruzeiro"
++ ATUALIZA  Bruno Gomes → Bahia [acerto] Portal Salvador FM: "Bahia aumenta oferta e fica perto de contratar Bruno Gomes"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-13 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Super Rádio Tupi: "Richarlison acerta com Trabzonspor por até R$ 75 milhões e encerra novela com o Vasco"
-   (sem verbo de mercado sobre esta negociação) ESPN: "Grêmio inclui jovem em tentativa de tirar Luiz Araújo do Flamengo"
+7 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Gazeta Esportiva: "Guarani anuncia contratação de Vinicius Balieiro, ex-Santos, para 2027"
+   (não identifiquei o jogador) Rádio Itatiaia: "Bahia avança por contratação de titular rebaixado com o Internacional"
+   (não identifiquei o jogador) O Dia: "Daniel Fuzato deixa o Vasco e acerta com a Portuguesa"
    (não identifiquei o jogador) Correio Braziliense: "Renato Gaúcho escolhe atacante do Flamengo como prioridade, e Grêmio negocia troca"
    (não identifiquei o jogador) Banda B: "Paraná Clube encaminha contratação de atacante ex-Coritiba"
-   (sem clube de origem) O Dia: "São Paulo tentou contratação de Filipe Luís após saída do Flamengo"
-   (não identifiquei o jogador) Rádio Itatiaia: "Especulado no Vasco, Richarlison acerta com novo clube e se juntará à lenda da Premier League"
-   (não identifiquei o jogador) Terra: "Flamengo pode ter que aumentar proposta para garantir seu primeiro reforço"
-   (manchete ambígua (recusa/impasse)) Bolavip: "Santos propõe troca envolvendo Schmidt e +2 jogadores por Jacy; Coritiba recusa"
-   (não identifiquei o jogador) ge: "Guarani anuncia ex-Santos como a quarta contratação para 2027"
-   (sem clube de origem) Vasco Notícias: "Jornalista detalha negociação do Vasco por Matheus Gonçalves"
-   (não identifiquei o jogador) Terra: "Náutico anuncia filho de Fernandão, ídolo do Internacional, como reforço"
-   (não identifiquei o jogador) Jogada10: "Náutico anuncia filho de Fernandão, ídolo do Internacional, como reforço"
-   (não identifiquei o jogador) GZH: "Juventude anuncia contratação de atacante do CRB"
+   (não identifiquei o jogador) Terra: "Cruzeiro faz alta investida por lateral revelação do Cuiabá"
+   (manchete ambígua (recusa/impasse)) Mixvale: "Coritiba recusa oferta do Santos por Jacy e negocia renovação"
 
-Fontes fora da lista de confiáveis (ignoradas): bh24horas.com.br (3), explosaotricolor.com.br (2), tufutbolero.com (2), supervasco.com (2), s1live.com (2), gp1.com.br (1), soutigrao.com (1), brasileirao.com.br (1), ofutebolero.com.br (1), bahianoticias.com.br (1), futebolinterior.com.br (1), portalcantagalo.com.br (1), jmnoticia.com.br (1), expresso.pt (1), oaltoacre.com (1), esportegoiano.com.br (1), dnoticias.pt (1), futebolnews.com.br (1), oseringal.com.br (1), noticiasaominuto.com.br (1), osaogoncalo.com.br (1), esporte.ig.com.br (1), bnews.com.br (1), nacaotricolor.com (1), tribunadosertao.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (4), msn.com (3), futebolinterior.com.br (2), dgabc.com.br (1), supervasco.com (1), esportenewsmundo.com.br (1), ocafezinho.com (1), soutigrao.com (1), folhadelondrina.com.br (1), jornaldebeltrao.com.br (1), ndmais.com.br (1), obairrista.news (1), boca.com.br (1), vavel.com (1), revistaoeste.com (1), s1live.com (1), bh24horas.com.br (1), brasileirao.com.br (1), opopular.com.br (1), 180graus.com (1), zonamista.com.br (1), sistemampa.com.br (1), avozdacidade.com (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 1 aguardando.
