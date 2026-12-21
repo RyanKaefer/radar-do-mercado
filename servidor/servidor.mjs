@@ -41,13 +41,14 @@ const siteUrl = (env.SITE_URL || (producao ? 'https://radardobrasileirao.com.br/
 const origens = [new URL(siteUrl).origin, 'https://radardobrasileirao.com.br', 'https://www.radardobrasileirao.com.br', 'https://ryankaefer.github.io',
   ...(env.ORIGENS || '').split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean)];
 
+const remetente = (env.EMAIL_FROM || 'Radar do Brasileirão <contato@radardobrasileirao.com.br>').trim();
 let enviarEmail;
-if (env.RESEND_API_KEY && env.EMAIL_FROM) {
+if (env.RESEND_API_KEY) {
   enviarEmail = async ({para, assunto, html, texto}) => {
     const r = await fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: {authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json'},
-      body: JSON.stringify({from: env.EMAIL_FROM, to: [para], subject: assunto, html, text: texto})
+      body: JSON.stringify({from: remetente, to: [para], subject: assunto, html, text: texto})
     });
     if (!r.ok) throw new Error(`Resend respondeu ${r.status}: ${(await r.text()).slice(0, 300)}`);
   };
