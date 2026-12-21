@@ -1,7 +1,9 @@
 // De quem é o pedido. O caminho no ar é: visitante → Cloudflare → Railway → este servidor.
-// O Railway diz em X-Real-IP quem se conectou a ele. Quando é um endereço do Cloudflare, o visitante de
-// verdade está em CF-Connecting-IP, que o Cloudflare sempre reescreve. Vindo de outro lugar, esse
-// cabeçalho não vale nada: qualquer um pode inventar.
+// O Railway escreve os dois cabeçalhos usados aqui e joga fora o que o visitante tentar inventar neles:
+//   X-Real-IP        o visitante (se veio pelo Cloudflare, o Railway já traz o endereço de verdade)
+//   X-Forwarded-For  "quem se conectou ao Railway, endereço interno": se o primeiro é do Cloudflare, veio por lá
+// CF-Connecting-IP só vale quando a conexão é mesmo do Cloudflare; de outro lugar, qualquer um pode inventar.
+// Conferido no ar em 21/12/2026.
 
 import {BlockList, isIP} from 'node:net';
 
@@ -36,20 +38,10 @@ export function agrupar(ip) {
 
 /** @returns {{ip: string, cf: boolean}} cf: o pedido passou pelo Cloudflare */
 export function conexao(req, producao) {
-  let ip = '';
-  if (producao) {
-    ip = limpo(req.headers['x-real-ip']);
-    if (!ip) ip = limpo(String(req.headers['x-forwarded-for'] || '').split(',').pop());
-    const visitante = limpo(req.headers['cf-connecting-ip']);
-    if (isIP(visitante) && doCloudflare(ip)) return {ip: agrupar(visitante), cf: true};
-  }
-  return {ip: agrupar(ip || req.socket.remoteAddress || '?'), cf: false};
-}
-
-// Temporário, para conferir o que o Railway entrega: só o tipo de cada endereço, nunca o endereço.
-export function caminho(req) {
-  const h = req.headers, visitante = limpo(h['cf-connecting-ip']);
-  const tipo = v => (v = limpo(v), !v ? '-' : doCloudflare(v) ? 'cloudflare' : v === visitante ? 'visitante' : isIP(v) ? 'outro' : 'nome');
-  return {real: tipo(h['x-real-ip']), xff: String(h['x-forwarded-for'] || '').split(',').map(tipo), cab: !!visitante, host: h.host, fhost: h['x-forwarded-host'],
-    nomes: Object.keys(h).filter(k => /^(cf-|x-|via|cdn-|forwarded|true-)/.test(k)).sort(), socket: tipo(req.socket.remoteAddress)};
+  if (!producao) return {ip: agrupar(req.socket.remoteAddress || '?'), cf: false};
+  const xff = String(req.headers['x-forwarded-for'] || '').split(',').map(limpo).filter(Boolean);
+  const real = limpo(req.headers['x-real-ip']) || xff.at(-1) || limpo(req.socket.remoteAddress) || '?';
+  const visitante = limpo(req.headers['cf-connecting-ip']);
+  if (doCloudflare(real) && isIP(visitante)) return {ip: agrupar(visitante), cf: true};
+  return {ip: agrupar(real), cf: xff.length > 1 && doCloudflare(xff.at(-2))};
 }

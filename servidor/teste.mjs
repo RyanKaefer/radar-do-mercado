@@ -346,6 +346,9 @@ test('token de antes desta versão (sem sid) continua entrando e também pode sa
 
 test('de quem é o pedido: Cloudflare diz o visitante, os outros não podem inventar', () => {
   const de = h => conexao({headers: h, socket: {remoteAddress: '10.0.0.1'}}, true);
+  assert.deepEqual(de({'x-real-ip': '200.1.2.3', 'x-forwarded-for': '172.68.1.1, 100.64.0.2', 'cf-connecting-ip': '200.1.2.3'}), {ip: '200.1.2.3', cf: true});
+  assert.deepEqual(de({'x-real-ip': '200.9.9.9', 'x-forwarded-for': '200.9.9.9, 100.64.0.2', 'cf-connecting-ip': '1.2.3.4'}), {ip: '200.9.9.9', cf: false});
+  assert.deepEqual(de({'x-real-ip': '200.9.9.9', 'x-forwarded-for': '172.68.1.1, 200.9.9.9, 100.64.0.2'}), {ip: '200.9.9.9', cf: false});
   assert.deepEqual(de({'x-real-ip': '172.68.1.1', 'cf-connecting-ip': '200.1.2.3'}), {ip: '200.1.2.3', cf: true});
   assert.deepEqual(de({'x-real-ip': '200.9.9.9', 'cf-connecting-ip': '1.2.3.4'}), {ip: '200.9.9.9', cf: false});
   assert.deepEqual(de({'x-real-ip': '172.68.1.1'}), {ip: '172.68.1.1', cf: false});
@@ -367,6 +370,6 @@ test('pelo Cloudflare o limite é por visitante, e trocar de IPv6 na mesma casa 
 test('só Cloudflare: quem chega direto é recusado, menos a conferência do Railway', () => comApi({soCloudflare: true}, async pedir => {
   assert.equal((await pedir('200.1.1.1', 'GET', '/ranking')).status, 403);
   assert.equal((await pedir('200.1.1.1', 'GET', '/ranking', null, null, {'cf-connecting-ip': '1.2.3.4'})).status, 403);
-  assert.equal((await pedir('172.68.1.1', 'GET', '/ranking', null, null, {'cf-connecting-ip': '1.2.3.4'})).status, 200);
+  assert.equal((await pedir('1.2.3.4', 'GET', '/ranking', null, null, {'x-forwarded-for': '172.68.1.1, 100.64.0.2', 'cf-connecting-ip': '1.2.3.4'})).status, 200);
   assert.equal((await pedir('200.1.1.1', 'GET', '/saude')).status, 200);
 }));

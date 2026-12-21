@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 
-const API = process.env.API_SITE || 'https://radar-do-mercado-production.up.railway.app';
+const API = process.env.API_SITE || 'https://api.radardobrasileirao.com.br';
 
 export function comTrava(html) {
   if (/http-equiv=["']?Content-Security-Policy/i.test(html)) throw new Error('a página já tem a trava');
