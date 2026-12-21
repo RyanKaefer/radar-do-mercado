@@ -10,6 +10,7 @@ import {SignJWT, jwtVerify} from 'jose';
 import {criarSenhas, FilaCheia} from './senhas.mjs';
 import {conexao} from './conexao.mjs';
 import {escreverCopia} from './copia.mjs';
+import {jogar, negociosOk, novaPartida, resultado} from './diretor.mjs';
 
 // ---------- Regras ----------
 
@@ -53,28 +54,23 @@ const MSG = {
   loginGoogle: 'E-mail ou senha incorretos. Se você criou a conta com o Google, use o botão "Continuar com o Google".'
 };
 
-// O Chute o Craque diário começou em 05/12/2026: ninguém pode ter mais vitórias do que dias de jogo.
-const INICIO_CHUTE = Date.UTC(2026, 11, 5);
-const DIAS_DIRETOR = 30;
+// Dia de hoje (ou de `antes` dias atrás) em Brasília, como o site escreve: 2026-12-21.
+export const diaBR = (agora = Date.now(), antes = 0) => new Intl.DateTimeFormat('en-CA',
+  {timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date(agora - antes * 864e5));
 
-// Números que o ranking usa, tirados do progresso que o site manda. Tudo é conferido e limitado,
-// porque o progresso vem do navegador.
-export function estatisticas(p, agora = Date.now()) {
-  const int = (v, max) => Number.isFinite(+v) ? Math.max(0, Math.min(max, Math.floor(+v))) : 0;
-  const st = p && p.g && p.g.st && typeof p.g.st === 'object' ? p.g.st : {};
-  const dj = p && p.dj && typeof p.dj === 'object' ? p.dj : {};
-  const diasChute = Math.max(1, Math.floor((agora - INICIO_CHUTE) / 864e5) + 2); // +1 dia de folga pelo fuso
-  const csV = int(st.w, diasChute);
-  const djN = int(dj.n, 1e6);
+// O que o servidor aproveita do progresso, que vem do navegador e pode ter qualquer coisa escrita.
+// Totais e recordes nunca entram: quem soma é o servidor. Do Chute o Craque ele aceita só "acertei o de hoje"
+// (ou o de ontem, para quem jogou sem internet perto da meia-noite), e cada dia conta uma vez.
+export function doProgresso(p, agora = Date.now()) {
+  const obj = v => v && typeof v === 'object' ? v : {};
+  const g = obj(obj(p).g), st = obj(g.st), d = obj(g.d), hoje = diaBR(agora), ontem = diaBR(agora, 1);
+  const dia = st.last === hoje || st.last === ontem ? st.last : null;
+  const n = d.k === dia && Array.isArray(d.gs) ? d.gs.length : Math.round(st.sum / st.w);
   return {
     fav: p && typeof p.fav === 'string' && /^[a-z]{2,5}$/.test(p.fav) ? p.fav : null,
-    cs_vitorias: csV,
-    cs_max: Math.min(int(st.max, diasChute), csV),
-    cs_chutes: csV ? Math.max(csV, int(st.sum, csV * 50)) : 0,
-    dj_partidas: djN,
-    dj_vitorias: Math.min(int(dj.w, 1e6), djN),
-    dj_dias: djN ? int(dj.bd, DIAS_DIRETOR) : 0,
-    dj_nota: djN && Number.isFinite(+dj.bn) ? Math.max(0, Math.min(10, Math.round(+dj.bn * 10) / 10)) : 0
+    dia,
+    vespera: dia && diaBR(Date.parse(dia + 'T12:00:00-03:00'), 1),
+    chutes: Number.isFinite(n) ? Math.max(1, Math.min(50, n)) : 1
   };
 }
 
@@ -405,14 +401,55 @@ export function criarApp(o) {
           throw new Erro(409, 'Outro aparelho salvou um progresso mais novo.', {progresso: n?.progresso ?? null, progressoEm: quando(n?.progresso_em)});
         }
       }
-      const e = estatisticas(p);
+      const e = doProgresso(p);
+      const venceu = `($4::text IS NOT NULL AND COALESCE(cs_ultimo, '') < $4::text)`;
+      const seguidos = `(CASE WHEN cs_ultimo = $5::text THEN COALESCE(cs_atual, 0) + 1 ELSE 1 END)`;
       const r = await um(
-        `UPDATE usuarios SET progresso = $2, progresso_em = date_trunc('milliseconds', now()),
-           fav = $3, cs_max = $4, cs_vitorias = $5, cs_chutes = $6,
-           dj_nota = $7, dj_dias = $8, dj_partidas = $9, dj_vitorias = $10
+        `UPDATE usuarios SET progresso = $2, progresso_em = date_trunc('milliseconds', now()), fav = $3,
+           cs_max = CASE WHEN ${venceu} THEN GREATEST(cs_max, ${seguidos}) ELSE cs_max END,
+           cs_atual = CASE WHEN ${venceu} THEN ${seguidos} ELSE cs_atual END,
+           cs_vitorias = cs_vitorias + CASE WHEN ${venceu} THEN 1 ELSE 0 END,
+           cs_chutes = cs_chutes + CASE WHEN ${venceu} THEN $6::int ELSE 0 END,
+           cs_ultimo = CASE WHEN ${venceu} THEN $4::text ELSE cs_ultimo END
          WHERE id = $1 RETURNING progresso_em`,
-        [u.id, JSON.stringify(p), e.fav, e.cs_max, e.cs_vitorias, e.cs_chutes, e.dj_nota, e.dj_dias, e.dj_partidas, e.dj_vitorias]);
+        [u.id, JSON.stringify(p), e.fav, e.dia, e.vespera, e.chutes]);
       return {progressoEm: quando(r.progresso_em)};
+    },
+
+    // Diretor de Futebol valendo para o ranking: o servidor conduz a partida, o site manda só o lado escolhido.
+    'POST /diretor': async ({req, corpo, partes}) => {
+      const {u} = await autenticar(req);
+      if (lim.estourou('dir:' + u.id, 600)) throw new Erro(429, MSG.muitas);
+      lim.contar('dir:' + u.id, 5 * MIN);
+      const ler = async () => (await um('SELECT diretor FROM usuarios WHERE id = $1', [u.id]))?.diretor ?? null;
+
+      if (partes[1] === 'nova') {
+        const neg = negociosOk(corpo.negocios);
+        if (!neg) throw new Erro(400, 'Partida inválida.');
+        const p = novaPartida(neg, (await ler())?.vistas ?? []);
+        await db.query('UPDATE usuarios SET diretor = $2 WHERE id = $1', [u.id, JSON.stringify(p)]);
+        return {id: p.id, dia: p.dia, m: p.m, cur: p.cur};
+      }
+
+      if (partes[1] !== 'jogar') throw new Erro(404, 'Endereço não encontrado.');
+      const {id, dia, lado} = corpo;
+      if (typeof id !== 'string' || !Number.isInteger(dia) || (lado !== 'l' && lado !== 'r')) throw new Erro(400, 'Escolha inválida.');
+      const p = await ler();
+      // A resposta do dia anterior pode ter se perdido no caminho: devolve a mesma, sem sortear de novo.
+      const repetida = q => q && q.id === id && q.ult && q.ult.feito === dia ? q.ult : null;
+      if (repetida(p)) return repetida(p);
+      if (!p || p.id !== id || p.dia !== dia || p.fim) throw new Erro(409, 'Esta partida não vale mais para o ranking.');
+      const res = jogar(p, lado), f = p.fim ? resultado(p) : null;
+      // Dois pedidos juntos para o mesmo dia: só o primeiro grava. Sem isto daria para sortear várias vezes.
+      const ok = await um(
+        `UPDATE usuarios SET diretor = $2, dj_partidas = dj_partidas + $5, dj_vitorias = dj_vitorias + $6,
+           dj_dias = GREATEST(dj_dias, $7), dj_nota = GREATEST(dj_nota, $8::real)
+         WHERE id = $1 AND diretor->>'id' = $3 AND (diretor->>'dia')::int = $4 AND jsonb_typeof(diretor->'fim') = 'null' RETURNING id`,
+        [u.id, JSON.stringify(p), id, dia, f ? 1 : 0, f ? f.vitoria : 0, f ? f.dias : 0, f ? f.nota : 0]);
+      if (ok) return res;
+      const igual = repetida(await ler());
+      if (igual) return igual;
+      throw new Erro(409, 'Esta partida não vale mais para o ranking.');
     },
 
     'POST /nome': async ({req, corpo}) => {
@@ -567,7 +604,7 @@ export function criarApp(o) {
       const partes = url.pathname.split('/').filter(Boolean);
       const chave = `${req.method} /${partes[0] || ''}`;
       const rota = rotas[chave];
-      if (!rota || (partes.length > 1 && chave !== 'GET /torcedor')) throw new Erro(404, 'Endereço não encontrado.');
+      if (!rota || (partes.length > 1 && chave !== 'GET /torcedor' && chave !== 'POST /diretor')) throw new Erro(404, 'Endereço não encontrado.');
       if (chave !== 'GET /saude') { // o Railway confere /saude por dentro, sem passar pelo Cloudflare
         if (o.soCloudflare && !conexao(req, producao).cf) throw new Erro(403, 'Atualize a página do Radar para continuar.');
         const kGeral = 'ger:' + ipDe(req);

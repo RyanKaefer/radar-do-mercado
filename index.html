@@ -2065,6 +2065,15 @@ function djNew(club,seen){
   const run={club,day:1,m:[50,50,50,50],deck,q:[],rad:rum.map((r,i)=>[days[i],r.k,0]),pz:pick(['prazo','prazo2','prazo3']),fm:pick(['fim','fim2','fim3']),cur:'',last:null,end:null,log:[]};
   djDraw(run);return run;
 }
+// Com conta, quem conduz a partida é o servidor (servidor/diretor.mjs): só assim ela vale para o ranking.
+// A partida guarda o id dela e os dados das negociações sorteadas, que podem mudar no Radar antes do fim.
+async function djNewSv(club){
+  const L=djShuf(R.filter(r=>r.st<3&&(r.to===club||r.fr===club))).slice(0,2);
+  const d=await acApi('POST','/diretor/nova',{negocios:L.map(r=>[r.k,r.to===club?'c':'v'])});
+  return {id:d.id,club,day:d.dia,m:d.m,cur:d.cur,deck:[],q:[],rad:[],rum:Object.fromEntries(L.map(r=>[r.k,{k:r.k,p:r.p,pos:r.pos,cf:r.cf,to:r.to,fr:r.fr}])),last:null,end:null,log:[]};
+}
+// A partida deixou de valer para o ranking (saiu da conta, por exemplo): segue só neste navegador.
+function djSolta(run){delete run.id;const old=new Set(S.dj.rec);run.deck=djShuf(Object.keys(DJC).filter(k=>!DJC[k].x&&k!==run.cur)).sort((a,b)=>old.has(a)-old.has(b))}
 function djDraw(run){
   const d=run.day;
   if(d>=DJN){run.cur=run.fm||'fim';return}
@@ -2077,7 +2086,7 @@ function djDraw(run){
 }
 function djCard(run){
   if(run.cur[0]!=='@')return DJC[run.cur]||DJC.churrasco;
-  const r=djRum(run.cur.slice(1),run.club);if(!r)return DJC.churrasco;
+  const rk=run.cur.slice(1),r=run.rum&&run.rum[rk]||djRum(rk,run.club);if(!r)return DJC.churrasco;
   const pos=r.pos.toLowerCase(),v=run.day%2;
   return r.to===run.club?{w:'radar',rk:r,t:v?`O Radar marca ${r.cf}% de confiança para ${r.p} (${pos}) no {clube}. Em todo post do clube, a torcida comenta: “anuncia logo”.`:`${r.p} (${pos}) aparece no Radar com ${r.cf}% de confiança para reforçar o {clube}. O empresário dele ligou: é fechar agora ou perder a vez.`,
     l:{b:'Fechar negócio',e:[10,-12,9,0],r:`${r.p} assinou. Teve torcedor no aeroporto de madrugada.`},
@@ -2089,13 +2098,15 @@ function djCard(run){
 const djTxt=(s,club)=>s.replace(/\{clube\}/g,CM[club].n).replace(/\{rival\}/g,DJR[club]);
 // a pressão cresce com os dias: o que desce, desce mais
 const djK=day=>1+Math.max(0,day-DJK0)*DJK1;
-function djChoose(run,side){
-  const c=djCard(run),o=c[side],out=o.alt&&Math.random()>=o.p?o.alt:o,k=djK(run.day);
-  const dl=out.e.map(v=>Math.round(v<0?v*k:v));
-  run.m=run.m.map((v,i)=>Math.max(0,Math.min(100,v+dl[i])));
-  if(out.nx)run.q.push([out.nx[0],run.day+out.nx[1]]);
+// sv: a resposta do servidor, nas partidas que valem para o ranking; sem ela, o sorteio e a conta são feitos aqui
+function djChoose(run,side,sv){
+  const c=djCard(run),o=c[side],out=o.alt&&(sv?sv.alt:Math.random()>=o.p)?o.alt:o,k=djK(run.day);
+  const dl=sv?sv.dl:out.e.map(v=>Math.round(v<0?v*k:v));
+  run.m=sv?sv.m:run.m.map((v,i)=>Math.max(0,Math.min(100,v+dl[i])));
+  if(out.nx&&!sv)run.q.push([out.nx[0],run.day+out.nx[1]]);
   run.last={d:run.day,b:o.b,r:djTxt(out.r,run.club),dl};
   if(!Array.isArray(run.log))run.log=[];run.log.push({d:run.day,w:c.w,k:c.rk?1:0,t:djTxt(c.t,run.club),b:o.b,r:run.last.r,dl});
+  if(sv){if(sv.fim)run.end=sv.fim;else{run.day=sv.dia;run.cur=sv.cur}return}
   let z=-1;run.m.forEach((v,i)=>{if(v<=0&&(z<0||dl[i]<dl[z]))z=i});
   if(z>=0)run.end={w:0,z};else if(run.day>=DJN)run.end={w:1};else{run.day++;djDraw(run)}
 }
@@ -2164,7 +2175,7 @@ function drawDir(){
     el.innerHTML=`<div class="djp"><div class="djp-a">${crest(c,120)}</div><div class="djp-b"><span class="lbl">Contrato assinado</span><h2>Você é o novo diretor de futebol do ${c.n}</h2><p>São 30 dias de janela e uma decisão por dia. Cada escolha mexe em até quatro medidores:</p><ul class="djrl">${[['Torcida','quer reforço, ídolo e ingresso barato.'],['Caixa','paga a folha. Quando tem.'],['Elenco','precisa de gente boa, salário em dia e paz no vestiário.'],['Diretoria','o presidente e os conselheiros, que mandam em você.']].map(([a,b],i)=>`<li><span class="djmi">${djIco(DJMI[i],18)}</span><span><b>${a}:</b> ${b}</span></li>`).join('')}</ul><div class="djgo"><label class="djcl"><span>Seu clube</span><select class="fld" id="djclub">${C.map(x=>`<option value="${x.id}"${x.id===c.id?' selected':''}>${x.n}</option>`).join('')}</select></label><button class="btn pri" data-dj="start">Assumir o cargo</button></div></div></div>${djStats()}${DJNOTE}`;
   }else if(run.end){
     const w=run.end.w,nota=djNota(run.m),T=w?djRank(nota):DJF[run.end.z],L=run.last;
-    el.innerHTML=`<div class="djp end ${w?'won':'lost'}"><div class="djp-a">${crest(c,120)}</div><div class="djp-b"><span class="lbl">${w?`Janela fechada · nota ${djFmt(nota)}`:`Demitido no dia ${run.day} de ${DJN}`}</span><h2>${T[0]}</h2><p>${T[1]}</p>${L?`<p class="djfin"><b>Última decisão:</b> “${L.b}”. ${L.r}</p>`:''}${djMeters(run.m)}<div class="gbt"><button class="btn pri" data-dj="again">Jogar de novo</button><button class="btn" data-dj="share">Copiar resultado</button><button class="btn ghost" data-dj="menu">Trocar de clube</button></div><p class="gcp" id="djcp" aria-live="polite"></p></div></div>${djStory(run)}${djStats()}${DJNOTE}`;
+    el.innerHTML=`<div class="djp end ${w?'won':'lost'}"><div class="djp-a">${crest(c,120)}</div><div class="djp-b"><span class="lbl">${w?`Janela fechada · nota ${djFmt(nota)}`:`Demitido no dia ${run.day} de ${DJN}`}</span><h2>${T[0]}</h2><p>${T[1]}</p>${L?`<p class="djfin"><b>Última decisão:</b> “${L.b}”. ${L.r}</p>`:''}${djMeters(run.m)}<div class="gbt"><button class="btn pri" data-dj="again">Jogar de novo</button><button class="btn" data-dj="share">Copiar resultado</button><button class="btn ghost" data-dj="menu">Trocar de clube</button></div><p class="gcp" id="djcp" aria-live="polite"></p>${API&&CNT&&!run.id?'<p class="note">Esta partida não contou para o ranking, porque não começou com a sua conta conectada.</p>':''}</div></div>${djStory(run)}${djStats()}${DJNOTE}`;
   }else{
     const card=djCard(run),L=run.last,rk=card.rk;
     const av=rk&&PH[rk.k]?`<img src="fotos/${rk.k}.jpg" alt="">`:djIco(card.w,30);
@@ -2194,13 +2205,23 @@ function djBind(){
   card.onpointerup=()=>{if(!drag)return;drag=false;card.classList.remove('drag');if(Math.abs(dx)>=80)djGo(dx<0?'l':'r');else{dx=0;set()}};
   card.onpointercancel=()=>{drag=false;dx=0;card.classList.remove('drag');set()};
 }
-function djGo(side){
+async function djGo(side){
   const D=S.dj,run=D.run;if(djBusy||!run||run.end)return;djBusy=true;
-  const card=$('#djcard');
-  const fin=()=>{djBusy=false;if(D.run!==run)return;djPrev=[...run.m];const was=run.cur;djChoose(run,side);djFresh=true;if(DJC[was]&&!DJC[was].x)D.rec=[...D.rec.filter(k=>k!==was),was].slice(-100);
-    if(run.end){D.n++;D.bd=Math.max(D.bd,run.end.w?DJN:run.day-1);if(run.end.w){D.w++;D.bn=Math.max(D.bn,djNota(run.m))}}
-    save();if(run.end){route();djTop()}else drawDir()};
-  if(card&&!matchMedia('(prefers-reduced-motion:reduce)').matches){card.classList.add(side==='l'?'gol':'gor');setTimeout(fin,230)}else fin();
+  if(run.id&&!(API&&CNT))djSolta(run);
+  const card=$('#djcard'),anim=card&&!matchMedia('(prefers-reduced-motion:reduce)').matches;
+  if(anim)card.classList.add(side==='l'?'gol':'gor');
+  const pausa=new Promise(ok=>setTimeout(ok,anim?230:0));
+  let sv=null;
+  if(run.id)try{sv=await acApi('POST','/diretor/jogar',{id:run.id,dia:run.day,lado:side})}
+  catch(e){
+    if(e.st===409||e.st===401){if(e.st===409)acAviso(e.message);djSolta(run)}
+    else{djBusy=false;if(D.run===run&&$('#dj'))drawDir();acAviso(e.st?e.message:'Sem conexão com o servidor. Sua escolha não foi enviada: tente de novo.');return}
+  }
+  await pausa;djBusy=false;if(D.run!==run)return;
+  if(sv&&sv.lado)side=sv.lado;
+  djPrev=[...run.m];const was=run.cur;djChoose(run,side,sv);djFresh=true;if(DJC[was]&&!DJC[was].x)D.rec=[...D.rec.filter(k=>k!==was),was].slice(-100);
+  if(run.end){D.n++;D.bd=Math.max(D.bd,run.end.w?DJN:run.day-1);if(run.end.w){D.w++;D.bn=Math.max(D.bn,djNota(run.m))}if(run.id)acRk=null}
+  save();if(!$('#dj'))return;if(run.end){route();djTop()}else drawDir();
 }
 const djTop=()=>{const t=$('#dj');if(t)window.scrollTo(0,Math.max(0,t.getBoundingClientRect().top+window.scrollY-(innerWidth<=900?66:150)))};
 function djShare(){
@@ -2208,10 +2229,15 @@ function djShare(){
   const url=/^https?:/.test(location.protocol)?`\n${location.origin}${location.pathname}#diretor`:'';
   return `Diretor de Futebol · Radar do Brasileirão\n${c.n}: ${w?`fechei a janela de ${DJN} dias com nota ${djFmt(n)} (${djRank(n)[0]})`:`demitido no dia ${run.day} de ${DJN} (${DJF[run.end.z][0]})`}\n${run.m.map((v,i)=>`${DJM[i]} ${v}`).join(' · ')}${url}`;
 }
+async function djStart(){
+  if(djBusy)return;const D=S.dj;djBusy=true;D.club=D.run?D.run.club:djClub();let run=null;
+  if(API&&CNT)try{run=await djNewSv(D.club)}catch(e){acAviso('Sem resposta do servidor: esta partida não vai contar para o ranking.')}
+  djBusy=false;D.run=run||djNew(D.club,D.rec);djPrev=null;save();if($('#dj')){route();djTop()}
+}
 function djAct(a){
-  const D=S.dj;
+  const D=S.dj;if(djBusy)return;
   if(a==='l'||a==='r')djGo(a);
-  else if(a==='start'||a==='again'){D.club=D.run?D.run.club:djClub();D.run=djNew(D.club,D.rec);djPrev=null;save();route();djTop()}
+  else if(a==='start'||a==='again')djStart();
   else if(a==='menu'){D.run=null;save();route();djTop()}
   else if(a==='share'&&D.run&&D.run.end){const txt=djShare(),cp=$('#djcp');const ok=()=>{if(cp)cp.textContent='Resultado copiado. É só colar no grupo!'};const no=()=>{if(!cp)return;cp.innerHTML='<textarea readonly rows="5" style="width:100%;margin-top:8px;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px"></textarea>';const ta=cp.querySelector('textarea');ta.value=txt;ta.focus();ta.select()};try{navigator.clipboard.writeText(txt).then(ok,no)}catch(err){no()}}
 }
@@ -2524,7 +2550,7 @@ async function desenharRanking(){
 ${d.cs.length?`<div class="rkw"><table class="tbl rkt"><thead><tr><th>#</th><th>Torcedor</th><th title="Maior sequência de dias">Seq.</th><th>Vitórias</th><th title="Média de chutes por vitória">Chutes</th></tr></thead><tbody>${d.cs.map((r,i)=>lin(r,i,`<td><b>${r.max}</b></td><td>${r.vitorias}</td><td>${r.media==null?'–':String(r.media).replace('.',',')}</td>`)).join('')}</tbody></table></div>`:vazio('Ninguém no ranking ainda. Acerte o <a href="#jogo">Desafio do dia</a> e seja o primeiro.')}</div>
 <div><div class="sh"><div><h2><span class="no">02</span>Diretor de Futebol</h2><p>Melhor nota fechando a janela, depois mais dias no cargo.</p></div></div>
 ${d.dj.length?`<div class="rkw"><table class="tbl rkt"><thead><tr><th>#</th><th>Torcedor</th><th>Nota</th><th title="Recorde de dias no cargo">Dias</th><th title="Janelas fechadas sem demissão">Fechadas</th></tr></thead><tbody>${d.dj.map((r,i)=>lin(r,i,`<td><b>${r.nota?djFmt(r.nota):'–'}</b></td><td>${r.dias}</td><td>${r.vitorias}</td>`)).join('')}</tbody></table></div>`:vazio('Ninguém no ranking ainda. Jogue o <a href="#diretor">Diretor de Futebol</a> e seja o primeiro.')}</div>
-</div><p class="note">O ranking é atualizado sempre que alguém com conta joga. Mostra os 50 primeiros de cada jogo.</p>`;
+</div><p class="note">Para contar, jogue com a sua conta aberta e com internet: quem soma os resultados é o servidor do Radar. Mostra os 50 primeiros de cada jogo.</p>`;
 }
 function vTorcedor(n){return `<div id="tcd"><section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><h1>${escH(n)}</h1></div></section><div class="wrap sec"><p class="note">Carregando…</p></div></div>`}
 async function desenharTorcedor(n){

@@ -7,7 +7,10 @@ import http from 'node:http';
 import {SignJWT} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarRadar, espera} from './radar.mjs';
-import {criarApp, estatisticas, senhaOk, normNome} from './app.mjs';
+import {criarApp, diaBR, doProgresso, senhaOk, normNome} from './app.mjs';
+import {CARTAS, jogar, nota, novaPartida} from './diretor.mjs';
+import {ARQUIVO, emTexto, lerCartas} from './gerar-cartas.mjs';
+import {readFileSync} from 'node:fs';
 import {generateKeyPairSync} from 'node:crypto';
 import {Writable} from 'node:stream';
 import {abrirCopia, chavePublica, escreverCopia, restaurarCopia} from './copia.mjs';
@@ -109,13 +112,14 @@ test('progresso: salvar, conflito entre aparelhos e ranking', async () => {
   // "forcar" passa por cima (a pessoa escolheu o progresso deste aparelho).
   assert.equal((await api('PUT', '/progresso', {progresso: {...prog, dj: {...prog.dj, bn: 8.1}}, base: null, forcar: true}, token)).status, 200);
 
+  // Os totais que o navegador manda não valem; o acerto de hoje vale uma vez só, por mais que salve.
+  const hoje = {...prog, g: {st: {w: 900, cur: 900, max: 900, sum: 900, last: diaBR()}, d: {k: diaBR(), gs: [1, 2, 3, 4]}}};
+  await Promise.all(Array.from({length: 5}, () => api('PUT', '/progresso', {progresso: hoje, forcar: true}, token)));
   const rk = await api('GET', '/ranking');
   assert.equal(rk.status, 200);
   const cs = rk.d.cs.find(r => r.nome === 'Craque');
-  assert.deepEqual(cs, {nome: 'Craque', fav: 'fla', max: 2, vitorias: 3, media: 4});
-  const dj = rk.d.dj.find(r => r.nome === 'Craque');
-  assert.equal(dj.nota, 8.1);
-  assert.equal(dj.dias, 30);
+  assert.deepEqual(cs, {nome: 'Craque', fav: 'fla', max: 1, vitorias: 1, media: 4});
+  assert.equal(rk.d.dj.find(r => r.nome === 'Craque'), undefined, 'nota inventada não entra');
 
   const pf = await api('GET', '/torcedor/' + encodeURIComponent('craque'));
   assert.equal(pf.status, 200);
@@ -125,16 +129,93 @@ test('progresso: salvar, conflito entre aparelhos e ranking', async () => {
   assert.equal((await api('GET', '/torcedor/naoexiste')).status, 404);
 });
 
-test('estatísticas limitam números impossíveis', () => {
-  const agora = Date.UTC(2026, 11, 9);
-  const e = estatisticas({fav: '<script>', g: {st: {w: 9999, max: 9999, sum: -5}}, dj: {n: 2, w: 50, bd: 999, bn: 99}}, agora);
-  assert.equal(e.fav, null);
-  assert.ok(e.cs_vitorias <= 6, 'não dá para ter mais vitórias que dias de jogo');
-  assert.ok(e.cs_max <= e.cs_vitorias);
-  assert.equal(e.dj_vitorias, 2);
-  assert.equal(e.dj_dias, 30);
-  assert.equal(e.dj_nota, 10);
-  assert.deepEqual(estatisticas(null), {fav: null, cs_vitorias: 0, cs_max: 0, cs_chutes: 0, dj_partidas: 0, dj_vitorias: 0, dj_dias: 0, dj_nota: 0});
+test('Chute o Craque: só vale hoje ou ontem, e a sequência é contada pelo servidor', async () => {
+  const agora = Date.parse('2026-12-22T01:30:00Z'); // ainda dia 21 em Brasília
+  const com = (last, d) => doProgresso({fav: 'fla', g: {st: {w: 2, sum: 9, last}, d}}, agora);
+  assert.deepEqual(com('2026-12-21', {k: '2026-12-21', gs: [1, 2]}), {fav: 'fla', dia: '2026-12-21', vespera: '2026-12-20', chutes: 2});
+  assert.deepEqual(com('2026-12-20', {k: '2026-12-21', gs: []}), {fav: 'fla', dia: '2026-12-20', vespera: '2026-12-19', chutes: 5});
+  for (const d of ['2026-12-19', '2026-12-22', '9999-01-01', '', null, {}]) assert.equal(com(d).dia, null, String(d));
+  for (const x of [null, [], 'x', {g: 1}, {g: {st: 'a', d: 3}}]) assert.equal(doProgresso(x, agora).dia, null);
+
+  const {d: {token}} = await cadastrar('Sequente', 'sequente@x.com');
+  const salvar = last => api('PUT', '/progresso', {progresso: {g: {st: {w: 1, sum: 3, last}}}, forcar: true}, token);
+  const ver = async () => (await db.query(`SELECT cs_max, cs_atual, cs_vitorias, cs_chutes FROM usuarios WHERE nome = 'Sequente'`)).rows[0];
+  await salvar(diaBR(Date.now(), 1)); await salvar(diaBR()); await salvar(diaBR(Date.now(), 1)); await salvar(diaBR());
+  assert.deepEqual(await ver(), {cs_max: 2, cs_atual: 2, cs_vitorias: 2, cs_chutes: 6});
+  await db.query(`UPDATE usuarios SET cs_ultimo = '2026-12-06', cs_max = 7, cs_atual = 7 WHERE nome = 'Sequente'`);
+  await salvar(diaBR());
+  assert.deepEqual(await ver(), {cs_max: 7, cs_atual: 1, cs_vitorias: 3, cs_chutes: 9}, 'pulou um dia: recomeça, mas o recorde fica');
+});
+
+test('banco: contas de antes continuam a sequência, uma vez só', async () => {
+  const b = await abrirBanco(), {ESQUEMA} = await import('./banco.mjs');
+  await b.query(`INSERT INTO usuarios (nome, nome_chave, cs_max, progresso, cs_ultimo) VALUES
+    ('A', 'a', 4, '{"g":{"st":{"cur":3,"last":"2026-12-20"}}}', NULL), ('B', 'b', 2, '{"g":{"st":{"cur":"x","last":"9999-12-20"}}}', NULL), ('C', 'c', 0, NULL, NULL)`);
+  await b.query(`INSERT INTO usuarios (nome, nome_chave, progresso) VALUES ('D', 'd', '{"g":{"st":{"cur":9,"last":"2026-12-20"}}}')`);
+  await b.exec(ESQUEMA);
+  assert.deepEqual((await b.query('SELECT nome, cs_atual, cs_ultimo FROM usuarios ORDER BY nome')).rows, [
+    {nome: 'A', cs_atual: 3, cs_ultimo: '2026-12-20'}, {nome: 'B', cs_atual: 0, cs_ultimo: ''}, {nome: 'C', cs_atual: 0, cs_ultimo: ''}, {nome: 'D', cs_atual: null, cs_ultimo: ''}]);
+});
+
+test('Diretor: as cartas do servidor são as mesmas do site', () => {
+  assert.equal(readFileSync(ARQUIVO, 'utf8').replace(/\r/g, ''), emTexto(lerCartas()), 'rode: node servidor/gerar-cartas.mjs');
+  for (const c of Object.values(CARTAS)) for (const o of [c.l, c.r]) for (const x of [o, o.alt].filter(Boolean)) {
+    assert.equal(x.e.length, 4);
+    if (x.nx) assert.ok(CARTAS[x.nx[0]]);
+  }
+});
+
+test('Diretor: 3 mil partidas sorteadas seguem as regras', () => {
+  let ganhas = 0;
+  for (let i = 0; i < 3000; i++) {
+    let p = novaPartida([['a', 'c'], ['b', 'v']], ['churrasco']);
+    const saiu = [];
+    while (!p.fim) {
+      saiu.push(p.cur);
+      if (p.dia === 27) assert.match(p.cur, /^prazo/);
+      if (p.dia === 30) assert.match(p.cur, /^fim/);
+      p = JSON.parse(JSON.stringify(p));
+      jogar(p, Math.random() < .5 ? 'l' : 'r');
+      assert.ok(p.m.every(v => Number.isInteger(v) && v >= 0 && v <= 100));
+    }
+    assert.equal(p.fim.w === 0, p.m.some(v => v === 0));
+    if (p.fim.w) { ganhas++; assert.equal(saiu.length, 30); assert.ok(saiu.includes('@a') && saiu.includes('@b')); }
+  }
+  assert.ok(ganhas > 0 && ganhas < 3000, String(ganhas));
+  assert.equal(nota([100, 100, 100, 100]), 10);
+});
+
+test('Diretor pela API: só partida jogada no servidor entra no ranking', async () => {
+  const {d: {token}} = await cadastrar('Diretora', 'diretora@x.com');
+  const {d: {token: outro}} = await cadastrar('Intrusa', 'intrusa@x.com');
+  const nova = async () => (await api('POST', '/diretor/nova', {negocios: [['neto', 'c']]}, token)).d;
+  const ir = (b, t = token) => api('POST', '/diretor/jogar', b, t);
+  const linha = async () => (await db.query(`SELECT dj_partidas AS n, dj_vitorias AS w, dj_dias AS dias, dj_nota AS nota FROM usuarios WHERE nome = 'Diretora'`)).rows[0];
+
+  const a = await nova();
+  assert.deepEqual(Object.keys(a).sort(), ['cur', 'dia', 'id', 'm'], 'o baralho não vai para o navegador');
+  assert.equal((await ir({id: a.id, dia: 1, lado: 'l'}, outro)).status, 409, 'partida de outra pessoa');
+  assert.equal((await ir({id: a.id, dia: 30, lado: 'l'})).status, 409, 'pular dias');
+  assert.equal((await ir({id: a.id, dia: 1, lado: 'x'})).status, 400);
+  assert.equal((await api('POST', '/diretor/jogar', {id: a.id, dia: 1, lado: 'l'})).status, 401);
+  assert.equal((await api('POST', '/diretor/outra', {}, token)).status, 404);
+  assert.equal((await api('POST', '/diretor/nova', {negocios: [['x', 'c'], ['x', 'v']]}, token)).status, 400);
+  // Várias tentativas juntas para o mesmo dia dão todas o mesmo sorteio.
+  const juntas = await Promise.all(Array.from({length: 8}, (_, i) => ir({id: a.id, dia: 1, lado: i % 2 ? 'l' : 'r'})));
+  for (const r of juntas) { assert.equal(r.status, 200); assert.deepEqual(r.d, juntas[0].d); }
+
+  let melhor = 0, dias = 0, n = 0, w = 0;
+  for (; n < 12; n++) {
+    let p = await nova(), r;
+    do { r = (await ir({id: p.id, dia: p.dia, lado: Math.random() < .5 ? 'l' : 'r'})).d; assert.ok(r.dl, JSON.stringify(r)); if (!r.fim) p = {...p, dia: r.dia}; } while (!r.fim);
+    assert.deepEqual((await ir({id: p.id, dia: p.dia, lado: 'l'})).d, r, 'repetir o último dia não soma de novo');
+    if (r.fim.w) { w++; melhor = Math.max(melhor, nota(r.m)); }
+    dias = Math.max(dias, r.fim.w ? 30 : p.dia - 1);
+  }
+  const l = await linha();
+  assert.deepEqual({...l, nota: Math.round(l.nota * 10) / 10}, {n, w, dias, nota: melhor});
+  await api('PUT', '/progresso', {progresso: {dj: {n: 99, w: 99, bd: 30, bn: 10}}, forcar: true}, token);
+  assert.deepEqual(await linha(), l, 'salvar o progresso não mexe na nota');
 });
 
 test('trocar nome', async () => {

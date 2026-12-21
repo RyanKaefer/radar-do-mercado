@@ -3,7 +3,7 @@
 // No computador (sem DATABASE_URL): PGlite, um Postgres de verdade que roda dentro do Node e guarda
 // os dados na pasta indicada (ou só na memória, nos testes). Os dois respondem a db.query(sql, params).
 
-const ESQUEMA = `
+export const ESQUEMA = `
 CREATE TABLE IF NOT EXISTS usuarios (
   id               SERIAL PRIMARY KEY,
   nome             TEXT NOT NULL,
@@ -17,8 +17,8 @@ CREATE TABLE IF NOT EXISTS usuarios (
   criado_em        TIMESTAMPTZ NOT NULL DEFAULT now(),
   progresso        JSONB,                          -- o mesmo objeto que o site guarda no navegador
   progresso_em     TIMESTAMPTZ,
-  -- Copiados do progresso a cada salvamento, para o ranking e o perfil público.
   fav              TEXT,
+  -- Ranking e perfil público. Quem soma é o servidor; os totais que o navegador manda não entram aqui.
   cs_max           INTEGER NOT NULL DEFAULT 0,     -- Chute o Craque: maior sequência de dias
   cs_vitorias      INTEGER NOT NULL DEFAULT 0,
   cs_chutes        INTEGER NOT NULL DEFAULT 0,     -- soma de chutes nas vitórias (para a média)
@@ -29,6 +29,19 @@ CREATE TABLE IF NOT EXISTS usuarios (
 );
 CREATE INDEX IF NOT EXISTS usuarios_rank_cs ON usuarios (cs_max DESC, cs_vitorias DESC);
 CREATE INDEX IF NOT EXISTS usuarios_rank_dj ON usuarios (dj_nota DESC, dj_dias DESC);
+
+-- Colunas de depois. Aceitam null para uma cópia de segurança antiga ainda poder ser restaurada.
+ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS cs_atual INTEGER; -- sequência de dias em andamento
+ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS cs_ultimo TEXT;   -- último dia vencido (2026-12-21); '' = nenhum
+ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS diretor JSONB;    -- partida do Diretor em andamento
+-- Contas de antes desta mudança (cs_ultimo ainda null) continuam a sequência de onde ela estava. Só uma vez:
+-- conta nova já nasce com ''.
+UPDATE usuarios SET
+  cs_atual = LEAST(cs_max, CASE WHEN progresso#>>'{g,st,cur}' ~ '^[0-9]{1,6}$' THEN (progresso#>>'{g,st,cur}')::int ELSE 0 END),
+  cs_ultimo = CASE WHEN progresso#>>'{g,st,last}' ~ '^20[0-9]{2}-[0-9]{2}-[0-9]{2}$'
+    AND progresso#>>'{g,st,last}' <= to_char(now() AT TIME ZONE 'America/Sao_Paulo', 'YYYY-MM-DD') THEN progresso#>>'{g,st,last}' ELSE '' END
+  WHERE cs_ultimo IS NULL;
+ALTER TABLE usuarios ALTER COLUMN cs_ultimo SET DEFAULT '';
 
 CREATE TABLE IF NOT EXISTS tokens (
   hash       TEXT PRIMARY KEY,                     -- só o SHA-256 do token; o token mesmo vai no e-mail
