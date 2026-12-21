@@ -748,6 +748,95 @@ html.lk{overflow:hidden}
 @media(max-width:900px){.accbtn .t{display:none}.accbtn,.accbtn.in{padding:0 5px;width:40px;justify-content:center}.accbtn.in{padding:0}.ack{grid-template-columns:repeat(2,minmax(0,1fr))}.acg,.rkg{grid-template-columns:minmax(0,1fr)}.atoast{bottom:calc(76px + env(safe-area-inset-bottom))}}
 @media(max-width:600px){.acph{gap:12px}.acph .uav{--z:48px!important}.dlg.acc{padding:22px 18px 18px}.rkt th:last-child,.rkt td:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){.atoast{transition:none}}
+/* mercado: barra de filtros fixa e galeria de fotos; no computador o card abre ao passar o mouse */
+.mk .wrap{padding-top:32px;padding-bottom:22px}.mk{border:0}
+.mbar{position:sticky;top:63px;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.mbar .wrap{display:flex;align-items:center;gap:8px 24px}
+.mbar .stabs{flex:1;margin:0 0 -1px}
+.stabs button,.stabs a{flex:none}
+.mbar .stabs button{min-height:56px;padding:0 12px}
+.mbar .stabs button:first-child{padding-left:2px}
+.mbar .stabs .crest{width:22px;height:22px}
+.mtools{display:flex;gap:8px}
+.mtools .fld{height:40px;max-width:172px;border-radius:999px;font-size:15px;cursor:pointer}
+.mtools .fld:hover{border-color:var(--mut)}
+.mtools .fld.q{display:none}
+.mact{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-top:22px;color:var(--mut);font-size:15px}
+.mact b{color:var(--ink)}
+.mact[hidden]{display:none}
+.mact button{min-height:32px;padding:0;border:0;background:none;color:var(--rink);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mgh{display:flex;align-items:baseline;gap:10px;margin:32px 0 14px}
+.mgh h2{font-size:28px;font-weight:900}
+.mgh span{color:var(--mut);font-size:15px}
+.m3{display:flex;flex-direction:column;gap:30px}
+.r3{display:flex;gap:20px}
+.g3{position:relative;color:var(--ink);text-decoration:none}
+.g3f{position:relative;overflow:hidden;border-radius:16px;background:var(--rt)}
+.g3f>img:not(.crest){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%}
+.g3f>.crest{position:absolute;inset:0;margin:auto}
+.g3p{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:7px;padding:5px 11px 5px 10px;border-radius:999px;background:#0d0d0fe6;font-size:15px;font-weight:700;line-height:1.35;font-variant-numeric:tabular-nums}
+.g3p::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+.g3b{padding:13px 2px 0}
+.g3b h3{font:800 20px/1.2 "Sofia Sans",system-ui,sans-serif;letter-spacing:-.015em;text-transform:none}
+.mcr i{font-style:normal}
+.g3b .mcr{margin-top:7px;gap:3px 7px}.g3b .mcr span{gap:6px}
+.g3s{margin:6px 0 0;color:#c4c4ca;font-size:14px;line-height:1.4}
+.g3s span{color:var(--mut)}
+.g3x{display:flex;flex-direction:column}
+.g3a{display:-webkit-box;margin:0 0 12px;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.4}
+.g3a b{color:#c4c4ca;font-weight:600}
+#mg{padding-bottom:56px}
+#mg .empty{margin-top:28px}
+.mct,.mcf,.mcn,.mcr{display:flex;align-items:center;gap:8px}
+.mct{justify-content:space-between;color:var(--mut);font-size:14px}
+.mct .tag{font:700 14px/1.4 "Sofia Sans",system-ui,sans-serif;text-transform:none;letter-spacing:0}
+.mcn{align-items:flex-start;justify-content:space-between;gap:12px;margin-top:8px}
+.mcn h3{font:800 23px/1.15 "Sofia Sans",system-ui,sans-serif;letter-spacing:-.015em;text-transform:none;text-wrap:balance}
+.mcn .pcf{flex:none;color:var(--ink);font:800 23px/1.15 "Sofia Sans",system-ui,sans-serif;letter-spacing:-.015em;font-variant-numeric:tabular-nums;text-shadow:none}
+.mcn .pcf i{font-size:15px;font-weight:600}
+.mcs{margin:3px 0 0;overflow:hidden;color:var(--mut);font-size:14px;line-height:1.35;white-space:nowrap;text-overflow:ellipsis}
+.mcr{flex-wrap:wrap;gap:4px 8px;margin-top:13px;font-size:15px;font-weight:600;line-height:1.3}
+.mcr span{display:flex;align-items:center;gap:7px}
+.mcr .crest,.mcr svg{flex:none}.mcr svg{color:var(--mut)}
+.mcq{display:-webkit-box;margin:10px 0 13px;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;color:#c4c4ca;font-size:15px;line-height:1.4}
+.mcf{flex-direction:column;align-items:flex-start;gap:6px;margin-top:auto;padding-top:11px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px;line-height:1.3}
+.mcf>span:last-child{max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.mst{display:flex;flex:none;align-items:center;gap:3px;color:var(--ink)}
+.mst i{width:15px;height:5px;border-radius:3px;background:#3a3a41}
+.mst i.on{background:var(--c)}
+.mst b{margin-left:6px;font-weight:600}
+@media(min-width:1001px){
+.g3{flex:0 0 calc((100% - 60px)/4);height:378px;border-radius:16px;overflow:hidden;transition:flex-basis .38s cubic-bezier(.3,.75,.25,1),background .3s}
+.g3.on{flex-basis:calc(50% - 10px);background:var(--surf)}
+.r3.cheia:has(>.on) .g3{flex-basis:calc((53% - 60px)/3)}
+.r3.cheia .g3.on{flex-basis:47%}
+.g3f{position:absolute;left:0;top:0;width:100%;height:calc(100% - 94px);transition:width .38s cubic-bezier(.3,.75,.25,1),height .38s cubic-bezier(.3,.75,.25,1),border-radius .38s}
+.g3.on .g3f{width:calc(100% - var(--x));height:100%;border-radius:16px 0 0 16px}
+.g3{--x:276px}
+.g3p{transition:opacity .2s}.g3.on .g3p{opacity:0}
+.g3b{position:absolute;left:0;right:0;bottom:0;height:94px;transition:opacity .2s .12s}
+.g3b :is(h3,.g3s){overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.g3b .mcr{flex-wrap:nowrap;white-space:nowrap}.g3b .mcr span:first-child{flex:0 1 auto}.g3b .mcr i{overflow:hidden;text-overflow:ellipsis}.r3.cheia:has(>.on) .g3b .mcr i{display:none}.g3b .mcr span:last-child{flex:none}
+.g3.on .g3b{opacity:0;transition-delay:0s}
+.g3x{position:absolute;right:0;top:0;bottom:0;width:var(--x);padding:18px 18px 16px;opacity:0;visibility:hidden;transition:opacity .12s,visibility 0s .12s}
+.g3.on .g3x{opacity:1;visibility:visible;transition:opacity .28s .16s,visibility 0s}
+.g3x .mcq{-webkit-line-clamp:5}
+}
+@media(min-width:1001px) and (max-width:1180px){.g3{--x:244px}.g3x{padding:16px 14px 14px}.g3x .mcq{-webkit-line-clamp:4}}
+@media(max-width:1000px){.m3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}.r3{display:contents}.g3f{aspect-ratio:1/1.08}.g3.big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0 20px}.g3.big .g3b,.g3.big .g3p,.g3:not(.big) .g3x{display:none}}
+@media(max-width:1180px){.mbar .wrap{flex-wrap:wrap}.mbar .stabs{flex:1 1 100%}.mbar .stabs button{min-height:50px}.mtools{padding-bottom:10px}}
+@media(max-width:900px){.mtools{flex:1 1 100%}.mtools .fld{flex:1 1 0;max-width:none;font-size:16px}.mtools .fld.q{display:block;flex:1.4 1 0}}
+@media(max-width:600px){
+.mk .wrap{padding-top:24px;padding-bottom:12px}.mk .lede{font-size:16px}
+.mbar{position:static}
+.mtools{flex-wrap:wrap}.mtools .fld{height:44px}.mtools .fld.q{flex:1 1 100%}
+.mgh{margin-top:24px}
+.m3{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+.g3f{border-radius:14px}.g3p{left:8px;bottom:8px;padding:4px 9px;font-size:14px;gap:6px}
+.g3b{padding-top:10px}.g3b h3{font-size:17px}.g3b .mcr{margin-top:5px;font-size:14px}.g3b .mcr span:first-child{font-size:0;gap:0}.g3s{margin-top:4px;font-size:13px}.g3s span{display:none}
+.g3.big{display:block}.g3.big .g3f{aspect-ratio:1/.86}.g3x{padding:14px 2px 0}.g3x .mcn :is(h3,.pcf){font-size:26px}
+}
+@media(prefers-reduced-motion:reduce){.g3,.g3 *{transition:none!important}}
 </style>
 </head>
 <body>
@@ -964,6 +1053,16 @@ const hl=r=>{const t=cl(r.to).n;return[`${t} sonda ${r.p}`,`${t} negocia ${r.p}`
 const xfer=(r,z)=>`<span class="xfer">${crest(cl(r.fr),z)}${arrow(16)}${crest(cl(r.to),z)}</span>`;
 const trk=r=>`<div class="trk t${r.tp}"><div class="bars">${ST.map((_,i)=>`<i class="${i<=r.st?'on':''}"></i>`).join('')}</div><div class="lb"><span>Estágio: <b>${ST[r.st]}</b></span><span>${plural(r.fn,'fonte','fontes')}</span></div></div>`;
 const card=r=>{const s=r.src[0],j=J[s.j];return `<a class="card" href="#noticia-${r.id}"><div class="ctop">${xfer(r,42)}<span style="margin-inline-start:auto">${ring(r,60)}</span></div><div class="cpl">${face(r,46)}<div><h3>${r.p}</h3><p class="sub">${r.pos}${ageTxt(r)} · ${cl(r.fr).n} → ${cl(r.to).n}${r.v?' · '+r.v:''}</p></div></div>${trk(r)}<div class="q"><span class="av" style="--avc:${j.c}">${ini(j.n)}</span><div><small><b>${j.n}</b> · ${j.net} · ${ago(s.m)}</small><p>${s.t}</p></div></div><div class="cfoot">${tag(r)}<b>Ver negociação →</b></div></a>`};
+const m3card=(r,big)=>{const s=r.src[0],fr=cl(r.fr),to=cl(r.to),o=r.fn-1,d=ago(s.m).slice(3),a=s.t.length<=95&&r.src.find(x=>x.t!==s.t),rota=z=>`<div class="mcr"><span>${crest(fr,z)}<i>${fr.n}</i></span><span>${arrow(14)}${crest(to,z)}${to.n}</span></div>`;return `<a class="g3 t${r.tp}${big?' big on':''}" href="#noticia-${r.id}" aria-label="${r.p}: ${fr.n} para ${to.n}, ${ST[r.st].toLowerCase()}, nota ${r.cf}%"><div class="g3f">${PH[r.k]?`<img src="fotos/${r.k}.jpg" alt="" loading="lazy" title="Foto: ${PH[r.k][0]}">`:crest(to,120)}<span class="g3p">${r.cf}%</span></div><div class="g3b"><h3>${r.p}</h3>${rota(22)}<p class="g3s">${r.st===3?'Assinado':`${TN[r.tp]}, em ${ST[r.st].toLowerCase()}`} <span>· ${d}</span></p></div><div class="g3x"><div class="mct">${tag(r)}<span>${d}</span></div><div class="mcn"><h3>${r.p}</h3><b class="pcf">${r.cf}<i>%</i></b></div><p class="mcs">${r.pos}${ageTxt(r)}${r.v?' · '+r.v:''}</p>${rota(24)}<p class="mcq">${s.t}</p>${a?`<p class="g3a"><b>${J[a.j].n}, ${ago(a.m).slice(3)}:</b> ${a.t}</p>`:''}<div class="mcf"><span class="mst">${ST.map((_,i)=>`<i class="${i<=r.st?'on':''}"></i>`).join('')}<b>${ST[r.st]}</b></span><span>${J[s.j].n}${o?` e mais ${plural(o,'fonte','fontes')}`:''}</span></div></div></a>`};
+// Fileiras do computador: a primeira tem o destaque aberto e mais dois; as outras, quatro
+const m3rows=L=>{const F=[L.slice(0,3)];for(let i=3;i<L.length;i+=4)F.push(L.slice(i,i+4));return F.map((f,i)=>`<div class="r3${f.length===4?' cheia':''}">${f.map((r,k)=>m3card(r,!i&&!k)).join('')}</div>`).join('')};
+// Mouse ou teclado em cima abre o card e fecha o vizinho; ao sair da fileira, volta o destaque
+let m3T=0;
+const m3abre=(row,c)=>row.querySelectorAll('.g3').forEach(x=>x.classList.toggle('on',x===(c||row.querySelector('.big'))));
+document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse'||!e.target.closest)return;const c=e.target.closest('.g3');if(!c)return;clearTimeout(m3T);if(!c.classList.contains('on'))m3T=setTimeout(()=>m3abre(c.parentNode,c),90)});
+document.addEventListener('pointerout',e=>{const w=e.target.closest&&e.target.closest('.r3');if(!w||w.contains(e.relatedTarget))return;clearTimeout(m3T);m3abre(w)});
+document.addEventListener('focusin',e=>{if(e.target.matches('.g3:focus-visible'))m3abre(e.target.parentNode,e.target)});
+document.addEventListener('focusout',e=>{const w=e.target.closest('.r3');if(w&&!w.contains(e.relatedTarget))m3abre(w)});
 const row=r=>`<a class="row" href="#noticia-${r.id}">${xfer(r,30)}<span><b>${hl(r)}</b><small>via ${J[r.src[0].j].n} · ${ago(r.m)}</small></span><span class="r t${r.tp}">${r.cf}%${tag(r)}</span></a>`;
 const secH=(n,t,p,right)=>`<div class="sh"><div><h2><span class="no">${n}</span>${t}</h2>${p?`<p>${p}</p>`:''}</div>${right?`<div class="r">${right}</div>`:''}</div>`;
 function standings(sc){const t={};base.forEach(b=>t[b.id]={...b});FX.forEach(f=>{const x=sc[f.k];if(!x||x[0]===''||x[1]===''||x[0]==null||x[1]==null)return;const g=+x[0],h=+x[1],H=t[f.h],A=t[f.a];H.j++;A.j++;H.gp+=g;H.gc+=h;A.gp+=h;A.gc+=g;if(g>h){H.v++;A.d++}else if(g<h){A.v++;H.d++}else{H.e++;A.e++}});return Object.values(t).map(r=>({...r,p:r.v*3+r.e,sg:r.gp-r.gc})).sort((a,b)=>b.p-a.p||b.v-a.v||b.sg-a.sg||b.gp-a.gp||CM[a.id].n.localeCompare(CM[b.id].n,'pt'))}
@@ -1034,12 +1133,23 @@ function vHome(){
 <div class="wd"><h3>Fontes mais citadas</h3>${(()=>{const L=J.map(j=>({j,n:R.filter(r=>r.src.some(s=>J[s.j]===j)).length})).sort((a,b)=>b.n-a.n),mx2=L[0].n;return L.slice(0,4).map(({j,n})=>`<div class="src"><span class="av" style="--avc:${j.c}">${ini(j.n)}</span><span><b>${j.n}</b><small>${j.h} · ${j.role}</small></span><b>${n}</b><span class="meter"><i style="width:${n/mx2*100}%"></i></span></div>`).join('')})()}</div></aside></div></section>`;
 }
 function mList(){let L=R;if(S.f==='meu')L=S.fav?clubRumors(S.fav):[];else if(S.f!=='all')L=L.filter(r=>r.tp===+S.f);if(S.club)L=L.filter(r=>r.fr===S.club||r.to===S.club);const q=S.q.trim().toLowerCase();if(q)L=L.filter(r=>[r.p,cl(r.fr).n,cl(r.to).n,...r.src.map(s=>J[s.j].n)].join(' ').toLowerCase().includes(q));return sorted(L)}
-function mGrid(){const g=$('#mg');if(!g)return;const L=mList();$('#cnt').textContent=plural(L.length,'notícia','notícias');g.innerHTML=L.map(card).join('')||`<div class="empty">${S.f==='meu'&&!S.fav?'<p>Escolha seu time do coração para ver só as notícias dele.</p><button class="btn pri" data-pick>Escolher meu time</button>':'<p>Nenhuma notícia com esses filtros.</p><button class="btn" data-clear>Limpar filtros</button>'}</div>`}
+// Por data, a lista vem em faixas de tempo; por confiança, em faixas de temperatura
+const mDias=r=>Math.floor(NOW/864e5)-Math.floor((NOW-r.m*60000)/864e5);
+const MFX=[['Hoje e ontem',1],['Nos últimos 7 dias',7],['Há mais de uma semana',14],['Há mais de duas semanas',1/0]];
+const TNP=['Quentes','Mornas','Frias','Confirmadas'];
+function mGrid(){const g=$('#mg');if(!g)return;const L=mList(),G=[];
+  L.forEach(r=>{const t=S.sort==='conf'?TNP[r.tp]:MFX.find(f=>mDias(r)<=f[1])[0],u=G[G.length-1];u&&u.t===t?u.L.push(r):G.push({t,L:[r]})});
+  const a=$('#mact'),q=S.q.trim();a.hidden=!(S.club||q);
+  if(!a.hidden){$('#cnt').innerHTML=`<b>${plural(L.length,'negociação','negociações')}</b>${S.club?` com o ${CM[S.club].n}`:''}<i></i>`;$('#cnt i').textContent=q?` para “${q}”`:''}
+  g.innerHTML=G.map(u=>`<div class="mgh"><h2>${u.t}</h2><span>${plural(u.L.length,'negociação','negociações')}</span></div><div class="m3">${m3rows(u.L)}</div>`).join('')||`<div class="empty">${S.f==='meu'&&!S.fav?'<p>Escolha seu time do coração para ver só as notícias dele.</p><button class="btn pri" data-pick>Escolher meu time</button>':'<p>Nenhuma negociação com esses filtros.</p><button class="btn" data-clear>Limpar filtros</button>'}</div>`}
+// Trocou o filtro no meio da lista: volta para o começo dela
+function mTopo(){const g=$('#mg'),b=$('#mbar');if(!g||!b||getComputedStyle(b).position!=='sticky')return;const y=g.parentNode.getBoundingClientRect().top+scrollY-b.offsetHeight-62;if(scrollY>y)window.scrollTo(0,y)}
 function vMercado(){
   const tabs=[['all','Todas',R.length],['0','Quentes'],['1','Mornas'],['2','Frias'],['3','Confirmadas'],['meu','Meu time',S.fav?clubRumors(S.fav).length:'']].map(t=>t.length===2?[...t,R.filter(r=>r.tp===+t[0]).length]:t);
-  return `<section class="ph"><div class="wrap"><span class="lbl">Busca automática · ${plural(J.length,'fonte','fontes')} monitoradas</span><h1>Mercado da Série A 2027</h1><p class="lede">A busca varre jornalistas, setoristas e portais. Cada notícia recebe uma nota de confiança e vira quente, morna ou fria, sempre com o crédito e o link de quem deu a informação. Sem notícia nova, a nota cai com os dias e a negociação sai do site.</p>
-<div class="stabs" role="group" aria-label="Temperatura">${tabs.map(([k,l,n])=>`<button data-f="${k}" aria-pressed="${S.f===k}" class="${/\d/.test(k)?'t'+k:''}">${/\d/.test(k)?'<i></i>':''}${l}${n!==''?` <em>${n}</em>`:''}</button>`).join('')}</div></div></section>
-<div class="wrap"><div class="tb"><input class="fld q" id="q2" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar notícias" value="${S.q.replace(/"/g,'&quot;')}" autocomplete="off"><select class="fld" id="fclub" aria-label="Filtrar por clube"><option value="">Todos os clubes</option>${C.map(c=>`<option value="${c.id}"${S.club===c.id?' selected':''}>${c.n}</option>`).join('')}</select><select class="fld" id="fsort" aria-label="Ordenar"><option value="rec"${S.sort==='rec'?' selected':''}>Mais recentes</option><option value="conf"${S.sort==='conf'?' selected':''}>Maior confiança</option></select><span class="cnt" id="cnt"></span></div><div class="grid" id="mg"></div></div>`;
+  return `<section class="ph mk"><div class="wrap"><span class="lbl">Busca automática · ${plural(J.length,'fonte','fontes')} monitoradas</span><h1>Mercado da Série A 2027</h1><p class="lede">Cada negociação tem uma nota de confiança, com o crédito de quem deu a informação. Sem notícia nova, a nota cai com os dias e ela sai do site.</p></div></section>
+<div class="mbar" id="mbar"><div class="wrap"><div class="stabs" role="group" aria-label="Temperatura">${tabs.map(([k,l,n])=>`<button data-f="${k}" aria-pressed="${S.f===k}" class="${/\d/.test(k)?'t'+k:''}">${/\d/.test(k)?'<i></i>':k==='meu'&&S.fav?crest(CM[S.fav],22):''}${l}${n!==''?` <em>${n}</em>`:''}</button>`).join('')}</div>
+<div class="mtools"><input class="fld q" id="q2" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar negociações" value="${S.q.replace(/"/g,'&quot;')}" autocomplete="off"><select class="fld" id="fclub" aria-label="Filtrar por clube"><option value="">Todos os clubes</option>${C.map(c=>`<option value="${c.id}"${S.club===c.id?' selected':''}>${c.n}</option>`).join('')}</select><select class="fld" id="fsort" aria-label="Ordenar"><option value="rec"${S.sort==='rec'?' selected':''}>Mais recentes</option><option value="conf"${S.sort==='conf'?' selected':''}>Maior confiança</option></select></div></div></div>
+<div class="wrap"><div class="mact" id="mact" hidden><span id="cnt" role="status"></span><button data-clear>Limpar filtros</button></div><div id="mg"></div></div>`;
 }
 function vNoticia(id){
   const r=R[id];if(!r)return vMercado();
@@ -1929,7 +2039,7 @@ document.addEventListener('click',e=>{
   else if('go' in d)location.hash=d.go;
   else if('pick' in d)openPick();
   else if('close' in d)closePick();
-  else if('f' in d){S.f=d.f;save();document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===S.f));mGrid()}
+  else if('f' in d){S.f=d.f;save();document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===S.f));mGrid();mTopo()}
   else if('clear' in d){S.f='all';S.club='';S.q='';$('#q').value='';save();route()}
   else if('fav' in d){S.fav=(S.fav===d.fav&&!t.closest('#ov'))?null:d.fav;S.seen=true;ov.hidden=true;save();route()}
   else if('rd' in d){S.rd=Math.min(RD,Math.max(1,S.rd+(+d.rd)));save();drawFx()}
@@ -1956,7 +2066,7 @@ document.addEventListener('input',e=>{
   else if(t.id==='q'){S.q=t.value;if(location.hash!=='#mercado')location.hash='mercado';else{const q2=$('#q2');if(q2)q2.value=S.q;mGrid()}}
   else if(t.id==='q2'){S.q=t.value;$('#q').value=S.q;mGrid()}
 });
-document.addEventListener('change',e=>{const t=e.target;if(t.dataset.es){const id=$('#esc').dataset.club,L=escCur(id),k=t.dataset.es,i=+t.dataset.i,n=t.value,o=L[k][i],T=[...L.t],Rs=[...L.r];const X={t:T,r:Rs};if(n){const a=T.indexOf(n),b=Rs.indexOf(n);if(a>=0&&!(k==='t'&&a===i))T[a]=o;else if(b>=0&&!(k==='r'&&b===i))Rs[b]=o}X[k][i]=n;S.esc[id]={f:L.f,t:T,r:Rs};save();drawEsc();const s=document.querySelector(`[data-es="${k}"]`);if(s)s.focus()}else if(t.id==='rdsel'){S.rd=+t.value;save();drawFx()}else if(t.id==='fclub'){S.club=t.value;save();mGrid()}else if(t.id==='fsort'){S.sort=t.value;save();mGrid()}else if(t.id==='djclub'){S.dj.club=t.value;save();drawDir()}});
+document.addEventListener('change',e=>{const t=e.target;if(t.dataset.es){const id=$('#esc').dataset.club,L=escCur(id),k=t.dataset.es,i=+t.dataset.i,n=t.value,o=L[k][i],T=[...L.t],Rs=[...L.r];const X={t:T,r:Rs};if(n){const a=T.indexOf(n),b=Rs.indexOf(n);if(a>=0&&!(k==='t'&&a===i))T[a]=o;else if(b>=0&&!(k==='r'&&b===i))Rs[b]=o}X[k][i]=n;S.esc[id]={f:L.f,t:T,r:Rs};save();drawEsc();const s=document.querySelector(`[data-es="${k}"]`);if(s)s.focus()}else if(t.id==='rdsel'){S.rd=+t.value;save();drawFx()}else if(t.id==='fclub'){S.club=t.value;save();mGrid();mTopo()}else if(t.id==='fsort'){S.sort=t.value;save();mGrid();mTopo()}else if(t.id==='djclub'){S.dj.club=t.value;save();drawDir()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closePick();if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&ov.hidden&&$('#djcard')&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)){e.preventDefault();djGo(e.key==='ArrowLeft'?'l':'r')}if(e.target.id==='gq'){const box=$('#gsug');if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!gSug.length)return;e.preventDefault();gAct=(gAct+(e.key==='ArrowDown'?1:-1)+gSug.length)%gSug.length;gDrawSug()}else if(e.key==='Enter'){e.preventDefault();if(gSug.length&&!box.hidden)gGuess(gSug[gAct].i)}else if(e.key==='Escape'){box.hidden=true;e.target.setAttribute('aria-expanded','false')}}});
 window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
 /* ===== Contas: login (e-mail e senha ou Google), progresso salvo na conta e ranking dos jogos =====
