@@ -1,10 +1,11 @@
-# Roda o Radar automático na nuvem do GitHub, de hora em hora, sem depender de PC ligado.
-# Só passa a valer quando o projeto estiver num repositório do GitHub.
+# Roda o Radar automático na nuvem do GitHub, sem depender de PC ligado.
+# O GitHub atrasa e pula agendamentos (com um por hora, rodava a cada 4 a 6 horas). Por isso são quatro
+# chances por hora, e a que chegar menos de 45 minutos depois da última rodada termina sem fazer nada.
 name: Radar automático
 
 on:
   schedule:
-    - cron: '17 * * * *'   # todo minuto 17 de cada hora (UTC)
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:       # botão "Run workflow" para rodar na hora
 
 permissions:
@@ -20,24 +21,38 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Ver se já é hora de rodar
+        id: vez
+        run: |
+          if [ "${{ github.event_name }}" = schedule ]; then
+            node -e 'const m = (Date.now() - JSON.parse(require("fs").readFileSync("dados/radar-auto.json", "utf8")).now) / 60000; console.log("rodar=" + (m < 45 ? "nao" : "sim"))' >> "$GITHUB_OUTPUT"
+          else
+            echo rodar=sim >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.vez.outputs.rodar == 'sim'
         with:
           node-version: 22
       - name: Instalar dependências
+        if: steps.vez.outputs.rodar == 'sim'
         working-directory: ferramentas/radar
         run: npm ci --no-audit --no-fund
       - name: Testar o motor
+        if: steps.vez.outputs.rodar == 'sim'
         run: node ferramentas/radar/teste.mjs
       - name: Coletar, validar e publicar
+        if: steps.vez.outputs.rodar == 'sim'
         env:
           # Chave da API oficial do X (segredo do repositório). Sem ela, a rodada usa só os portais.
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_MAX_POSTS_MES: ${{ vars.X_MAX_POSTS_MES }}
         run: node ferramentas/radar/rodar.mjs
       - name: Gravar o resultado no repositório
+        if: steps.vez.outputs.rodar == 'sim'
         run: |
           git config user.name "radar-automatico"
           git config user.email "radar-automatico@users.noreply.github.com"
           git add dados fotos ferramentas/radar/estado.json ferramentas/radar/relatorio.txt
           git diff --cached --quiet || git commit -m "Radar: rodada automática"
-          git push
+          # se alguém publicou no site durante a rodada, junta antes de enviar
+          git push || (git pull --rebase && git push)
