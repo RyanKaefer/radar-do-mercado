@@ -235,14 +235,51 @@ button{font:inherit;color:inherit}
 .q small{display:block;margin-bottom:2px;color:var(--mut);font-size:13px}
 .q small b{color:var(--ink)}
 .av{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:var(--avc,#333);color:#fff;font-weight:800;font-size:13px}
-.promo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.pc{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:22px;border:1px solid var(--line);border-radius:14px;color:#111;text-decoration:none}
-.pc h3{font-size:26px}
-.pc p{margin:6px 0 10px;font-size:15px;opacity:.85}
-.pc span.go{font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid currentColor}
-.pc.am{background:#fdecc0;border-color:#f1d38a}
-.pc.st{background:repeating-linear-gradient(0deg,var(--red) 0 22px,#111 22px 44px);color:#fff;border-color:#111}
-.pc.st>div{padding:14px;border-radius:10px;background:#111111e6}
+/* tela inicial: simulador e jogos */
+.jgg{display:grid;grid-template-columns:minmax(0,1.36fr) repeat(2,minmax(0,1fr));gap:18px}
+.jg{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .2s}
+.jga{position:relative;height:252px;overflow:hidden;border-bottom:1px solid var(--line)}
+.jgb{flex:1;display:flex;flex-direction:column;align-items:flex-start;padding:20px 22px 22px}
+.jgb h3{font-size:30px;font-weight:900}
+.jgb p{margin:8px 0 0;max-width:46ch;color:var(--mut);font-size:15px;line-height:1.5}
+.jgs{margin-top:10px;font-size:14px;font-weight:700}
+.jgo{display:inline-flex;align-items:center;gap:8px;margin-top:auto;padding-top:18px;font:800 17px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
+.jgo svg{width:18px;height:18px;color:var(--rink);transition:transform .2s}
+.jg:hover{border-color:#55555e}.jg:hover .jgo svg{transform:translateX(5px)}
+.jg.jgS .jga{display:grid;place-items:center;padding:0 22px;background:repeating-linear-gradient(90deg,#12452b 0 12.5%,#0f3b25 12.5% 25%)}
+.jgt{width:100%;max-width:430px;padding:12px 16px 8px;border-radius:12px;background:#0d0d0ff2;color:#f2f2f2}
+.jgh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:8px;font:800 14px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--mut)}
+.jgh b{color:#f2f2f2;font-size:19px;font-weight:900}
+.jgf,.jgr{display:grid;align-items:center;gap:8px;border-top:1px solid var(--line);font-size:15px;font-weight:600}
+.jgf{grid-template-columns:minmax(0,1fr) 26px 28px 10px 28px 26px minmax(0,1fr);height:42px}
+.jgf span,.jgr span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.jgf .h{text-align:right}
+.jgf i{height:28px;border:1.5px solid #4a4a52;border-radius:6px;background:var(--surf)}
+.jgf em{color:var(--mut);font-style:normal;font-size:13px;text-align:center}
+.jgr{grid-template-columns:22px 26px minmax(0,1fr) auto;height:35px}
+.jgr i{padding-left:8px;border-left:3px solid var(--z);font-style:normal;font-weight:700;line-height:20px}
+.jgr b{font-weight:800}
+.jgf.me span,.jgr.me span{color:var(--rink)}
+.jg.jgC .jga{background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--red) 46%,#0d0d0f),color-mix(in srgb,var(--red) 12%,#0d0d0f) 74%)}
+.jg.jgC .fig{position:absolute;left:50%;top:20px;width:152px;margin-left:-76px;transform:rotate(-4deg);transition:transform .35s cubic-bezier(.2,.8,.25,1)}
+.jg.jgC:hover .fig{transform:rotate(-1deg) translateY(-4px)}
+.jg.jgD .jga{display:grid;place-items:center;padding:0 22px;background:radial-gradient(circle at 50% 0,#22397a,#101c3a 72%)}
+.jgd{width:100%;max-width:290px;display:grid;gap:14px}
+.jgdc{overflow:hidden;border-radius:12px;background:#0d0d0f;color:#f2f2f2;box-shadow:0 14px 30px -14px #000;transform:rotate(1.5deg);transition:transform .35s cubic-bezier(.2,.8,.25,1)}
+.jg.jgD:hover .jgdc{transform:rotate(-2deg)}
+.jgdc header{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:3px solid var(--ac);background:linear-gradient(135deg,var(--hc),color-mix(in srgb,var(--hc) 45%,#000));color:#fff;text-shadow:0 1px 3px #000a}
+.jgdc header b{display:block;font:900 20px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.jgdc header small{font-size:13px;line-height:1.2}
+.jgdc p{margin:0;padding:14px;font-size:16px;font-weight:600;line-height:1.35}
+.jgm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.jgm div{display:grid;gap:6px;justify-items:center;color:#fff}
+.jgm span{width:100%;height:6px;overflow:hidden;border-radius:3px;background:#ffffff2e}
+.jgm span i{display:block;height:100%;border-radius:3px;background:#fff}
+.jgm .lo{color:#ff8a9a}.jgm .lo span i{background:#ff5a70}
+@media(max-width:1000px){.jgg{grid-template-columns:repeat(2,minmax(0,1fr))}.jg.jgS{grid-column:1/-1}}
+@media(min-width:641px) and (max-width:1000px){.jg.jgS{flex-direction:row}.jg.jgS .jga{flex:1.2;border:0}.jg.jgS .jgb{flex:1}}
+@media(max-width:640px){.jgg{grid-template-columns:minmax(0,1fr);gap:14px}.jg.jgS .jga{padding:0 14px}.jgt{padding-inline:12px}.jgf{grid-template-columns:minmax(0,1fr) 22px 24px 8px 24px 22px minmax(0,1fr);gap:6px;font-size:13.5px}.jgf .crest{width:22px;height:22px}.jgf i{height:26px}.jgb{padding:18px 18px 20px}.jg:not(.jgS){flex-direction:row}.jg:not(.jgS) .jga{flex:0 0 42%;height:auto;min-height:214px;border:0}.jg.jgC .fig{width:116px;margin-left:-58px;top:24px}.jg.jgD .jga{padding:0 12px}.jgdc header{padding:8px;gap:6px}.jgdc header b{font-size:14px}.jgdc header small{font-size:12px;white-space:nowrap}.jgdc header .crest{width:22px;height:22px}.jgdc p{padding:10px;font-size:14px}.jgm{gap:8px}.jgb h3{font-size:27px}}
+@media(prefers-reduced-motion:reduce){.jg *{transition:none!important}}
 .two{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:36px;align-items:start}
 .side{display:grid;gap:16px}
 .row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
@@ -393,11 +430,10 @@ body{padding-bottom:68px}
 .hx-t{padding:20px 0 16px}.hx-t small,.hx-t b,.hx-t span,.hx-b[data-hx=p],.hx-b[data-hx=n]{display:none}
 .hx-b{width:36px;height:36px}
 .ch .wrap{grid-template-columns:minmax(0,1fr)}
-.promo{grid-template-columns:minmax(0,1fr)}
 .foot .wrap{grid-template-columns:minmax(0,1fr)}
 .rk{grid-template-columns:32px auto minmax(0,1fr)}.rk .pc2{grid-column:2/-1;text-align:left}
 }
-@media(max-width:600px){.strip div{gap:6px;padding:8px 12px}.strip b{font-size:18px}.strip .xh,.strip div small:first-child{display:none}.nm{display:none}.cd{display:inline}.tbl{font-size:13px}.tbl th,.tbl td{padding:8px 4px}.mybtn:not(.pick) span{display:none}.mybtn:not(.pick){padding:0 4px}.xf{padding:20px 8px}.xf .mid strong{font-size:18px}.pc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.strip div{gap:6px;padding:8px 12px}.strip b{font-size:18px}.strip .xh,.strip div small:first-child{display:none}.nm{display:none}.cd{display:inline}.tbl{font-size:13px}.tbl th,.tbl td{padding:8px 4px}.mybtn:not(.pick) span{display:none}.mybtn:not(.pick){padding:0 4px}.xf{padding:20px 8px}.xf .mid strong{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.hx *,.hx *::before{animation:none!important;transition:none!important}.hx-t.on i{transform:none}.hx-pp{display:none}.dot,.tick .in{animation:none}.tick .tr{overflow-x:auto}.club{transition:none}.club:hover{transform:none}}
 
 /* simulador temporada */
@@ -422,7 +458,6 @@ body{padding-bottom:68px}
 .simt h3{margin-bottom:10px;font-size:22px}
 @media(max-width:1060px){.sim .fxw{order:-1}}
 /* jogo: a figurinha do craque escondido + a ficha que vai sendo preenchida */
-.pc.gm{display:grid;gap:18px;background:#0f2a1b;border-color:#1f6b40;color:#fff}
 .cq{--ok:#10893f;--near:#e0a100;--no:#a8152f;border-bottom:1px solid var(--line);background:radial-gradient(900px 520px at 12% 58%,color-mix(in srgb,var(--red) 20%,transparent),transparent 72%)}
 .cq .wrap{padding-block:32px 44px}
 .cq .gsw{margin-bottom:26px}
@@ -639,10 +674,6 @@ body{padding-bottom:68px}
 .gsw a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--mut);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
 .gsw a:hover{color:var(--ink);border-color:var(--mut)}
 .gsw a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.promo{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:1180px){.promo{grid-template-columns:minmax(0,1fr)}}
-.pc.dj{background:#101c3a;border-color:#2b4a9a;color:#fff}
-.pc.gm,.pc.dj{padding:22px}
 .djph h1{font-size:clamp(32px,4vw,46px)}
 .djph .wrap{padding-top:22px}
 .djph .lbl{display:none}
@@ -1237,6 +1268,29 @@ function heroInit(){
   el.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4)dx<0?go(cur+1,1):go(cur-1,-1)},{passive:true});
   hxIO=new IntersectionObserver(([x])=>el.classList.toggle('off',!x.isIntersecting),{threshold:.2});hxIO.observe(el);
 }
+/* ---------- Tela inicial: simulador e jogos, com o estado real de cada um ---------- */
+function jgHome(){
+  gInit();
+  // simulador: sem palpites, a próxima rodada em branco; com palpites, a ponta da tabela simulada
+  const all=FX.filter(f=>hasSc(S.ss[f.k])).length,rd=firstOpen(),st=standings(S.ss);
+  const isF=f=>f.h===S.fav||f.a===S.fav,G=[...rdGames(rd)].sort((a,b)=>isF(b)-isF(a)).slice(0,4);
+  const fi=st.findIndex(r=>r.id===S.fav),L5=st.map((r,i)=>[r,i]).filter(([,i])=>i<(fi>4?4:5)||i===fi);
+  const sim=all?`<div class="jgt"><div class="jgh"><b>Sua classificação</b><span>Pts</span></div>${L5.map(([r,i])=>`<div class="jgr${r.id===S.fav?' me':''}" style="--z:${zone(i)}"><i>${i+1}</i>${crest(CM[r.id],26)}<span>${CM[r.id].n}</span><b>${r.p}</b></div>`).join('')}</div>`
+    :`<div class="jgt"><div class="jgh"><b>Rodada ${rd}</b><span>${DR[rd-1]}</span></div>${G.map(f=>`<div class="jgf${isF(f)?' me':''}"><span class="h">${CM[f.h].n}</span>${crest(CM[f.h],26)}<i></i><em>×</em><i></i>${crest(CM[f.a],26)}<span>${CM[f.a].n}</span></div>`).join('')}</div>`;
+  // Chute o Craque: sempre o desafio do dia, mesmo que o último modo aberto tenha sido o treino
+  const d=S.g.d,n=d.gs.length,won=d.gs.includes(dailyAns(d.k)),g=GPL[dailyAns(d.k)],seq=S.g.st.last===d.k||S.g.st.last===dkey(dnum(d.k)-1)?S.g.st.cur:0;
+  const gk=won?g.cl.reduce((b,c)=>gSea(g,c)>gSea(g,b)?c:b,g.cl[0]):'';
+  const fig=`<div class="fig"${won?` style="--hc:${CM[gk]?CM[gk].hc:GCX[gk][2]}"`:''}><div class="figi">${won?`<div class="figc">${CM[gk]?crest(CM[gk],160):gcrest(gk,160)}</div>`:`${SILH}<span class="figq">?</span>`}<span class="figt">Nº ${gNum()}</span><div class="figp"><b>${won?g.n:'Quem é ele?'}</b></div></div></div>`;
+  const cst=won?`Você acertou em ${plural(n,'chute','chutes')}${seq>1?`&nbsp;· ${seq} dias seguidos`:''}`:n?`${plural(n,'chute dado','chutes dados')} hoje`:seq?`Sequência de ${plural(seq,'dia','dias')} em jogo`:'';
+  // Diretor de Futebol: a mesa do cargo em andamento ou a de estreia
+  const run=S.dj.run,on=run&&!run.end,c=CM[on?run.club:djClub()],m=on?run.m:[50,50,50,50];
+  const dir=`<div class="jgd" style="--hc:${c.hc};--ac:${c.ac}"><div class="jgdc"><header>${crest(c,34)}<div><b>${c.n}</b><small>Dia ${on?run.day:1} de ${DJN}</small></div></header><p>${on?'Tem decisão esperando na sua mesa.':'O presidente quer falar com você.'}</p></div><div class="jgm">${m.map((v,i)=>`<div class="${v<=20?'lo':''}">${djIco(DJMI[i],17)}<span><i style="width:${v}%"></i></span></div>`).join('')}</div></div>`;
+  const card=(k,h,art,t,p,s,go)=>`<a class="jg ${k}" href="#${h}"><div class="jga" aria-hidden="true">${art}</div><div class="jgb"><h3>${t}</h3><p>${p}</p>${s?`<span class="jgs">${s}</span>`:''}<span class="jgo">${go}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>`;
+  return `<section class="sec" style="padding-top:0"><div class="wrap">${secH('03','Agora é com você','Chute os placares de 2027, descubra o craque do dia ou assuma o seu clube.',`<a class="btn blk" href="#ranking">Ver ranking ↗</a>`)}<div class="jgg">${
+    card('jgS','simulador',sim,'Simulador 2027','Dê os placares das 38 rodadas e veja a classificação da Série A mudar na hora.',all?`${all} de 380 jogos com placar`:'',all?(all<380?'Continuar simulação':'Ver minha tabela'):'Abrir simulador')}${
+    card('jgC','jogo',fig,'Chute o Craque','Um jogador da história do Brasileirão por dia, para adivinhar pelas pistas.',cst,won?'Ver resultado':n?'Continuar':'Jogar agora')}${
+    card('jgD','diretor',dir,'Diretor de Futebol','30 dias de janela, uma decisão por dia e um presidente impaciente.',on?`Você está no dia ${run.day} de ${DJN}`:S.dj.bd?`Seu recorde: ${plural(S.dj.bd,'dia','dias')} no cargo`:'',on?'Voltar ao cargo':'Assumir o cargo')}</div></div></section>`;
+}
 function vHome(){
   const tops=heroPick(),top=tops[0];
   const hot=[...R].filter(r=>!tops.includes(r)&&r.tp<=1).sort((a,b)=>b.cf-a.cf);
@@ -1249,10 +1303,8 @@ function vHome(){
 <div class="tick"><b>Agora no mercado</b><div class="tr"><div class="in">${tk}${tk}</div></div></div>
 <section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Chegando</h3><a href="#mercado">Ver todos os ${inn.length} →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Saindo da Série A</h3><a href="#mercado">Ver todos os ${out.length} →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="m3 tres">${m3rows(hot.slice(0,3))}</div></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap promo"><a class="pc am" href="#simulador"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="6" y="14" width="72" height="56" rx="8" fill="#111"/><rect x="14" y="24" width="24" height="20" rx="3" fill="#d4143a"/><rect x="46" y="24" width="24" height="20" rx="3" fill="#fff"/><text x="26" y="40" text-anchor="middle" font-family="Sofia Sans Extra Condensed,sans-serif" font-weight="900" font-size="18" fill="#fff">2</text><text x="58" y="40" text-anchor="middle" font-family="Sofia Sans Extra Condensed,sans-serif" font-weight="900" font-size="18" fill="#111">1</text><rect x="14" y="52" width="56" height="8" rx="4" fill="#f2a900"/></svg><div><h3>Simule a temporada 2027</h3><p>Chute os placares das 38 rodadas e veja a classificação da Série A 2027 se formar.</p><span class="go">Abrir simulador ›</span></div></a>
-<a class="pc gm" href="#jogo"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="6" y="10" width="22" height="20" rx="4" fill="#14a452"/><rect x="31" y="10" width="22" height="20" rx="4" fill="#d99a00"/><rect x="56" y="10" width="22" height="20" rx="4" fill="#b3122f"/><rect x="6" y="33" width="22" height="20" rx="4" fill="#b3122f"/><rect x="31" y="33" width="22" height="20" rx="4" fill="#14a452"/><rect x="56" y="33" width="22" height="20" rx="4" fill="#d99a00"/><rect x="6" y="56" width="22" height="20" rx="4" fill="#14a452"/><rect x="31" y="56" width="22" height="20" rx="4" fill="#14a452"/><rect x="56" y="56" width="22" height="20" rx="4" fill="#14a452"/></svg><div><h3>Chute o Craque</h3><p>Um craque da história do Brasileirão por dia. Adivinhe pelas pistas de clube, posição, país e idade.</p><span class="go">Jogar agora ›</span></div></a>
-<a class="pc dj" href="#diretor"><svg width="84" height="84" viewBox="0 0 84 84" aria-hidden="true"><rect x="16" y="14" width="42" height="56" rx="7" fill="#2b4a9a" transform="rotate(-10 37 42)"/><g transform="rotate(8 49 41)"><rect x="28" y="12" width="42" height="58" rx="7" fill="#fff"/><path d="M28 19a7 7 0 0 1 7-7h28a7 7 0 0 1 7 7v11H28z" fill="#d4143a"/><rect x="34" y="37" width="30" height="4" rx="2" fill="#101c3a"/><rect x="34" y="45" width="24" height="4" rx="2" fill="#101c3a"/><rect x="34" y="53" width="28" height="4" rx="2" fill="#101c3a"/></g><path d="M3 42l9-7v14z" fill="#fff"/><path d="M81 42l-9-7v14z" fill="#fff"/></svg><div><h3>Diretor de Futebol</h3><p>Assuma o seu clube na janela de transferências: uma decisão por dia, quatro medidores e um presidente impaciente.</p><span class="go">Assumir o cargo ›</span></div></a></div></section>
-<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('03','Últimas do mercado','Levantamento de 13/11 a 05/12/2026, com posts do X.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}${latest.map(row).join('')}</div>
+${jgHome()}
+<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('04','Últimas do mercado','Levantamento de 13/11 a 05/12/2026, com posts do X.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}${latest.map(row).join('')}</div>
 <aside class="side"><div class="wd">${fav?`<div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">${crest(fav,60)}<div><h3 style="margin:0">${fav.n}</h3><span class="sub">${orgTxt(fav)}</span></div></div><div class="kp"><div><b>${fr2.filter(r=>r.to===fav.id).length}</b><span>Podem chegar</span></div><div><b>${fr2.filter(r=>r.fr===fav.id).length}</b><span>Podem sair</span></div></div><a class="ul lnk" href="#clube-${fav.id}">Página do ${fav.n} ↗</a>`:`<h3>Seu time do coração</h3><p class="sub" style="margin-bottom:16px">Escolha o seu time para ver as notícias dele em destaque.</p><button class="btn pri" data-pick>Escolher meu time</button>`}</div>
 <div class="wd"><h3>Mais movimentados</h3>${mov.map(({c,n})=>`<a class="src" href="#clube-${c.id}">${crest(c,30)}<span><b>${c.n}</b><small>${orgTxt(c)}</small></span><b>${n}</b><span class="meter"><i style="width:${n/mx*100}%"></i></span></a>`).join('')}<a class="ul lnk" href="#clubes">Todos os clubes ↗</a></div></aside></div></section>`;
 }
