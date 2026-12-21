@@ -1928,7 +1928,7 @@ window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
 /* ===== Contas: login (e-mail e senha ou Google), progresso salvo na conta e ranking dos jogos =====
    A API fica em servidor/ (Railway). Sem API configurada, nada disso aparece no site.
    A sessão é um token guardado neste navegador (radar-conta) e mandado no cabeçalho Authorization. */
-var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?`http://${location.hostname}:8787`:'';
+var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?`http://${location.hostname}:8787`:'https://radar-do-mercado-production.up.railway.app';
 var CNT=null; // {t: token, u: usuário, b: data do último progresso da conta que este aparelho viu, p: há mudança local por enviar}
 try{CNT=JSON.parse(localStorage.getItem('radar-conta')||'null');if(CNT&&(!CNT.t||!CNT.u))CNT=null}catch(e){CNT=null}
 var acCfg=null,acT=0,acSync=false,acVisto=0;
