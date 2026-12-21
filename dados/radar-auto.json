@@ -1,5 +1,5 @@
 {
- "now": 1797876318510,
+ "now": 1797879919647,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1453,6 +1453,13 @@
      "st": 0,
      "t": "Sem acordo com o Santos, Gabigol pode se reapresentar ao Cruzeiro em janeiro.",
      "u": "https://odia.ig.com.br/esporte/2026/12/7333454-gabigol-pode-se-reapresentar-ao-cruzeiro-para-a-temporada-de-2027.html"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797867195000,
+     "st": 1,
+     "t": "Santos negocia a contratação de Gabigol, do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5udkZ1ZnhBcUZkVkw5QmRzS2JkMlVJeXpleUg3S3Q1eklUTE41aDJZMk9DYlN1WHJONUF0cTVfWHRsNVJfUFAzVmlwV2s2SG5oUUc5MTA2cVY3eGJMaE42bF9PR05RMXBxckEta3V2R2lOZ25iUnRGcmVQWDZUUQ?oc=5"
     }
    ]
   },
@@ -1791,13 +1798,6 @@
    },
    "src": [
     {
-     "h": "jogada10.com.br",
-     "d": 1797500280000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Lucas Barbosa, do Bragantino.",
-     "u": "https://jogada10.com.br/palmeiras-mira-a-contratacao-de-lucas-barbosa-do-bragantino/"
-    },
-    {
      "h": "mixvale.com.br",
      "d": 1797532200000,
      "st": 0,
@@ -1859,6 +1859,13 @@
      "st": 2,
      "t": "Palmeiras encaminha o acerto com Lucas Barbosa, do Bragantino.",
      "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-fica-perto-de-lucas-barbosa-mas-ainda-negocia-bases-salariais,75909c9171f7b37b2c2e9e32a1d1879b7xb18isv.html"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797850320000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/em-negociacao-avancada-com-palmeiras-lucas-barbosa-treina-em-separado-no-bragantino/"
     }
    ]
   },
