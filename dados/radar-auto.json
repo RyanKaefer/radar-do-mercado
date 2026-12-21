@@ -1,5 +1,5 @@
 {
- "now": 1797862742979,
+ "now": 1797865523330,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -576,13 +576,6 @@
    "to": "pal",
    "src": [
     {
-     "h": "ge.globo.com",
-     "d": 1796367602000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Danilo, do Botafogo.",
-     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/04/palmeiras-retoma-interesse-por-danilo-do-botafogo-e-coloca-bruno-gomes-do-inter-na-mira-para-2027.ghtml"
-    },
-    {
      "h": "placar.com.br",
      "d": 1796744579000,
      "st": 1,
@@ -644,6 +637,13 @@
      "st": 1,
      "t": "Palmeiras fez proposta por Danilo, do Botafogo. Valor citado: R$ 92 mi.",
      "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/16/palmeiras-oferece-romulo-e-mais-r-92-milhoes-ao-botafogo-por-danilo.ghtm"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797834600000,
+     "st": 2,
+     "t": "Palmeiras encaminha o acerto com Danilo, do Botafogo. Valor citado: R$ 93 mi.",
+     "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-hoje-contratacao-de-lucas-barbosa-encaminhada-limite-de-r-93-milhoes-por-danilo-mais-romulo-2-anos-de-suspensao-de-jefte-desistencia-de-vitinho-interesse-por-martinelli-e-possiveis-saidas-de-jogadores,4452e69e13bdc30bf8e4794864cf4debjiyj2oyn.html"
     }
    ]
   },
@@ -1371,13 +1371,6 @@
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/11/vasco-encaminha-contratacao-de-lucas-rodrigues-volante-do-goias.ghtml"
     },
     {
-     "h": "espn.com.br",
-     "d": 1797009720000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
-     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNekxvMDg3SWJmR3QxdlFfdUVRaXVLamIxRjVoc2djazJEaXQ0RTdFT0VRWnZpWFNzNmtxZVNTZXp1VWcwdXgyZ2Q3VXdxM01ORkU1U2RpVnBhMXVHcmVDSzRzM29YazNmc3hnRWd2amZad25kTWs3RzdHSG1mRU9uSnJyeFFuNjVkazlzdlI5bWVYTDdkaGFiMGg1dTdwVWZ0eW1IZnpHdzF1UnE0eml5ak0tZzNuc3d1dkUwMQ?oc=5"
-    },
-    {
      "h": "lance.com.br",
      "d": 1797021374000,
      "st": 2,
@@ -1425,6 +1418,13 @@
      "st": 2,
      "t": "Vasco muda os jogadores envolvidos no acerto por Lucas Rodrigues, do Goiás.",
      "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650907/vasco-retira-zagueiro-operacao-lucas-rodrigues-goias-vai-usar-jogador-carioca"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1797824940000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
+     "u": "https://www.tupi.fm/esportes/vasco-apresenta-garantias-bancarias-ao-goias-e-fica-mais-perto-de-fechar-contratacao-de-lucas-rodrigues/"
     }
    ]
   },
@@ -3698,12 +3698,6 @@
    "h": "gauchazh.clicrbs.com.br",
    "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR1hnd1ptOVR4YjZZd3RYSnp5QmxIMVl6VjlmRzhuUS1fbERvQTZ2cGIzazdiS2xMdGU1RzcwNVZCY00tUTh5RHpiVlVUeTNVZmNXV0F6aVVndDBxNXN6Q1lWSENGZFJGamtyVkhOZFhZczU0LXU5OUpvYjBvZGk5M2RfakZfUzlGdnZIR0NlY0k3TkwwT0NOcnBWd2FPZXVPejR5NE1xRU8xV3RvRVVIUldKdHdwQzA4MzdwX0JvWm9YY05waWhIVXhMekRTeGJFZUVKdVc4dTdjZ2ZDU3RQUWRUY2xPOGNtUldKc1I0N3RzMlkyVkVUd2pQZDliQQ?oc=5",
    "p": "Everton Cebolinha"
-  },
-  "dan>pal": {
-   "d": 1797603897000,
-   "h": "placar.com.br",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjBuR3FqYUROWUswTzUzbW51clh6aHVfdlhNVzhSOURiN2VIdnZFU1NnYjluVThjOWFqT0ZEZGV0SXR0NGNNN1pmd0htWXhBcTdIaDRZYV9MNG53Q2QwU1ptTkRDUmFudzFNazQ0bHZLRWdhX29meUlXc1pKMEJ3RFlubUNacDdhY1ZJb0xqOWg4UzM4a0VoOE8tNHBlZVFQR0E?oc=5",
-   "p": "Danilo"
   },
   "ceb>vas": {
    "d": 1797537600000,

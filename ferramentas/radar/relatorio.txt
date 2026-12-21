@@ -1,60 +1,24 @@
-Rodada de 21/12/2026, 11:19:02
+Rodada de 21/12/2026, 12:05:23
 
-Coleta: 61 de 61 feeds responderam, 2283 itens.
+Coleta: 61 de 61 feeds responderam, 2270 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 107 manchetes de mercado em fonte confiável. Fora: 713 antigas, 941 já vistas, 329 de fonte não confiável, 97 sem relação com negociação.
-+ ATUALIZA  Bruno Rodrigues → Grêmio [assinado] Metrópoles: "Grêmio anuncia contratação de Bruno Rodrigues após saída de Carlos Vinícius"
-+ ATUALIZA  Bruno Rodrigues → Grêmio [assinado] Correio do Povo: "Grêmio anuncia a contratação de Bruno Rodrigues"
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Coritiba contrata Vinícius Eduardo por empréstimo da Chapecoense"
-⇄ TROCA     Flamengo pede Pedro Gabriel para liberar Luiz Araújo, e o Grêmio aceita. Falta a resposta de Luiz Araújo. (Correio Braziliense, Bolavip)
-· a manchete fala em troca por Lucas Barbosa, mas não achei o outro jogador em fonte confiável.
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 710 antigas, 1474 já vistas, 43 de fonte não confiável, 18 sem relação com negociação.
++ ATUALIZA  Lucas Rodrigues → Vasco [acerto] Super Rádio Tupi: "Vasco apresenta garantias bancárias ao Goiás e fica mais perto de fechar contratação de Lucas Rodrigues"
+↺ VOLTA AO SITE Danilo → Palmeiras: notícia nova em Terra.
++ ATUALIZA  Danilo → Palmeiras [acerto] Terra: "Palmeiras hoje: contratação de Lucas Barbosa encaminhada, limite de R$ 93 milhões por Danilo mais Rômulo, 2 anos de suspensão de Jefté, desistência de Vitinho, interesse ..."
 … AGUARDA  Telasco Segovia: Inter Miami → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
-  foto de Pedro Gabriel: retrato do cadastro, clube atual (Grêmio), https://www.thesportsdb.com/player/34436199
-★ NOVA      Pedro Gabriel: Grêmio → Flamengo [negociação] 2 fontes: "Isso ou negócio desfeito: Flamengo exige joia do Grêmio para liberar Luiz Araújo"
 
-73 manchetes de mercado ficaram de fora por falta de dado:
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) Super Rádio Tupi: "Vasco mira Matheus Gonçalves, ex-Flamengo, e prepara negociação milionária com o Al-Ahli para 2027"
+   (sem clube de origem) ESPN: "Palmeiras negocia contratação de joia do Grêmio descoberta por Luís Castro"
    (não identifiquei o jogador) Rádio Itatiaia: "Grêmio tenta a contratação de atacante do Flamengo para 2027"
    (não identifiquei o jogador) Placar: "Vasco mira contratação de ex-Flamengo para reforçar ataque"
-   (não identifiquei o jogador) Correio Braziliense: "Jogador do Flamengo dá sinal verde para fechar com o Grêmio; negócio seria por empréstimo"
-   (não identifiquei o jogador) O Globo: "Motoristas de ônibus de BH rejeitam proposta patronal após uma semana de paralisações; TRT marca nova audiência"
-   (sem clube de destino) ge: "Amuzu diz que está longe de renovar com o Grêmio e revela interesse de outros três clubes"
-   (sem clube de origem) Coluna do Fla: "São Paulo divulga bastidores de negociação com Filipe Luís, ídolo do Flamengo"
-   (sem clube de destino) UOL: "Governo fecha acordo para adiar por 2 meses começo da reforma tributária"
-   (sem clube de destino) ge: "Inter encaminha contratação do goleiro Tadeu, do Goiás"
-   (não identifiquei o jogador) O Globo: "Fortaleza deve contratar cerca de 6 mil funcionários no comércio durante o fim do ano"
-   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Corinthians monitora camisa 9 do Bragantino; Palmeiras encaminha acerto com goleiro"
-   (sem clube de destino) Terra: "Flamengo revê oferta e pode negociar Pedro em 2027"
-   (não identifiquei o jogador) ge: "São Paulo vai ao mercado em busca de reforços e inicia contatos para contratar jogadores"
-   (não identifiquei o jogador) Bolavip: "Matheus Gonçalves é oferecido ao São Paulo para a próxima temporada"
-   (sem clube de origem) Futebol Baiano: "Botafogo define preço milionário por Montoro, alvo do Bahia"
-   (assunto de técnico, dirigente ou fora de campo) Bolavip: "Santos negocia patrocínio máster de R$ 75 milhões com sheik de Dubai"
-   (não identifiquei o jogador) Correio Braziliense: "Palmeiras mira promessa do Grêmio e empresário de Ronaldinho apresenta proposta para tirar jovem do clube"
-   (assunto de técnico, dirigente ou fora de campo) NSC Total: "Ex-Corinthians e Grêmio, técnico Tiago Nunes acerta com novo clube após deixar a LDU"
-   (não identifiquei o jogador) NetVasco: "Boca Juniors fez consulta sobre a situação de Lescano e estuda apresentar proposta, diz site argentino"
-   (sem clube de origem) ESPN: "Palmeiras negocia contratação de joia do Grêmio descoberta por Luís Castro"
-   (sem clube de origem) ESPN: "Palmeiras negocia contratação de joia do Grêmio 'descoberta' por Luís Castro e agenciada por irmão de Ronaldinho Gaúcho"
-   (não identifiquei o jogador) Bolavip: "Pedro Emanuel pede reforços e sugere contratação de novo zagueiro ao Vasco"
-   (não identifiquei o jogador) Jogada10: "Palmeiras negocia joia do Grêmio agenciada pelo irmão de Ronaldinho Gaúcho"
-   (não identifiquei o jogador) O Dia: "Vasco avalia a contratação de goleiro de clube português"
-   (não identifiquei o jogador) Vasco Notícias: "Boca Juniors consulta Vasco sobre Alan Lescano e estuda proposta"
-   (não identifiquei o jogador) ge: "Milan segue interessado em Endrick, mas evita nova proposta por respeito ao Real Madrid"
-   (não identifiquei o jogador) Rádio Itatiaia: "Coritiba anuncia a contratação de zagueiro como primeiro reforço para 2027"
-   (sem clube de destino) Mixvale: "Boca Juniors estuda proposta por Lescano, com contrato até 2029"
-   (não identifiquei o jogador) Bolavip: "Santos não desiste e avalia proposta de empréstimo a Danilo, do Botafogo"
-   (não identifiquei o jogador) Terra: "Grêmio anuncia contratação de atacante do Palmeiras"
-   (sem clube de origem) O Povo: "Ceará negocia Zanocelo com Mirassol e vê possível saída como solução para transfer ban"
-   (não identifiquei o jogador) Terra: "Sem acerto financeiro com o Grêmio, Pavón é anunciado por time argentino"
-   (não identifiquei o jogador) GZH: "Grêmio exerce opção de compra de destaque da Copa do Brasil"
-   (não identifiquei o jogador) ge: "Coritiba anuncia zagueiro da Chapecoense como primeiro reforço para temporada 2027"
-   (sem clube de origem) O Dia: "São Paulo tentou contratação de Filipe Luís após saída do Flamengo"
-   (sem clube de origem) NSC Total: "Ex-Grêmio e Atlético-MG, atacante Cristian Pavón é anunciado em novo clube"
-   (sem clube de origem) Goal: "Corinthians negocia saída de Yuri Alberto para evitar prejuízo milionário após disputa judicial"
-   (não identifiquei o jogador) GZH: "Juventude contrata volante campeã pelo Vasco para próxima temporada"
-   (não identifiquei o jogador) Bem Paraná: "Atacante na mira do Coritiba fica perto de novo clube, mas pede tempo para pensar"
-   (não identifiquei o jogador) Terra: "Danilo: Trabzonspor volta a fazer contato e prepara proposta pelo volante do Botafogo"
-   (não identifiquei o jogador) Bolavip: "Joia do Fluminense, Richard Wendel entra no radar de gigantes europeus"
+   (sem verbo de mercado sobre esta negociação) ESPN: "Grêmio inclui jovem em tentativa de tirar Luiz Araújo do Flamengo"
+   (assunto de técnico, dirigente ou fora de campo) NSC Total: "Ex-Grêmio e Botafogo, técnico Tiago Nunes é anunciado em novo clube após recusar o Coritiba"
+   (não identifiquei o jogador) Terra: "Cruzeiro insiste em lateral do Cuiabá, mas tem nova oferta recusada"
+   (assunto de técnico, dirigente ou fora de campo) Boa Informação: "Fortaleza oficializa Marcelo Sant'Ana como executivo de futebol"
 
-Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (11), tufutbolero.com (9), jornalopiniao.net (9), t.co (6), portalhortolandia.com.br (6), spfc.net (6), opopular.com.br (5), saopaulo.blog (5), supervasco.com (5), ogol.com.br (4), spacemoney.com.br (4), ofluminense.com.br (4), paponacolina.com.br (4), galaticosonline.com (4), portalgoleada.com.br (4), netflu.com.br (4), esporte.ig.com.br (4), instagram.com (4), soufortaleza.com (4), folhadecuritiba.com.br (4), agoralitoral.com.br (4), portaldozacarias.com.br (3), ncnews.com.br (3), jornaldotocantins.com.br (3), portaldopalestra.com.br (3)
+Fontes fora da lista de confiáveis (ignoradas): jornaldeangola.ao (3), msn.com (2), futebolinterior.com.br (2), esporte.ig.com.br (2), spfc.net (2), bahianoticias.com.br (1), esbrasil.com.br (1), lnfoficial.com.br (1), ogol.com.br (1), maisminas.com.br (1), vavel.com (1), jbfilhoreporter.com.br (1), ofluminense.com.br (1), portaldopalestra.com.br (1), netfla.com.br (1), portaldozacarias.com.br (1), onefootball.com (1), revista.tempo.co.mz (1), estoupreparado.com.br (1), itamarajunoticias.com.br (1), rtiesporte.com.br (1), plataformamedia.com (1), tribunadosertao.com.br (1), 180graus.com (1), pagina1.com.br (1)
 
-Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
