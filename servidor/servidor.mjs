@@ -1,0 +1,65 @@
+// Liga a API das contas.
+//
+// Variáveis (no Railway: serviço da API → Variables):
+//   DATABASE_URL          Postgres do Railway (referência ${{Postgres.DATABASE_URL}}). Sem ela, usa um banco local em ./dados-local
+//   SESSION_SECRET        texto aleatório de 32+ caracteres; trocar derruba todas as sessões
+//   GOOGLE_CLIENT_ID      ID do cliente OAuth (Google Cloud → APIs e serviços → Credenciais). Vazio = sem botão do Google
+//   SITE_URL              endereço do site, para os links dos e-mails (padrão: o GitHub Pages)
+//   ORIGENS               sites extras que podem chamar a API, separados por vírgula (ex.: um domínio próprio)
+//   RESEND_API_KEY        chave do Resend para mandar o e-mail de "Esqueci minha senha" (opcional)
+//   EMAIL_FROM            remetente verificado no Resend, ex.: Radar do Brasileirão <no-reply@seudominio.com.br>
+//   PORT                  o Railway define sozinho; no computador é 8787
+
+import http from 'node:http';
+import {fileURLToPath} from 'node:url';
+import {createRemoteJWKSet, jwtVerify} from 'jose';
+import {abrirBanco} from './banco.mjs';
+import {criarApp} from './app.mjs';
+
+const env = process.env;
+const producao = !!(env.RAILWAY_ENVIRONMENT || env.NODE_ENV === 'production');
+const porta = Number(env.PORT) || 8787;
+
+let segredo = env.SESSION_SECRET || '';
+if (segredo.length < 32) {
+  if (producao) {
+    console.error('Falta SESSION_SECRET (32 caracteres ou mais) nas variáveis do Railway.');
+    process.exit(1);
+  }
+  segredo = 'so-no-computador-segredo-de-teste-nao-usar-no-ar';
+}
+
+const googleClientId = (env.GOOGLE_CLIENT_ID || '').trim();
+const jwksGoogle = createRemoteJWKSet(new URL('https://www.googleapis.com/oauth2/v3/certs'));
+const verificarGoogle = async cred => (await jwtVerify(cred, jwksGoogle, {
+  issuer: ['https://accounts.google.com', 'accounts.google.com'],
+  audience: googleClientId
+})).payload;
+
+const siteUrl = (env.SITE_URL || (producao ? 'https://ryankaefer.github.io/radar-do-mercado/' : 'http://127.0.0.1:8766/')).trim();
+const origens = [new URL(siteUrl).origin, 'https://ryankaefer.github.io',
+  ...(env.ORIGENS || '').split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean)];
+
+let enviarEmail;
+if (env.RESEND_API_KEY && env.EMAIL_FROM) {
+  enviarEmail = async ({para, assunto, html, texto}) => {
+    const r = await fetch('https://api.resend.com/emails', {
+      method: 'POST',
+      headers: {authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json'},
+      body: JSON.stringify({from: env.EMAIL_FROM, to: [para], subject: assunto, html, text: texto})
+    });
+    if (!r.ok) throw new Error(`Resend respondeu ${r.status}: ${(await r.text()).slice(0, 300)}`);
+  };
+} else if (!producao) {
+  // No computador o e-mail aparece no terminal, para dar para testar a recuperação de senha.
+  enviarEmail = async ({para, assunto, texto}) => console.log(`\n[e-mail para ${para}] ${assunto}\n${texto}\n`);
+}
+
+const db = await abrirBanco({url: env.DATABASE_URL, pasta: env.DATABASE_URL ? undefined : fileURLToPath(new URL('./dados-local', import.meta.url))});
+const lidar = criarApp({db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail});
+
+http.createServer(lidar).listen(porta, () => {
+  console.log(`API das contas no ar na porta ${porta} (${producao ? 'produção' : 'computador'})`);
+  console.log(`Sites liberados: ${origens.join(', ')}${producao ? '' : ' e localhost'}`);
+  console.log(`Google: ${googleClientId ? 'ligado' : 'desligado'} · E-mail: ${enviarEmail ? 'ligado' : 'desligado'}`);
+});

@@ -4,8 +4,29 @@
     {
       "name": "radar",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["ferramentas/serve.js", "."],
+      "runtimeArgs": [
+        "ferramentas/serve.js",
+        "."
+      ],
       "port": 8765
+    },
+    {
+      "name": "radar-site-contas",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "ferramentas/serve.js",
+        ".",
+        "8766"
+      ],
+      "port": 8766
+    },
+    {
+      "name": "radar-api-contas",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "servidor/servidor.mjs"
+      ],
+      "port": 8787
     }
   ]
 }

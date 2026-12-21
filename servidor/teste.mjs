@@ -1,0 +1,255 @@
+// Testes da API das contas: node --test teste.mjs
+// Banco Postgres na memória (PGlite), Google de mentira e e-mails guardados numa lista.
+
+import {test, before, after} from 'node:test';
+import assert from 'node:assert/strict';
+import http from 'node:http';
+import {abrirBanco} from './banco.mjs';
+import {criarApp, estatisticas, senhaOk, normNome} from './app.mjs';
+
+let srv, base, db;
+const emails = [];
+const GOOGLE = {
+  'tok-ana': {sub: 'g-ana', email: 'ana@gmail.com', email_verified: true, given_name: 'Ana', name: 'Ana Souza'},
+  'tok-bia': {sub: 'g-bia', email: 'bia@x.com', email_verified: true, given_name: 'Bia'},
+  'tok-sem-email': {sub: 'g-anon', given_name: 'Zé'}
+};
+
+before(async () => {
+  db = await abrirBanco();
+  const lidar = criarApp({
+    db,
+    segredo: 'x'.repeat(40),
+    googleClientId: 'cliente-teste',
+    verificarGoogle: async c => { if (!GOOGLE[c]) throw new Error('assinatura'); return GOOGLE[c]; },
+    siteUrl: 'https://site.test/radar/',
+    origens: ['https://site.test'],
+    producao: false,
+    limiteCadastro: 1000,
+    enviarEmail: async m => { emails.push(m); }
+  });
+  srv = http.createServer(lidar);
+  await new Promise(r => srv.listen(0, r));
+  base = `http://127.0.0.1:${srv.address().port}`;
+});
+after(() => srv.close());
+
+async function api(metodo, caminho, corpo, token, cab = {}) {
+  const r = await fetch(base + caminho, {
+    method: metodo,
+    headers: {'content-type': 'application/json', ...(token ? {authorization: 'Bearer ' + token} : {}), ...cab},
+    body: corpo ? JSON.stringify(corpo) : undefined
+  });
+  return {status: r.status, d: await r.json().catch(() => null), h: r.headers};
+}
+const cadastrar = (nome, email, senha = 'senha!forte') => api('POST', '/cadastro', {nome, email, senha});
+
+test('regras de senha e nome', () => {
+  assert.equal(senhaOk('curta!'), false);
+  assert.equal(senhaOk('semsimbolo123'), false);
+  assert.equal(senhaOk('12345678!'), false); // sem letra
+  assert.equal(senhaOk('flamengo!'), true);
+  assert.equal(normNome('ab'), null);
+  assert.equal(normNome('com espaço'), null);
+  assert.equal(normNome('com-hifen'), null);
+  assert.equal(normNome('_comeca'), null);
+  assert.equal(normNome('João_10'), 'João_10');
+});
+
+test('cadastro, entrar e /eu', async () => {
+  const c = await cadastrar('Ryan', 'Ryan@Exemplo.com');
+  assert.equal(c.status, 200, JSON.stringify(c.d));
+  assert.ok(c.d.token);
+  assert.equal(c.d.usuario.email, 'ryan@exemplo.com');
+  assert.equal(c.d.usuario.temSenha, true);
+  assert.equal(c.d.progresso, null);
+
+  assert.equal((await cadastrar('ryan', 'outro@x.com')).d.campo, 'nome', 'nome repetido, sem diferenciar maiúsculas');
+  assert.equal((await cadastrar('Outro', 'RYAN@exemplo.com')).d.campo, 'email');
+  assert.equal((await cadastrar('admin', 'adm@x.com')).status, 400);
+  assert.equal((await api('POST', '/cadastro', {nome: 'Fraca', email: 'f@x.com', senha: '123'})).d.campo, 'senha');
+
+  const ruim = await api('POST', '/entrar', {email: 'ryan@exemplo.com', senha: 'errada!!x'});
+  assert.equal(ruim.status, 401);
+  assert.equal(ruim.d.erro, 'E-mail ou senha incorretos.');
+  assert.equal((await api('POST', '/entrar', {email: 'ninguem@x.com', senha: 'errada!!x'})).d.erro, 'E-mail ou senha incorretos.');
+
+  const e = await api('POST', '/entrar', {email: ' RYAN@exemplo.com ', senha: 'senha!forte'});
+  assert.equal(e.status, 200);
+  const eu = await api('GET', '/eu', null, e.d.token);
+  assert.equal(eu.status, 200);
+  assert.equal(eu.d.usuario.nome, 'Ryan');
+  assert.equal((await api('GET', '/eu')).status, 401);
+  assert.equal((await api('GET', '/eu', null, e.d.token + 'x')).status, 401);
+});
+
+test('progresso: salvar, conflito entre aparelhos e ranking', async () => {
+  const {d: {token}} = await cadastrar('Craque', 'craque@x.com');
+  const prog = {fav: 'fla', seen: true, ss: {}, g: {st: {w: 3, cur: 2, max: 2, sum: 12}}, dj: {n: 4, w: 2, bd: 30, bn: 7.3}, q: 'busca'};
+  const s1 = await api('PUT', '/progresso', {progresso: prog, base: null}, token);
+  assert.equal(s1.status, 200, JSON.stringify(s1.d));
+
+  // Outro aparelho que não viu esse salvamento leva 409 com o progresso mais novo.
+  const s2 = await api('PUT', '/progresso', {progresso: {fav: 'pal'}, base: null}, token);
+  assert.equal(s2.status, 409);
+  assert.equal(s2.d.progresso.fav, 'fla');
+  assert.equal(s2.d.progresso.q, undefined, 'a busca não é guardada');
+
+  // Com a base certa, salva.
+  const s3 = await api('PUT', '/progresso', {progresso: {...prog, dj: {...prog.dj, bn: 8.1}}, base: s1.d.progressoEm}, token);
+  assert.equal(s3.status, 200, JSON.stringify(s3.d));
+  // "forcar" passa por cima (a pessoa escolheu o progresso deste aparelho).
+  assert.equal((await api('PUT', '/progresso', {progresso: {...prog, dj: {...prog.dj, bn: 8.1}}, base: null, forcar: true}, token)).status, 200);
+
+  const rk = await api('GET', '/ranking');
+  assert.equal(rk.status, 200);
+  const cs = rk.d.cs.find(r => r.nome === 'Craque');
+  assert.deepEqual(cs, {nome: 'Craque', fav: 'fla', max: 2, vitorias: 3, media: 4});
+  const dj = rk.d.dj.find(r => r.nome === 'Craque');
+  assert.equal(dj.nota, 8.1);
+  assert.equal(dj.dias, 30);
+
+  const pf = await api('GET', '/torcedor/' + encodeURIComponent('craque'));
+  assert.equal(pf.status, 200);
+  assert.equal(pf.d.nome, 'Craque');
+  assert.equal(pf.d.cs.posicao, 1);
+  assert.equal(pf.d.email, undefined, 'perfil público não mostra e-mail');
+  assert.equal((await api('GET', '/torcedor/naoexiste')).status, 404);
+});
+
+test('estatísticas limitam números impossíveis', () => {
+  const agora = Date.UTC(2026, 11, 9);
+  const e = estatisticas({fav: '<script>', g: {st: {w: 9999, max: 9999, sum: -5}}, dj: {n: 2, w: 50, bd: 999, bn: 99}}, agora);
+  assert.equal(e.fav, null);
+  assert.ok(e.cs_vitorias <= 6, 'não dá para ter mais vitórias que dias de jogo');
+  assert.ok(e.cs_max <= e.cs_vitorias);
+  assert.equal(e.dj_vitorias, 2);
+  assert.equal(e.dj_dias, 30);
+  assert.equal(e.dj_nota, 10);
+  assert.deepEqual(estatisticas(null), {fav: null, cs_vitorias: 0, cs_max: 0, cs_chutes: 0, dj_partidas: 0, dj_vitorias: 0, dj_dias: 0, dj_nota: 0});
+});
+
+test('trocar nome', async () => {
+  const {d: {token}} = await cadastrar('Velho', 'velho@x.com');
+  await cadastrar('Ocupado', 'ocupado@x.com');
+  assert.equal((await api('POST', '/nome', {nome: 'ocupado'}, token)).status, 409);
+  assert.equal((await api('POST', '/nome', {nome: 'tem espaço'}, token)).status, 400);
+  const ok = await api('POST', '/nome', {nome: 'Novo.Nome'}, token);
+  assert.equal(ok.status, 200);
+  assert.equal(ok.d.usuario.nome, 'Novo.Nome');
+  assert.equal((await api('GET', '/torcedor/velho')).status, 404);
+});
+
+test('trocar senha derruba os outros aparelhos', async () => {
+  const {d: {token: t1}} = await cadastrar('Troca', 'troca@x.com');
+  assert.equal((await api('POST', '/senha', {atual: 'errada!x1', nova: 'nova!senha'}, t1)).status, 403);
+  const r = await api('POST', '/senha', {atual: 'senha!forte', nova: 'nova!senha'}, t1);
+  assert.equal(r.status, 200);
+  assert.equal((await api('GET', '/eu', null, t1)).status, 401, 'token antigo não vale mais');
+  assert.equal((await api('GET', '/eu', null, r.d.token)).status, 200, 'o novo vale');
+  assert.equal((await api('POST', '/entrar', {email: 'troca@x.com', senha: 'nova!senha'})).status, 200);
+});
+
+test('esqueci minha senha', async () => {
+  await cadastrar('Esquecido', 'esq@x.com');
+  emails.length = 0;
+  assert.deepEqual((await api('POST', '/esqueci', {email: 'naotem@x.com'})).d, {ok: true});
+  assert.equal(emails.length, 0, 'e-mail sem conta: mesma resposta, nada enviado');
+  assert.deepEqual((await api('POST', '/esqueci', {email: 'ESQ@x.com'})).d, {ok: true});
+  assert.equal(emails.length, 1);
+  assert.match(emails[0].html, /Esquecido/);
+  const token = /#redefinir-([0-9a-f]{64})/.exec(emails[0].texto)[1];
+  assert.ok(emails[0].texto.includes('https://site.test/radar/#redefinir-'), 'link usa o SITE_URL, não o cabeçalho Host');
+
+  assert.equal((await api('POST', '/redefinir', {token, senha: 'fraca'})).status, 400);
+  const r = await api('POST', '/redefinir', {token, senha: 'outra!senha'});
+  assert.equal(r.status, 200, JSON.stringify(r.d));
+  assert.equal(r.d.usuario.emailVerificado, true);
+  assert.equal((await api('POST', '/redefinir', {token, senha: 'outra!senha'})).status, 400, 'o link vale uma vez só');
+  assert.equal((await api('POST', '/entrar', {email: 'esq@x.com', senha: 'outra!senha'})).status, 200);
+  assert.equal((await api('POST', '/entrar', {email: 'esq@x.com', senha: 'senha!forte'})).status, 401);
+
+  // No máximo 3 e-mails por hora para a mesma conta (um já foi enviado acima).
+  emails.length = 0;
+  for (let i = 0; i < 5; i++) assert.deepEqual((await api('POST', '/esqueci', {email: 'esq@x.com'})).d, {ok: true});
+  assert.equal(emails.length, 2);
+});
+
+test('login com Google', async () => {
+  const a = await api('POST', '/google', {credencial: 'tok-ana'});
+  assert.equal(a.status, 200, JSON.stringify(a.d));
+  assert.equal(a.d.novo, true);
+  assert.equal(a.d.usuario.nome, 'Ana');
+  assert.equal(a.d.usuario.google, true);
+  assert.equal(a.d.usuario.temSenha, false);
+  const de_novo = await api('POST', '/google', {credencial: 'tok-ana'});
+  assert.equal(de_novo.d.usuario.id, a.d.usuario.id, 'mesma conta na segunda vez');
+  assert.equal(de_novo.d.novo, undefined);
+
+  // Conta só do Google tentando entrar com senha recebe a dica certa.
+  assert.match((await api('POST', '/entrar', {email: 'ana@gmail.com', senha: 'qualquer!1'})).d.erro, /Google/);
+  // E pode criar uma senha sem informar a atual.
+  assert.equal((await api('POST', '/senha', {nova: 'agora!tem'}, a.d.token)).status, 200);
+  assert.equal((await api('POST', '/entrar', {email: 'ana@gmail.com', senha: 'agora!tem'})).status, 200);
+
+  assert.equal((await api('POST', '/google', {credencial: 'falso'})).status, 401);
+  const anon = await api('POST', '/google', {credencial: 'tok-sem-email'});
+  assert.equal(anon.status, 200);
+  assert.equal(anon.d.usuario.email, null);
+  assert.match(anon.d.usuario.nome, /^Torcedor\d+$/, '"Zé" é curto demais e vira Torcedor + número');
+});
+
+test('Google liga na conta com o mesmo e-mail e tira a senha de quem não provou o e-mail', async () => {
+  // Alguém cadastrou bia@x.com com senha, sem provar que é dona do e-mail.
+  const intruso = await cadastrar('Intruso', 'bia@x.com');
+  const g = await api('POST', '/google', {credencial: 'tok-bia'});
+  assert.equal(g.status, 200);
+  assert.equal(g.d.vinculada, true);
+  assert.equal(g.d.usuario.id, intruso.d.usuario.id);
+  assert.equal(g.d.usuario.temSenha, false, 'a senha antiga deixa de valer');
+  assert.equal((await api('GET', '/eu', null, intruso.d.token)).status, 401, 'a sessão antiga cai');
+  assert.equal((await api('POST', '/entrar', {email: 'bia@x.com', senha: 'senha!forte'})).status, 401);
+});
+
+test('excluir conta', async () => {
+  const {d: {token}} = await cadastrar('Saindo', 'saindo@x.com');
+  assert.equal((await api('DELETE', '/conta', {confirmacao: 'outro'}, token)).status, 400);
+  assert.equal((await api('DELETE', '/conta', {confirmacao: 'saindo'}, token)).status, 200);
+  assert.equal((await api('GET', '/eu', null, token)).status, 401);
+  assert.equal((await api('POST', '/entrar', {email: 'saindo@x.com', senha: 'senha!forte'})).status, 401);
+});
+
+test('CORS só para os sites liberados', async () => {
+  const ok = await fetch(base + '/eu', {method: 'OPTIONS', headers: {origin: 'https://site.test'}});
+  assert.equal(ok.status, 204);
+  assert.equal(ok.headers.get('access-control-allow-origin'), 'https://site.test');
+  assert.match(ok.headers.get('access-control-allow-headers'), /authorization/);
+  const ruim = await fetch(base + '/eu', {method: 'OPTIONS', headers: {origin: 'https://malvado.com'}});
+  assert.equal(ruim.headers.get('access-control-allow-origin'), null);
+  assert.equal((await api('GET', '/config')).d.google, 'cliente-teste');
+  assert.equal((await api('GET', '/naoexiste')).status, 404);
+  const grande = await fetch(base + '/cadastro', {method: 'POST', body: 'x'.repeat(400_000)});
+  assert.equal(grande.status, 413);
+});
+
+test('muitas senhas erradas bloqueiam a conta por um tempo', async () => {
+  await cadastrar('Alvo', 'alvo@x.com');
+  for (let i = 0; i < 8; i++) await api('POST', '/entrar', {email: 'alvo@x.com', senha: 'chute!' + i});
+  const r = await api('POST', '/entrar', {email: 'alvo@x.com', senha: 'senha!forte'});
+  assert.equal(r.status, 429);
+});
+
+test('limite de contas novas por conexão', async () => {
+  const lidar = criarApp({db, segredo: 'y'.repeat(40), siteUrl: 'https://site.test/', origens: [], producao: false});
+  const s2 = http.createServer(lidar);
+  await new Promise(r => s2.listen(0, r));
+  const b2 = `http://127.0.0.1:${s2.address().port}`;
+  const st = [];
+  for (let i = 0; i < 6; i++) {
+    const r = await fetch(b2 + '/cadastro', {method: 'POST', headers: {'content-type': 'application/json'},
+      body: JSON.stringify({nome: 'Robo' + i, email: `robo${i}@x.com`, senha: 'senha!forte'})});
+    st.push(r.status);
+  }
+  s2.close();
+  assert.deepEqual(st, [200, 200, 200, 200, 200, 429]);
+});

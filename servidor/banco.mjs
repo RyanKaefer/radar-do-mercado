@@ -1,0 +1,59 @@
+// Banco de dados das contas.
+// No Railway: Postgres, pela variável DATABASE_URL.
+// No computador (sem DATABASE_URL): PGlite, um Postgres de verdade que roda dentro do Node e guarda
+// os dados na pasta indicada (ou só na memória, nos testes). Os dois respondem a db.query(sql, params).
+
+const ESQUEMA = `
+CREATE TABLE IF NOT EXISTS usuarios (
+  id               SERIAL PRIMARY KEY,
+  nome             TEXT NOT NULL,
+  nome_chave       TEXT NOT NULL UNIQUE,          -- nome em minúsculas: "Ryan" e "ryan" são o mesmo
+  email            TEXT UNIQUE,                    -- sempre em minúsculas
+  email_verificado BOOLEAN NOT NULL DEFAULT false, -- true quando veio do Google ou de um link enviado por e-mail
+  senha_hash       TEXT,                           -- null em conta só do Google
+  google_id        TEXT UNIQUE,
+  versao_sessao    INTEGER NOT NULL DEFAULT 0,     -- sobe ao trocar a senha: derruba os outros aparelhos
+  nome_trocado_em  TIMESTAMPTZ,
+  criado_em        TIMESTAMPTZ NOT NULL DEFAULT now(),
+  progresso        JSONB,                          -- o mesmo objeto que o site guarda no navegador
+  progresso_em     TIMESTAMPTZ,
+  -- Copiados do progresso a cada salvamento, para o ranking e o perfil público.
+  fav              TEXT,
+  cs_max           INTEGER NOT NULL DEFAULT 0,     -- Chute o Craque: maior sequência de dias
+  cs_vitorias      INTEGER NOT NULL DEFAULT 0,
+  cs_chutes        INTEGER NOT NULL DEFAULT 0,     -- soma de chutes nas vitórias (para a média)
+  dj_nota          REAL NOT NULL DEFAULT 0,        -- Diretor de Futebol: melhor nota numa janela fechada
+  dj_dias          INTEGER NOT NULL DEFAULT 0,     -- maior número de dias no cargo
+  dj_partidas      INTEGER NOT NULL DEFAULT 0,
+  dj_vitorias      INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS usuarios_rank_cs ON usuarios (cs_max DESC, cs_vitorias DESC);
+CREATE INDEX IF NOT EXISTS usuarios_rank_dj ON usuarios (dj_nota DESC, dj_dias DESC);
+
+CREATE TABLE IF NOT EXISTS tokens (
+  hash       TEXT PRIMARY KEY,                     -- só o SHA-256 do token; o token mesmo vai no e-mail
+  usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+  tipo       TEXT NOT NULL,                        -- senha
+  expira_em  TIMESTAMPTZ NOT NULL,
+  criado_em  TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS tokens_usuario ON tokens (usuario_id, tipo);
+`;
+
+export async function abrirBanco({url, pasta} = {}) {
+  let db;
+  if (url) {
+    const {default: pg} = await import('pg');
+    const ssl = /sslmode=require|\.rlwy\.net|\.railway\.app/.test(url) && !/\.railway\.internal/.test(url)
+      ? {rejectUnauthorized: false}
+      : undefined;
+    db = new pg.Pool({connectionString: url, max: 5, ssl});
+  } else {
+    const {PGlite} = await import('@electric-sql/pglite');
+    db = pasta ? new PGlite(pasta) : new PGlite();
+  }
+  // Vários comandos de uma vez: o PGlite usa exec; o pg aceita em query quando não há parâmetros.
+  if (db.exec) await db.exec(ESQUEMA);
+  else await db.query(ESQUEMA);
+  return db;
+}

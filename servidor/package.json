@@ -1,0 +1,23 @@
+{
+  "name": "radar-contas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contas do Radar do Brasileirão: login (e-mail e senha ou Google), progresso sincronizado e ranking dos jogos.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node servidor.mjs",
+    "dev": "node servidor.mjs",
+    "test": "node --test teste.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.3.1",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  }
+}

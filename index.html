@@ -679,6 +679,73 @@ body{padding-bottom:68px}
 @media(max-width:520px){.djmh .djmi{display:none}.djmt{padding:8px 7px}}
 @media(max-width:380px){.djbt{font-size:15px;padding:8px 10px}}
 @media(prefers-reduced-motion:reduce){.djcard,.djmt.up,.djmt.dn{animation:none}.djcard,.djmb i,.djdot{transition:none}}
+/* Contas: botão do cabeçalho, janela de login, página da conta e ranking */
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+html.lk{overflow:hidden}
+.accbtn{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;white-space:nowrap}
+.accbtn[hidden]{display:none}
+.accbtn:hover,.accbtn[aria-current]{border-color:var(--mut)}
+.accbtn.in{padding:0 14px 0 5px;text-transform:none;letter-spacing:0;font-size:16px}
+.accbtn .t{max-width:120px;overflow:hidden;text-overflow:ellipsis}
+.uav{--z:28px;display:inline-grid;place-items:center;flex:none;width:var(--z);height:var(--z);border-radius:50%;background:var(--red);color:var(--on);font:900 calc(var(--z)*.55)/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;box-shadow:inset 0 0 0 1px #ffffff2e}
+.dlg.acc{position:relative;max-width:460px;padding:28px 26px 24px}
+.dlg.acc h2{padding-right:36px}
+.ax{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--mut);cursor:pointer}
+.ax:hover{color:var(--ink);border-color:var(--mut)}
+.agb{display:flex;justify-content:center;min-height:44px;margin-top:20px;color-scheme:light}
+.aor{display:flex;align-items:center;gap:12px;margin:16px 0 0;color:var(--mut);font-size:13px}
+.aor::before,.aor::after{content:"";flex:1;height:1px;background:var(--line)}
+.atabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:18px;padding:4px;border:1px solid var(--line);border-radius:10px}
+.atabs button{height:40px;border:0;border-radius:7px;background:none;color:var(--mut);font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}
+.atabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.af{display:grid;gap:12px;margin-top:18px}
+.af label{display:grid;gap:6px;font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--mut)}
+.af input{width:100%;height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--surf);color:var(--ink);font:500 17px "Sofia Sans",sans-serif;text-transform:none;letter-spacing:0}
+.af input:focus{border-color:var(--red);outline:none}
+.af input[aria-invalid=true]{border-color:#ff6b7f}
+.af .btn{width:100%;margin-top:4px}
+.af .btn:disabled{opacity:.6;cursor:wait}
+.ahint{margin-top:-6px;color:var(--mut);font-size:13px}
+.pwl{display:flex;flex-wrap:wrap;gap:4px 14px;margin:-4px 0 0;padding:0;list-style:none;color:var(--mut);font-size:13px}
+.pwl li::before{content:"○";display:inline-block;width:1.2em}
+.pwl li.ok{color:#4fd88a}.pwl li.ok::before{content:"✓"}
+.aerr{margin:0;padding:10px 12px;border:1px solid #b3122f;border-radius:8px;background:#b3122f26;color:#ffb8c3;font-size:14px}
+.aok{margin:0;padding:12px 14px;border:1px solid #14a452;border-radius:8px;background:#14a45222;color:#b9f2cf;font-size:15px}
+.aerr[hidden],.aok[hidden]{display:none}
+.aft{margin:14px 0 0;text-align:center}
+.alink{padding:0;border:0;background:none;color:var(--rink);font:inherit;font-size:15px;text-decoration:underline;cursor:pointer}
+.ach{display:grid;gap:10px;margin-top:18px}
+.acho{display:grid;gap:6px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:var(--surf);color:var(--ink);text-align:left;cursor:pointer}
+.acho:hover,.acho:focus-visible{border-color:var(--red)}
+.acho>b{font:800 20px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase}
+.ars{display:grid;gap:2px;margin:0;padding:0;list-style:none;color:var(--mut);font-size:14px}
+.ars li{display:flex;align-items:center;gap:6px}.ars b{color:var(--ink)}
+.acph{display:flex;align-items:center;gap:18px}
+.acph .lede{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.acph h1{overflow-wrap:anywhere;text-transform:none}
+.acp{display:grid;gap:22px;align-content:start}
+.acp .sbt{margin-top:0}
+.ack{grid-template-columns:repeat(4,minmax(0,1fr))}
+.acg,.rkg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;align-items:start}
+.acbox{display:grid;gap:4px;align-content:start;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.acbox h3{font-size:26px}
+.acbox .note{margin:0}
+.acbox .kp{margin-top:10px}
+.acnarrow{max-width:460px}
+.acdel summary{color:var(--mut);cursor:pointer;font-size:15px}
+.acdel .af{max-width:460px}
+.rkw{overflow-x:auto}
+.rkt td.cl{max-width:200px}
+.rkn{display:inline-flex;align-items:center;gap:8px;max-width:100%;color:var(--ink);font-weight:700;text-decoration:none}
+.rkn span{overflow:hidden;text-overflow:ellipsis}
+.rkn:hover span{text-decoration:underline}
+.rkt td.ps{border-left:0;color:var(--mut)}
+.rkt tr:nth-child(-n+3) td.ps{color:var(--rink)}
+.atoast{position:fixed;left:50%;bottom:24px;z-index:60;max-width:min(92vw,480px);padding:12px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surf);color:var(--ink);box-shadow:0 12px 30px -10px #000;font-size:15px;opacity:0;pointer-events:none;transform:translate(-50%,10px);transition:opacity .2s,transform .2s}
+.atoast.on{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.accbtn .t{display:none}.accbtn,.accbtn.in{padding:0 5px;width:40px;justify-content:center}.accbtn.in{padding:0}.ack{grid-template-columns:repeat(2,minmax(0,1fr))}.acg,.rkg{grid-template-columns:minmax(0,1fr)}.atoast{bottom:calc(76px + env(safe-area-inset-bottom))}}
+@media(max-width:600px){.acph{gap:12px}.acph .uav{--z:48px!important}.dlg.acc{padding:22px 18px 18px}.rkt th:last-child,.rkt td:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){.atoast{transition:none}}
 </style>
 </head>
 <body>
@@ -690,6 +757,7 @@ body{padding-bottom:68px}
     </nav>
     <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="q" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar" autocomplete="off"></label>
     <button class="mybtn" id="mybtn"></button>
+    <button class="accbtn" id="accbtn" hidden></button>
   </div>
 </header>
 <div class="strip" id="strip"></div>
@@ -716,6 +784,9 @@ body{padding-bottom:68px}
     <div class="pg" id="pg"></div>
     <button class="btn" data-close>Agora não</button>
   </div>
+</div>
+<div class="ov" id="lov" hidden>
+  <div class="dlg acc" id="lovd" role="dialog" aria-modal="true" aria-labelledby="lovt"></div>
 </div>
 <script src="dados/radar-auto.js"></script>
 <script>
@@ -820,7 +891,7 @@ const GP=[["Abel Braga","","flu,fig,vas,cru,bot","D",0,"RJ",1952,187,0,"","1971-
 const S={fav:null,seen:false,ss:{},rd:0,g:null,f:'all',club:'',sort:'rec',q:''};
 try{Object.assign(S,JSON.parse(localStorage.getItem('radar-v4')||'{}'))}catch(e){}
 if(S.fav&&!CM[S.fav])S.fav=null;S.q='';delete S.sc;if(!S.ss||typeof S.ss!=='object')S.ss={};if(!S.esc||typeof S.esc!=='object')S.esc={};
-const save=()=>{try{const{q,...k}=S;localStorage.setItem('radar-v4',JSON.stringify(k))}catch(e){}};
+const save=()=>{try{const{q,...k}=S;localStorage.setItem('radar-v4',JSON.stringify(k))}catch(e){}acMarcar()};
 const $=q=>document.querySelector(q);
 const lum=h=>{const n=parseInt(h.slice(1),16);return(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
 const ago=m=>{const d=new Date(NOW-m*60000);return `em ${String(d.getUTCDate()).padStart(2,'0')}/${String(d.getUTCMonth()+1).padStart(2,'0')}`};
@@ -1711,7 +1782,7 @@ const DJMI=['tor','fin','cap','pres'];
 S.dj={club:null,run:null,n:0,w:0,bd:0,bn:0,rec:[],...(S.dj&&typeof S.dj==='object'?S.dj:{})};if(!Array.isArray(S.dj.rec))S.dj.rec=[];
 if(S.dj.run&&(!CM[S.dj.run.club]||!Array.isArray(S.dj.run.m)||!Array.isArray(S.dj.run.deck)))S.dj.run=null;
 const djClub=()=>CM[S.dj.club]?S.dj.club:(S.fav||'fla');
-const gSwitch=k=>`<nav class="gsw" aria-label="Jogos do Radar"><a href="#jogo"${k==='jogo'?' aria-current="page"':''}>Chute o Craque</a><a href="#diretor"${k==='diretor'?' aria-current="page"':''}>Diretor de Futebol</a></nav>`;
+const gSwitch=k=>`<nav class="gsw" aria-label="Jogos do Radar"><a href="#jogo"${k==='jogo'?' aria-current="page"':''}>Chute o Craque</a><a href="#diretor"${k==='diretor'?' aria-current="page"':''}>Diretor de Futebol</a>${API?`<a href="#ranking"${k==='ranking'?' aria-current="page"':''}>Ranking</a>`:''}</nav>`;
 let djBusy=false,djFresh=false,djPrev=null;
 function vDiretor(){
   const run=S.dj.run,on=run&&!run.end;
@@ -1801,10 +1872,14 @@ function route(){
   else if(h==='simulador'){v='simulador';html=vTabela(true)}
   else if(h==='jogo'){v='jogo';html=vJogo()}
   else if(h==='diretor'){v='jogo';html=vDiretor()}
+  else if(h==='conta'){v='conta';html=vConta()}
+  else if(h==='ranking'&&API){v='jogo';html=vRanking()}
+  else if(p[0]==='torcedor'&&API){v='jogo';let n=p.slice(1).join('-');try{n=decodeURIComponent(n)}catch(e){}html=vTorcedor(n)}
+  else if(p[0]==='redefinir'){v='conta';html=vRedefinir(p[1]||'')}
   else html=vHome();
   $('#view').innerHTML=html;head(v,club);
   if(v==='simulador')document.querySelectorAll('.tabbar [data-v=tabela]').forEach(a=>a.setAttribute('aria-current','page'));
-  mGrid();drawTable();drawGame();drawDir();heroInit();
+  mGrid();drawTable();drawGame();drawDir();heroInit();acDepois(h);
 }
 const ov=$('#ov');
 const openPick=()=>{ov.hidden=false;ov.querySelector('#pg button').focus()};
@@ -1850,7 +1925,238 @@ document.addEventListener('input',e=>{
 document.addEventListener('change',e=>{const t=e.target;if(t.dataset.es){const id=$('#esc').dataset.club,L=escCur(id),k=t.dataset.es,i=+t.dataset.i,n=t.value,o=L[k][i],T=[...L.t],Rs=[...L.r];const X={t:T,r:Rs};if(n){const a=T.indexOf(n),b=Rs.indexOf(n);if(a>=0&&!(k==='t'&&a===i))T[a]=o;else if(b>=0&&!(k==='r'&&b===i))Rs[b]=o}X[k][i]=n;S.esc[id]={f:L.f,t:T,r:Rs};save();drawEsc();const s=document.querySelector(`[data-es="${k}"]`);if(s)s.focus()}else if(t.id==='rdsel'){S.rd=+t.value;save();drawFx()}else if(t.id==='fclub'){S.club=t.value;save();mGrid()}else if(t.id==='fsort'){S.sort=t.value;save();mGrid()}else if(t.id==='djclub'){S.dj.club=t.value;save();drawDir()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden)closePick();if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&ov.hidden&&$('#djcard')&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)){e.preventDefault();djGo(e.key==='ArrowLeft'?'l':'r')}if(e.target.id==='gq'){const box=$('#gsug');if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!gSug.length)return;e.preventDefault();gAct=(gAct+(e.key==='ArrowDown'?1:-1)+gSug.length)%gSug.length;gDrawSug()}else if(e.key==='Enter'){e.preventDefault();if(gSug.length&&!box.hidden)gGuess(gSug[gAct].i)}else if(e.key==='Escape'){box.hidden=true;e.target.setAttribute('aria-expanded','false')}}});
 window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
-const boot=d=>{if(d&&d.S)Object.assign(S,d.S);route();if(!S.fav&&!S.seen)openPick()};
+/* ===== Contas: login (e-mail e senha ou Google), progresso salvo na conta e ranking dos jogos =====
+   A API fica em servidor/ (Railway). Sem API configurada, nada disso aparece no site.
+   A sessão é um token guardado neste navegador (radar-conta) e mandado no cabeçalho Authorization. */
+var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?`http://${location.hostname}:8787`:'';
+var CNT=null; // {t: token, u: usuário, b: data do último progresso da conta que este aparelho viu, p: há mudança local por enviar}
+try{CNT=JSON.parse(localStorage.getItem('radar-conta')||'null');if(CNT&&(!CNT.t||!CNT.u))CNT=null}catch(e){CNT=null}
+var acCfg=null,acT=0,acSync=false,acVisto=0;
+const escH=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const acGuardar=()=>{try{CNT?localStorage.setItem('radar-conta',JSON.stringify(CNT)):localStorage.removeItem('radar-conta')}catch(e){}};
+const acProg=()=>{const{q,...k}=S;return JSON.parse(JSON.stringify(k))};
+const acTem=p=>!!(p&&((p.g&&p.g.st&&p.g.st.w)||(p.g&&p.g.d&&p.g.d.gs&&p.g.d.gs.length)||(p.dj&&p.dj.n)||(p.ss&&Object.keys(p.ss).length)||(p.esc&&Object.keys(p.esc).length)));
+const acLinkT=n=>`#torcedor-${encodeURIComponent(n)}`;
+function uav(nome,fav,z){const c=CM[fav],ini=([...String(nome||'?')][0]||'?').toUpperCase();return `<span class="uav" style="${z?`--z:${z}px;`:''}${c?`background:${c.hc};color:${lum(c.hc)>.6?'#111111':'#ffffff'}`:''}" aria-hidden="true">${escH(ini)}</span>`}
+
+async function acApi(met,path,body){
+  const h={};if(body)h['content-type']='application/json';if(CNT&&CNT.t)h.authorization='Bearer '+CNT.t;
+  let r;
+  try{r=await fetch(API+path,{method:met,headers:h,body:body?JSON.stringify(body):undefined})}
+  catch(e){const x=new Error('Sem conexão com o servidor. Confira a internet e tente de novo.');x.st=0;throw x}
+  let d=null;try{d=await r.json()}catch(e){}
+  if(!r.ok){
+    const x=new Error((d&&d.erro)||'Algo deu errado. Tente de novo.');x.st=r.status;x.d=d;
+    if(r.status===401&&CNT&&!/^\/(entrar|cadastro|google|redefinir)$/.test(path))acSair('Sua sessão expirou. Entre de novo para continuar salvando.');
+    throw x;
+  }
+  return d||{};
+}
+async function acConf(){if(acCfg)return acCfg;try{acCfg=await acApi('GET','/config')}catch(e){return{}}return acCfg}
+
+// ----- Sincronização -----
+// Cada save() do site marca o progresso como pendente; 1 segundo depois ele vai para a conta.
+function acMarcar(){if(!CNT||!API||CNT.c)return;CNT.p=1;acGuardar();clearTimeout(acT);acT=setTimeout(acEnviar,1000)}
+async function acEnviar(forcar){
+  if(!CNT||!API)return;
+  if(acSync){clearTimeout(acT);acT=setTimeout(acEnviar,800);return}
+  acSync=true;CNT.p=0;acGuardar();
+  try{const d=await acApi('PUT','/progresso',{progresso:acProg(),base:CNT.b||null,forcar:!!forcar});if(CNT){CNT.b=d.progressoEm;acGuardar()}}
+  catch(e){
+    if(e.st===409&&e.d&&CNT){acAdotar(e.d.progresso,e.d.progressoEm);return}
+    if(CNT&&e.st!==401){CNT.p=1;acGuardar()}
+  }finally{acSync=false}
+}
+// Usa o progresso da conta neste aparelho. Recarrega a página para o site montar tudo do zero com ele.
+function acAdotar(p,em){if(!CNT)return;CNT.b=em;CNT.p=0;acGuardar();try{localStorage.setItem('radar-v4',JSON.stringify(p||{}))}catch(e){}location.reload()}
+async function acConferir(){
+  if(!CNT||!API)return;acVisto=Date.now();
+  try{
+    const d=await acApi('GET','/eu');if(!CNT)return;
+    if(d.token)CNT.t=d.token;CNT.u=d.usuario;acGuardar();acHead();
+    const sv=d.progressoEm?Date.parse(d.progressoEm):0,b=CNT.b?Date.parse(CNT.b):0;
+    if(d.progresso&&sv>b)return acAdotar(d.progresso,d.progressoEm); // outro aparelho salvou depois
+    if(CNT.p||!d.progresso)acEnviar();
+  }catch(e){}
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&CNT&&Date.now()-acVisto>60000&&!CNT.p)acConferir()});
+
+// Depois de entrar: decide qual progresso fica (o da conta, o deste aparelho ou pergunta).
+var acPend=null;
+async function acEntrou(d,depois){
+  CNT={t:d.token,u:d.usuario,b:null,p:0};
+  const loc=acProg(),temL=acTem(loc),temC=acTem(d.progresso);
+  if(temL&&temC&&JSON.stringify(d.progresso)!==JSON.stringify(loc)){CNT.c=1;acGuardar();acPend={d,depois};acV='escolha';acAbrir('escolha');return}
+  if(d.progresso&&(temC||!temL)){acGuardar();if(depois)history.replaceState(null,'',depois);return acAdotar(d.progresso,d.progressoEm)}
+  acGuardar();acFechar();acHead();
+  await acEnviar(true);
+  acAviso(d.novo?`Conta criada. Bem-vindo, ${d.usuario.nome}!`:`Você entrou como ${d.usuario.nome}.`);
+  if(depois)location.hash=depois.slice(1);else route();
+}
+function acSair(msg){CNT=null;acPend=null;acGuardar();clearTimeout(acT);acHead();if(/^#(conta)$/.test(location.hash))location.hash='inicio';else route();if(msg)acAviso(msg)}
+
+// ----- Cabeçalho -----
+function acHead(){
+  const b=$('#accbtn');if(!b)return;
+  if(!API){b.hidden=true;return}
+  b.hidden=false;
+  if(CNT){b.className='accbtn in';b.innerHTML=`${uav(CNT.u.nome,S.fav||CNT.u.fav)}<span class="t">${escH(CNT.u.nome)}</span>`;b.setAttribute('aria-label','Minha conta: '+CNT.u.nome);b.toggleAttribute('aria-current',location.hash==='#conta')}
+  else{b.className='accbtn';b.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4.2-6.5 8-6.5s7 2 8 6.5"/></svg><span class="t">Entrar</span>';b.setAttribute('aria-label','Entrar ou criar conta');b.removeAttribute('aria-current')}
+}
+
+// ----- Janela de login -----
+var acV='entrar',acEmail='';
+const lov=$('#lov');
+const pwl=(nome)=>`<ul class="pwl" data-pwl="${nome}"><li data-k="len">8 ou mais caracteres</li><li data-k="let">1 letra</li><li data-k="sym">1 símbolo, como ! ou @</li></ul>`;
+const campo=(rot,nome,tipo,ac,extra='')=>`<label>${rot}<input name="${nome}" type="${tipo}" autocomplete="${ac}" required ${extra}></label>`;
+function acDesenhar(){
+  const d=$('#lovd'),cfg=acCfg||{};let h='';
+  const x='<button class="ax" data-ac="fechar" aria-label="Fechar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>';
+  if(acV==='escolha'&&acPend){
+    const res=p=>{const g=p&&p.g&&p.g.st||{},dj=p&&p.dj||{},ss=p&&p.ss?Object.keys(p.ss).length:0,es=p&&p.esc?Object.keys(p.esc).length:0,c=p&&CM[p.fav];
+      return `<ul class="ars">${c?`<li>${crest(c,20)} ${c.n}</li>`:''}<li>Chute o Craque: <b>${g.w||0}</b> ${g.w===1?'vitória':'vitórias'}</li><li>Diretor: <b>${dj.n||0}</b> ${dj.n===1?'janela':'janelas'}${dj.bn?`, nota ${djFmt(dj.bn)}`:''}</li>${ss?`<li>Simulador: <b>${ss}</b> placares</li>`:''}${es?`<li>Escalações: <b>${es}</b> ${es===1?'clube':'clubes'}</li>`:''}</ul>`};
+    h=`${x}<h2 id="lovt">Qual progresso fica?</h2><p class="lede">A sua conta já tem progresso salvo, e este aparelho também. Escolha qual manter: o outro é substituído.</p>
+<div class="ach"><button class="acho" data-ac="usar-conta"><b>O da conta</b>${res(acPend.d.progresso)}</button><button class="acho" data-ac="usar-aparelho"><b>O deste aparelho</b>${res(acProg())}</button></div>`;
+  }else if(acV==='esqueci'){
+    h=`${x}<h2 id="lovt">Esqueci a senha</h2><p class="lede">Digite o e-mail da sua conta. Mandamos um link para você criar uma senha nova.</p>
+<form class="af" data-af="esqueci" novalidate>${campo('E-mail','email','email','email',`value="${escH(acEmail)}" inputmode="email"`)}<p class="aerr" role="alert" hidden></p><button class="btn pri" type="submit">Enviar link</button></form>
+<p class="aft"><button class="alink" data-av="entrar">Voltar para entrar</button></p>`;
+  }else{
+    const cr=acV==='criar';
+    h=`${x}<h2 id="lovt">${cr?'Criar conta':'Entrar'}</h2><p class="lede">${cr?'Seu progresso nos jogos, no simulador e nas escalações fica salvo e aparece em qualquer aparelho. E você entra no ranking.':'Para salvar seu progresso e aparecer no ranking dos jogos.'}</p>
+${cfg.google?`<div class="agb" id="agb"></div><p class="aor"><span>ou com e-mail</span></p>`:''}
+<div class="atabs" role="group" aria-label="Entrar ou criar conta"><button data-av="entrar" aria-pressed="${!cr}">Entrar</button><button data-av="criar" aria-pressed="${cr}">Criar conta</button></div>
+<form class="af" data-af="${cr?'criar':'entrar'}" novalidate>
+${cr?campo('Nome no ranking','nome','text','username','minlength="3" maxlength="20" autocapitalize="off" spellcheck="false"')+'<small class="ahint">3 a 20 letras ou números, sem espaços. Pode usar _ e .</small>':''}
+${campo('E-mail','email','email','email',`value="${escH(acEmail)}" inputmode="email"`)}
+${campo('Senha','senha','password',cr?'new-password':'current-password','maxlength="64"')}
+${cr?pwl('senha'):''}
+<p class="aerr" role="alert" hidden></p>
+<button class="btn pri" type="submit">${cr?'Criar conta':'Entrar'}</button></form>
+${!cr&&cfg.email?'<p class="aft"><button class="alink" data-av="esqueci">Esqueci minha senha</button></p>':''}`;
+  }
+  d.innerHTML=h;
+  if(cfg.google&&$('#agb'))acBotaoGoogle();
+}
+async function acAbrir(v){
+  if(!API)return;acV=v||'entrar';lov.hidden=false;document.documentElement.classList.add('lk');acDesenhar();acFoco();
+  if(!acCfg){await acConf();if(!lov.hidden&&acCfg){acDesenhar();acFoco()}}
+}
+const acFoco=()=>{const i=$('#lovd input')||$('#lovd .acho')||$('#lovd button');if(i&&innerWidth>700)i.focus()};
+function acFechar(){if(lov.hidden)return;if(CNT&&CNT.c){CNT=null;acPend=null;acGuardar()}lov.hidden=true;document.documentElement.classList.remove('lk');const b=$('#accbtn');if(b&&!b.hidden)b.focus()}
+
+// Botão do Google (Google Identity Services, carregado só quando a janela abre).
+var gisP=null,gisOk=false;
+const gisCarregar=()=>gisP||(gisP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.onload=ok;s.onerror=()=>{gisP=null;no()};document.head.appendChild(s)}));
+async function acBotaoGoogle(){
+  try{
+    await gisCarregar();const el=$('#agb');if(!el||!window.google||!google.accounts||!google.accounts.id)return;
+    if(!gisOk){google.accounts.id.initialize({client_id:acCfg.google,callback:r=>acGoogle(r.credential),ux_mode:'popup',auto_select:false,context:'signin'});gisOk=true}
+    el.innerHTML='';google.accounts.id.renderButton(el,{theme:'filled_black',size:'large',shape:'pill',text:'continue_with',locale:'pt-BR',width:Math.max(220,Math.min(400,el.clientWidth||320))});
+  }catch(e){const el=$('#agb');if(el)el.innerHTML='<p class="note">Não deu para carregar o botão do Google. Use o e-mail ou tente mais tarde.</p>'}
+}
+async function acGoogle(cred){
+  const f=$('#lovd form'),er=f&&f.querySelector('.aerr');
+  try{acEntrou(await acApi('POST','/google',{credencial:cred}),/^#redefinir-/.test(location.hash)?'#conta':null)}
+  catch(e){if(er){er.textContent=e.message;er.hidden=false}else acAviso(e.message)}
+}
+
+// ----- Formulários -----
+const pwOk=s=>({len:s.length>=8,let:/\p{L}/u.test(s),sym:/[^\p{L}\p{N}\s]/u.test(s)});
+document.addEventListener('input',e=>{const t=e.target;if(t.matches&&t.matches('.af input')){t.removeAttribute('aria-invalid');const l=t.form&&t.form.querySelector(`[data-pwl="${t.name}"]`);if(l){const k=pwOk(t.value);l.querySelectorAll('li').forEach(li=>li.classList.toggle('ok',k[li.dataset.k]))}}});
+document.addEventListener('submit',async e=>{
+  const f=e.target.closest&&e.target.closest('form[data-af]');if(!f)return;e.preventDefault();
+  const k=f.dataset.af,v=Object.fromEntries(new FormData(f)),er=f.querySelector('.aerr'),ok=f.querySelector('.aok'),bt=f.querySelector('[type=submit]');
+  if(er)er.hidden=true;if(ok)ok.hidden=true;f.querySelectorAll('[aria-invalid]').forEach(i=>i.removeAttribute('aria-invalid'));
+  if(v.email!==undefined)acEmail=v.email.trim();
+  const falha=(m,c)=>{if(er){er.textContent=m;er.hidden=false}const i=c&&f.querySelector(`[name="${c}"]`);if(i){i.setAttribute('aria-invalid','true');i.focus()}};
+  if(k==='excluir'&&!confirm('Excluir a conta de vez? O progresso salvo nela e o seu lugar no ranking somem. Isso não tem volta.'))return;
+  if(bt){bt.disabled=true;bt.dataset.t=bt.textContent;bt.textContent='Aguarde…'}
+  try{
+    if(k==='entrar')await acEntrou(await acApi('POST','/entrar',{email:v.email,senha:v.senha}));
+    else if(k==='criar')await acEntrou(await acApi('POST','/cadastro',{nome:v.nome,email:v.email,senha:v.senha}));
+    else if(k==='esqueci'){await acApi('POST','/esqueci',{email:v.email});f.innerHTML=`<p class="aok" role="status">Se existir uma conta com <b>${escH(v.email.trim())}</b>, o link chega em alguns minutos. Ele vale por 1 hora. Confira também a caixa de spam.</p>`}
+    else if(k==='redefinir')await acEntrou(await acApi('POST','/redefinir',{token:f.dataset.tk,senha:v.senha}),'#conta');
+    else if(k==='nome'){const d=await acApi('POST','/nome',{nome:v.nome});CNT.u=d.usuario;acGuardar();acHead();route();acAviso('Nome atualizado.')}
+    else if(k==='senha'){const d=await acApi('POST','/senha',{atual:v.atual,nova:v.nova});CNT.t=d.token;CNT.u=d.usuario;acGuardar();route();acAviso('Senha salva. Os outros aparelhos saíram da conta.')}
+    else if(k==='excluir'){await acApi('DELETE','/conta',{confirmacao:v.confirmacao});acSair('Conta excluída. O progresso continua só neste aparelho.')}
+  }catch(x){falha(x.message,x.d&&x.d.campo)}
+  finally{if(bt&&bt.isConnected){bt.disabled=false;bt.textContent=bt.dataset.t}}
+});
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-ac],[data-av],#accbtn');
+  if(!t){if(e.target===lov&&!(CNT&&CNT.c))acFechar();return}
+  if(t.id==='accbtn'){if(CNT)location.hash='conta';else acAbrir('entrar');return}
+  if(t.dataset.av){const f=$('#lovd form');if(f&&f.email)acEmail=f.email.value.trim();acV=t.dataset.av;acDesenhar();acFoco();return}
+  const a=t.dataset.ac;
+  if(a==='fechar')acFechar();
+  else if(a==='entrar'||a==='criar')acAbrir(a);
+  else if(a==='sair')acSair('Você saiu da conta. O progresso continua neste aparelho.');
+  else if(a==='usar-conta'&&acPend){const{d,depois}=acPend;delete CNT.c;acGuardar();if(depois)history.replaceState(null,'',depois);acAdotar(d.progresso,d.progressoEm)}
+  else if(a==='usar-aparelho'&&acPend){const{d,depois}=acPend;delete CNT.c;acPend=null;acGuardar();acFechar();acHead();acEnviar(true);acAviso(`Você entrou como ${d.usuario.nome}. O progresso deste aparelho foi salvo na conta.`);if(depois)location.hash=depois.slice(1);else route()}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lov.hidden&&!(CNT&&CNT.c))acFechar()});
+
+function acAviso(m){let el=$('#atoast');if(!el){el=document.createElement('div');el.id='atoast';el.className='atoast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=m;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),4500)}
+
+// ----- Páginas: conta, ranking, perfil público e nova senha -----
+function vConta(){
+  if(!CNT)return `<section class="ph"><div class="wrap"><span class="lbl">Conta</span><h1>Sua conta</h1><p class="lede">Entre para salvar seu progresso nos jogos, no simulador e nas escalações, e para aparecer no ranking.</p></div></section>
+<div class="wrap sec"><div class="sbt"><button class="btn pri" data-ac="entrar">Entrar</button><button class="btn" data-ac="criar">Criar conta</button></div></div>`;
+  const u=CNT.u,g=S.g&&S.g.st||{},D=S.dj||{},fc=CM[S.fav];
+  return `<section class="ph"><div class="wrap"><span class="lbl">Sua conta</span><div class="acph">${uav(u.nome,S.fav,64)}<div><h1>${escH(u.nome)}</h1><p class="lede">${fc?`${crest(fc,22)} Torce para o ${fc.n} · `:''}Progresso salvo na conta${u.email?` · ${escH(u.email)}`:''}</p></div></div></div></section>
+<div class="wrap sec acp">
+<div class="kp ack"><div><b>${g.w||0}</b><span>Vitórias no Chute o Craque</span></div><div><b>${g.max||0}</b><span>Maior sequência de dias</span></div><div><b>${D.bn?djFmt(D.bn):'–'}</b><span>Melhor nota no Diretor</span></div><div><b>${D.n||0}</b><span>Janelas no Diretor</span></div></div>
+<div class="sbt"><a class="btn pri" href="#ranking">Ver o ranking</a><a class="btn" href="${acLinkT(u.nome)}">Meu perfil público</a></div>
+<div class="acg">
+<div class="acbox"><h3>Nome no ranking</h3><p class="note">Aparece no ranking e no seu perfil público.</p><form class="af" data-af="nome" novalidate><label class="vh" for="acnome">Nome</label><input id="acnome" name="nome" value="${escH(u.nome)}" minlength="3" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" required><small class="ahint">3 a 20 letras ou números, sem espaços. Pode usar _ e .</small><p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Salvar nome</button></form></div>
+<div class="acbox"><h3>${u.temSenha?'Trocar a senha':'Criar uma senha'}</h3><p class="note">${u.temSenha?'Ao trocar, os outros aparelhos saem da conta.':'Você entra pelo Google. Com uma senha, dá para entrar também pelo e-mail.'}</p><form class="af" data-af="senha" novalidate><input type="text" name="u" value="${escH(u.email||u.nome)}" autocomplete="username" hidden>${u.temSenha?campo('Senha atual','atual','password','current-password','maxlength="128"'):''}${campo('Senha nova','nova','password','new-password','maxlength="64"')}${pwl('nova')}<p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Salvar senha</button></form></div>
+</div>
+<div class="sbt"><button class="btn ghost" data-ac="sair">Sair da conta</button></div>
+<details class="acdel"><summary>Excluir minha conta</summary><form class="af" data-af="excluir" novalidate><p class="note">Apaga a conta, o progresso salvo nela e o seu lugar no ranking. Neste aparelho o progresso continua. Para confirmar, digite o seu nome: <b>${escH(u.nome)}</b></p><label class="vh" for="acdel">Seu nome</label><input id="acdel" name="confirmacao" autocomplete="off" autocapitalize="off" spellcheck="false" required><p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Excluir conta</button></form></details>
+</div>`;
+}
+var acRk=null;
+function vRanking(){
+  return `<section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl">Jogos · ranking dos torcedores</span><h1>Ranking</h1><p class="lede">Os melhores no Chute o Craque e no Diretor de Futebol, com o progresso salvo na conta de cada torcedor.</p>${CNT?'':'<div class="sbt" style="margin-top:18px"><button class="btn pri" data-ac="criar">Criar conta e entrar no ranking</button><button class="btn" data-ac="entrar">Já tenho conta</button></div>'}</div></section>
+<div class="wrap sec" id="rk"><p class="note">Carregando o ranking…</p></div>`;
+}
+async function desenharRanking(){
+  const el=$('#rk');if(!el)return;
+  try{if(!acRk||Date.now()-acRk.em>30000)acRk={d:await acApi('GET','/ranking'),em:Date.now()}}
+  catch(e){if($('#rk'))$('#rk').innerHTML=`<p class="note">${escH(e.message)}</p>`;return}
+  const d=acRk.d,eu=CNT&&CNT.u.nome.toLowerCase(),R2=$('#rk');if(!R2)return;
+  const quem=r=>`<td class="cl"><a class="rkn" href="${acLinkT(r.nome)}">${CM[r.fav]?crest(CM[r.fav],22):uav(r.nome,null,22)}<span>${escH(r.nome)}</span></a></td>`;
+  const lin=(r,i,cols)=>`<tr${eu&&r.nome.toLowerCase()===eu?' class="me"':''}><td class="ps">${i+1}</td>${quem(r)}${cols}</tr>`;
+  const vazio=t=>`<p class="note">${t}</p>`;
+  R2.innerHTML=`<div class="rkg">
+<div><div class="sh"><div><h2><span class="no">01</span>Chute o Craque</h2><p>Maior sequência de dias acertando o craque do dia.</p></div></div>
+${d.cs.length?`<div class="rkw"><table class="tbl rkt"><thead><tr><th>#</th><th>Torcedor</th><th title="Maior sequência de dias">Seq.</th><th>Vitórias</th><th title="Média de chutes por vitória">Chutes</th></tr></thead><tbody>${d.cs.map((r,i)=>lin(r,i,`<td><b>${r.max}</b></td><td>${r.vitorias}</td><td>${r.media==null?'–':String(r.media).replace('.',',')}</td>`)).join('')}</tbody></table></div>`:vazio('Ninguém no ranking ainda. Acerte o <a href="#jogo">Desafio do dia</a> e seja o primeiro.')}</div>
+<div><div class="sh"><div><h2><span class="no">02</span>Diretor de Futebol</h2><p>Melhor nota fechando a janela, depois mais dias no cargo.</p></div></div>
+${d.dj.length?`<div class="rkw"><table class="tbl rkt"><thead><tr><th>#</th><th>Torcedor</th><th>Nota</th><th title="Recorde de dias no cargo">Dias</th><th title="Janelas fechadas sem demissão">Fechadas</th></tr></thead><tbody>${d.dj.map((r,i)=>lin(r,i,`<td><b>${r.nota?djFmt(r.nota):'–'}</b></td><td>${r.dias}</td><td>${r.vitorias}</td>`)).join('')}</tbody></table></div>`:vazio('Ninguém no ranking ainda. Jogue o <a href="#diretor">Diretor de Futebol</a> e seja o primeiro.')}</div>
+</div><p class="note">O ranking é atualizado sempre que alguém com conta joga. Mostra os 50 primeiros de cada jogo.</p>`;
+}
+function vTorcedor(n){return `<div id="tcd"><section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><h1>${escH(n)}</h1></div></section><div class="wrap sec"><p class="note">Carregando…</p></div></div>`}
+async function desenharTorcedor(n){
+  let d;try{d=await acApi('GET','/torcedor/'+encodeURIComponent(n))}catch(e){const el=$('#tcd');if(el)el.querySelector('.sec').innerHTML=`<p class="note">${escH(e.message)}</p><a class="btn" href="#ranking">Ver o ranking</a>`;return}
+  const el=$('#tcd');if(!el)return;const c=CM[d.fav],dt=new Date(d.desde),pos=p=>p?`${p}º no ranking`:'Fora do ranking';
+  const mes=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][dt.getMonth()];
+  el.innerHTML=`<section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><div class="acph">${uav(d.nome,d.fav,64)}<div><h1>${escH(d.nome)}</h1><p class="lede">${c?`${crest(c,22)} Torce para o ${c.n} · `:''}No Radar desde ${mes}/${dt.getFullYear()}</p></div></div></div></section>
+<div class="wrap sec acp"><div class="rkg">
+<div class="acbox"><h3>Chute o Craque</h3><p class="note">${pos(d.cs.posicao)}</p><div class="kp"><div><b>${d.cs.max}</b><span>Maior sequência</span></div><div><b>${d.cs.vitorias}</b><span>Vitórias</span></div><div><b>${d.cs.media==null?'–':String(d.cs.media).replace('.',',')}</b><span>Chutes por vitória</span></div></div></div>
+<div class="acbox"><h3>Diretor de Futebol</h3><p class="note">${pos(d.dj.posicao)}</p><div class="kp"><div><b>${d.dj.nota?djFmt(d.dj.nota):'–'}</b><span>Melhor nota</span></div><div><b>${d.dj.dias}</b><span>Recorde de dias</span></div><div><b>${d.dj.vitorias}</b><span>Janelas fechadas</span></div><div><b>${d.dj.partidas}</b><span>Janelas jogadas</span></div></div></div>
+</div></div>`;
+}
+function vRedefinir(tk){
+  return `<section class="ph"><div class="wrap"><span class="lbl">Conta</span><h1>Criar senha nova</h1><p class="lede">Escolha a senha nova da sua conta. Depois disso, os outros aparelhos saem da conta.</p></div></section>
+<div class="wrap sec"><div class="acbox acnarrow"><form class="af" data-af="redefinir" data-tk="${escH(tk)}" novalidate><input type="text" name="u" autocomplete="username" hidden>${campo('Senha nova','senha','password','new-password','maxlength="64"')}${pwl('senha')}<p class="aerr" role="alert" hidden></p><button class="btn pri" type="submit">Salvar e entrar</button></form></div></div>`;
+}
+function acDepois(h){
+  acHead();
+  if(h==='ranking')desenharRanking();
+  else if(h.startsWith('torcedor-')){let n=h.slice(9);try{n=decodeURIComponent(n)}catch(e){}desenharTorcedor(n)}
+}
+const boot=d=>{if(d&&d.S)Object.assign(S,d.S);route();if(!S.fav&&!S.seen&&!/^#redefinir-/.test(location.hash))openPick();acConferir()};
 window.claude?.hot?.snapshot?.(()=>({S}));
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 }
