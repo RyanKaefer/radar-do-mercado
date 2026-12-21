@@ -8,7 +8,7 @@ import {createHash, randomBytes} from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import {SignJWT, jwtVerify} from 'jose';
 import {criarSenhas, FilaCheia} from './senhas.mjs';
-import {conexao} from './conexao.mjs';
+import {caminho, conexao} from './conexao.mjs';
 
 // ---------- Regras ----------
 
@@ -241,7 +241,7 @@ export function criarApp(o) {
   // ----- Rotas -----
 
   const rotas = {
-    'GET /saude': async ({req}) => ({ok: true, cloudflare: conexao(req, producao).cf, ...(radar ? {radar: radar.estado()} : {})}),
+    'GET /saude': async ({req}) => ({ok: true, cloudflare: conexao(req, producao).cf, caminho: caminho(req), ...(radar ? {radar: radar.estado()} : {})}),
 
     'GET /config': async () => ({google: googleClientId || null, email: !!enviarEmail}),
 

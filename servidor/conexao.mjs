@@ -45,3 +45,11 @@ export function conexao(req, producao) {
   }
   return {ip: agrupar(ip || req.socket.remoteAddress || '?'), cf: false};
 }
+
+// Temporário, para conferir o que o Railway entrega: só o tipo de cada endereço, nunca o endereço.
+export function caminho(req) {
+  const h = req.headers, visitante = limpo(h['cf-connecting-ip']);
+  const tipo = v => (v = limpo(v), !v ? '-' : doCloudflare(v) ? 'cloudflare' : v === visitante ? 'visitante' : isIP(v) ? 'outro' : 'nome');
+  return {real: tipo(h['x-real-ip']), xff: String(h['x-forwarded-for'] || '').split(',').map(tipo), cab: !!visitante, host: h.host, fhost: h['x-forwarded-host'],
+    nomes: Object.keys(h).filter(k => /^(cf-|x-|via|cdn-|forwarded|true-)/.test(k)).sort(), socket: tipo(req.socket.remoteAddress)};
+}
