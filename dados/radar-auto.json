@@ -1,5 +1,5 @@
 {
- "now": 1797831366415,
+ "now": 1797831704404,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -396,6 +396,168 @@
    "net": "Jornal",
    "c": "#c2410c",
    "url": "https://atarde.com.br/esportes"
+  },
+  "esporte.ig.com.br": {
+   "h": "esporte.ig.com.br",
+   "n": "iG Esporte",
+   "w": 30,
+   "role": "Portal nacional",
+   "net": "Portal",
+   "url": "https://esporte.ig.com.br/",
+   "c": "#be185d"
+  },
+  "noataque.com.br": {
+   "h": "noataque.com.br",
+   "n": "No Ataque",
+   "w": 30,
+   "role": "Portal esportivo de Minas",
+   "net": "Portal",
+   "url": "https://noataque.com.br/",
+   "c": "#15803d"
+  },
+  "portaldogremista.com.br": {
+   "h": "portaldogremista.com.br",
+   "n": "Portal do Gremista",
+   "w": 20,
+   "role": "Site de notícias do Grêmio",
+   "net": "Portal",
+   "url": "https://portaldogremista.com.br/",
+   "c": "#0891b2"
+  },
+  "tmc.com.br": {
+   "h": "tmc.com.br",
+   "n": "TMC",
+   "w": 30,
+   "role": "Portal de notícias",
+   "net": "Portal",
+   "url": "https://tmc.com.br/",
+   "c": "#6d28d9"
+  },
+  "zonamista.com.br": {
+   "h": "zonamista.com.br",
+   "n": "Zona Mista",
+   "w": 20,
+   "role": "Site de notícias do Grêmio e do Inter",
+   "net": "Portal",
+   "url": "https://zonamista.com.br/",
+   "c": "#c2410c"
+  },
+  "portaldopalestra.com.br": {
+   "h": "portaldopalestra.com.br",
+   "n": "Portal do Palestra",
+   "w": 20,
+   "role": "Site de notícias do Palmeiras",
+   "net": "Portal",
+   "url": "https://portaldopalestra.com.br/",
+   "c": "#0891b2"
+  },
+  "galaticosonline.com": {
+   "h": "galaticosonline.com",
+   "n": "Galáticos Online",
+   "w": 26,
+   "role": "Portal esportivo da Bahia",
+   "net": "Portal",
+   "url": "https://galaticosonline.com/",
+   "c": "#7c3aed"
+  },
+  "oglobo.globo.com": {
+   "h": "oglobo.globo.com",
+   "n": "O Globo",
+   "w": 36,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://oglobo.globo.com/",
+   "c": "#c2410c"
+  },
+  "n-tv.de": {
+   "h": "n-tv.de",
+   "n": "n-tv",
+   "w": 36,
+   "role": "Canal alemão de notícias",
+   "net": "Portal",
+   "url": "https://n-tv.de/",
+   "c": "#be185d"
+  },
+  "obairrista.news": {
+   "h": "obairrista.news",
+   "n": "O Bairrista",
+   "w": 26,
+   "role": "Portal de notícias do RS",
+   "net": "Portal",
+   "url": "https://obairrista.news/",
+   "c": "#15803d"
+  },
+  "fogaonet.com": {
+   "h": "fogaonet.com",
+   "n": "FogãoNET",
+   "w": 20,
+   "role": "Site de notícias do Botafogo",
+   "net": "Portal",
+   "url": "https://fogaonet.com/",
+   "c": "#b91c1c"
+  },
+  "canalflunews.com.br": {
+   "h": "canalflunews.com.br",
+   "n": "Canal Flu News",
+   "w": 20,
+   "role": "Site de notícias do Fluminense",
+   "net": "Portal",
+   "url": "https://canalflunews.com.br/",
+   "c": "#7c3aed"
+  },
+  "correio24horas.com.br": {
+   "h": "correio24horas.com.br",
+   "n": "Correio",
+   "w": 30,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://correio24horas.com.br/",
+   "c": "#1e40af"
+  },
+  "bnews.com.br": {
+   "h": "bnews.com.br",
+   "n": "BNews",
+   "w": 26,
+   "role": "Portal de notícias da Bahia",
+   "net": "Portal",
+   "url": "https://bnews.com.br/",
+   "c": "#b91c1c"
+  },
+  "futebolinterior.com.br": {
+   "h": "futebolinterior.com.br",
+   "n": "Futebol Interior",
+   "w": 30,
+   "role": "Portal esportivo",
+   "net": "Portal",
+   "url": "https://futebolinterior.com.br/",
+   "c": "#b91c1c"
+  },
+  "metro1.com.br": {
+   "h": "metro1.com.br",
+   "n": "Metro1",
+   "w": 26,
+   "role": "Portal de notícias da Bahia",
+   "net": "Portal",
+   "url": "https://metro1.com.br/",
+   "c": "#0891b2"
+  },
+  "spacemoney.com.br": {
+   "h": "spacemoney.com.br",
+   "n": "SpaceMoney",
+   "w": 20,
+   "role": "Portal de notícias",
+   "net": "Portal",
+   "url": "https://spacemoney.com.br/",
+   "c": "#be185d"
+  },
+  "sports.yahoo.com": {
+   "h": "sports.yahoo.com",
+   "n": "Yahoo Sports",
+   "w": 30,
+   "role": "Portal esportivo",
+   "net": "Portal",
+   "url": "https://sports.yahoo.com/",
+   "c": "#c2410c"
   }
  },
  "neg": [
@@ -489,25 +651,11 @@
      "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/04/em-fim-de-contrato-com-o-fluminense-ganso-admite-possibilidade-de-voltar-ao-santos-neymar-quer-conversar.ghtml"
     },
     {
-     "h": "jogada10.com.br",
-     "d": 1796854560000,
-     "st": 1,
-     "t": "Santos fez proposta por Paulo Henrique Ganso, do Fluminense.",
-     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2hZdkpsMmQtVTVTdDNTcUNpNk9Rb2NyVFZUZ1hkbktXX2dHZEFqYUQ2WVpaT0I3c1BPOVBGQVdkc2N1cFpINXh2RTJ5YmlVNGZMX1MweXhfeXhJeVF1dFhmbXN0eHhJWUg0UjNwUzFyR1JaMzNBaXRRWjJKYlM0dEtiMGp6UXRtTHpoYWE1YkMxaVhV0gGUAUFVX3lxTE1raFl2SmwyZC1VNVN0M1NxQ2k2T1FvY3JUVlRnWGRuS1dfZ0dkQWphRDZZWlpPQjdzUE85UEZBV2RzY3VwWkg1eHZFMnliaVU0ZkxfUzB5eF95eEl5UXV0WGZtc3R4eElZSDRSM3BTMXJHUlozM0FpdFFaMkpiUzR0S2IwanpRdG1MemhhYTViQzFpWFU?oc=5"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1796854560000,
-     "st": 1,
-     "t": "Santos fez proposta por Paulo Henrique Ganso, do Fluminense.",
-     "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQeUJCSng0eWlrTEhSYVpBbUhvakF5bllQaGd1UENCQUVkSkpnYlR0S2Y4M0NvempyNzJSb2FxdFZNNFBkS1dkOGppaVhMb09aYm1wOUREYXNfT3pzdWVWMDJCa0ZDWVo0TVVrNlRMZ3VjMG1qcHJmdmhGVEFUZ19rNFI3SWVmVEU0SFlOMGdhLWlxcGxWTUNsdjkwLXByZmdIOFBZUHladER1dzd2cl9VYm5tUU1OY1VrY1hqWEZHTlNoRHVudnVKenNtTjNPSVFFdjFuTlFZYXVyNFBsbEZvcmhJNlVUaFVQbkJMWnJIOGF1SnBfbjlyRw?oc=5"
-    },
-    {
      "h": "gazetaesportiva.com",
-     "d": 1797022135000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Paulo Henrique Ganso, do Fluminense.",
-     "u": "https://www.gazetaesportiva.com/times/fluminense/ganso-deixa-fluminense-e-pode-retornar-ao-santos-com-apoio-de-neymar/"
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Livre depois de deixar o Fluminense, Ganso é assunto no Santos. O diretor Alexandre Mattos evita falar do retorno.",
+     "u": "https://www.gazetaesportiva.com/times/santos/santos-mattos-mercado-da-bola-retorno-ganso/"
     }
    ]
   },
@@ -517,11 +665,11 @@
    "to": "Independiente (ARG)",
    "src": [
     {
-     "h": "ge.globo.com",
-     "d": 1796414501000,
-     "st": 1,
-     "t": "Independiente negocia a contratação de Memphis Depay, do Corinthians.",
-     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/04/aguero-revela-conversas-com-memphis-depay-do-corinthians-para-leva-lo-ao-independiente.ghtml"
+     "h": "uol.com.br",
+     "d": 1797260400000,
+     "st": 0,
+     "t": "Aliado de Agüero vence a eleição do Independiente, que sonha com Memphis Depay. Não há negociação aberta.",
+     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/14/aliado-aguero-vence-eleicao-clube-argentino-mirou-memphis-depay.ghtm"
     }
    ]
   },
@@ -592,6 +740,13 @@
      "st": 2,
      "t": "Napoli encaminha o acerto com André, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOVVtcG45Q2NvcnlHelphendtX25lbzFDeGxnZkhCR0tiQ1hzcGRXY3JVZnFaOFRTLXRmeGh5MC1lUlpSSnZ2ZDZiRVFjSThybzJZdVEtTDU1SWJma2ZsbFY4bEdUcFVPWWp4TWNEUWxma0FiYnUwWGlKMjljTFBKUkx4V1Q4OUdUZVBRd1F6NGVxRldRc0hsaXoxVTBvVEFROFo2eDJpODZ6TWRWLWY0aUdwWktxTngxSHlic3N4QVE0QQ?oc=5"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1797606000000,
+     "st": 2,
+     "t": "André tem acordo verbal com o Napoli. O Corinthians ainda discute a forma de pagamento.",
+     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17654630/andre-napoli-acordo-verbal-corinthians-ainda-tenta-reduzir-forma-pagamento-venda"
     }
    ]
   },
@@ -600,34 +755,6 @@
    "k": "mos",
    "to": "vas",
    "src": [
-    {
-     "h": "ge.globo.com",
-     "d": 1796489333000,
-     "st": 0,
-     "t": "Vasco tem interesse em Henry Mosquera, do Bragantino.",
-     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/05/vasco-tem-interesse-na-contratacao-de-mosquera-do-bragantino.ghtml"
-    },
-    {
-     "h": "boainformacao.com.br",
-     "d": 1796614140000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Henry Mosquera, do Bragantino. Valor citado: R$ 30 mi.",
-     "u": "https://boainformacao.com.br/2026/12/vasco-negocia-ate-r-30-milhoes-para-contratar-henry-mosquera-do-bragantino/"
-    },
-    {
-     "h": "vasconoticias.com.br",
-     "d": 1796663465000,
-     "st": 1,
-     "t": "Vasco fez proposta por Henry Mosquera, do Bragantino.",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORE1YVHJTUlhla3FwTDZlOTNvWTg4dTNyX0lETkF6OWh1VkphTUtLRkYtMnJsaFZ6RXdlNGZDVlBQMzFrWXFLV25ScWJlU3BhanUtMXhkYy05ZG9hcmVrYnp4VFRtckQwNGpXdHJLLW9sMDRIaVFtWjMzWHpqcVYwbFVSekRaa251c0JZSmVnX1RjWllmUUpPODJOdWhuR2Nw0gGgAUFVX3lxTE5ETVhUclNSWGVrcXBMNmU5M29ZODh1M3JfSUROQXo5aHVWSmFNS0tGRi0ycmxoVnpFd2U0ZkNWUFAzMWtZcUtXblJxYmVTcGFqdS0xeGRjLTlkb2FyZWtienhUVG1yRDA0ald0ckstb2wwNEhpUW1aMzNYempxVjBsVVJ6RFprbnVzQllKZWdfVGNaWWZRSk84Mk51aG5HY3A?oc=5"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1796692860000,
-     "st": 0,
-     "t": "Vasco tem interesse em Henry Mosquera, do Bragantino.",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYUtpeGljdXhNQ1F2YWtSRDZoWkxhaW9xNDdzUVU0cEU1SUtaVzZSQWgtaDdvcnd1WXlJNWR5Vjg4V2Zuc3ExSEZDc2xsTnFna3YydFZmLWJFa1hybWtYb2Y5WEdDMV9mb1UwZG5lR2E5dmZsaWY0aHJYTUFobGQ5STQxZTZvenZmOXNoN1FlTXBpTVgyRGNLMW5oQWFhcXhualk4TERwOGpuR2ZWdW9Tb1V4cWNzTWZGaDZnQVRmMjBWczlEU1BHZEdB?oc=5"
-    },
     {
      "h": "jogada10.com.br",
      "d": 1796916600000,
@@ -669,6 +796,20 @@
      "st": 2,
      "t": "Vasco encaminha o acerto com Henry Mosquera, do Bragantino.",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0FpREhTU0hYYUNfTUZJejhpOXdlLXIyU3NoQ1dTZXQ4X1AzNG1weDZoZ2RySEVOZVppcFN3NDRuOXJ0cTRrcHRVdVJkOUh2X1d4N0swQkJHT3ZPN1QzaGw3VGsyQjFoTzFPWUozOUFLYjU4Z3EwTElRV28xYXJvY0FUZWxBVHRnSk95ZjZMNnpHckQzazhOV21kUVlJeDZXX1E?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1797433200000,
+     "st": 2,
+     "t": "Vasco acerta a contratação de Henry Mosquera, do Bragantino.",
+     "u": "https://www.lance.com.br/vasco/vasco-acerta-contratacao-de-henry-mosquera-do-bragantino.html"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797433200000,
+     "st": 2,
+     "t": "Vasco acerta a compra de Mosquera. Falta o anúncio.",
+     "u": "https://odia.ig.com.br/esporte/vasco/2026/12/7332149-vasco-acerta-a-compra-de-mosquera-do-red-bull-bragantino.html"
     }
    ]
   },
@@ -739,6 +880,13 @@
      "st": 2,
      "t": "Vasco encaminha o acerto com Cuiabano, do Nottingham Forest.",
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/14/vasco-acerta-valores-com-clube-ingles-e-avanca-para-compra-de-cuiabano.ghtml"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1797346800000,
+     "st": 2,
+     "t": "Vasco está a detalhes de anunciar a compra de Cuiabano.",
+     "u": "https://placar.com.br/brasileirao/vasco-esta-a-detalhes-para-anunciar-compra-de-cuiabano-entenda-o-que-falta/"
     }
    ]
   },
@@ -753,48 +901,6 @@
      "st": 2,
      "t": "Novorizontino encaminha o acerto com Hereda, do CRB.",
      "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/04/novorizontino-encaminha-contratacao-do-lateral-direito-hereda-ex-crb.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "bgo>pal",
-   "k": "bgo",
-   "to": "pal",
-   "src": [
-    {
-     "h": "jogada10.com.br",
-     "d": 1796380140000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Bruno Gomes, do Internacional.",
-     "u": "https://jogada10.com.br/palmeiras-monitora-bruno-gomes-do-inter-para-reforcar-elenco-em-2027/"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797004497000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Bruno Gomes, do Internacional.",
-     "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTHFkbmxKbGJueWJMYmJRai1mdUVfT0JRakY2Y3pUUHFDYVpvcUk4VmtuZUs2c2tMeW9nSWhMbzdWZm9wZVpXS3ExT3dubXNhckFVa0JnMGI3WWgxcVJGdlprSTlfQjVodnY4TE9rUURkbVJkcnMyZUZOV19WWnp6QVJWUGphdXVrcjBrNm9zMkVnOGNKRGFfQUtlQkFReXBNNklDQlJYVmV4OE9tdDF5d19EcmlaWnF0X2RwdTE4Z3NHLW9qZ1lMa3J2RnZZZ3c1TnJVLTdNRE1yZGt0ajM5UDRwNWtwZEs0QkY3RFdmTEtNY09lTGNvT21LdFc5bkZIS0E?oc=5"
-    },
-    {
-     "h": "espn.com.br",
-     "d": 1797601712000,
-     "st": 1,
-     "t": "Palmeiras fez proposta por Bruno Gomes, do Internacional.",
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOblh2bUhTc1FDZkQ4dTBrR1piOXAydUozUkJYVHhiVWNram01UVZjbWNmRm40UTROVUV4b2VOQVhyZlpFNFVmTldnTGtZQl96QWtJYzZXUThmMy14WFN5VGJaZHZzS09DZVJ0Y0ZySUJJeGtYR3B0d2VmOHd1NWRhbHZkWkFRdU10LVg0ODRPRGRPWllJUVpEaEFtODVsSVd6VUdEV3Y0ZzE1MWczQ2J3eFFNdzcwdlJLZ2N2ZVp3Q1lsRGhna25zS0xEUmF3cEJHUjJzQ3FPaTFia2dYMzc4?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "kjo>Bayern de Munique (ALE)",
-   "k": "kjo",
-   "to": "Bayern de Munique (ALE)",
-   "src": [
-    {
-     "h": "uol.com.br",
-     "d": 1796464740000,
-     "st": 0,
-     "t": "Bayern de Munique tem interesse em Kaio Jorge, do Cruzeiro.",
-     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/05/jornal-bayern-de-munique-tem-interesse-em-kaio-jorge-do-cruzeiro.ghtm"
     }
    ]
   },
@@ -837,6 +943,13 @@
      "st": 0,
      "t": "Palmeiras tem interesse em David Neres, do Napoli.",
      "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM1N4SlpaQmhjeFRuSU42eFJNRlk3X25JTGcwZElrNTRZZ3Vxa0tiQ2gzZ0FITEZQZkdLQVFGQmlCMUxNbFRKQW5KdTliaVhiYWFna0k5bFZCQ0wtb3V5SXMtNXJFZERXVFRxSTlqS0RWb3o0OXp3eWYwbkF3TlNaZURzUWxZdEduWlFNSXNIZG1FMXJFY3J1dFFSaEtDclhaYWtUeHl1VHJOOFB2X3hIalhBcnJoRHZUTlZSNFNMc1kwRWNmc3NUYTFCa1I2SzU1OHNmZm5ab1pyZjczdGNvbmwzZjVMRUtPWS1BbVVrY2hxT285VkxDaVJB?oc=5"
+    },
+    {
+     "h": "portaldopalestra.com.br",
+     "d": 1797692400000,
+     "st": 1,
+     "t": "Napoli libera a saída de David Neres, e o agente negocia com o Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFc2dWtPRkNjNUtYM3VXM0lUdWV0bWVjQUt6blNUc2pxSU5kRDBnU3EyOUwydmdEMWN3bXdveHN5a3plTmhTQlJXQnNMaUlZRGNyekhuZGhCZi1Xa01YVGN4bVBxcGpCVnJzdkRxNVpWbUxzT2RLMWJWSGlGYXREUW9CdVFoLUhDNlNUaVFxZVptd0JGRmVBUkxsS2xFSnFBcl9LSw?oc=5"
     }
    ]
   },
@@ -872,46 +985,13 @@
      "st": 1,
      "t": "Juventude negocia a contratação de Thiaguinho, do CRB.",
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGF0ZEI5cnN3anMwbFIyeWpKb2FVQkhFOWxCb2dPSUxqbXVCUVFiVUgzdkRRaFNuaV9YUnk5ZXgwazlXVlQ3S0ttZ1NOM0dpelBxZFFuMkJoanByajJCUXh2VlJDYkc1VXkwc3VUVmQ1TEkzbDVXLTl5dTMtcTRPS1hsUEwwWWlTMlNnM09NeHR1VnpkX1JJUHc4VXVWYjJSQm85cTF3RGlaeEpiTDVUSkdfUFBxMlcyN0FmT1ZUaG5BZ9IBvAFBVV95cUxOd21kNmRUenltX3JEN1VBX0VpNlBzUW5fTGhmVGhaSEl5OHN0ZW5OdkdjLXV2dzgtc0R2RTBseFhuMlZHWjlLR2ptSUk1QUswbmc5Vm43TnlJQ3dfczlhdlVJa25mMmF0UDdPRThZTlBEbWgzS0lFbzRiZTdQMEhoblFBY1lScjdsUzY2RUlEbDIyNDh3YVU5YXNBaGhOa045by1fWHlucURTd1lzTVFrMm55TlJOaTNOeDNWaw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "ara>bah",
-   "k": "ara",
-   "to": "bah",
-   "novo": {
-    "p": "Luiz Araújo",
-    "pos": "Atacante",
-    "fr": "fla",
-    "to": "bah"
-   },
-   "src": [
+    },
     {
-     "h": "ge.globo.com",
-     "d": 1796517065000,
-     "st": 0,
-     "t": "Bahia tem interesse em Luiz Araújo, do Flamengo.",
-     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/05/bahia-demonstra-interesse-em-luiz-araujo-do-flamengo-e-avalia-investida-para-contratacao.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "jac>vas",
-   "k": "jac",
-   "to": "vas",
-   "novo": {
-    "p": "Jacy",
-    "pos": "Defensor",
-    "fr": "cfc",
-    "to": "vas"
-   },
-   "src": [
-    {
-     "h": "uol.com.br",
-     "d": 1796614800000,
-     "st": 0,
-     "t": "Vasco tem interesse em Jacy, do Coritiba.",
-     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/07/jacy-futuro.ghtm"
+     "h": "radiocaxias.com.br",
+     "d": 1797778800000,
+     "st": 3,
+     "t": "Thiaguinho chega a Caxias do Sul e assina por três anos com o Juventude.",
+     "u": "https://www.radiocaxias.com.br/mais-dois-atletas-chegam-ao-alfredo-jaconi-e-reforcam-o-setor-ofensivo-do-juventude/"
     }
    ]
   },
@@ -921,32 +1001,11 @@
    "to": "san",
    "novo": {
     "p": "Jacy",
-    "pos": "Defensor",
+    "pos": "Zagueiro",
     "fr": "cfc",
     "to": "san"
    },
    "src": [
-    {
-     "h": "espn.com.br",
-     "d": 1796660551000,
-     "st": 0,
-     "t": "Santos tem interesse em Jacy, do Coritiba.",
-     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NMnM5MHdnODBnN2JsbHRrM0s3Q09SRU5GVlU1OEpVdE9MTFFBcjJYbFQyclpXaVBnUl85Mm5yQVg4aU00a1RQRmJZQWpyd0pJS09UaVBYbFVEanp0?oc=5"
-    },
-    {
-     "h": "ge.globo.com",
-     "d": 1796662093000,
-     "st": 0,
-     "t": "Santos tem interesse em Jacy, do Coritiba.",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0VWTXpVc1FvY2JRSVl1NzNhcGpmbFU3bkxtMW1kV25DNjhORVRNTEU3OVEzX3ZjcXk1a01neHEtSTljR3R6Z3VoRTVBVnJjTkJtZUFzMjNEdUVNeld3S2JRY21nRzN0eWxNa0ZFNWx5czh3NVlJYk83TkVBOGQtLXMteUZReFVjVFNzRXdpU1VyelNuQTN0WTdxSTFqcnZ0RzByY1pOeTFqVThiQVQyRnhOVmVtanZJRFgzdk9USHpNRTFaNjhveDZR0gHYAUFVX3lxTE0tWDJCUUdURTJhT1UzSFV2SHZ2YzB0ZjhYRWNQbmlWSFJoMlgzSGFpOThNUzlLelJGc0NYaUJMM25KLWtLdlRyNERLMXpzcVdkMGk4dm03blNhY2tMUFN2ODdKZkx4UUE3empxelppY3JzVDNiSjZKT2d6WHBtcDRHc0FSRGl5N05VZHduMWd0VDM3ZGYwdkxXV05RMnVsZ3E2ZklBQ1o5clRBWExMeFZyS0pGNlNnUVRDYVFkVWQ3bmR4WU5zYlFUNFBoYTE3X0EwMTM0aWRFWg?oc=5"
-    },
-    {
-     "h": "uol.com.br",
-     "d": 1797467340000,
-     "st": 0,
-     "t": "Santos tem interesse em Jacy, do Coritiba.",
-     "u": "https://www.uol.com.br/esporte/colunas/bruno-lima/2026/12/17/coritiba-nao-tem-planos-de-negociar-jacy-com-o-santos-e-avalia-valorizacao.htm"
-    },
     {
      "h": "umdoisesportes.com.br",
      "d": 1797791688000,
@@ -960,26 +1019,13 @@
      "st": 1,
      "t": "Santos fez proposta por Jacy, do Coritiba. Valor citado: R$ 16 mi.",
      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTIyRWVtem93aTZxd2N5R2dQcS1ZY2JVRVFjc1pia043ckR5Sm1hMHpGWlBlT3kxZG83a0E4Rmxzd3pjNlpONWhCLU0zT2FUVnNXVzZIQk9RMVZMRzVMWGZKbzRraVdpa2dxeGQyMmUyN1dmS29BZHA3cTV3X1ZsazRhTE4tcVlXUnBFR2c5QU1WbWVzRzVYRll5VFFOanJOakF6dTNYX1I0NmR0NFMyN1NYN2lPLTZSUGhkTjNaRnhIanduR0FzdXdLTdIB0AFBVV95cUxQRlltVk9iLWNVWXliOWZpcndQbzh2YVhqZVFnWE5KcHJnUEFkZ2ViSmJ0UTlBc2NuNDZBcUF5ZjVWSV9PVUhtNzlSWmluMmQ2a2FMa2toS0lxQ3A5RFVYYzFxMVQtNVVYZTlYOTlNOF9SWnRqZnh5enlBYmlTSjlsRV9jRkZZZXFSelZCcFVmX05VV2Y3QlAwRDVSRzhCVW1HWFRXLXNOX1FMVjlyZGExN2hkMDFTNVp1aXpsWDZhMEVLcEVReUUzcFNtZ3JoMmst?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "crr>vas",
-   "k": "crr",
-   "to": "vas",
-   "novo": {
-    "p": "André Carrillo",
-    "pos": "Atacante",
-    "fr": "cor",
-    "to": "vas"
-   },
-   "src": [
+    },
     {
-     "h": "lance.com.br",
-     "d": 1796667714000,
-     "st": 0,
-     "t": "Vasco tem interesse em André Carrillo, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYl91UEZMckRDa2YyTjZ1WnkzdEptM2VhT1p0d0h4WU5UYmFycmpXNk5fUktpZEcxZG01NjIySE1DTC1MN0s0Ui1rMnlFbjEzNTVPY2NLdEFEaWlKajlfb2NsTHo4NHpvMzduMlUtY2puS2JYb09pN2dUMFVUbGdJX3NmQ0FPMjNrMXd6ZmZGN0c2dGVKSml4WGQ4S0psSkpLRlNPbWk3Ukk0dkNTY3RFRFJHWU8?oc=5"
+     "h": "ge.globo.com",
+     "d": 1797778800000,
+     "st": 1,
+     "t": "Santos sinaliza oferta por Jacy, e o Coritiba trabalha para manter o zagueiro.",
+     "u": "https://ge.globo.com/pr/blogs/blog-da-nadja/post/2026/12/20/coritiba-abre-conversa-com-santos-que-sinaliza-oferta-milionaria-para-ter-jacy-veja-o-valor-da-negociacao.ghtml"
     }
    ]
   },
@@ -989,74 +1035,18 @@
    "to": "vas",
    "src": [
     {
-     "h": "gazetaesportiva.com",
-     "d": 1796753488000,
+     "h": "placar.com.br",
+     "d": 1797260400000,
+     "st": 1,
+     "t": "Vasco segue em conversas por Kaio César, do Corinthians.",
+     "u": "https://placar.com.br/mercado-da-bola/vasco-avanca-por-mosquera-e-negocia-com-kaio-cesar/"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1797346800000,
      "st": 0,
-     "t": "Vasco tem interesse em Kaio César, do Corinthians.",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/vasco-kaio-cesar-corinthians-permanencia-al-hilal/"
-    },
-    {
-     "h": "br.bolavip.com",
-     "d": 1796740687000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMkpwOUdsYmZjTmR3d0ZXX2RkaGktX21NajJ0R3pGRkNDOW9rZDZEV0hVME9nYTR2S3RhZEdLZUlUUXZlTXpZLVFVVHo4SlJVS1FGOHRzZFR3SklsZGcyTjFnTThxZDA5?oc=5"
-    },
-    {
-     "h": "espn.com.br",
-     "d": 1796743320000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMTVtRmV4TXRLSWUyV1h6RWlIYU5aWVB5YV9GZDRhbGpHeWNpQ1lPbWk2ZEhCQ0JYdmFPZ1lxbGMzVnF3NnEyeXJCcjJ0bnVHT3Nlc19xcFpnY3JfVzhWSVctY2otdEV4QzY5elJ0T1poUW9venZpZkp3dUpBYmVzVDVuNDM0NS1iTzljcVZzZ1pqN3Z2UWdBc2lwQXNORkRXUXVDVlA3a0xnSmhKTTVRVmhWZENYYm5JWmNnb0JzblluMjI3Z3JRNFZuYWU5RUhBSXNVZDNZUzhyOXh4SjJMRVFyMA?oc=5"
-    },
-    {
-     "h": "cnnbrasil.com.br",
-     "d": 1796750231000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObFY4MFViSzl0VUVSREZ2SThHeDJsQWkzQWhseXdnWVl6WnNiVXhwX0Nmd3dlbHhqdFFfclVjT25Cd2NxandobUtHZFc0aXNUMG1WWmhuV2pCSDZnd2pDWjU4eG1zVGJZT0dZSGtXT0Q1MWVmSFd4cWZwWkc2bXYxUmotN2huc3pEYmhZSHA5MXd0X1JHeXlqNlJMaktjQzAwZjlrOUhVa3g0c2VGWUZMaGhQV2JQZXVvQTdXOXhkNVhac29ub2ozRG9n?oc=5"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1796754420000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOHFFbE96bmN0TlNZM0M4QjhRRkl6bnVrbGNac0tfSm5CRl9CVjNBNmh4bVNJdXRoSE5wQTZIelEtcy1mcVh3OGNpWVdxTGRmdXV0X2RUV2pnU3VNZnFRcVM2cmp5aTRtWTJNVGxBdWprdnFNcjJnT1B3T3Y1cVJ3Mm1iOE91Um5BYVVoTjQ3ZnByLWdpeXJCYnB2NVFZdllpejBLVWIxVjFiM3NBQ1dTVQ?oc=5"
-    },
-    {
-     "h": "jogada10.com.br",
-     "d": 1796746311000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRnp4WUJlMTB4VG42Mk5DYU5FZm9tTDVWVXBka1lhRk94NGZjdnR2SF8tb0s5S2wwZlhKVGJNNWNNU0h4dWpQamFTZ1QxZENWNG16ZVRZMHNhOWUtRkZfMkJxVDBIWnZVY3ZVbE45NlpjX2VNNW1zanFydjBHdUY5NldETGp4Z9IBiwFBVV95cUxPYUxFUGhNOWZpSGhkYUFhcTYyQXRoVkVsa2RJdXg0d21tdjJlYlRkYXVEcHJLX1R5X00xTnJFTFlrT0EzYnlLREdIZ0YxNjU0YWp5b0l6YUFONlY2c3dMQW4xQlJpVU5Zb05DRi1fSHlsUi1xUUtnNGRseU5qMG50Y3lKYWZ4V2FaODRR?oc=5"
-    },
-    {
-     "h": "nsctotal.com.br",
-     "d": 1796839255000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWVcwamNvNGRZQUxrLUpzVm84SjRIQ3JoUHVQR2d5MjRNM1NGbkw3Mm4xeFJUczNXMHdheHRXd3Z3SW03WUxSSVpuWXhtX0FwTk9Wa1JrNmhEOG94UlpZQXB3Q0x6eGVrUnlZNE54ZjA0d3o4OFBtRHIxUjN0cG01NEVSaElkcjdadkRZRm5SY3l1S2htSldlRWstQm1QdE1KdTc5cUp0cEhoUzhHUE5ySGE4dW91OGU5ZTdFbHREQTFMSVkzNTZ0Q1VMWmM0Qlp6WHhFQlB2YUpLVEVyTHpZamhfSmJoQQ?oc=5"
-    },
-    {
-     "h": "eotimedopovo.com.br",
-     "d": 1796845549000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1dlVU56SllrRXRwaHRJRmNnV040dy15M2xuN2llM3dURWg3emZ1UlNYQnJzY04xUW56dGtGVWpRTko3c1F5OUdSNmM2OUJUWk5rT1JLWEVfQ0ZoX3VrUXlzTjJMT1M2ZDl0aS1VdXRnWjNvcUNreUhwMkZnSURnLURPRnFILVdjdFU3YjM2aw?oc=5"
-    },
-    {
-     "h": "vasconoticias.com.br",
-     "d": 1796850631000,
-     "st": 1,
-     "t": "Vasco fez proposta por Kaio César, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb29LVmtRaWxxZ3lMRE4taS04bkVEemZUTFJGMHJENlZVajR2QzJrWTJhbk9NZmJQOVpBOUdpbG80Mm5PY2ZmZEtIUEw1X2RPQ0dWcXZSNnFTQUx1bGZ5NEFzVWd1cmFYQUhqVUpmV3hBZEJvQWV6VFYyRjNVVEx1VjAxdllRRGRJTmJacFdBemc0Nk9zdzRMOGhpanVXajNRNUHSAacBQVVfeXFMT0gzWHE4aHZ3TXdPbGJHOVhvRS1lSVo5V2M5LXl4N3hkQmM3c0dLbVNDd3Q0UEdrSWdmbEtadzZiamJtVmpVbzZNdEFSajRvQlVIWHpDbnFzcTJwUDJIRXVSUXlpX2ZpRkFPcGUyN2Z6Y2JpV1R4Yks5bkFqbFdUNnlaQ0d0RTZTTU5ValB6Q0RHN3hLVWxTQm1QbmtCRHFLOHVtbHBibms?oc=5"
-    },
-    {
-     "h": "lance.com.br",
-     "d": 1796853720000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Kaio César, do Corinthians. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2lvQXhKanRENDRudGFxRWVSNDhEUHNKU2FYTnFyeldaX1NGalpsX3k3bXNMX3ZwaE5ybVhETWxORXRtUEkzZmd1STBGYnlkd2xlMm9ZX3h6WEpHdGJ4SmxMQ0pGZWs5M0FtQWp6RzB6aHFyVEJGaTdIbFFDaUw4LVFZMlQwNUczRzQ3QkZPbnBlZE5kcHJzZHZkaUI0a1p2YVctZ3M4SHg?oc=5"
+     "t": "Empresário de Kaio César nega acordo com o Vasco e prefere levar o jogador para a Europa.",
+     "u": "https://www.tupi.fm/esportes/vasco-da-gama/vasco-kaio-cesar-empresario-descarta-europa/"
     }
    ]
   },
@@ -1110,80 +1100,6 @@
    ]
   },
   {
-   "id": "lim>flu",
-   "k": "lim",
-   "to": "flu",
-   "novo": {
-    "p": "Lima",
-    "pos": "Meio-campista",
-    "fr": "san",
-    "to": "flu"
-   },
-   "src": [
-    {
-     "h": "ge.globo.com",
-     "d": 1796761865000,
-     "st": 1,
-     "t": "Fluminense negocia a contratação de Lima, do Santos.",
-     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/08/santos-nao-exerce-opcao-de-compra-e-lima-deve-se-reapresentar-ao-fluminense.ghtml"
-    }
-   ]
-  },
-  {
-   "id": "yur>san",
-   "k": "yur",
-   "to": "san",
-   "novo": {
-    "p": "Yuri Alberto",
-    "pos": "Atacante",
-    "fr": "cor",
-    "to": "san"
-   },
-   "src": [
-    {
-     "h": "gazetaesportiva.com",
-     "d": 1796766847000,
-     "st": 0,
-     "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
-     "u": "https://www.gazetaesportiva.com/times/corinthians/yuri-alberto-oferecido-santos-rescisao-corinthians/"
-    },
-    {
-     "h": "jogada10.com.br",
-     "d": 1796770753000,
-     "st": 0,
-     "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVHNHZjRTTFoxV08zNHZweGJwRkJqTUc1cFlxbF85MDMta3Z6by1zYmY2RlE3Z2NUN2hUb19TOVVIRU5CLXpYbVRoczdjcnJsRTdYTkh2VU5GOVhLQXNJaU4wS2JjMzBsUUZtMDVrampaemlxM1ZBZ3RGVDJHcXJJNTN0NWE3V3IweE5PRjZiLUZLSjlHbkQyR0VRQmZveGRy0gGmAUFVX3lxTFBPTHlSbFhJay1rUkFNZE1iaHdnVVZGZ3pzeFpjbEtRcG1EQnoxN3JDdWVHV1ZQVXhwZGIycjBZM2tlMzBLS2xibGdCMEVpeXFtRU41Z1ZObTFGMFpuVHExZFVvenVlOUtXa05pNW9lYTF0QXFyM1Y5LXBQenJQaTY2Q1ZtZUlWb1IyVE93eGNHdUJtY2RHMjdvQmZGMjZ4ams0LVFyLXc?oc=5"
-    },
-    {
-     "h": "lance.com.br",
-     "d": 1796841556000,
-     "st": 0,
-     "t": "Santos tem interesse em Yuri Alberto, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbGhwbEZ4dTF6aG5BWldSbU9XTjhBOUJ6a0huUV95MzFoZXo4bEgtZXBtMkZGUGVxcHFoSldsWG4zdWNhUHNmZlFaRUhFV1dNYnpTUzVJbldvUGtzWG5WYVpZdXdzTWdMbWE2Ym1MS0pEQ3M2eUFYUzdETml0eXoxV3lQYTRXN1B1MnBLQjh1a2JDeS1yTTVQSVZyQkp4U01UZ3A1dmRhRFdJSEhZUkM4cjJEX3UwWHpt?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "piq>fla",
-   "k": "piq",
-   "to": "fla",
-   "novo": {
-    "p": "Piquerez",
-    "pos": "Volante",
-    "fr": "pal",
-    "to": "fla"
-   },
-   "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1796739060000,
-     "st": 0,
-     "t": "Flamengo tem interesse em Piquerez, do Palmeiras.",
-     "u": "https://www.terra.com.br/esportes/palmeiras/volante-rival-na-mira-salario-milionario-de-piquerez-revelado-e-provocacao-ao-flamengo-as-ultimas-noticias-do-palmeiras,a61256bcee933a921f3765c25082f5f1ujmy3lot.html"
-    }
-   ]
-  },
-  {
    "id": "amu>vas",
    "k": "amu",
    "to": "vas",
@@ -1195,59 +1111,18 @@
    },
    "src": [
     {
-     "h": "br.bolavip.com",
-     "d": 1796743434000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Amuzu, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GemRta1F3dGRsTGRpVllwRnBPOEQybVZQckZOMEpBR3U4SGxSRmx6R0s5WndxSTlycWZ4cHVFU3EzT2dLczhUdktxVW1MRmZOZGwwVDRZWTdMSlFueU8xOUFBRTgydGxJaFpzMllHQmI4Q3JiNXhFX3RTUEFwQQ?oc=5"
-    },
-    {
-     "h": "vasconoticias.com.br",
-     "d": 1796747601000,
-     "st": 1,
-     "t": "Vasco fez proposta por Amuzu, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1M1UkJZUEd6a1lXeGFSYWRYU2taUlBIRnZUN205eW8tVkpsN2YwSUFHSW5zWUl6ZldCOGY0YTV2MHA3T3FHNG54dkE0aEgzN24teDRzWV9Oeko3MXZwNlIxX1FWZDhoNDNjTzlzY056Nk4tRkZmMWJZeEs0QklfYjg1RUtvUU9RYjlGQkVEUW80ZHlOQVl1b3JqOUlKal9yMi01RnhCRdIBrAFBVV95cUxObzVwdEhFYlhZbVk3Zmtma3JQWnFJVGJ0RVJDcWF1di1jbHFYZFdta1ZMVV9FTXozc184VnFNY3pBWHJqREExeExFYWY4cUM2RzZzci1mWkFkeXJ0eDVoZ2tpblBnNDk0MHpWenZVV1A3N0FCbU1XbzExcEhtaUZxWjdHNmJDRlc4Mk9tWm5CTnZNQ2RaT205QzJZcVpqUGZWcVZYMzlKZXM0SF94?oc=5"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1796754060000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Amuzu, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMXdIbmZCbXVDLWFDN0dqVEYyREhRZ1NsMkJZZVVhdFE4Nng1S1FBbnROODRMcVNRTG02aDBNYk5acVhFNVdQSGpFaE04UVdhelRYTUh6WmxmaXduLTZjU3FFejREWWl4ZnBDaHM2bDJGZGhGeU5hOGZIcGZTcHVpQ241aWhMVDZ0NXVudmxtc1dkMnotbTNLUHRubVVRSTE4MFdObnE3QkhuWmxSVzYzbmNCNndYeHdQblhTTF9ac3lzQUN3cWNLSGJhdlY4RXFuSTNlcFlLTmphLWVmanI3MzNPSUZJMERfMWVGak5idlZDUElJY2dXY3N4eDZfZmszT2pjeE1XZDBtUQ?oc=5"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1796960760000,
-     "st": 1,
-     "t": "Vasco fez proposta por Amuzu, do Grêmio. Valor citado: R$ 650 mil.",
-     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMU13WHM1UTZkMElLaVpmZ184MFhkNDZPbHhISVNNX3llLVB0eTdwYTVzekJvcXBHRFk4MXpScUJ1aTN6T2FSeW10a3h0LWthNXctV2tQMTJiZ3JBYkdSeXYxUmdYU1FmTVQtOEtKMEt4WE1RV1BaUXNOblljQTFNT3VudzdBemd3LTZfREhscVdZS3FuV0xocmhBTWYwV1ZucVd4TlRfNW4yYkRDamFXUDQ4MFJBdEhJdkx4R2dkdEpueGg2?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "lya>vas",
-   "k": "lya",
-   "to": "vas",
-   "novo": {
-    "p": "Lyanco",
-    "pos": "Defensor",
-    "fr": "cam",
-    "to": "vas"
-   },
-   "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1796814660000,
+     "h": "noataque.com.br",
+     "d": 1797692400000,
      "st": 0,
-     "t": "Vasco tem interesse em Lyanco, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3NpR2s3bmFxeDcxNWp2RTVQZ201U3RhQnUtM3JOWGMzaV92TjJnN2M4WEx0WDhvY250OTk1ZEd5MXkyV0FuVlZleUlLQjlBWGtwN2VRRDFkc0FaSUczOGo2OEhBTjE4QnFSRktudHg2SVEtSnNoeFBZRy1XN3BleGtIaV84RWkybHZWaFdNLXF4NWFDQnl4MzYtbmNhZkV5dnVJaFhWcFVtVk5hZmRHNzZTRmRINndjd2hrWXFCTmxUbFFCaHA0elhJQUVSMHRZUEJtNjdIMURKcXlNdUVINzJGLTNLTnM3VzZZZGFR?oc=5"
+     "t": "Amuzu diz que está longe de renovar com o Grêmio e confirma contato do Vasco.",
+     "u": "https://noataque.com.br/noticia/2026/12/19/amuzu-do-gremio-revela-contato-do-cruzeiro-e-de-outros-dois-clubes/"
     },
     {
-     "h": "netvasco.com.br",
-     "d": 1796833980000,
+     "h": "portaldogremista.com.br",
+     "d": 1797692400000,
      "st": 0,
-     "t": "Vasco tem interesse em Lyanco, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRVlpOFMycHZBZTJpQTYxbFBIYXctTzN1dVNYRmNBTXF6NzBHWGVQX2ZERHB1WG5XWm9GRlE0QTFzVlN5SjZqSkFjWDR3TFI0d3c1SXM0TERWZGJkSElGX2FYbmNPWDFnZkpqSF8wNzJnV0VEekhaWmZmNDZNaTl0R1J1Q3VmbXhrSkljQjdvd2FZdEZ3WXlGSHgxNA?oc=5"
+     "t": "Amuzu revela sondagens de Vasco, Athletico e Cruzeiro.",
+     "u": "https://portaldogremista.com.br/amuzu-renovacao-gremio-distante-cruzeiro-vasco-athletico/"
     }
    ]
   },
@@ -1335,81 +1210,6 @@
    ]
   },
   {
-   "id": "dud>vno",
-   "k": "dud",
-   "to": "vno",
-   "novo": {
-    "p": "Dudu",
-    "pos": "Atacante",
-    "fr": "cam",
-    "to": "vno"
-   },
-   "src": [
-    {
-     "h": "ge.globo.com",
-     "d": 1796828635000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaVhGMndjSkpQM1RpRkotU19BT2dIeHFUZkJIbUl2eFIyUDVrb2pqN1NoZTc3aGJEaEF2THpfMEx6V3YwUzh0NUs3cnNfNkpYLW1IU2JfTlRfd3FSeTRFZTlPTFBESmNLT3E4aDZkeTRsRnYwNmVCZklHR0RKcUVsNDBhSEY5ZzZ6Z3Z0QmNpWDVSaWwtTE5NdWY0QktvZ0F1VDh2c2lzMzFjMkxwNkpVQmtFWVprcEFvX0ZZaHV5RmVqLUd5ZEFpaWV6UmZvTFpmeDhwRkM2SzhhdkprT0phVTV3MW3SAfMBQVVfeXFMTThxNWIzajFaemdoXy03SG1QMVZEVU9vOFVzNWRUUE5QRTVkUlRZRGR6cS1CdkNwZzBySGlCenc1MjZaNUloYUxfal8zV2Q3NUwxM1o5cGhiSms2SjZmTWhsenpNY0dJMmxDUWdkYi1WbEdmSkV5bWVPWlhHMS12eGFDNGpHNEplMWw1bWR3akFVQk5PZUgxWmtUZGhSY2JocXI3TDVCWWl3aEFqQzd2LUdJYlVyazBlcDQtakNYYWRiX0RZdFBrazVEV3V2R1dzSG1CWUU2RkFPY0J5UXowWGhXTmw0a3J6Mk92MFhsdjRnVzVB?oc=5"
-    },
-    {
-     "h": "tupi.fm",
-     "d": 1796804400000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
-     "u": "https://www.tupi.fm/esportes/vila-nova-tenta-contratar-dudu-atletico-mg/"
-    },
-    {
-     "h": "otempo.com.br",
-     "d": 1796828336000,
-     "st": 1,
-     "t": "Vila Nova negocia a contratação de Dudu, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWHJpYUtydUo3eXRXVjhPbFQyNjNmWjJKbzF6RU9oX2JBYVB6MmhvYVloQ0s0cDZ0ZEZjR21uS0pmRG9yWU1MdXpQTFFham9MdG5YbWl1T2Q3dC0zcWVhS3ViaTNDNXk0dnVGLWM1NGd4QnVqeGVyU2w5VTBENVRpbnhmV3VNdllHNkdjTWE4VnJ2R0hNNC1sYVJGVTZ0a0JUdUpNVU1GSm85dDkxeGdYR0g3cXVFa0xia1d5enJNUURZdjlBcS04U1FWVEVzT2dQbzl1RFRkTmlrVWl3?oc=5"
-    },
-    {
-     "h": "maisgoias.com.br",
-     "d": 1796846863000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Dudu, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd3VhOHNTVWdBcTVmSWxDY0hiWGpBVndmT3ltM2pUWk1qQm40eDZobFVzVXZSTGlBb0Y4U3BUbFUtZmctZzJOT09SYldSUG5wVm5zN09Lc0ZRbTVPc2FhM2dGeks1SFpFV0VqSEpPclJsUXVJOXB1YV9lWVd4UmNScmg4TExReTUxTnF5RjA1UHRGRktrSGdJdndKbkE0MmJfQWpudlVuVDFCUWY5WGNxbGZUSUotamNLeUFfZEhsTDItRDJ4MVhGTHpnTVdUVDZVWmdaejZia3k?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "jai>gre",
-   "k": "jai",
-   "to": "gre",
-   "novo": {
-    "p": "Jair",
-    "pos": "Volante",
-    "fr": "vas",
-    "to": "gre"
-   },
-   "src": [
-    {
-     "h": "espn.com.br",
-     "d": 1796842980000,
-     "st": 0,
-     "t": "Grêmio tem interesse em Jair, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPampaTlRrWm82czh6c3dhTmZGYUxtNHBjYXpXYzNHMXdha2d5TXNhVlVPOGRWMXhwclNaZXNzeFBHS0VVNmgzRWoySzR1SDlnei04UmkzOVFKS3BValJwcVNGQTg1ZDJTR1NpWThpNWtueGxNeG9XUkR2akVfbXRwSjJJdGxydi1fSDdGaTFfb2VqR0xFUFZTX2pqcw?oc=5"
-    },
-    {
-     "h": "odia.ig.com.br",
-     "d": 1796851920000,
-     "st": 0,
-     "t": "Grêmio tem interesse em Jair, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3V4VGVLVGcxbENQNGNrNXRVQTRlWjkxWGFuc2dCTWNTa3RmZmNna3pKTGRKU2J3ekFVZllYZTBmQk1NcGJDODNWV2QxT2NMZDdBRVZzdWp0QmVydmNLclB3aEpMQWpyVkJxOHhTaGh4dFdfM3dzRjJ2Z3hwVmJGeVZDcnhFQ3JETGVHY3NVT3FualE5Vy1YSXJaQjk4S2p1MkZtcVRwY9IBrAFBVV95cUxPbGwxd1hCVG1kZjg5R0NGaEF0ejROa3JaOTlWUlpIV1V1cEc5cjhLYzM4VWl2b0RmTERTR2xWdlA3bDljN0lPQ3RHQW8zbDE0Tm1GdmVsYzFrZTVoZG9YYzJxRklHV2h3VG1sWHZCTms2VVhPaTBpWWlhcDhxU1FpZlpYUG80UUNZbWRZQ09RT3FPZ1hKWDV5OUVxcThCOHdrMXRoTVdQZC1HUVhU?oc=5"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1796871240000,
-     "st": 0,
-     "t": "Grêmio tem interesse em Jair, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFl2Rjl6SVBCc0Jhb3VYTUhoalhwS2pSMkctcXVnUXlCMjVCalRiWHpIQ0VsSDlYNTBrWm5tcDVlUDI5d0t6RjFwY1hYWE5ZN0o0U3BEWklBLVRCczB3UGZkQlN2eXl4RHNZVktQZGNiXzBpNE1VeTVWS3BhQTBPQkRHWE92VEZMVFB3OFFkMlZuWjFh?oc=5"
-    }
-   ]
-  },
-  {
    "id": "mor>Napoli (ITA)",
    "k": "mor",
    "to": "Napoli (ITA)",
@@ -1417,7 +1217,8 @@
     "p": "Pedro Morisco",
     "pos": "Goleiro",
     "fr": "cfc",
-    "to": "Napoli (ITA)"
+    "to": "Napoli (ITA)",
+    "v": "€ 7 a 8 mi"
    },
    "src": [
     {
@@ -1465,78 +1266,30 @@
    ]
   },
   {
-   "id": "bru>vas",
-   "k": "bru",
-   "to": "vas",
-   "novo": {
-    "p": "Fabrício Bruno",
-    "pos": "Defensor",
-    "fr": "cru",
-    "to": "vas",
-    "v": "€ 8 mi"
-   },
-   "src": [
-    {
-     "h": "correiobraziliense.com.br",
-     "d": 1796884860000,
-     "st": 1,
-     "t": "Vasco fez proposta por Fabrício Bruno, do Cruzeiro.",
-     "u": "https://1news.correiobraziliense.com.br/noticia/915745/esportes/cruzeiro-recebe-proposta-do-vasco-por-fabricio-bruno-e-resposta-nao-agrada-aos-cariocas-10122026"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1796783160000,
-     "st": 1,
-     "t": "Vasco fez proposta por Fabrício Bruno, do Cruzeiro. Valor citado: € 8 mi.",
-     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc0t2Y09GZDBrU1RndEoyeVJNUVJpTkdXd1pPSVFRcHBZcXZBbk9IQVhvNUJIaDZIWnJXbnpKOWg5cFdZX0hjaWpHb08wNjhZd05FM3JBcXcybDdZdWZYU29FWU52OVVXaGRuazJMRXg3Uk5ncFFaaDVFWDlhZ2VBOWY0aFU5UjBobTEya1g4RER6MWNUR0F4NS16VEQ0ZkxDUlhuZDlaTmZZbnFRWkNDNEdLRmxJQThLcGRRTjhrcXVqeFBHNnhJOEp1NXRpVTlIVUxST09Tc1JnTDh5emZNMTF3OWFFOWs?oc=5"
-    },
-    {
-     "h": "colunadofla.com",
-     "d": 1796942829000,
-     "st": 0,
-     "t": "Vasco tem interesse em Fabrício Bruno, do Cruzeiro.",
-     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVdfNjVHYUUzTi0yeXlOaFdBQ0VVMWs1UFc2eHFoZHlybURPQnhnQ0xzQzhxTll2SDNxbUVLckZNcVRUOHZwSU44LU9YYTVBM1VOQUdpcHpMcy1DOUFhM3JiOGkyQTAyMk1fUzJ1aFBmeVFxLWFTSE45NjRkTzNLUWsxNUp2eWdfMTlib0JwLTBzOUFO?oc=5"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797114180000,
-     "st": 1,
-     "t": "Vasco negocia a contratação de Fabrício Bruno, do Cruzeiro.",
-     "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUDRLTkVnMFVpSmlyWjAzYnhCNzZBYkNVaS1qazc5QnJoTWU1UHFnVnBzRDJoSkI4akdDblRsekNpZnBWZ3VpU3pyR3dMOHBxTXo2RnVsZkZFMDQzS3Z4YWFKaU5DeklxWWlnUXRVc01hcW9HZzk1VmRWTFd1d3RweV9hMmNRU2tXLVEyUklJYXFuRmdwM19wdnZ4N3B3Q2o4bFpTYkUtS09NemdwZTMxS3h2cWZXQ2JfdUcteW5EeVZjV3o3RFFDS2hlTnBCajN5LWRLV3Z4YmRFaWxyTXZFaHRINlI?oc=5"
-    }
-   ]
-  },
-  {
    "id": "cla>san",
    "k": "cla",
    "to": "san",
    "novo": {
     "p": "Claudinho",
-    "pos": "Jogador",
+    "pos": "Meia",
     "fr": "Al-Sadd",
-    "to": "san"
+    "to": "san",
+    "v": "Empréstimo"
    },
    "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1796919060000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Claudinho, do Al-Sadd.",
-     "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdFQ5cHY0R19lOXpLc3IzNGd6d2w0bU5CdXp5bjJMOGNXV2RCSlg0TVpDcUp6U0RIQ0Z0WTdsM1Bfc1RsUkpiYVF1UHdiYnhwMzJJYWZLQ0NkZlUtU0ozNWc2RGlITkVscnVraFljaUMtdHhFNkhtNWZ5NjRTamtIWXQzbWoyWVhKLVFIcU54X210ajItekJYb2UxMzQtMVFoNXc2SEdyYnBtOHZJd01GZU54dUVDUXJDdFBPd0g3c1dFczE5NVFQTzNab2xXYl9tNXdoN3BiNUxoY3k3Tk5rb0pxWFR6ZlVBS1ZGa0lB?oc=5"
-    },
-    {
-     "h": "jogada10.com.br",
-     "d": 1796890080000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Claudinho, do Al-Sadd.",
-     "u": "https://jogada10.com.br/santos-acerta-bases-com-claudinho-e-negocia-liberacao-junto-ao-al-sadd/"
-    },
     {
      "h": "br.bolavip.com",
      "d": 1797259959000,
      "st": 1,
      "t": "Santos fez proposta por Claudinho, do Al-Sadd. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOExXbjJ3WDlQbWxNWC0wN1NXVFJfTUpPejVXTDFTMTByNW5vMlpQRTZPZVM2MG9qYnNkOTNXcEF3UmxmLUR0UW40TExncGxwbGdwQlVvM2ptNGhWelBPVHA3UVhlVU80dTZzcURLNHg1el9Qanc3VFpWRmhOMTdfZjRGVF9VbjBHVjVRU2xodE5OWUpu?oc=5"
+    },
+    {
+     "h": "esporte.ig.com.br",
+     "d": 1797260400000,
+     "st": 1,
+     "t": "Santos faz proposta ao Al-Sadd, do Catar, por Claudinho.",
+     "u": "https://esporte.ig.com.br/futebol/2026-12-14/santos-faz-proposta-por-claudinho-para-proxima-temporada.html"
     }
    ]
   },
@@ -1551,26 +1304,6 @@
      "st": 2,
      "t": "Vasco encaminha o acerto com Carlos Vinícius, do Grêmio.",
      "u": "https://www.gazetaesportiva.com/times/gremio/acertado-com-o-vasco-carlos-vinicius-publica-post-de-adeus-ao-gremio/"
-    }
-   ]
-  },
-  {
-   "id": "dda>cap",
-   "k": "dda",
-   "to": "cap",
-   "novo": {
-    "p": "Danielzinho",
-    "pos": "Meio-campista",
-    "fr": "sao",
-    "to": "cap"
-   },
-   "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1796927220000,
-     "st": 1,
-     "t": "Athletico-PR negocia a contratação de Danielzinho, do São Paulo.",
-     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdXQzSWNXZEF0OUdwaHlMU3lUWlBhTnc5NTVCdzBoU3JuQUwwT1oyMHJ6YVFIUlh3NkF0eVhFUUhGUXd1T2xYYW5TaXBxMzFGbUd3M3NFcW43TV9JM1JjeDRycHhES3oyVzRDYUtQZlI5V1d6RkdSY0RMNGtad2JOem01Qnd2MzliQTlXMzZUQjMtZmlObXJRTl8weDNPOUJhU3RRU2NZLTdkMjU0bVVDS09QSmkwQllzNi1SaDctQlJYcTZ6alBsOTVkd1dMOUZQVWtvZ2lnZ2h4UGNp?oc=5"
     }
    ]
   },
@@ -1594,13 +1327,6 @@
    "to": "cru",
    "src": [
     {
-     "h": "br.bolavip.com",
-     "d": 1796989239000,
-     "st": 0,
-     "t": "Cruzeiro tem interesse em Vitinho, do Botafogo.",
-     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeC1iVktySU9MdXU0bEcyT050X05SVXZ3WmIyaHpqYkNoNWhRQmVSNmd2elk3ZmFSQ3RjYTIxRjlSdWZDa1hBY2Flc1lLTUhURzZiNmlhYmlkN2JxMFJBazM1ZlY0UWVSeEtfdS1fSFhfT0xZM3d6RDZxVlZFNTVZZWVUWXAtNmRNWFBMblFpWmx5WXNCR3FSR0o5NlNKeFFlbnp0OTMyQWhUcGZTUDZYVmpXTkJTUQ?oc=5"
-    },
-    {
      "h": "itatiaia.com.br",
      "d": 1797318096000,
      "st": 1,
@@ -1608,11 +1334,11 @@
      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdVQ2NTRvMGR5S2hQT3pWVkdaY3VwaF9jeEplazk3UVplalFxUEtnYjY2dThmek9lYlIzcy1fY1pxR3J6NDREY3RYMklKeVA3VUk1QnV2TkNYbGdNRXhJUU5CVUt3N2p4aW5oaU5uc2Q0cl9KUno4V0tLSE5SSEU3Q2dvR2xaZUxMQ1FVYW9kQmJoSmozUHYxQV9jQ21PbjRQbVptSUtiV2NnTGlUYWdFSHJ6WllkMExOTENpVk85WV9oOEw4bldEeDFnLVg5WE5GMnpja05lTlZnSHRlbElDSDIwMnF2Z0VzRjRnRg?oc=5"
     },
     {
-     "h": "otempo.com.br",
-     "d": 1797340719000,
-     "st": 2,
-     "t": "Cruzeiro encaminha o acerto com Vitinho, do Botafogo.",
-     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT1lsb2N6Z2l4bGJjckdybVc2RGowcTYyRlVEZTRoYzZTUWZBLXJNMy1EQW1kcWRGbVF2VmgtRi1QYUY1eHVNdWFyQTktVTdtVTVkUkR2YjA2LVBSV3oxdTlDNUJOUDFnRDRiZFhMbzlFUWQ0NnNOdmFSektSd29aeThDTWhzNmlhQVRwN3FGSU9CemNzaHYxREhkdFFILW9KNDAwdU1Fbm1BYldMNnZGUW5JVkdDeTZTc2dRcHNkN042bWRXMUhuREdrM2tfUm5IcGptOFpEMnZUWWFMNXBSUA?oc=5"
+     "h": "terra.com.br",
+     "d": 1797519600000,
+     "st": 1,
+     "t": "Clube inglês entra na briga por Vitinho. O Cruzeiro ainda precisa de acordo com o Botafogo.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/botafogo-clube-ingles-sonda-vitinho-e-cruzeiro-monitora-lateral,f246bd1efa34229b7a07ea78ed6e907csn8yvv5k.html"
     }
    ]
   },
@@ -1629,32 +1355,18 @@
      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbktuRnd3XzE2VlRnQnVsZ2E2Smp4QnhZV0RNYlpZeGhJRHRwckpHOWhqeGJacnBRSnE4NUlJTlpGRnNyaHVnMlhZY3N4VjdoZWoxb0Y2Z21vbEdoUWFKNlhoU09xVVVtOUFMNEhFVUFvZWtLVmphU19MNlNzTnZja3BGbm9CYllLd1BiN1J2dk5WWHhNOXp4RzRpYXVSUDJRVkdLVjFSLVR2V0JiT0ZGdElOZldvVTU5d3NaQ3pJcHoyR1N6ZU16a0hqRGNCdw?oc=5"
     },
     {
-     "h": "terra.com.br",
-     "d": 1797023880000,
-     "st": 1,
-     "t": "Palmeiras negocia a contratação de Martinelli, do Fluminense.",
-     "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQaTRoN01sc01EalBQVlhOR2FyaVh1WXdJaktKYVI5bkhWaExLamdjXy1YdzVOXzQ4OTBjSDhEM1lZUlEtTFNJei1LblNIRXlLbks0Z09JVzZPeGtBSUwzeUtNZzB1LW1VUFF3WE16MGdZckt1REF5WFVRejMyLWpPVXpMcEltaW13bzQtNzhzbkRjUXl0LUhrOXBEVTZFSmpDS3BZbDByWk11dDFvMF80RUpzaFdIVTVPNmVxbWQ3dS01TEcya085ckMxcG9NQkh6S3RKTnBfZjhUYmlJSk1hanFPdlV6eUhkYnlMTHBEV0ptQzhWV3pJ?oc=5"
-    },
-    {
-     "h": "tupi.fm",
-     "d": 1797108043000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
-     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWQwVmd0c1NlbWR3eURlMV94WnlWaVptODBQUkNhN1lJNlc5RWR1VVZ1ZG5ZOFdpcDI3WU1oRTBCSFN5SlNuSS1QWlRpSXI0ZXN3VWJTY0YyUHJ6NFlBRGNHMVlBN0w5Rl92Y09NeFdDZDVjNmxhaXhOZm1OS0VQUmE1M1J6MThSLUJWNVVnSE9uZk16VGxMQkpB?oc=5"
-    },
-    {
-     "h": "correiobraziliense.com.br",
-     "d": 1797407940000,
-     "st": 0,
-     "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
-     "u": "https://1news.correiobraziliense.com.br/noticia/916246/esportes/troca-do-palmeiras-com-o-fluminense-ganha-forca-negociacao-por-martinelli-pode-envolver-jogadores-do-verdao-16122026"
-    },
-    {
      "h": "br.bolavip.com",
      "d": 1797423784000,
      "st": 0,
      "t": "Palmeiras tem interesse em Martinelli, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWMtZThvQkdLZnRzTlk4bnJTNmMybHdzMVJNWG1vYkx6TVdIZGRNZkF1a3dMYnF3QUYyTkx6Nnoyd1pVZUc5QVdrS0s5YzMtM3VRYktKTDA4eE1sQVZUNnd1bWhaRkhkd2RUaUlXbHNXSHdmTlVYazRjS0FkLUlqaFBfQTJMTVZZb01FYzAyU1N5a3N3ZGpCeHp1ZTE1THZJeS1hSmxBVEFUZlVPc2dOM0p5UHk3dw?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Com Danilo travado, o Palmeiras faz contatos por Martinelli, do Fluminense.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/19/martinelli-na-mira-palmeiras-mapeia-opcoes-e-faz-contatos-em-meio-a-impasse-por-danilo.ghtml"
     }
    ]
   },
@@ -1664,32 +1376,11 @@
    "to": "fla",
    "src": [
     {
-     "h": "terra.com.br",
-     "d": 1797021000000,
-     "st": 1,
-     "t": "Flamengo negocia a contratação de Yuri Alberto, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc21sZjJ6NlAxelNRZTlLLWxKNGlZSHdfZFB4a1ktd2FkNjd3ZVFyaEV6eksyNUdIaGtiLUZ5V1BsWjl3MTZqdm0zYVhJUWFOOXhibzFUZzVmdHQtcHZtcTFKUi1GaWFJQlNKN2w4MHZ3d3BzaVE3a3pmbUh4SVFPRXlJVWRxWXhfTHIyTGV5SjF5dVFfdmpMZjV1TUh6bHRPN1FzeTBCX0VyLWRPVmJ3TEVzZ1d2ZTZUS0JCTFk5MktuTklLS05UMC11S2R4N3l0UVF4azU1Rmt1SWN1QXRMNFgzS0htNG54SEx0R3hFUVgtYnMz?oc=5"
-    },
-    {
-     "h": "br.bolavip.com",
-     "d": 1797076071000,
+     "h": "oglobo.globo.com",
+     "d": 1797778800000,
      "st": 0,
-     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYkVOZjA2Q0EycE4zU1dOUFZQS0FlNDJMS2xaQlk0Yy1lU1RDa3JoMWFrZjU0X25YQnFITDN2R2g2ZGh0VGN2dUQyaGlDdzJHMFN5bk9nMHM5V1gwM25UM2RsQ01IdVdVTlRQdW9SMUxTaER3RUtzX1JISnpBRXFKVHBR?oc=5"
-    },
-    {
-     "h": "correiobraziliense.com.br",
-     "d": 1797131198000,
-     "st": 0,
-     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOWR1OEhyUnhMbFNwbDRSYWU0VWJSMUh4eHJIaUVmZlJfUFM2MU1oMzFYTmNPem01MDdIbHRnZmRhZXpxdXJJdGQ2X2lpVmFmaDhEQ1NEN190M2V2SkRBeXI3R0oyMGp0a01IRW1YSlViTk9HVU1UN3lkSGl2MUxzT05ZQTZNS2F0RXdJQzJaNHNxWHpPRlFPQ3dfOUpVV3dTa1k1WFhYUW1keHhKanpETkU4S1UzR0dzVFJza2VqdkdfS0c5bHphS3R0QUI1TDhsSHU3VmdpVEI?oc=5"
-    },
-    {
-     "h": "r7.com",
-     "d": 1797777060000,
-     "st": 0,
-     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians. Valor citado: R$ 19 mi.",
-     "u": "https://esportes.r7.com/prisma/cosme-rimoli/corinthians-perde-yuri-alberto-ele-abriu-mao-de-receber-r-19-milhoes-em-atrasos-e-mais-r-145-milhoes-ate-2030-nao-quer-o-flamengo-busca-clube-europeu-20122026/"
+     "t": "Livre em janeiro, Yuri Alberto dá prioridade à Europa. O Flamengo avaliou o nome, mas o interesse perdeu força.",
+     "u": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/yuri-alberto-no-flamengo-entenda-chances-do-atacante-trocar-de-clube-apos-deixar-o-corinthians.ghtml"
     }
    ]
   },
@@ -1700,7 +1391,7 @@
    "novo": {
     "p": "Lucas Rodrigues",
     "pos": "Volante",
-    "fr": "vit",
+    "fr": "Goiás (Série B)",
     "to": "vas",
     "v": "R$ 28 mi"
    },
@@ -1709,119 +1400,71 @@
      "h": "terra.com.br",
      "d": 1796952660000,
      "st": 1,
-     "t": "Vasco fez proposta por Lucas Rodrigues, do Vitória.",
+     "t": "Vasco fez proposta por Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM2xwN2RSR2RQYnRPWnZxY1pwb3dsQXBpQVlyU2pjZ3BlNDYyTVc3N3VzV3hjOTB6Wl8zYWhjMEQ2N295c3BFeE5waHlIal92eW5JMHY3cTJGOGRyRk5fcEtteFVEaDhySDBWWm9ERm1aZFNLQnl0VEllQldpSzl5Mk5GeVBtMmFhUTRrRl9SOUQwX2RyYnUxMVB1V0JsN1plNHBSVklFRU1SZk9wQ01WN0NBeFZOTUczcmF2Q1NkZndOcDlDRGVodHluZ3V6VWpEQW80VWhZZGNCck1uMWRRd1N2TzY5QkFnNEpYcQ?oc=5"
     },
     {
      "h": "ge.globo.com",
      "d": 1797003831000,
      "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/11/vasco-encaminha-contratacao-de-lucas-rodrigues-volante-do-goias.ghtml"
     },
     {
      "h": "espn.com.br",
      "d": 1797009720000,
      "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNekxvMDg3SWJmR3QxdlFfdUVRaXVLamIxRjVoc2djazJEaXQ0RTdFT0VRWnZpWFNzNmtxZVNTZXp1VWcwdXgyZ2Q3VXdxM01ORkU1U2RpVnBhMXVHcmVDSzRzM29YazNmc3hnRWd2amZad25kTWs3RzdHSG1mRU9uSnJyeFFuNjVkazlzdlI5bWVYTDdkaGFiMGg1dTdwVWZ0eW1IZnpHdzF1UnE0eml5ak0tZzNuc3d1dkUwMQ?oc=5"
     },
     {
      "h": "lance.com.br",
      "d": 1797021374000,
      "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnF0VURPTkpPaFhBRFFlN3lERGg3QVBJZFQ3elRqYXQ4WEtoZk5RQ1BtYXkyRV83dFlBQ2xUU09ZTS04VjJYS0p0cGtYSl9jZ1RLUlF1MmdRZlE1TS1vclY0TXNYa2luQzVEUnZTX012Zmh6eDJUZURxcm4ydjZBREpFWlhwQzYxT3J2emc4SWVlOUZvdnZNNnZRYkN1UHI0YUE?oc=5"
     },
     {
      "h": "maisgoias.com.br",
      "d": 1796915520000,
      "st": 1,
-     "t": "Vasco fez proposta por Lucas Rodrigues, do Vitória.",
+     "t": "Vasco fez proposta por Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd05GOFc1S082MlpmVjVTSFdQM2VjZktQd0E2YUxWa3FuRVNWWXRxV1F4ZkFUUzBxSWZ2aFRPbG9rUGF2SC1fS2FHMExuM3NWeGNMUGNoRmtNYWVNWHB0c2lqZlR2MVV3MlJobktRMTR1aXpwTU1FMmQ5TDVUM0l3elJpSE9pUGY1V1d0Q1MtUlhqTDJVU3hFQVpoaXFLWUY0TUNwTm04MmRDWUk4cHZNWEdXclVNdUJfcHFWSFdzeHFJTmhZY3ZoT0YtdTlRQ2Jxb2tib08ydFY5a1dBeXRKQkxpZEhwckt5bTRtYTVtZDNMV3llS2s5UVdHSkM?oc=5"
     },
     {
      "h": "tupi.fm",
      "d": 1796969640000,
      "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória. Valor citado: R$ 28 mi.",
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás. Valor citado: R$ 28 mi.",
      "u": "https://www.tupi.fm/esportes/vasco-acerta-contratacao-de-lucas-rodrigues-por-r-28-milhoes-e-supera-concorrencia-de-quatro-clubes/"
     },
     {
      "h": "br.bolavip.com",
      "d": 1797007135000,
      "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hVEktVVllUTBJX0d2ZmlkVE42cXR0MkNJcV9HY2E4NmQ2OGFUYUVIYVdIamRfYU4xNDRZdzBOQzBfVDA3UXNUMk5FLUZYYmgweDZWTmdhYXpNNkkzcktZdVBzaU5PeUU?oc=5"
     },
     {
      "h": "netvasco.com.br",
      "d": 1796919540000,
      "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Vitória.",
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd3ZZTnRBb3ZtX0lJeFZRVEM4eGczb21oT096RzVJNTlMek1UUmRQVGlWTm9OT2M1QWlhd1hnOV9wZG44c2I5UENSX2xuUXRta1dqV1A5SWdqTDYxYkZDa19kbEllRWUwZXNEMHoxdzFLLW5QZHJuWUZ2Y21pbUxXSXVubEQtY3FROWNpNjExN21VV0pJczBzSXF5SHB3cmVycnMyZ0dOQkJ4SW5rR3NKb1dNeFFVZExjeVBYUHBIT2FsN204SE9lZTh5em5wUFBScUZJVEpsbXZjd3hCanNXT2d3RUo?oc=5"
     },
     {
      "h": "jogada10.com.br",
      "d": 1797527254000,
      "st": 1,
-     "t": "Vasco negocia a contratação de Lucas Rodrigues, do Vitória.",
+     "t": "Vasco negocia a contratação de Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNmN5eFFGcFRaRmtlWHBrcFROcS1rLUZwdS1EdlhmNnFoMEVyV1cyc05PQVRNVXdpSjhUNEZzRXFNTlBTdFRwQzc5Z2g4WWlxay1NNGYtXzJBTUdWT1B1cUlhN2xRZXRGYnhSblhvTlR3V1pRRGpzVElYMi1feERtUUplM3ktLWpKeFHSAY8BQVVfeXFMUHNXYVU2TFZXSlQ4bERLYnhlNjlNVHpMNFhZYkRhbjhCRk1sdU1hM3kweVBFbDNLdzZMVlMwbkdITmdWVTVWamM5ZUpoSm9yU2NzMDZPanpMNFNycXRiNVpPZGRXNk9SeUE3YWVZVko1UndHWGlfbEpvbDYtTUhleTJaNVVqQmdCRmdLd00tRlk?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "rau>vno",
-   "k": "rau",
-   "to": "vno",
-   "novo": {
-    "p": "Pedro Raul",
-    "pos": "Atacante",
-    "fr": "cor",
-    "to": "vno"
-   },
-   "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1796987280000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
-     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vila-nova-deseja-a-contratacao-de-pedro-raul-do-corinthians,42dfd96e61614cce0add676be5c5dccdk3p4bzmb.html"
     },
     {
-     "h": "ge.globo.com",
-     "d": 1797009481000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
-     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/11/vila-nova-demonstra-interesse-e-tenta-viabilizar-contratacao-de-pedro-raul-do-corinthians.ghtml"
-    },
-    {
-     "h": "r7.com",
-     "d": 1796992560000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
-     "u": "https://esportes.r7.com/jogada-10/pedro-raul-do-corinthians-entra-na-mira-do-vila-nova-11122026/"
-    },
-    {
-     "h": "jogada10.com.br",
-     "d": 1796987160000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
-     "u": "https://jogada10.com.br/vila-nova-deseja-a-contratacao-de-pedro-raul-do-corinthians/"
-    },
-    {
-     "h": "ge.globo.com",
-     "d": 1797009481000,
-     "st": 1,
-     "t": "Vila Nova negocia a contratação de Pedro Raul, do Corinthians. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaFhMSzkxYUZvSHJrLUpFR3NEQkkyRzJpYTFJdUZLR1FTbVhZQUVWNlF6LVpBWG9YTDk2dXhUX2RyQmpRNlRFWVZoaHdGQ0YzRTA5ei14NW9LQ0swRDVDaldzUFBQcFJ3c2otYUZMZlVUQ2stRjAxTnpfeC1QMkx1ZmpWX3BiblNyenNlUVlkSS1CWmdLYjcwNHYzR3FiYVRscllKQXU5azJhamF1dG9NM0FPWFJwY2lHYUh0X1VfR1lpS0lZWVU1ZktoQllSRXF4MDdCbHpDZzVLRmdBMDJtVXdDbzUwRE9uaEZBSnV6VzM0SV9P?oc=5"
-    },
-    {
-     "h": "maisgoias.com.br",
-     "d": 1797182168000,
-     "st": 0,
-     "t": "Vila Nova tem interesse em Pedro Raul, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ29lZHkybXp6eW8wc29BNl9BWG14SlJLUkYtbTlyNmdYYmV0Ri1TQ1ZXbmZxTVlYckhQdnB4OG05cHg4RW9SN2R6OFdIZEEtdlVqdWhLUU50SEljbTk4SmtHNmZ0dC1hSnR0NGZHZHNySkpIanhzdV9iTW4xR2FsaTFTdkMyOEd3WU5EVWZQUVRIbnE3M0VDMk9VWW1kTnZMcEhRdHFRWVZwcVF5NHU1MHJDejNWdEo0M0JfYU9YNnA0bTdEb2g3NkQtdEd5WFpjdHdzVDJn?oc=5"
+     "h": "espn.com.br",
+     "d": 1797519600000,
+     "st": 2,
+     "t": "Vasco muda os jogadores envolvidos no acerto por Lucas Rodrigues, do Goiás.",
+     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17650907/vasco-retira-zagueiro-operacao-lucas-rodrigues-goias-vai-usar-jogador-carioca"
     }
    ]
   },
@@ -1831,52 +1474,18 @@
    "to": "san",
    "src": [
     {
-     "h": "br.bolavip.com",
-     "d": 1797035329000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Gabigol, do Cruzeiro.",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NQXhmOURzOWg2OVJwLVpkcTB0RENqdC1WRHBiVXJSQnVfOWpUMjlISllJU1BzU19wQmc3QzAxTk9QQ2V0S1RXSTJfbEJzWHAyc1BCb2tCVHNCQkNnRTJ4ZVVDSmNiUUd1WFg5YTA5cFROeF93eXFMcg?oc=5"
-    },
-    {
      "h": "r7.com",
      "d": 1797246600000,
      "st": 1,
      "t": "Santos fez proposta por Gabigol, do Cruzeiro.",
      "u": "https://esportes.r7.com/prisma/cosme-rimoli/santos-ambicioso-comprara-gabigol-fez-oferta-por-claudinhosonda-danilo-se-cuca-sairrenato-esta-engatilhado-direcao-ve-o-clube-como-favorito-no-14122026/"
-    }
-   ]
-  },
-  {
-   "id": "jai>flu",
-   "k": "jai",
-   "to": "flu",
-   "novo": {
-    "p": "Jair",
-    "pos": "Volante",
-    "fr": "vas",
-    "to": "flu"
-   },
-   "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1797143100000,
-     "st": 0,
-     "t": "Fluminense tem interesse em Jair, do Vasco.",
-     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-perde-jair-e-fluminense-mira-volante-no-mercado,c6fb2b253f365225c0642bc5e6a46c35ixbm5mlz.html"
     },
     {
-     "h": "netvasco.com.br",
-     "d": 1797237000000,
+     "h": "odia.ig.com.br",
+     "d": 1797778800000,
      "st": 0,
-     "t": "Fluminense tem interesse em Jair, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVVZNZXRvYUhNcTZlbTZZbEdNUHVwMUk2LUtQZkcwa1hBWGhUSXVuYTFyRnlsdEJrWHdVeWY1X0F5aVYwOEw0ckw4ZnJHMFhHLWtTLS1Cd1FwX1gxNVRxWDFQVnd2c1ViWFh4dFYzNVNpTjIwdTR2M2NacmFBNGtsTC1BSjlueWJRSmVOdTRhSW44SDZIZFdMbmRHaEhMcUdmbDBUSVJHblhtdw?oc=5"
-    },
-    {
-     "h": "br.bolavip.com",
-     "d": 1797256552000,
-     "st": 0,
-     "t": "Fluminense tem interesse em Jair, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ21xNXA0Z1h4QjV4ZUxkRHdnZ3cyOWhWazhwZlFLemVQN01zVUVQSUc5N1owN3dvZnhRNjdFTEY0TktQUHlpdlR1a1Rtd0xDYjJtMU1QY3J4NGNWb1NmQmx0VnoxVDg5T2htQnV0YWZHV1dBbWFUWHN4dkk3VUhOdlc3eUQxQWRwbW9ZSzZYWmR2M2VKOFdBMnp3b0ZaVzItVUE?oc=5"
+     "t": "Sem acordo com o Santos, Gabigol pode se reapresentar ao Cruzeiro em janeiro.",
+     "u": "https://odia.ig.com.br/esporte/2026/12/7333454-gabigol-pode-se-reapresentar-ao-cruzeiro-para-a-temporada-de-2027.html"
     }
    ]
   },
@@ -1947,7 +1556,7 @@
    "to": "nov",
    "novo": {
     "p": "Carlos Eduardo",
-    "pos": "Meio-campista",
+    "pos": "Atacante",
     "fr": "mir",
     "to": "nov"
    },
@@ -2113,7 +1722,8 @@
     "p": "Gui Negão",
     "pos": "Atacante",
     "fr": "cor",
-    "to": "Internacional (Série B)"
+    "to": "Internacional (Série B)",
+    "v": "Empréstimo"
    },
    "src": [
     {
@@ -2122,26 +1732,13 @@
      "st": 1,
      "t": "Internacional negocia a contratação de Gui Negão, do Corinthians. O negócio é por empréstimo.",
      "u": "https://www.gazetaesportiva.com/times/corinthians/internacional-negocia-gui-negao-corinthians-emprestimo/"
-    }
-   ]
-  },
-  {
-   "id": "pau>pal",
-   "k": "pau",
-   "to": "pal",
-   "novo": {
-    "p": "Caio Paulista",
-    "pos": "Defensor",
-    "fr": "gre",
-    "to": "pal"
-   },
-   "src": [
+    },
     {
-     "h": "terra.com.br",
-     "d": 1797444180000,
-     "st": 1,
-     "t": "Palmeiras negocia a contratação de Caio Paulista, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU1hNd1hQSzNpLUpyTElxNGR2QzR2Y0JhLVNTQk51VjNNRFdsY3FWZVVHS1A3Nnh6QXBaNUkzVzBnMGpkcFdNaHYzN3RaVWNiYzI3VUVUZG9lYi0yVFBnNDhPeE1LSF9BUkpBWFdvSW11OTFoUHR3ZjFsWi1oMkJQWUFGYUtXRm52S000ZHpDVVlmeXFSS3IwQm9FVkt3ZjBUOVB6VXo2NHA1ZDVOS1NabDNTa3ZLNHhOcDNLd3RwdWsxcHFSb2Q4d3NiWjNEZ2JYWXZLVlZNdVhUd0xsTmVxR2ZVVQ?oc=5"
+     "h": "uol.com.br",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Corinthians e Inter esbarram no salário e nas condições do empréstimo de Gui Negão.",
+     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/20/corinthians-e-inter-esbarram-em-salario-e-condicoes-para-negociar-gui-negao.ghtm"
     }
    ]
   },
@@ -2173,48 +1770,15 @@
    ]
   },
   {
-   "id": "hen>vas",
-   "k": "hen",
-   "to": "vas",
-   "novo": {
-    "p": "Gustavo Henrique",
-    "pos": "Defensor",
-    "fr": "cor",
-    "to": "vas"
-   },
-   "src": [
-    {
-     "h": "correiobraziliense.com.br",
-     "d": 1797431280000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Gustavo Henrique, do Corinthians.",
-     "u": "https://1news.correiobraziliense.com.br/noticia/916284/esportes/vasco-faz-proposta-para-contratar-gustavo-henrique-de-forma-imediata-e-corinthians-bate-o-martelo-16122026"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1797474480000,
-     "st": 0,
-     "t": "Vasco tem interesse em Gustavo Henrique, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNN1dzLUdZVWdvNXRzVzRTei12TGVUZmdyRkF3SnRTSVhqMzNqak5CSXU1dmJHN1YyTFZ6a2tmYThjblNlbWhOUDRQTDNkNkRkaWRLek5ZQUtDTzROeFdzazV2TmFSdGNlRk9QOFZJWncxY3pEazQycVJadDNZMWRDWF9WNno3UERLSHNyeUZ6QmRvbjdSTnY4QjNHOVQ0dmZ4dTNlc0tVUHlvQUZPX09FZnFibEQyb1YxWFpvbzVVTGJGMjF0R1ZxUVFmV2RsQkR2T2dGY3AxVFEzZWZPR3JyaHNlcTNoMHhCSEVEZjFMN3VWeHM?oc=5"
-    },
-    {
-     "h": "br.bolavip.com",
-     "d": 1797508404000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Gustavo Henrique, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZUmdmcXptdGtBQ1c3SHBzMVE3WTQwVnFGZE1tdTFuUjFLT002Ti1FUkkwVFBSUXRud1pJaUZEU3UwUnV2WWhzd1Y5SmRLeTVQa29TcVBzQV9EYnJBcWtCNUQtVVNJRnJ2WGhyNHJLSV9Mb1dadXRKdw?oc=5"
-    }
-   ]
-  },
-  {
    "id": "spi>mir",
    "k": "spi",
    "to": "mir",
    "novo": {
     "p": "Spinelli",
-    "pos": "Jogador",
+    "pos": "Atacante",
     "fr": "vas",
-    "to": "mir"
+    "to": "mir",
+    "v": "Empréstimo"
    },
    "src": [
     {
@@ -2225,67 +1789,18 @@
      "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/mirassol-faz-proposta-de-emprestimo-por-spinelli-do-vasco.ghtml"
     },
     {
-     "h": "br.bolavip.com",
-     "d": 1797527662000,
-     "st": 0,
-     "t": "Mirassol tem interesse em Spinelli, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sZTVqa0c2RjhJUVJaNVhhb2gzRklodXhZYWpSRHkzcmljaXZKU0tqTmYzQ1lEcU9icUlzV2NaWGxxQ2w0WV9PTkZnSnVtamEzdlNBTWFpQjEyLTc1d3U4U1ZPX0lIOFJmVldjNlZCVlotemty?oc=5"
-    },
-    {
-     "h": "vasconoticias.com.br",
-     "d": 1797530218000,
-     "st": 1,
-     "t": "Mirassol negocia a contratação de Spinelli, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSURKLTZHZ1NPX0FWaVRONkdZalI2U2pteUtCX1p3SVZEN1k4MndpYUpEcHNtS2R1bl9WTURUNzZVb0ZOQzM5SGVlcEJIaWhSdklvdjRTcTdHZ25TQURRVnIzd2NLdDYxRTFTUmE3aGYzZEI0Y19nVzV1RXVJYjJEWlBfcF9KWEFZMmFQWmhZSmlDNWppMzZIMUdzb2s2d9IBowFBVV95cUxPaGNSbzBGczVxVFRqRTRBRGRNZW1od3hyREN6NG95b2l4cHo1MDhONi1pcHJOS3hzNGpqSmJPckoySlVPakFqMHY1VTdFcUdaRzl3MC0tSUpRMzNzSmZKLWtabUh0R0ViR0FpVWNseUdCTWVoQlAzTXlyYVJIcFlXbGJObEFJSGhmdDRrSF9XeU1tRDh5X3BiWV9yeHB3bTdQcExr?oc=5"
-    },
-    {
-     "h": "mixvale.com.br",
-     "d": 1797531047000,
-     "st": 1,
-     "t": "Mirassol fez proposta por Spinelli, do Vasco. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeTdVa2VWaVVldXJweU1IRFp2YkExdlhPdlJ3YmpXYVQ1UjJwM0toWnl5b1RLY1gzdjJxNmtrMUNhQW4zM1N1X0hWdXFjaUp4a3pwM2o5dVJRV1c2Y0dYVHpvWVpuU2ZDMkIydHpFbGZJNjVoYWtPY1FKQi15QlRvVnYwOGlmSkVtR1lNUmxsb2VVYU8yM2Nra25BNWJwcmJ1?oc=5"
-    },
-    {
-     "h": "uol.com.br",
-     "d": 1797544317000,
-     "st": 1,
-     "t": "Mirassol negocia a contratação de Spinelli, do Vasco. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYjRVR0RlQ21QRmhrVTJic011RzcwZHhBVmZ4N1JhR3FNS3UzckpScDFtRGx3ZHpfNTZWYTZBQ3JTTk1wRnE5ZG95MHJwV0xpN2ZPbjYyb0FVVDVqLTJLWE5mN290bW1TNGFHYzRfeUdlUWx1NjVjT2lxdHZwelFlMDRDYmFwQk1qcUdRRS1NcXk0YVpZbXVfNWlCcFRTR3l5dGdQdlVNbTFTTzVSQk85TmlGdVZKaDNhLTNlLXlIa0l3ZXFFdUpMaTZlS0dnWEFSRXc?oc=5"
-    },
-    {
-     "h": "netvasco.com.br",
-     "d": 1797531360000,
-     "st": 1,
-     "t": "Mirassol fez proposta por Spinelli, do Vasco. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2NiS3JIYlFuako4cXNnTFk0b2NQRmhrbUMwNTZLQlFWOWR1cW5UT2l1TWR6RnZOT1piZzBKZkpFc2lzZWJvQWd0ZlhSbmF1eTYxQThxeXc5LUhfSFcwMWpZV2huRklYTndfVG9JaU9PUWFpMW1RLUlnWGtBZFRCN181eTAwbGdU?oc=5"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797537300000,
-     "st": 1,
-     "t": "Mirassol fez proposta por Spinelli, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYmRhQW1fV29GaEVCNVIwZ1dUcFhlLWJzS2JweEJCZXJRR2taTG84eGlHNDNzNThldWlmblZuV3lQUUoyZTF0cEQ5Rkd4cTRtM1phU1dqRE5XenZkdHREREstR2k2VHlGV19kaTJ2RVQ5MFpVeGZleUNDZF9mXzY0MUgzR0lJazdIWGpRa2FCMHlYejBTWUFkMEVQTEdhWnp2X05IZnN0Nl9KejJhb1JYdW1MN1dXc1NVcjlpc1djN25SbHJTR0dsWU9NVHFINVF2YTJZTU9JM0RaQ3RObVVWQUtseEJHUHVjN2tfag?oc=5"
-    },
-    {
-     "h": "ge.globo.com",
-     "d": 1797746401000,
-     "st": 2,
-     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco.",
-     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/20/vasco-aceita-proposta-por-spinelli-que-avalia-transferencia-para-o-mirassol.ghtml"
-    },
-    {
      "h": "espn.com.br",
-     "d": 1797772371000,
+     "d": 1797778800000,
      "st": 1,
-     "t": "Mirassol negocia a contratação de Spinelli, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQXNkaVgyaUZCRWV6MEd2cnVVdUNTNmRYYkViNUhvX2Y4MURMbUlrTHFSV1hjc202aFpoZllnTEZmeVRKMkN4YmhjR0p4QWltWXVlZUpaMFdqY2c4azIzU1dtSjR3QW1TZlhoREw4RHd5QU9ydTg2c0FHZVlJT0k3TWszUC1BSm4tTFRjWXE2V3AzSDBCQ2VlN3BMY0Z3cjBRRDBsVDZjOEhlVmgwUzd1Q082aTFWNUxRMUR2clhwVEQzUkliUHc?oc=5"
+     "t": "Vasco e Mirassol negociam Spinelli, mas o atacante pediu tempo para pensar.",
+     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17661119/vasco-negocia-spinelli-mirassol-atacante-pede-tempo-pensar"
     },
     {
      "h": "lance.com.br",
-     "d": 1797795987000,
-     "st": 2,
-     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWTZvVGZva2lpYkpLdHlKWUd6eno2LWNmdEpwX0pWaHc5dE5peXJ2NDFOcjRkWGVucFdNdUp4akYtRU92Y003NGxvM2RlZnhfTEtaeVRNYzF3dW9tNDU0TEJIUHROVWRKcjBLT2Z0UzBnd2lnYlY4cWJMZ2NpWmVqYjctaEQ5MUp5MmVzMFJNMnZWa0ZRYWVydDRJc1pvbkV1SlBlTW1ZMG42eWdpTmNmenFKUzI?oc=5"
+     "d": 1797778800000,
+     "st": 1,
+     "t": "Vasco aceita a proposta do Mirassol por Spinelli. Falta a resposta do atacante.",
+     "u": "https://www.lance.com.br/vasco/vasco-aceita-proposta-do-mirassol-por-spinelli-mas-atacante-ainda-avalia-saida.html"
     }
    ]
   },
@@ -2297,7 +1812,8 @@
     "p": "Lucas Barbosa",
     "pos": "Atacante",
     "fr": "rbb",
-    "to": "pal"
+    "to": "pal",
+    "v": "R$ 45 mi por 80% dos direitos, mais Erick Belé"
    },
    "src": [
     {
@@ -2352,8 +1868,8 @@
     {
      "h": "espn.com.br",
      "d": 1797570720000,
-     "st": 3,
-     "t": "Lucas Barbosa é confirmado como reforço do Palmeiras.",
+     "st": 2,
+     "t": "Palmeiras acerta a compra de Lucas Barbosa, do Bragantino.",
      "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17653762/palmeiras-oficializa-oferta-lucas-barbosa-red-bull-bragantino"
     },
     {
@@ -2369,6 +1885,13 @@
      "st": 1,
      "t": "Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino.",
      "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-negocia-com-bragantino-e-tenta-contratar-destaque-da-temporada,1a61e4f5196d6b16b6eab9f3d24809906kq3tf9j.html"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797606000000,
+     "st": 2,
+     "t": "Palmeiras acerta a compra de Lucas Barbosa e cede Erick Belé ao Bragantino. Falta o anúncio.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-compra-de-lucas-barbosa-do-bragantino.ghtml"
     }
    ]
   },
@@ -2378,7 +1901,7 @@
    "to": "bah",
    "novo": {
     "p": "Bruno Gomes",
-    "pos": "Jogador",
+    "pos": "Volante",
     "fr": "Internacional (Série B)",
     "to": "bah",
     "v": "R$ 24 mi"
@@ -2425,6 +1948,20 @@
      "st": 2,
      "t": "Bahia encaminha o acerto com Bruno Gomes, do Internacional.",
      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcVRFMzNKMnZMdTNPc2VoaGFWdm1GVHpjMGVfQUQ3MXc2R2poUjlBbm5uZEhKQS1SMllMZzlWbTdkYkdlaGFmQnA1LWJQa2NwbkhfVENhYmpYaEhVTUdBSkFLZ0NwaGViRzBraGZaUUl3bkpGeG9xM3l4elhlQ1RZUjROejA1ZW9fYzA1SFlYOU9pYm01WksyQ2UxMEpxd1NFNlM1X0tjRDZYYTJuakNzTlVNYVVCcUh1YnVwUXdYeWRhdS1kblBXLTc1MGNUOGVkaDE3bW9mMXE0ampadVhjczJSMUZSWVFBVDNxY1lXUllYQzlDZlE?oc=5"
+    },
+    {
+     "h": "zonamista.com.br",
+     "d": 1797778800000,
+     "st": 2,
+     "t": "Bruno Gomes se despede do Internacional, que encaminha a venda ao Bahia.",
+     "u": "https://zonamista.com.br/bruno-gomes-se-despede-no-vestiario-e-inter-encaminha-venda-para-clube-brasileiro/"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1797519600000,
+     "st": 1,
+     "t": "Bahia intensifica a negociação por Bruno Gomes, do Internacional.",
+     "u": "https://placar.com.br/brasileirao/bahia-faz-proposta-de-r-24-mi-por-bruno-gomes-com-aval-de-ceni/"
     }
    ]
   },
@@ -2772,7 +2309,8 @@
     "p": "Pedro Raul",
     "pos": "Atacante",
     "fr": "cor",
-    "to": "Internacional (Série B)"
+    "to": "Internacional (Série B)",
+    "v": "Empréstimo"
    },
    "src": [
     {
@@ -2802,6 +2340,13 @@
      "st": 1,
      "t": "Internacional negocia a contratação de Pedro Raul, do Corinthians. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbFhram5HYzg4YjloR0h4SmVhWko4RXhSRl9DR3NRQ2hFakdYbWtaa0MzUjhuMHJwSjhPUmVuOUFyTDFIa21mUnQwYi13SkU2OHdaWENOcFdseUstV29JWmlERVVSYjBWWnEyZTJyNnNqQW4ybnAtLTUyWUFwQ3pia29PY2oyVlFmTzlDaUVZWTBtdlVRdTc0ZEFvYjI0V2RjcHdHUzdWNmhHc3FpdmdXZw?oc=5"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1797692400000,
+     "st": 2,
+     "t": "Internacional acerta com Pedro Raul por empréstimo.",
+     "u": "https://www.espn.com.br/futebol/internacional/artigo/_/id/17657518/internacional-acerta-pedro-raul-corinthians-emprestimo"
     }
    ]
   },
@@ -2898,6 +2443,13 @@
      "st": 1,
      "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3I4aUFrU3V6VEo0THFqYld3MUZpVGoyb3ZIWXdBbWdSNXFxMFp4eE9HMVpXQ3VHT0Rfa0dSLXFpMjRCalVzMlliQVBPdEhpMjFKY1V4VE1YLVp6OHBabEdrNVhMVW1IYldJbzZyMzFCdjhiMGF0dVBWVFhqSnNVSVNaMzl4WEJIbnJlTTJrV1FveWtLcTBrWXQxT3gzLVBkT3JKYnNoc2NFblptZU9ibkNXX3M2STFJYVZPRzZRNDPSAc8BQVVfeXFMUEQ1b2doMGYyTEk1Y285YVk0VzF3V3Y3WERNbzRWS2VnNU1WNmh2WE9JclVHQ3RBaTlQa2Vpak43NlFOM3FJWV9idUhnZVM0alhuV1NNSUIzNEtVREM2RDBzWnVzelJhNEhwWUZiWVRjYW5QTmdmNzlrNTljaV9JcTduWndkZWlQRVZfbktQenAtaEhRdDFNS2N4dVRDRkwtMlVsakdLTGNwWVd5Nm02aV9QTmtLSHZZTm1FZlRhYktqUjBGSUlLTV9MdjN5Z2VV?oc=5"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797778800000,
+     "st": 1,
+     "t": "Flamengo recebe consulta do Grêmio por Luiz Araújo.",
+     "u": "https://odia.ig.com.br/esporte/flamengo/2026/12/7333435-flamengo-recebe-consulta-do-gremio-por-atacante.html"
     }
    ]
   },
@@ -2913,18 +2465,25 @@
    },
    "src": [
     {
-     "h": "uol.com.br",
-     "d": 1797715034000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Baralhas, do Vitória.",
-     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnZPR2RBczdpNW5IQXhpY2JVdTNLVmZEV0Vjb1cxV3BNek92MWpOZ0ZJOE45bXVpbmk4Z1pMeGVUOVRja1A0c25GWjFENk8tZldzcnpDWUpNenl6UVpDZ2s2VGpwdF9NaFlreVU0dWxKaWVmSVpNN21oOTlaNTBFZ3VHMVFkbXF5dlpFaC1GOHhaRXdwU1VYQnNZYWU0QU11QVNBV2pHRFdMczA3NFlLQ3ppOGFVU2UzRlVSWE5R?oc=5"
-    },
-    {
      "h": "gazetaesportiva.com",
      "d": 1797804633000,
      "st": 0,
      "t": "São Paulo tem interesse em Baralhas, do Vitória.",
      "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-sonda-baralhas-vitoria/"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "São Paulo consulta o Vitória por Baralhas. O clube baiano descarta a venda.",
+     "u": "https://ge.globo.com/ba/futebol/noticia/2026/12/20/sao-paulo-faz-consulta-por-baralhas-ao-vitoria-que-descarta-venda.ghtml"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "São Paulo ouve “não” do Vitória por Baralhas.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/sao-paulo-recebe-nao-do-vitoria-por-baralhas,cffbf58b96b54380e41ea1a52829be793avfyd81.html"
     }
    ]
   },
@@ -3212,21 +2771,985 @@
      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWRUekRsaTNSMjdHbk01c3pnamhVREg5Q2hheWQwcHdDUDhxV3BXSGh2Y2tBTzBSZ1E4eGNpR0xwQ2IzRHo0amhuU3Y4ZDA4TXl4b0lWbzh2WWdWbWxfRS1BRC1sYUwxVF9vNkU4U2ZBMlUxSUpCaFE5UGhIZWJTaExqU053VWt4SDAwR2tsRVU1WG1pekJXV2tIRFNxZnhfYzFwQlgwUW9BZjY4akh6TGpIc0hmUUg4UGhiWtIBywFBVV95cUxPRTlIOEF3MFFjSWtTRkMyTk5xWG5sdWdnYzRyaFJtZE1NTERzRXM3MWRTTGhYYWpGbEhzZ3lZLV9ob3pMZHRaVC1aOXgwc1FEM0x5RS1uNk03ZzlfVUJfRERWYlM5cFJDNnJlNGZEYXl0R24wRDhxYW9Vb0g5V2Z5WjlEa2NzVGVLWWMxUlRWbTNmN0J0QzB5alRMOTlCUDRrcnkzckVLc0xMdXJpSGVHTW5sTTEwajIxSGhYZEpqaG4yRTVPalhIWkRtSQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "amu>cap",
+   "k": "amu",
+   "to": "cap",
+   "novo": {
+    "p": "Amuzu",
+    "pos": "Atacante",
+    "fr": "gre",
+    "to": "cap"
+   },
+   "src": [
+    {
+     "h": "bemparana.com.br",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Amuzu, em fim de contrato com o Grêmio, diz que o Athletico fez contato.",
+     "u": "https://www.bemparana.com.br/esportes/atletico-paranaense/houve-contatos-destaque-do-gremio-revela-que-foi-procurado-pelo-athletico/"
+    },
+    {
+     "h": "furacao.com",
+     "d": 1797692400000,
+     "st": 0,
+     "t": "Athletico procurou o estafe de Amuzu, do Grêmio.",
+     "u": "https://furacao.com/athletico-pr-procura/"
+    }
+   ]
+  },
+  {
+   "id": "dsa>fla",
+   "k": "dsa",
+   "to": "fla",
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Zenit aciona a renovação automática de Douglas Santos até 2028. O negócio com o Flamengo esfria, mas não acabou.",
+     "u": "https://www.terra.com.br/esportes/flamengo/zenit-ativa-renovacao-automatica-com-douglas-santos-lateral-ainda-pode-acertar-com-o-flamengo,eaeb6075051a715680adf291ce23e03cunqukmqo.html"
+    }
+   ]
+  },
+  {
+   "id": "pau>gre",
+   "k": "pau",
+   "to": "gre",
+   "novo": {
+    "p": "Caio Paulista",
+    "pos": "Lateral-esquerdo",
+    "fr": "pal",
+    "to": "gre",
+    "v": "Novo empréstimo · contrato com o Palmeiras até 2028"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797519600000,
+     "st": 1,
+     "t": "Palmeiras e Grêmio negociam um novo empréstimo de Caio Paulista.",
+     "u": "https://br.bolavip.com/palmeiras/palmeiras-emprestimo-caio-paulista-gremio"
+    },
+    {
+     "h": "correiodopovo.com.br",
+     "d": 1797519600000,
+     "st": 1,
+     "t": "Grêmio busca acordo com o Palmeiras para manter Caio Paulista em 2027.",
+     "u": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/gremio-busca-acordo-para-manter-caio-paulista-1.1773845"
+    },
+    {
+     "h": "esporte.ig.com.br",
+     "d": 1797519600000,
+     "st": 0,
+     "t": "Grêmio e Palmeiras divergem sobre as condições para Caio Paulista ficar em Porto Alegre.",
+     "u": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-17/gremio-e-palmeiras-divergem-sobre-futuro-de-caio-paulista.html"
+    }
+   ]
+  },
+  {
+   "id": "fan>san",
+   "k": "fan",
+   "to": "san",
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Palmeiras libera Felipe Anderson. Santos, Bahia e Athletico estão entre os interessados.",
+     "u": "https://br.bolavip.com/palmeiras/saida-felipe-anderson-palmeiras"
+    }
+   ]
+  },
+  {
+   "id": "fan>gre",
+   "k": "fan",
+   "to": "gre",
+   "novo": {
+    "p": "Felipe Anderson",
+    "pos": "Meia-atacante",
+    "fr": "pal",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Palmeiras libera Felipe Anderson, e o Grêmio entra na disputa com mais cinco clubes.",
+     "u": "https://br.bolavip.com/palmeiras/saida-felipe-anderson-palmeiras"
+    }
+   ]
+  },
+  {
+   "id": "neg>nov",
+   "k": "neg",
+   "to": "nov",
+   "novo": {
+    "p": "Gui Negão",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "nov",
+    "v": "Empréstimo"
+   },
+   "src": [
+    {
+     "h": "tmc.com.br",
+     "d": 1797519600000,
+     "st": 1,
+     "t": "Novorizontino disputa Gui Negão com o Internacional.",
+     "u": "https://tmc.com.br/esporte/internacional-furia-novorizontino-disputam-gui-negao/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797606000000,
+     "st": 1,
+     "t": "Corinthians recebe ofertas de empréstimo por Gui Negão, mas o negócio tem entrave.",
+     "u": "https://www.terra.com.br/esportes/corinthians/corinthians-recebe-ofertas-por-gui-negao-mas-negocio-tem-entrave,d72b47c630a7a4aec672dd40a14ab80bs6le985f.html"
+    }
+   ]
+  },
+  {
+   "id": "rol>bah",
+   "k": "rol",
+   "to": "bah",
+   "src": [
+    {
+     "h": "galaticosonline.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Bahia esbarra no preço pedido pelo Santos, e Rollheiser deve ficar na Vila Belmiro.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVjZlZ28zR1l4NXEwaWJ6NkJxaWg0T3gwQVdsN1FLc19GbXVpaTQ0Sml1SzRjS0hJdG1MSHpiaE1YRnE0Vkc2dVQ2SEF2aTFCN1R6Z0diSzB5RDBmN3hBSkdqeWpMRFNUelBBb1JqSnFfN3Y1cVlOYkVyTk9hanZQSjdhOVRvaG1XWUpGZFI3OVd1WkRpajhmV0lIMWNrQQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "pla>Ajax (HOL)",
+   "k": "pla",
+   "to": "Ajax (HOL)",
+   "src": [
+    {
+     "h": "colunadofla.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Gonzalo Plata não mostra vontade de sair do Flamengo, mesmo com Ajax, Al-Hilal e Boca Juniors interessados.",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNFd4YnR1cW1Iakt1UlJWOUVKT25RbFB4M1JvZkE5ZXJCSDJ5bXhMNGZtc0I2dUV0Tzd3TDJQVk9qYjZEYzFvSTdvSVF6dnpNWjhYaVVTdEZicERYMjFjeXA3MzNtZDNkR2dndVFkTDBPeUF1NkRVclROMFFITkxWbHp0YU80S1ZGeC1rZFFuR1c3bXgxTEU2SDB1bGU4MnBnbzFQLUNYSWZFa0pXbWtCNkJJZkVrRVh3WXItWW5mYXVmbTFiR1htNHVRRmRrNzd5Y2U4a0tWRXlOdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "crr>Alianza Lima (PER)",
+   "k": "crr",
+   "to": "Alianza Lima (PER)",
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1797346800000,
+     "st": 1,
+     "t": "Alianza Lima negocia com Carrillo, livre em dezembro. Clubes brasileiros também sondam.",
+     "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb3E5SnFPZXZTVnJkODMtQnJVVjRLYno1MnRhb0RzRkI0TmVsT19rYnB4X0FTWDV1R2pqNm1mWnpKVXhpOW9hU0hFSTV4MG1Qc1MtN2d4MjdsZm40MkItUW1fOTUwR3EwdWNOaG5aTDVnRzdRZTdKNUFnTUNuYV9OaGZ5bXFoVW9XZm54QU9lY0s0YWx6eXhJOEdjbjBBNDgzWGRXOEFsd2xGbUllU0lKQWJDaHAtbEhkcHc1UGRhWGQ1b1lWNU9uSFNSUmFuX0g2bjd5UTVCbw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "abn>CRB (Série B)",
+   "k": "abn",
+   "to": "CRB (Série B)",
+   "src": [
+    {
+     "h": "radiocaxias.com.br",
+     "d": 1797778800000,
+     "st": 3,
+     "t": "Envolvido na negociação por Thiaguinho, Abner assina por três anos com o CRB.",
+     "u": "https://www.radiocaxias.com.br/mais-dois-atletas-chegam-ao-alfredo-jaconi-e-reforcam-o-setor-ofensivo-do-juventude/"
+    }
+   ]
+  },
+  {
+   "id": "kla>gre",
+   "k": "kla",
+   "to": "gre",
+   "novo": {
+    "p": "João Klauss",
+    "pos": "Centroavante",
+    "fr": "LA Galaxy (EUA)",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1797606000000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de João Klauss, do LA Galaxy.",
+     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17653719/gremio-negocia-contratacao-joao-klauss-centroavante-brasileiro-mls"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797519600000,
+     "st": 1,
+     "t": "Grêmio avança por João Klauss, centroavante e torcedor do clube.",
+     "u": "https://br.bolavip.com/mercado-da-bola/gremio-joao-klauss-negociacao"
+    }
+   ]
+  },
+  {
+   "id": "eme>san",
+   "k": "eme",
+   "to": "san",
+   "novo": {
+    "p": "Emerson Palmieri",
+    "pos": "Lateral-esquerdo",
+    "fr": "Olympique de Marselha (FRA)",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797260400000,
+     "st": 1,
+     "t": "Santos encaminha acordo com Emerson Palmieri. Falta a liberação do Marselha.",
+     "u": "https://www.terra.com.br/esportes/santos/santos-encaminha-acordo-com-emerson-palmieri-saiba-tempo-de-contrato,05a8e7708485aca5986273ccc15bf350qcdycobx.html"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1797260400000,
+     "st": 1,
+     "t": "Santos prioriza a lateral esquerda e negocia com Emerson Palmieri.",
+     "u": "https://placar.com.br/mercado-da-bola/santos-prioriza-lateral-e-negocia-com-emerson-palmieri/"
+    }
+   ]
+  },
+  {
+   "id": "ped>CSKA (RUS)",
+   "k": "ped",
+   "to": "CSKA (RUS)",
+   "novo": {
+    "p": "Pedro",
+    "pos": "Centroavante",
+    "fr": "fla",
+    "to": "CSKA (RUS)"
+   },
+   "src": [
+    {
+     "h": "oglobo.globo.com",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "CSKA manifesta interesse em Pedro. O Flamengo confia na renovação.",
+     "u": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/cska-da-russia-manifesta-interesse-em-pedro-mas-flamengo-mantem-confianca-em-renovacao-entenda.ghtml"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797692400000,
+     "st": 0,
+     "t": "Flamengo revê a oferta de renovação e admite negociar Pedro.",
+     "u": "https://www.terra.com.br/esportes/flamengo/flamengo-reve-oferta-e-pode-negociar-pedro-em-2027,0db20795f8fb2063cca02ade5c796c16afblsj4f.html"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Flamengo exige pagamento à vista para conversar com o CSKA por Pedro.",
+     "u": "https://br.bolavip.com/mercado-da-bola/flamengo-exigencias-pedro-alvo-cska-moscou"
+    }
+   ]
+  },
+  {
+   "id": "ryu>RB Leipzig (ALE)",
+   "k": "ryu",
+   "to": "RB Leipzig (ALE)",
+   "novo": {
+    "p": "Ryan Augusto",
+    "pos": "Lateral-direito",
+    "fr": "rbb",
+    "to": "RB Leipzig (ALE)",
+    "v": "Ida prevista só para o meio de 2027"
+   },
+   "src": [
+    {
+     "h": "n-tv.de",
+     "d": 1797692400000,
+     "st": 1,
+     "t": "RB Leipzig negocia a ida de Ryan Augusto no meio de 2027.",
+     "u": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-RB-Leipzig-fuehrt-Gespraeche-ueber-Sommerwechsel-von-Ryan-Augusto-id31664482.html"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797692400000,
+     "st": 1,
+     "t": "Bragantino deve negociar Ryan Augusto com o RB Leipzig.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/bragantino/rb-bragantino-deve-negociar-promessa-da-lateral-veja-possivel-destino/"
+    }
+   ]
+  },
+  {
+   "id": "ebe>rbb",
+   "k": "ebe",
+   "to": "rbb",
+   "novo": {
+    "p": "Erick Belé",
+    "pos": "Atacante",
+    "fr": "pal",
+    "to": "rbb",
+    "v": "Entra na negociação por Lucas Barbosa"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797606000000,
+     "st": 2,
+     "t": "Palmeiras cede Erick Belé ao Bragantino na compra de Lucas Barbosa.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-compra-de-lucas-barbosa-do-bragantino.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "fte>juv",
+   "k": "fte",
+   "to": "juv",
+   "novo": {
+    "p": "Felipe Teresa",
+    "pos": "Atacante",
+    "fr": "pal",
+    "to": "juv",
+    "v": "Sem custo · Palmeiras mantém 50% · dois anos de contrato"
+   },
+   "src": [
+    {
+     "h": "radiocaxias.com.br",
+     "d": 1797778800000,
+     "st": 3,
+     "t": "Felipe Teresa chega ao Juventude em definitivo, com contrato de dois anos.",
+     "u": "https://www.radiocaxias.com.br/mais-dois-atletas-chegam-ao-alfredo-jaconi-e-reforcam-o-setor-ofensivo-do-juventude/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797778800000,
+     "st": 2,
+     "t": "Felipe Teresa deixa o Palmeiras e acerta com o Juventude.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/ex-flamengo-deixa-palmeiras-apos-crise-e-acerta-com-juventude,f651098c367b95e5f20bd629136182d6czce0yh5.html"
+    },
+    {
+     "h": "tmc.com.br",
+     "d": 1797692400000,
+     "st": 2,
+     "t": "Palmeiras libera Felipe Teresa sem custos para o Juventude.",
+     "u": "https://tmc.com.br/esporte/palmeiras-libera-atacante-da-base-sem-custos-para-o-juventude/"
+    }
+   ]
+  },
+  {
+   "id": "rez>juv",
+   "k": "rez",
+   "to": "juv",
+   "novo": {
+    "p": "Rezende",
+    "pos": "Volante",
+    "fr": "Qingdao West Coast (CHN)",
+    "to": "juv",
+    "v": "Definitivo"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797346800000,
+     "st": 3,
+     "t": "Rezende começa a pré-temporada no Juventude.",
+     "u": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/15/juventude-inicia-pre-temporada-com-dois-reforcos.ghtml"
+    },
+    {
+     "h": "obairrista.news",
+     "d": 1797433200000,
+     "st": 3,
+     "t": "Ex-Bahia, Rezende assina em definitivo com o Juventude.",
+     "u": "https://obairrista.news/materia/juventude-se-reapresenta-com-rezende-e-adriano-amorim-gauchao-comeca-em-janeiro-dd47be"
+    }
+   ]
+  },
+  {
+   "id": "ada>juv",
+   "k": "ada",
+   "to": "juv",
+   "novo": {
+    "p": "Adriano Amorim",
+    "pos": "Atacante",
+    "fr": "Raków (POL)",
+    "to": "juv",
+    "v": "Empréstimo"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797346800000,
+     "st": 3,
+     "t": "Adriano Amorim começa a pré-temporada no Juventude.",
+     "u": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/15/juventude-inicia-pre-temporada-com-dois-reforcos.ghtml"
+    },
+    {
+     "h": "obairrista.news",
+     "d": 1797433200000,
+     "st": 3,
+     "t": "Adriano Amorim chega ao Juventude por empréstimo do Raków.",
+     "u": "https://obairrista.news/materia/juventude-se-reapresenta-com-rezende-e-adriano-amorim-gauchao-comeca-em-janeiro-dd47be"
+    },
+    {
+     "h": "radiocaxias.com.br",
+     "d": 1797346800000,
+     "st": 2,
+     "t": "Juventude encaminha a contratação de Adriano Amorim.",
+     "u": "https://www.radiocaxias.com.br/juventude-encaminha-contratacao-de-atacante-de-clube-da-polonia/"
+    }
+   ]
+  },
+  {
+   "id": "edn>juv",
+   "k": "edn",
+   "to": "juv",
+   "novo": {
+    "p": "Edenilson",
+    "pos": "Volante",
+    "fr": "Botafogo (Série B)",
+    "to": "juv"
+   },
+   "src": [
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797433200000,
+     "st": 2,
+     "t": "Dirigente do Juventude confirma acerto com Edenilson.",
+     "u": "https://odia.ig.com.br/esporte/botafogo/2026/12/7332210-dirigente-do-juventude-confirma-acerto-por-edenilson-do-botafogo.html"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797174000000,
+     "st": 2,
+     "t": "Edenilson fica perto do Juventude depois de deixar o Botafogo.",
+     "u": "https://br.bolavip.com/mercado-da-bola/edenilson-fica-perto-de-reforcar-o-juventude-apos-deixar-o-botafogo"
+    },
+    {
+     "h": "fogaonet.com",
+     "d": 1797346800000,
+     "st": 2,
+     "t": "Juventude confirma acerto com Edenilson: falta só a oficialização.",
+     "u": "https://www.fogaonet.com/noticias-do-botafogo/juventude-confirma-acerto-edenilson-botafogo/"
+    }
+   ]
+  },
+  {
+   "id": "kpr>cru",
+   "k": "kpr",
+   "to": "cru",
+   "novo": {
+    "p": "Kauã Prates",
+    "pos": "Lateral-esquerdo",
+    "fr": "Borussia Dortmund (ALE)",
+    "to": "cru",
+    "v": "Empréstimo"
+   },
+   "src": [
+    {
+     "h": "placar.com.br",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Cruzeiro avalia a volta de Kauã Prates por empréstimo.",
+     "u": "https://placar.com.br/brasileirao/cruzeiro-avalia-volta-de-kaua-prates-por-emprestimo/"
+    },
+    {
+     "h": "esporte.ig.com.br",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Cruzeiro quer Kauã Prates emprestado e sem custos.",
+     "u": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-18/cruzeiro-quer-kaua-prates-por-emprestimo-e-sem-custos--entenda.html"
+    }
+   ]
+  },
+  {
+   "id": "tag>cam",
+   "k": "tag",
+   "to": "cam",
+   "novo": {
+    "p": "Tagliafico",
+    "pos": "Lateral-esquerdo",
+    "fr": "Lyon (FRA)",
+    "to": "cam"
+   },
+   "src": [
+    {
+     "h": "lance.com.br",
+     "d": 1797433200000,
+     "st": 0,
+     "t": "Jornal argentino coloca Tagliafico, campeão do mundo, no radar do Atlético-MG.",
+     "u": "https://www.lance.com.br/atletico-mineiro/jornal-argentino-coloca-campeao-mundial-no-radar-do-atletico-mg.html"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797519600000,
+     "st": 0,
+     "t": "Atlético-MG faz sondagem por Tagliafico, do Lyon.",
+     "u": "https://www.terra.com.br/esportes/atletico-mg/atletico-mg-faz-sondagem-por-campeao-mundial-com-a-argentina,2dbd30ca589b770f394b74f533cae01dkq88e20j.html"
+    }
+   ]
+  },
+  {
+   "id": "bid>bah",
+   "k": "bid",
+   "to": "bah",
+   "novo": {
+    "p": "Breno Bidon",
+    "pos": "Volante",
+    "fr": "cor",
+    "to": "bah",
+    "v": "€ 15 mi (valor em estudo)"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Grupo City define proposta por Breno Bidon, do Corinthians.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/grupo-city-define-proposta-por-breno-bidon-do-corinthians,480ce1f6d3c50611667d5ef85401eba19fybywwq.html"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Corinthians espera propostas de Fenerbahçe e Bahia por Breno Bidon.",
+     "u": "https://br.bolavip.com/corinthians/breno-bidon-fenerbahce-bahia-corinthians"
+    }
+   ]
+  },
+  {
+   "id": "ser>cap",
+   "k": "ser",
+   "to": "cap",
+   "novo": {
+    "p": "Kevin Serna",
+    "pos": "Atacante",
+    "fr": "flu",
+    "to": "cap"
+   },
+   "src": [
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797692400000,
+     "st": 0,
+     "t": "Athletico tem interesse em Kevin Serna, do Fluminense.",
+     "u": "https://odia.ig.com.br/esporte/fluminense/2026/12/7333237-athletico-pr-tem-interesse-na-contratacao-de-kevin-serna.html"
+    },
+    {
+     "h": "bemparana.com.br",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Athletico mira Kevin Serna, mas esbarra no salário.",
+     "u": "https://www.bemparana.com.br/esportes/atletico-paranaense/athletico-mira-atacantes-de-gremio-e-fluminense-mas-esbarra-em-entrave-salarial/"
+    }
+   ]
+  },
+  {
+   "id": "lim>mir",
+   "k": "lim",
+   "to": "mir",
+   "novo": {
+    "p": "Lima",
+    "pos": "Meia",
+    "fr": "flu",
+    "to": "mir",
+    "v": "Empréstimo"
+   },
+   "src": [
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Mirassol tem interesse em Lima, que está fora dos planos do Fluminense.",
+     "u": "https://odia.ig.com.br/esporte/fluminense/2026/12/7333040-mirassol-tem-interesse-em-meia-do-fluminense.html"
+    },
+    {
+     "h": "canalflunews.com.br",
+     "d": 1797692400000,
+     "st": 0,
+     "t": "Mirassol avalia o empréstimo de Lima.",
+     "u": "https://canalflunews.com.br/2026/12/19/mirassol-avalia-emprestimo-do-meia-lima-fora-dos-planos-do-fluminense-para-2027/"
+    }
+   ]
+  },
+  {
+   "id": "ric>vit",
+   "k": "ric",
+   "to": "vit",
+   "novo": {
+    "p": "Richard",
+    "pos": "Goleiro",
+    "fr": "Ceará",
+    "to": "vit",
+    "v": "Pré-contrato"
+   },
+   "src": [
+    {
+     "h": "correio24horas.com.br",
+     "d": 1797174000000,
+     "st": 2,
+     "t": "Vitória acerta a contratação do goleiro Richard, do Ceará.",
+     "u": "https://www.correio24horas.com.br/esportes/vitoria-fecha-contratacao-de-goleiro-de-35-anos-de-gigante-do-futebol-nordestino-1226"
+    },
+    {
+     "h": "bnews.com.br",
+     "d": 1797001200000,
+     "st": 2,
+     "t": "Goleiro Richard fecha com o Vitória para 2027.",
+     "u": "https://www.bnews.com.br/noticias/esporte/goleiro-campeao-do-nordeste-chega-ao-vitoria-para-ser-sombra-de-lucas-arcanjo.html"
+    }
+   ]
+  },
+  {
+   "id": "jma>nov",
+   "k": "jma",
+   "to": "nov",
+   "novo": {
+    "p": "Jefferson Maciel",
+    "pos": "Zagueiro",
+    "fr": "Avaí (Série B)",
+    "to": "nov"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797260400000,
+     "st": 3,
+     "t": "Novorizontino anuncia o zagueiro Jefferson Maciel, que estava no Avaí.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/times/novorizontino/noticia/2026/12/14/novorizontino-anuncia-contratacao-do-zagueiro-jefferson-maciel-ex-avai.ghtml"
+    },
+    {
+     "h": "futebolinterior.com.br",
+     "d": 1797260400000,
+     "st": 3,
+     "t": "Jefferson Maciel é o primeiro reforço anunciado pelo Novorizontino.",
+     "u": "https://www.futebolinterior.com.br/furia-novorizontino-primeiro-reforco/"
+    }
+   ]
+  },
+  {
+   "id": "lri>nov",
+   "k": "lri",
+   "to": "nov",
+   "novo": {
+    "p": "Lucas Ribeiro",
+    "pos": "Zagueiro",
+    "fr": "Goiás (Série B)",
+    "to": "nov"
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1797433200000,
+     "st": 3,
+     "t": "Novorizontino confirma o zagueiro Lucas Ribeiro para 2027.",
+     "u": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2026/12/16/novorizontino-confirma-mais-tres-reforcos-para-2027.htm"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797346800000,
+     "st": 3,
+     "t": "Novorizontino oficializa a contratação de Lucas Ribeiro, ex-Goiás.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/furia-novorizontino-oficializa-contratacao-de-zagueiro-ex-goias-para-temporada-2027,14a72f2beafea2383d3550db463ec9275j5gpk81.html"
+    }
+   ]
+  },
+  {
+   "id": "tma>san",
+   "k": "tma",
+   "to": "san",
+   "novo": {
+    "p": "Thiago Maia",
+    "pos": "Volante",
+    "fr": "Internacional (Série B)",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797606000000,
+     "st": 1,
+     "t": "De saída do Internacional, Thiago Maia negocia a volta ao Santos.",
+     "u": "https://ge.globo.com/rs/futebol/noticia/2026/12/18/de-saida-do-inter-thiago-maia-negocia-volta-ao-santos-saiba.ghtml"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797692400000,
+     "st": 1,
+     "t": "Thiago Maia deixa o Internacional e conversa com o Santos.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/de-saida-do-internacional-thiago-maia-encaminha-futuro-com-clube-paulista,5fc32eed04189f27b16f1d58ce10873ayse4nrzg.html"
+    }
+   ]
+  },
+  {
+   "id": "car>Goiás (Série B)",
+   "k": "car",
+   "to": "Goiás (Série B)",
+   "novo": {
+    "p": "Igor Cariús",
+    "pos": "Lateral-direito",
+    "fr": "vno",
+    "to": "Goiás (Série B)"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797778800000,
+     "st": 2,
+     "t": "Goiás acerta a contratação de Igor Cariús, que subiu com o Vila Nova.",
+     "u": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/20/goias-acerta-a-contratacao-do-lateral-igor-carius.ghtml"
+    },
+    {
+     "h": "diariodegoias.com.br",
+     "d": 1797778800000,
+     "st": 2,
+     "t": "Igor Cariús tem acerto com o Goiás para 2027.",
+     "u": "https://diariodegoias.com.br/goias-acerta-com-lateral-que-conquistou-acesso-pelo-vila-nova-e-ja-defendeu-o-atletico-go/558210/"
+    }
+   ]
+  },
+  {
+   "id": "kay>Tokyo Verdy (JAP)",
+   "k": "kay",
+   "to": "Tokyo Verdy (JAP)",
+   "novo": {
+    "p": "Renato Kayzer",
+    "pos": "Centroavante",
+    "fr": "vit",
+    "to": "Tokyo Verdy (JAP)"
+   },
+   "src": [
+    {
+     "h": "metro1.com.br",
+     "d": 1797519600000,
+     "st": 0,
+     "t": "Em reta final de contrato, Renato Kayzer desperta interesse do Tokyo Verdy.",
+     "u": "https://www.metro1.com.br/noticias/esportes/193068,renato-kayzer-desperta-interesse-do-tokyo-verdy-em-reta-final-de-contrato"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Renato Kayzer, do Vitória, é alvo de clube do Japão.",
+     "u": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/18/em-reta-final-de-contrato-com-o-vitoria-renato-kayzer-desperta-interesse-de-time-do-japao.ghtml"
+    },
+    {
+     "h": "atarde.com.br",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Renato Kayzer entra na mira do futebol japonês.",
+     "u": "https://atarde.com.br/esportes/ecvitoria/atacante-do-vitoria-entra-na-mira-do-futebol-japones-para-2027-1413083"
+    }
+   ]
+  },
+  {
+   "id": "art>cru",
+   "k": "art",
+   "to": "cru",
+   "novo": {
+    "p": "Artur",
+    "pos": "Atacante",
+    "fr": "Botafogo (Série B)",
+    "to": "cru"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Artur, que estava emprestado ao São Paulo, é oferecido ao Cruzeiro.",
+     "u": "https://br.bolavip.com/cruzeiro/cruzeiro-artur-botafogo-mercado"
+    },
+    {
+     "h": "fogaonet.com",
+     "d": 1797778800000,
+     "st": 0,
+     "t": "Atacante do Botafogo, Artur é oferecido ao Cruzeiro.",
+     "u": "https://www.fogaonet.com/noticias-do-botafogo/atacante-botafogo-artur-oferecido-cruzeiro/"
+    }
+   ]
+  },
+  {
+   "id": "lui>New York City (EUA)",
+   "k": "lui",
+   "to": "New York City (EUA)",
+   "novo": {
+    "p": "Luighi",
+    "pos": "Atacante",
+    "fr": "pal",
+    "to": "New York City (EUA)"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797433200000,
+     "st": 0,
+     "t": "Venda de Luighi ao New York City trava, e o Palmeiras ouve outros clubes.",
+     "u": "https://br.bolavip.com/palmeiras/palmeiras-venda-luighi"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797519600000,
+     "st": 0,
+     "t": "Fora dos planos do Palmeiras, Luighi recebe sondagens do exterior.",
+     "u": "https://www.terra.com.br/esportes/palmeiras/atacante-fora-dos-planos-de-abel-ferreira-recebe-sondagens-e-pode-deixar-o-palmeiras-em-definitivo,e5c1da82a6e210430c938e5faf833edbta5fm7by.html"
+    }
+   ]
+  },
+  {
+   "id": "rom>Orlando City (EUA)",
+   "k": "rom",
+   "to": "Orlando City (EUA)",
+   "novo": {
+    "p": "Rômulo",
+    "pos": "Meia",
+    "fr": "pal",
+    "to": "Orlando City (EUA)",
+    "v": "US$ 5 mi"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797433200000,
+     "st": 1,
+     "t": "Orlando City faz proposta por Rômulo, que volta do Novorizontino ao Palmeiras.",
+     "u": "https://br.bolavip.com/palmeiras/palmeiras-romulo-orlando-city-mls"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797606000000,
+     "st": 0,
+     "t": "Dois clubes da MLS querem Rômulo.",
+     "u": "https://www.terra.com.br/esportes/palmeiras/dois-times-da-gringa-querem-contratar-meia-do-palmeiras,cd8f86c5b12769c40b50c0bdd7ae61ab9sv4ryeo.html"
+    }
+   ]
+  },
+  {
+   "id": "mic>Inter Miami (EUA)",
+   "k": "mic",
+   "to": "Inter Miami (EUA)",
+   "novo": {
+    "p": "Micael",
+    "pos": "Zagueiro",
+    "fr": "pal",
+    "to": "Inter Miami (EUA)"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797001200000,
+     "st": 2,
+     "t": "Palmeiras acerta a venda de Micael ao Inter Miami.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/11/palmeiras-acerta-a-venda-de-micael-para-o-inter-miami-dos-estados-unidos.ghtml"
+    },
+    {
+     "h": "spacemoney.com.br",
+     "d": 1797087600000,
+     "st": 2,
+     "t": "Palmeiras conclui a venda de Micael ao Inter Miami.",
+     "u": "https://www.spacemoney.com.br/esportes/palmeiras-micael-inter-miami/"
+    }
+   ]
+  },
+  {
+   "id": "dcc>gre",
+   "k": "dcc",
+   "to": "gre",
+   "novo": {
+    "p": "Diego Caito",
+    "pos": "Lateral-direito",
+    "fr": "Goiás (Série B)",
+    "to": "gre",
+    "v": "R$ 2 mi por 50% dos direitos"
+   },
+   "src": [
+    {
+     "h": "correiodopovo.com.br",
+     "d": 1797778800000,
+     "st": 3,
+     "t": "Grêmio exerce a opção de compra de Diego Caito, que estava emprestado pelo Goiás.",
+     "u": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/gremio-exerce-opcao-de-compra-de-lateral-direito-1.1774487"
+    }
+   ]
+  },
+  {
+   "id": "iba>vas",
+   "k": "iba",
+   "to": "vas",
+   "novo": {
+    "p": "Franco Ibarra",
+    "pos": "Volante",
+    "fr": "Rosario Central (ARG)",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "odia.ig.com.br",
+     "d": 1797692400000,
+     "st": 0,
+     "t": "Vasco tem interesse em Franco Ibarra, volante do Rosario Central.",
+     "u": "https://odia.ig.com.br/esporte/vasco/2026/12/7333268-vasco-tem-interesse-em-volante-que-defende-equipe-de-di-maria.html"
+    },
+    {
+     "h": "paponacolina.com.br",
+     "d": 1797692400000,
+     "st": 0,
+     "t": "Rosario Central diz que ainda não recebeu oferta do Vasco por Franco Ibarra.",
+     "u": "https://paponacolina.com.br/franco-ibarra-no-vasco-central-sem-oferta-atlas/"
+    }
+   ]
+  },
+  {
+   "id": "dey>vno",
+   "k": "dey",
+   "to": "vno",
+   "novo": {
+    "p": "Deyverson",
+    "pos": "Centroavante",
+    "fr": "LDU (EQU)",
+    "to": "vno",
+    "v": "Livre no mercado"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797174000000,
+     "st": 1,
+     "t": "Vila Nova negocia a contratação de Deyverson.",
+     "u": "https://br.bolavip.com/mercado-da-bola/vila-nova-contratacao-deyverson-ex-palmeiras"
+    },
+    {
+     "h": "esporte.ig.com.br",
+     "d": 1797260400000,
+     "st": 1,
+     "t": "Vila Nova conversa com Deyverson, que se despediu da LDU.",
+     "u": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-14/deyverson-vai-jogar-no-vila-nova--veja-o-que-falta.html"
+    }
+   ]
+  },
+  {
+   "id": "kjo>Manchester United (ING)",
+   "k": "kjo",
+   "to": "Manchester United (ING)",
+   "novo": {
+    "p": "Kaio Jorge",
+    "pos": "Atacante",
+    "fr": "cru",
+    "to": "Manchester United (ING)"
+   },
+   "src": [
+    {
+     "h": "sports.yahoo.com",
+     "d": 1797433200000,
+     "st": 0,
+     "t": "Manchester United avalia investida por Kaio Jorge em janeiro.",
+     "u": "https://sports.yahoo.com/soccer/articles/kaio-jorge-man-united-eyeing-090000185.html"
+    }
+   ]
   }
  ],
  "fora": {
-  "gab>san": {
-   "d": 1797408018000,
-   "h": "gazetaesportiva.com",
-   "u": "https://www.gazetaesportiva.com/times/santos/santos-renovacoes-quarteto-gabigol-2027/",
-   "p": "Gabigol"
-  },
-  "gan>san": {
-   "d": 1797296700000,
-   "h": "odia.ig.com.br",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnQ1cG1XX3VEUlRMU0doNVlfX0Nxb0J0b1JEMDVHQ3hhSm1LN0lCRGpKRzdIenBqZXQ4RkttOVMxRW1Md1FNSnluc3NTVGFDbnJRQnZnXzFLQllEaGg4X0ZiTzRrbno1bVFVMzRPbFVqXzQteDFNZmFwamVhcnlpdWI0NnJJMFVtclBMbF9CRU8zTXh1am1PaGRNUUdZRmNzdHFGczhkMUF1bDdtbTdR0gG0AUFVX3lxTE5tdUc4azRocjkxMDNvc1UwTWtXSEw5WDJUTkh0bWRkQWQ3ckxsV1U1Q2R4WGNqbmx6dWZZRFVnSDNFYjVXM2c2WmlvdWxBSm9SWTZCbXVCbUVwejR2OS1iQkZSM25IbVByRzlEM3Z0bHE3RWs4Z0F3aEwzU0RyYkxBa3FFZWs5ZF9Dc2JfY205S3BpSElEemxuaExYTDZkUUQzbzdqNnd5TmFYQWtNVFJuN1BzQw?oc=5",
-   "p": "Paulo Henrique Ganso"
-  },
   "ceb>gre": {
    "d": 1797601390000,
    "h": "gauchazh.clicrbs.com.br",
@@ -3471,9 +3994,144 @@
    "https://esportegoiano.com.br/vila-nova-anuncia-contratacao-atacante-ex-mirassol/"
   ],
   "fab": [
-   "Foto oficial",
-   "Coritiba",
-   "https://www.coritiba.com.br/elenco/masculino-profissional"
+   "JP Pacheco/Coritiba",
+   "ge",
+   "https://ge.globo.com/go/futebol/noticia/2026/12/20/vila-nova-negocia-a-contratacao-do-atacante-fabinho-do-coritiba.ghtml"
+  ],
+  "abn": [
+   "Reprodução",
+   "O Globo",
+   "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2025/05/26/botafogo-encaminha-a-contratacao-de-abner-zagueiro-do-juventude.ghtml"
+  ],
+  "ada": [
+   "Reprodução",
+   "Rádio Caxias",
+   "https://www.radiocaxias.com.br/juventude-encaminha-contratacao-de-atacante-de-clube-da-polonia/"
+  ],
+  "art": [
+   "Reprodução",
+   "O Dia",
+   "https://odia.ig.com.br/esporte/botafogo/2026/12/7333248-sem-flexibilizacao-sao-paulo-devera-desistir-de-atacante-do-botafogo.html"
+  ],
+  "bid": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/corinthians/breno-bidon-fenerbahce-bahia-corinthians"
+  ],
+  "car": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/20/goias-acerta-a-contratacao-do-lateral-igor-carius.ghtml"
+  ],
+  "dcc": [
+   "Reprodução",
+   "Lance!",
+   "https://www.lance.com.br/futebol-nacional/diego-caito-lateral-do-gremio-revela-bastidores-da-rotina-com-renato-gaucho.html"
+  ],
+  "dey": [
+   "Reprodução",
+   "Rádio Itatiaia",
+   "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-centro-oeste/vila-nova/com-clube-da-serie-a-de-olho-deyverson-se-despede-da-ldu-e-manda-recado-gratidao/"
+  ],
+  "ebe": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/mercado-da-bola/palmeiras-negocia-lucas-barbosa-erick-bele"
+  ],
+  "edn": [
+   "Reprodução",
+   "O Dia",
+   "https://odia.ig.com.br/esporte/botafogo/2026/12/7332210-dirigente-do-juventude-confirma-acerto-por-edenilson-do-botafogo.html"
+  ],
+  "eme": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/santos/santos-nao-desiste-e-retoma-negociacoes-por-emerson-palmieri"
+  ],
+  "fte": [
+   "Reprodução",
+   "UOL",
+   "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/09/14/quem-e-felipe-teresa-artilheiro-do-sub-20-do-palmeiras-afastado-apos-acusacao.ghtm"
+  ],
+  "iba": [
+   "Reprodução",
+   "Papo na Colina",
+   "https://paponacolina.com.br/franco-ibarra-no-vasco-central-sem-oferta-atlas/"
+  ],
+  "jma": [
+   "Reprodução",
+   "futebolinterior",
+   "https://www.futebolinterior.com.br/furia-novorizontino-primeiro-reforco/"
+  ],
+  "kay": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/18/em-reta-final-de-contrato-com-o-vitoria-renato-kayzer-desperta-interesse-de-time-do-japao.ghtml"
+  ],
+  "kla": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/mercado-da-bola/gremio-joao-klauss-negociacao"
+  ],
+  "kpr": [
+   "Reprodução",
+   "Rede 98",
+   "https://rede98.com.br/esportes/cruzeiro/kaua-prates-cruzeiro-borussia-dortmund-minutos/"
+  ],
+  "lri": [
+   "Reprodução",
+   "Terra",
+   "https://www.terra.com.br/esportes/futebol/mercado-da-bola/furia-novorizontino-oficializa-contratacao-de-zagueiro-ex-goias-para-temporada-2027,14a72f2beafea2383d3550db463ec9275j5gpk81.html"
+  ],
+  "lui": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/palmeiras/palmeiras-venda-luighi"
+  ],
+  "mic": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/11/palmeiras-acerta-a-venda-de-micael-para-o-inter-miami-dos-estados-unidos.ghtml"
+  ],
+  "ped": [
+   "Reprodução",
+   "O Globo",
+   "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/cska-da-russia-manifesta-interesse-em-pedro-mas-flamengo-mantem-confianca-em-renovacao-entenda.ghtml"
+  ],
+  "rez": [
+   "Reprodução",
+   "ecbahia.com",
+   "https://www.ecbahia.com/mercado/rezende-ex-bahia-no-juventude/"
+  ],
+  "ric": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/ce/futebol/noticia/2026/12/08/goleiro-richard-negocia-com-o-vitoria-para-a-temporada-de-2027.ghtml"
+  ],
+  "rom": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/palmeiras/palmeiras-romulo-orlando-city-mls"
+  ],
+  "ryu": [
+   "Reprodução",
+   "Somos Fanáticos",
+   "https://somosfanaticos.fans/br/transferencias/ryan-augusto-rb-leipzig-barcelona-mercado"
+  ],
+  "ser": [
+   "Reprodução",
+   "O Dia",
+   "https://odia.ig.com.br/esporte/fluminense/2026/12/7333237-athletico-pr-tem-interesse-na-contratacao-de-kevin-serna.html"
+  ],
+  "tag": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/flamengo/tagliafico-lyon-flamengo"
+  ],
+  "tma": [
+   "Reprodução",
+   "Terra",
+   "https://www.terra.com.br/esportes/futebol/mercado-da-bola/thiago-maia-inicia-conversas-para-retornar-ao-santos,2c4e4c800770f65c090757493eb0bab9ztwk9rh4.html"
   ]
  }
 }
