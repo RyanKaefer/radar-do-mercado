@@ -38,6 +38,12 @@ CREATE TABLE IF NOT EXISTS tokens (
   criado_em  TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS tokens_usuario ON tokens (usuario_id, tipo);
+
+-- Sessões encerradas pelo botão "Sair": o token delas não vale mais, mesmo dentro dos 60 dias.
+CREATE TABLE IF NOT EXISTS sessoes_encerradas (
+  sid       TEXT PRIMARY KEY,
+  expira_em TIMESTAMPTZ NOT NULL
+);
 `;
 
 export async function abrirBanco({url, pasta} = {}) {
@@ -47,7 +53,7 @@ export async function abrirBanco({url, pasta} = {}) {
     const ssl = /sslmode=require|\.rlwy\.net|\.railway\.app/.test(url) && !/\.railway\.internal/.test(url)
       ? {rejectUnauthorized: false}
       : undefined;
-    db = new pg.Pool({connectionString: url, max: 5, ssl, connectionTimeoutMillis: 8000});
+    db = new pg.Pool({connectionString: url, max: 5, ssl, connectionTimeoutMillis: 8000, statement_timeout: 10000});
     // Sem isto, uma conexão parada que cai (banco reiniciando) derruba a API inteira.
     db.on('error', e => console.error('[banco] conexão perdida:', e.message));
     // O banco pode estar reiniciando junto com a API: tenta por cerca de 1 minuto antes de desistir.

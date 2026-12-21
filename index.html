@@ -1002,6 +1002,8 @@ select.aberto{border-color:var(--ink)}
 </div>
 <script src="dados/radar-auto.js"></script>
 <script>
+// Outro site não pode mostrar este dentro dele (serve para enganar cliques): esconde e tenta abrir a página de verdade.
+if(top!==self){document.documentElement.style.display='none';try{top.location=self.location.href}catch(e){}}
 {
 const C=[
 ['cap','Athletico-PR','CAP','h','#c8102e','#111111','','#111111','#b00d27',.55,'swiss',''],
@@ -1079,7 +1081,10 @@ const EF={"bah":{"n":28,"u":"https://www.esporteclubebahia.com.br/elenco/masculi
 const ST=['Sondagem','Negociação','Acerto','Assinado'];
 const TN=['Quente','Morna','Fria','Confirmada'];
 const SC=['#9a9a9a','#f2a900','#e4002b','#14a452'];
-{const A=window.RADAR_AUTO;if(A){const ji=h=>{let i=J.findIndex(x=>x.h===h||x.h==='www.'+h);if(i<0){const f=A.fontes[h]||{n:h,w:20};J.push({n:f.n,h,net:f.net||'Portal',w:f.w,role:f.role||'Portal de notícias',c:f.c||'#475569',url:f.url||'https://'+h+'/'});i=J.length-1}return i};
+// O que o robô traz de fora entra no HTML das páginas: tira os sinais que virariam código e só aceita link http(s).
+// Roda uma vez, antes de qualquer uso. O ">" fica: ele separa jogador e destino nas chaves ("cvi>vas") e sozinho não abre nada.
+const limpar=x=>typeof x==='string'?(/^\s*(javascript:|vbscript:|data:[a-z]+\/)/i.test(x)?'#':x.replace(/</g,'‹').replace(/"/g,/^https?:/i.test(x)?'%22':'”')):Array.isArray(x)?x.map(limpar):x&&typeof x==='object'?Object.fromEntries(Object.entries(x).map(([k,v])=>[limpar(k),limpar(v)])):x;
+{const A=limpar(window.RADAR_AUTO);if(A){const ji=h=>{let i=J.findIndex(x=>x.h===h||x.h==='www.'+h);if(i<0){const f=A.fontes[h]||{n:h,w:20};J.push({n:f.n,h,net:f.net||'Portal',w:f.w,role:f.role||'Portal de notícias',c:f.c||'#475569',url:f.url||'https://'+h+'/'});i=J.length-1}return i};
 A.neg.forEach(n=>{let r=R.find(x=>x.k===n.k&&x.to===n.to);if(!r){if(!n.novo)return;r={k:n.k,...n.novo,src:[]};R.push(r)}n.src.forEach(s=>r.src.push([ji(s.h),Math.max(0,Math.round((NOW-s.d)/60000)),s.st,s.t,s.u]))});
 Object.assign(PH,A.fotos||{});const F=A.fora||{};for(let i=R.length-1;i>=0;i--)if(F[R[i].k+'>'+R[i].to])R.splice(i,1)}}
 // Esfriamento: dias sem notícia até a nota começar a cair e até a negociação sair do site, por estágio
@@ -2271,7 +2276,7 @@ async function acApi(met,path,body){
   let d=null;try{d=await r.json()}catch(e){}
   if(!r.ok){
     const x=new Error((d&&d.erro)||'Algo deu errado. Tente de novo.');x.st=r.status;x.d=d;
-    if(r.status===401&&CNT&&!/^\/(entrar|cadastro|google|redefinir)$/.test(path))acSair('Sua sessão expirou. Entre de novo para continuar salvando.');
+    if(r.status===401&&CNT&&!/^\/(entrar|cadastro|google|redefinir|sair)$/.test(path))acSair('Sua sessão expirou. Entre de novo para continuar salvando.');
     throw x;
   }
   return d||{};
@@ -2415,7 +2420,7 @@ document.addEventListener('click',e=>{
   const a=t.dataset.ac;
   if(a==='fechar')acFechar();
   else if(a==='entrar'||a==='criar')acAbrir(a);
-  else if(a==='sair')acSair('Você saiu da conta. O progresso continua neste aparelho.');
+  else if(a==='sair')acApi('POST','/sair').catch(()=>{}),acSair('Você saiu da conta. O progresso continua neste aparelho.');
   else if(a==='usar-conta'&&acPend){const{d,depois}=acPend;delete CNT.c;acGuardar();if(depois)history.replaceState(null,'',depois);acAdotar(d.progresso,d.progressoEm)}
   else if(a==='usar-aparelho'&&acPend){const{d,depois}=acPend;delete CNT.c;acPend=null;acGuardar();acFechar();acHead();acEnviar(true);acAviso(`Você entrou como ${d.usuario.nome}. O progresso deste aparelho foi salvo na conta.`);if(depois)location.hash=depois.slice(1);else route()}
 });

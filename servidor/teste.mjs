@@ -4,6 +4,7 @@
 import {test, before, after} from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
+import {SignJWT} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarRadar, espera} from './radar.mjs';
 import {criarApp, estatisticas, senhaOk, normNome} from './app.mjs';
@@ -43,6 +44,8 @@ async function api(metodo, caminho, corpo, token, cab = {}) {
   });
   return {status: r.status, d: await r.json().catch(() => null), h: r.headers};
 }
+// O e-mail sai depois da resposta: espera ele chegar na lista.
+const chegarem = async n => { for (let i = 0; i < 100 && emails.length < n; i++) await new Promise(r => setTimeout(r, 10)); await new Promise(r => setTimeout(r, 60)); };
 const cadastrar = (nome, email, senha = 'senha!forte') => api('POST', '/cadastro', {nome, email, senha});
 
 test('regras de senha e nome', () => {
@@ -72,8 +75,8 @@ test('cadastro, entrar e /eu', async () => {
 
   const ruim = await api('POST', '/entrar', {email: 'ryan@exemplo.com', senha: 'errada!!x'});
   assert.equal(ruim.status, 401);
-  assert.equal(ruim.d.erro, 'E-mail ou senha incorretos.');
-  assert.equal((await api('POST', '/entrar', {email: 'ninguem@x.com', senha: 'errada!!x'})).d.erro, 'E-mail ou senha incorretos.');
+  assert.match(ruim.d.erro, /^E-mail ou senha incorretos\./);
+  assert.equal((await api('POST', '/entrar', {email: 'ninguem@x.com', senha: 'errada!!x'})).d.erro, ruim.d.erro, 'e-mail sem conta responde igual');
 
   const e = await api('POST', '/entrar', {email: ' RYAN@exemplo.com ', senha: 'senha!forte'});
   assert.equal(e.status, 200);
@@ -155,8 +158,10 @@ test('esqueci minha senha', async () => {
   await cadastrar('Esquecido', 'esq@x.com');
   emails.length = 0;
   assert.deepEqual((await api('POST', '/esqueci', {email: 'naotem@x.com'})).d, {ok: true});
+  await chegarem(0);
   assert.equal(emails.length, 0, 'e-mail sem conta: mesma resposta, nada enviado');
   assert.deepEqual((await api('POST', '/esqueci', {email: 'ESQ@x.com'})).d, {ok: true});
+  await chegarem(1);
   assert.equal(emails.length, 1);
   assert.match(emails[0].html, /Esquecido/);
   const token = /#redefinir-([0-9a-f]{64})/.exec(emails[0].texto)[1];
@@ -173,6 +178,7 @@ test('esqueci minha senha', async () => {
   // No máximo 3 e-mails por hora para a mesma conta (um já foi enviado acima).
   emails.length = 0;
   for (let i = 0; i < 5; i++) assert.deepEqual((await api('POST', '/esqueci', {email: 'esq@x.com'})).d, {ok: true});
+  await chegarem(2);
   assert.equal(emails.length, 2);
 });
 
@@ -276,4 +282,63 @@ test('radar: chama no minuto 5 de cada hora e tenta de novo se falhar', async ()
   assert.match(avisos[0], /401/);
   assert.ok(!JSON.stringify([avisos, radar.estado()]).includes('segredo-x'));
   assert.equal(criarRadar({chave: ''}).iniciar(), false);
+});
+
+// Uma API separada, com o IP vindo do cabeçalho (como no Railway), para os testes de ataque.
+async function comApi(opcoes, f) {
+  const s = http.createServer(criarApp({db, segredo: 'z'.repeat(40), siteUrl: 'https://site.test/', origens: [], producao: true, limiteCadastro: 1000, ...opcoes}));
+  await new Promise(r => s.listen(0, r));
+  const b = `http://127.0.0.1:${s.address().port}`;
+  const pedir = async (ip, m, p, corpo, token) => {
+    const r = await fetch(b + p, {method: m, headers: {'content-type': 'application/json', 'x-real-ip': ip, ...(token ? {authorization: 'Bearer ' + token} : {})}, body: corpo && JSON.stringify(corpo)});
+    return {status: r.status, d: await r.json().catch(() => null)};
+  };
+  try { await f(pedir); } finally { s.close(); s.closeAllConnections(); }
+}
+
+test('ataque: senhas mandadas todas juntas não passam do limite', () => comApi({}, async pedir => {
+  await pedir('1.1.1.1', 'POST', '/cadastro', {nome: 'Rajada', email: 'rajada@x.com', senha: 'senha!forte'});
+  const l = await Promise.all(Array.from({length: 60}, (_, i) => pedir('6.6.6.6', 'POST', '/entrar', {email: 'rajada@x.com', senha: 'chute!' + i})));
+  assert.equal(l.filter(r => r.status === 401).length, 8);
+  assert.equal(l.filter(r => r.status === 429).length, 52);
+}));
+
+test('ataque: errar a senha dos outros não tranca o dono', () => comApi({}, async pedir => {
+  await pedir('1.1.1.1', 'POST', '/cadastro', {nome: 'Dono', email: 'dono@x.com', senha: 'senha!forte'});
+  for (let ip = 0; ip < 6; ip++) await Promise.all(Array.from({length: 8}, () => pedir('6.6.7.' + ip, 'POST', '/entrar', {email: 'dono@x.com', senha: 'chute!11'})));
+  assert.equal((await pedir('6.6.8.8', 'POST', '/entrar', {email: 'dono@x.com', senha: 'chute!11'})).status, 429, 'o total por conta também tem limite');
+  assert.equal((await pedir('1.1.1.1', 'POST', '/entrar', {email: 'dono@x.com', senha: 'senha!forte'})).status, 200, 'a conexão do dono continua entrando');
+}));
+
+test('ataque: fila de senhas cheia recusa sem travar o resto', () => comApi({}, async pedir => {
+  const l = Promise.all(Array.from({length: 150}, (_, i) => pedir('7.7.7.' + i, 'POST', '/entrar', {email: `fila${i}@x.com`, senha: 'chute!11'})));
+  const st = (await l).map(r => r.status);
+  assert.ok(st.includes(503) && st.every(s => s === 401 || s === 503), String([...new Set(st)]));
+  assert.equal((await pedir('7.7.7.1', 'GET', '/saude')).status, 200);
+}));
+
+test('limite geral por conexão e corpo pequeno fora do progresso', () => comApi({limiteGeral: 20}, async pedir => {
+  const st = [];
+  for (let i = 0; i < 21; i++) st.push((await pedir('8.8.8.8', 'GET', '/ranking')).status);
+  assert.deepEqual([st[19], st[20]], [200, 429]);
+  assert.equal((await pedir('8.8.8.9', 'GET', '/ranking')).status, 200, 'outra conexão não é afetada');
+  assert.equal((await pedir('8.8.8.9', 'POST', '/entrar', {email: 'a@x.com', senha: 'x'.repeat(20000)})).status, 413);
+}));
+
+test('sair cancela o token deste aparelho e só dele', async () => {
+  const {d: {token: a}} = await cadastrar('Sair', 'sair@x.com');
+  const {d: {token: b}} = await api('POST', '/entrar', {email: 'sair@x.com', senha: 'senha!forte'});
+  assert.equal((await api('POST', '/sair', {}, a)).status, 200);
+  assert.equal((await api('GET', '/eu', null, a)).status, 401);
+  assert.equal((await api('GET', '/eu', null, b)).status, 200);
+});
+
+test('token de antes desta versão (sem sid) continua entrando e também pode sair', async () => {
+  const {d: {usuario}} = await cadastrar('Antigo', 'antigo@x.com');
+  const t = await new SignJWT({uid: usuario.id, sv: 0}).setProtectedHeader({alg: 'HS256'}).setIssuedAt(Math.floor(Date.now() / 1000) - 8 * 86400).setExpirationTime('60d').sign(new TextEncoder().encode('x'.repeat(40)));
+  const eu = await api('GET', '/eu', null, t);
+  assert.equal(eu.status, 200);
+  assert.ok(eu.d.token, 'token com mais de 7 dias é renovado');
+  assert.equal((await api('POST', '/sair', {}, eu.d.token)).status, 200);
+  assert.equal((await api('GET', '/eu', null, t)).status, 401, 'sair com o renovado cancela também o antigo');
 });

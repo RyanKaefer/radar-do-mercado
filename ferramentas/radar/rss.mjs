@@ -37,6 +37,11 @@ function atributo(bloco, nome, attr) {
   return m ? texto(m[1]) : '';
 }
 
+/** Link http(s) já no formato seguro (aspas e espaços viram %22 e %20), porque ele vai para o HTML do site. Vazio se não serve. */
+export function linkSeguro(u) {
+  try { const l = new URL(u); return /^https?:$/.test(l.protocol) && !l.username ? l.href.replace(/'/g, '%27') : ''; } catch { return ''; }
+}
+
 /** Devolve [{titulo, link, data(ms), resumo, fonteNome, fonteUrl, imagem}] */
 export function lerFeed(xml) {
   const blocos = [...xml.matchAll(/<(item|entry)[\s>][\s\S]*?<\/\1>/gi)].map(m => m[0]);
@@ -45,6 +50,7 @@ export function lerFeed(xml) {
     // O Bing embrulha o endereço real em um parâmetro "url="
     const mb = link.match(/[?&]url=([^&]+)/);
     if (/bing\.com\/news\/apiclick/i.test(link) && mb) link = decodeURIComponent(mb[1]);
+    link = linkSeguro(link);
     const d = Date.parse(texto(campo(b, 'pubDate') || campo(b, 'published') || campo(b, 'updated') || campo(b, 'dc:date')));
     return {
       titulo: texto(campo(b, 'title')),

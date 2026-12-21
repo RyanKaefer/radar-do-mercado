@@ -63,7 +63,11 @@ const db = await abrirBanco({url: env.DATABASE_URL, pasta: env.DATABASE_URL ? un
 const radar = criarRadar({chave: producao ? (env.GITHUB_RADAR_TOKEN || '').trim() : ''});
 const lidar = criarApp({radar, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail});
 
-http.createServer(lidar).listen(porta, () => {
+const servidor = http.createServer(lidar);
+// Quem abre conexão e manda o pedido a conta-gotas não segura o servidor por minutos.
+servidor.headersTimeout = 15_000;
+servidor.requestTimeout = 30_000;
+servidor.listen(porta, () => {
   console.log(`API das contas no ar na porta ${porta} (${producao ? 'produção' : 'computador'})`);
   console.log(`Sites liberados: ${origens.join(', ')}${producao ? '' : ' e localhost'}`);
   console.log(`Radar de hora em hora: ${radar.iniciar() ? 'ligado' : 'desligado'}`);

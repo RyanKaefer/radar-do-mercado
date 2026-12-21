@@ -35,6 +35,8 @@ jobs:
           mkdir _site
           cp -r index.html privacidade.html dados fotos escudos marca marca-brasileirao _site/
           touch _site/.nojekyll
+      - name: Ligar a trava de segurança das páginas
+        run: node ferramentas/teste-seguranca.mjs && node ferramentas/csp.mjs _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

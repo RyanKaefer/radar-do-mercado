@@ -7,6 +7,7 @@
 import {createHash, randomBytes} from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import {SignJWT, jwtVerify} from 'jose';
+import {criarSenhas, FilaCheia} from './senhas.mjs';
 
 // ---------- Regras ----------
 
@@ -45,7 +46,9 @@ const MSG = {
   emailUsado: 'Já existe uma conta com esse e-mail. Entre nela ou use "Esqueci minha senha".',
   senha: `A senha precisa de ${SENHA_MIN} caracteres ou mais, com pelo menos 1 letra e 1 símbolo (como ! ou @).`,
   sessao: 'Sua sessão expirou. Entre de novo.',
-  muitas: 'Muitas tentativas seguidas. Espere alguns minutos e tente de novo.'
+  muitas: 'Muitas tentativas seguidas. Espere alguns minutos e tente de novo.',
+  login: 'E-mail ou senha incorretos.',
+  loginGoogle: 'E-mail ou senha incorretos. Se você criou a conta com o Google, use o botão "Continuar com o Google".'
 };
 
 // O Chute o Craque diário começou em 05/12/2026: ninguém pode ter mais vitórias do que dias de jogo.
@@ -75,18 +78,22 @@ export function estatisticas(p, agora = Date.now()) {
 
 // ---------- Limites contra robôs (na memória, como no SixStars) ----------
 
+// Quem confere um limite antes de algo demorado (banco, senha) precisa contar ANTES de esperar e devolver
+// depois se deu certo. Contando só no fim, pedidos mandados juntos passam todos pelo limite.
 export function criarLimites() {
   const m = new Map();
+  let limpeza = 0;
   const vivo = (k, agora) => { const b = m.get(k); return b && b.fim > agora ? b : null; };
   return {
     estourou: (k, limite) => (vivo(k, Date.now())?.n ?? 0) >= limite,
     contar(k, janelaMs) {
       const agora = Date.now();
-      if (m.size > 100_000) for (const [x, b] of m) if (b.fim <= agora) m.delete(x);
+      if (m.size > 100_000 && agora - limpeza > 10_000) { limpeza = agora; for (const [x, b] of m) if (b.fim <= agora) m.delete(x); }
       if (m.size > 200_000) m.clear();
       const b = vivo(k, agora);
       if (b) b.n++; else m.set(k, {n: 1, fim: agora + janelaMs});
     },
+    devolver(k) { const b = vivo(k, Date.now()); if (b && b.n > 0) b.n--; },
     limpar: k => m.delete(k)
   };
 }
@@ -109,7 +116,7 @@ function responder(res, status, obj, cab = {}) {
   res.end(corpo);
 }
 
-async function lerCorpo(req, limite = 300_000) {
+async function lerCorpo(req, limite) {
   const partes = [];
   let tam = 0;
   for await (const c of req) {
@@ -150,8 +157,11 @@ export function criarApp(o) {
   const DURACAO = 60 * 86400; // o token vale 60 dias e é renovado a cada uso depois de 7 dias
   const custo = producao ? 10 : 4; // bcrypt mais leve só fora do ar, para os testes andarem rápido
   const HASH_FALSO = bcrypt.hashSync('nada-a-ver!', custo); // iguala o tempo de resposta quando o e-mail não existe
+  const senhas = criarSenhas({custo});
+  const limiteGeral = o.limiteGeral ?? 600; // pedidos por conexão, por minuto (operadora de celular junta muita gente num IP só)
 
-  const emitir = u => new SignJWT({uid: u.id, sv: u.versao_sessao})
+  // sid identifica a sessão deste aparelho: continua o mesmo quando o token é renovado, e "Sair" cancela por ele.
+  const emitir = (u, sid = randomBytes(16).toString('hex')) => new SignJWT({uid: u.id, sv: u.versao_sessao, sid})
     .setProtectedHeader({alg: 'HS256'}).setIssuedAt().setExpirationTime(`${DURACAO}s`).sign(chaveJwt);
 
   const publico = u => ({
@@ -185,15 +195,21 @@ export function criarApp(o) {
     return req.socket.remoteAddress || '?';
   }
 
-  async function autenticar(req) {
+  // Tudo menos o progresso, que pode ter 200 KB e quase nenhuma rota usa.
+  const COLUNAS = 'id, nome, nome_chave, email, email_verificado, senha_hash, google_id, versao_sessao, criado_em, fav, progresso_em';
+
+  async function autenticar(req, comProgresso = false) {
     const m = /^Bearer\s+(\S+)$/.exec(req.headers.authorization || '');
     if (!m) throw new Erro(401, 'Entre na sua conta.');
     let p;
     try { ({payload: p} = await jwtVerify(m[1], chaveJwt, {algorithms: ['HS256']})); }
     catch { throw new Erro(401, MSG.sessao); }
-    const u = Number.isInteger(p.uid) ? await um('SELECT * FROM usuarios WHERE id = $1', [p.uid]) : null;
-    if (!u || u.versao_sessao !== p.sv) throw new Erro(401, MSG.sessao);
-    return {u, renovar: Date.now() / 1000 - (p.iat || 0) > 7 * 86400};
+    const sid = typeof p.sid === 'string' ? p.sid : sha256(m[1]); // token de antes do sid existir
+    const u = Number.isInteger(p.uid) ? await um(
+      `SELECT ${COLUNAS}${comProgresso ? ', progresso' : ''}, EXISTS (SELECT 1 FROM sessoes_encerradas WHERE sid = $2) AS encerrada
+       FROM usuarios WHERE id = $1`, [p.uid, sid]) : null;
+    if (!u || u.encerrada || u.versao_sessao !== p.sv) throw new Erro(401, MSG.sessao);
+    return {u, sid, renovar: Date.now() / 1000 - (p.iat || 0) > 7 * 86400};
   }
 
   // Nome livre para conta nova do Google, a partir do nome da pessoa.
@@ -207,6 +223,25 @@ export function criarApp(o) {
       if (!await um('SELECT 1 AS x FROM usuarios WHERE nome_chave = $1', [k])) return n;
     }
     return 'Torcedor' + randomBytes(4).toString('hex');
+  }
+
+  // Conexões que já entraram nesta conta: não ficam presas quando outra pessoa erra a senha de propósito.
+  const kConhecida = (email, ip) => `con:${email}|${ip}`;
+  const lembrar = (u, ip) => { if (u.email) lim.contar(kConhecida(u.email, ip), 30 * DIA); };
+
+  // O ranking é igual para todo mundo: uma consulta a cada 30 segundos atende qualquer quantidade de visitas.
+  let ranking = null;
+  async function lerRanking() {
+    const cs = await db.query(
+      `SELECT nome, fav, cs_max, cs_vitorias, cs_chutes FROM usuarios WHERE cs_max > 0
+       ORDER BY cs_max DESC, cs_vitorias DESC, (cs_chutes::real / GREATEST(cs_vitorias, 1)) ASC, id ASC LIMIT 50`);
+    const dj = await db.query(
+      `SELECT nome, fav, dj_nota, dj_dias, dj_vitorias, dj_partidas FROM usuarios WHERE dj_partidas > 0
+       ORDER BY dj_nota DESC, dj_dias DESC, dj_vitorias DESC, id ASC LIMIT 50`);
+    return {
+      cs: cs.rows.map(r => ({nome: r.nome, fav: r.fav, max: r.cs_max, vitorias: r.cs_vitorias, media: media(r)})),
+      dj: dj.rows.map(r => ({nome: r.nome, fav: r.fav, nota: nota1(r.dj_nota), dias: r.dj_dias, vitorias: r.dj_vitorias, partidas: r.dj_partidas}))
+    };
   }
 
   // ----- Rotas -----
@@ -225,16 +260,23 @@ export function criarApp(o) {
       const email = normEmail(corpo.email);
       if (!email) throw new Erro(400, MSG.email, {campo: 'email'});
       if (!senhaOk(corpo.senha)) throw new Erro(400, MSG.senha, {campo: 'senha'});
-      if (await um('SELECT 1 AS x FROM usuarios WHERE nome_chave = $1', [chaveNome(nome)])) throw new Erro(409, MSG.nomeUsado, {campo: 'nome'});
-      if (await um('SELECT 1 AS x FROM usuarios WHERE email = $1', [email])) throw new Erro(409, MSG.emailUsado, {campo: 'email'});
+      // Quem insiste em e-mails que já têm conta pode estar montando uma lista deles.
+      if (lim.estourou('cade:' + ip, 15)) throw new Erro(429, MSG.muitas);
       lim.contar('cad:' + ip, HORA);
-      const hash = await bcrypt.hash(corpo.senha, custo);
       try {
+        if (await um('SELECT 1 AS x FROM usuarios WHERE nome_chave = $1', [chaveNome(nome)])) throw new Erro(409, MSG.nomeUsado, {campo: 'nome'});
+        if (await um('SELECT 1 AS x FROM usuarios WHERE email = $1', [email])) {
+          lim.contar('cade:' + ip, HORA);
+          throw new Erro(409, MSG.emailUsado, {campo: 'email'});
+        }
+        const hash = await senhas.gerar(corpo.senha);
         const u = await um(
           'INSERT INTO usuarios (nome, nome_chave, email, senha_hash) VALUES ($1, $2, $3, $4) RETURNING *',
           [nome, chaveNome(nome), email, hash]);
+        lembrar(u, ip);
         return sessao(u, {novo: true});
       } catch (e) {
+        lim.devolver('cad:' + ip); // só conta criada de verdade gasta o limite
         if (!ehDuplicado(e)) throw e;
         const nomeUsado = await um('SELECT 1 AS x FROM usuarios WHERE nome_chave = $1', [chaveNome(nome)]);
         throw new Erro(409, nomeUsado ? MSG.nomeUsado : MSG.emailUsado, {campo: nomeUsado ? 'nome' : 'email'});
@@ -245,19 +287,27 @@ export function criarApp(o) {
       const email = normEmail(corpo.email);
       const senha = typeof corpo.senha === 'string' ? corpo.senha.slice(0, SENHA_MAX * 2) : '';
       if (!email || !senha) throw new Erro(400, 'Digite o e-mail e a senha.');
-      const kIp = 'ent:' + ipDe(req), kConta = 'entc:' + email;
-      if (lim.estourou(kIp, 30) || lim.estourou(kConta, 8)) throw new Erro(429, MSG.muitas);
-      const u = await um('SELECT * FROM usuarios WHERE email = $1', [email]);
-      const ok = await bcrypt.compare(senha, u?.senha_hash || HASH_FALSO);
-      if (!u || !u.senha_hash || !ok) {
-        lim.contar(kIp, 15 * MIN);
-        lim.contar(kConta, 15 * MIN);
-        if (u && !u.senha_hash && u.google_id) {
-          throw new Erro(401, 'Essa conta entra pelo Google. Use o botão "Continuar com o Google" ou crie uma senha em "Esqueci minha senha".');
-        }
-        throw new Erro(401, 'E-mail ou senha incorretos.');
+      // 8 erros por conexão em cada conta; 40 por conta somando todas as conexões, menos as que já entraram nela.
+      // Assim, quem erra a senha dos outros de propósito tranca a própria conexão, e não o dono da conta.
+      const ip = ipDe(req);
+      const kIp = 'ent:' + ip, kPar = `entp:${email}|${ip}`, kConta = 'entc:' + email;
+      const conhecida = lim.estourou(kConhecida(email, ip), 1);
+      if (lim.estourou(kIp, 30) || lim.estourou(kPar, 8) || (!conhecida && lim.estourou(kConta, 40))) throw new Erro(429, MSG.muitas);
+      const usados = conhecida ? [kIp, kPar] : [kIp, kPar, kConta];
+      for (const k of usados) lim.contar(k, 15 * MIN);
+      let u, ok;
+      try {
+        u = await um('SELECT * FROM usuarios WHERE email = $1', [email]);
+        ok = await senhas.conferir(senha, u?.senha_hash || HASH_FALSO);
+      } catch (e) {
+        for (const k of usados) lim.devolver(k); // o erro foi nosso, não de quem tentou
+        throw e;
       }
-      lim.limpar(kConta);
+      // A mesma resposta para e-mail sem conta, conta só do Google e senha errada: não revela quem tem conta.
+      if (!u || !u.senha_hash || !ok) throw new Erro(401, googleClientId ? MSG.loginGoogle : MSG.login);
+      for (const k of usados) lim.devolver(k);
+      lim.limpar(kPar);
+      lembrar(u, ip);
       return sessao(u);
     },
 
@@ -309,19 +359,30 @@ export function criarApp(o) {
     },
 
     'GET /eu': async ({req}) => {
-      const {u, renovar} = await autenticar(req);
+      const {u, sid, renovar} = await autenticar(req, true);
       return {
         usuario: publico(u),
         progresso: u.progresso ?? null,
         progressoEm: quando(u.progresso_em),
-        ...(renovar ? {token: await emitir(u)} : {})
+        ...(renovar ? {token: await emitir(u, sid)} : {})
       };
+    },
+
+    // Cancela a sessão deste aparelho: o token deixa de valer mesmo que alguém tenha guardado uma cópia.
+    'POST /sair': async ({req}) => {
+      const {sid} = await autenticar(req);
+      await db.query('DELETE FROM sessoes_encerradas WHERE expira_em < now()');
+      await db.query(`INSERT INTO sessoes_encerradas (sid, expira_em) VALUES ($1, now() + $2 * interval '1 second') ON CONFLICT DO NOTHING`, [sid, DURACAO]);
+      return {ok: true};
     },
 
     // Salva o progresso do site. "base" é a data do último progresso que este aparelho viu:
     // se outro aparelho salvou depois, a API recusa (409) e devolve o progresso mais novo.
     'PUT /progresso': async ({req, corpo}) => {
       const {u} = await autenticar(req);
+      // O site espera 1 segundo entre salvamentos; mais que isto é robô.
+      if (lim.estourou('prog:' + u.id, 300)) throw new Erro(429, MSG.muitas);
+      lim.contar('prog:' + u.id, 5 * MIN);
       const p = corpo.progresso;
       if (!p || typeof p !== 'object' || Array.isArray(p)) throw new Erro(400, 'Progresso inválido.');
       delete p.q;
@@ -329,7 +390,8 @@ export function criarApp(o) {
       if (!corpo.forcar && u.progresso_em) {
         const base = corpo.base ? Date.parse(corpo.base) : NaN;
         if (!(base >= new Date(u.progresso_em).getTime())) {
-          throw new Erro(409, 'Outro aparelho salvou um progresso mais novo.', {progresso: u.progresso, progressoEm: quando(u.progresso_em)});
+          const n = await um('SELECT progresso, progresso_em FROM usuarios WHERE id = $1', [u.id]);
+          throw new Erro(409, 'Outro aparelho salvou um progresso mais novo.', {progresso: n?.progresso ?? null, progressoEm: quando(n?.progresso_em)});
         }
       }
       const e = estatisticas(p);
@@ -355,6 +417,7 @@ export function criarApp(o) {
       }
       try {
         const n = await um('UPDATE usuarios SET nome = $2, nome_chave = $3, nome_trocado_em = now() WHERE id = $1 RETURNING *', [u.id, nome, k]);
+        ranking = null;
         return {usuario: publico(n)};
       } catch (e) {
         if (ehDuplicado(e)) throw new Erro(409, MSG.nomeUsado);
@@ -368,18 +431,20 @@ export function criarApp(o) {
       if (u.senha_hash) {
         const k = 'sen:' + u.id;
         if (lim.estourou(k, 8)) throw new Erro(429, MSG.muitas);
-        if (typeof corpo.atual !== 'string' || !await bcrypt.compare(corpo.atual, u.senha_hash)) {
-          lim.contar(k, 15 * MIN);
+        lim.contar(k, 15 * MIN);
+        if (typeof corpo.atual !== 'string' || !await senhas.conferir(corpo.atual.slice(0, SENHA_MAX * 2), u.senha_hash)) {
           throw new Erro(403, 'A senha atual não confere.', {campo: 'atual'});
         }
+        lim.devolver(k);
       }
       if (!senhaOk(corpo.nova)) throw new Erro(400, MSG.senha, {campo: 'nova'});
       const n = await um('UPDATE usuarios SET senha_hash = $2, versao_sessao = versao_sessao + 1 WHERE id = $1 RETURNING *',
-        [u.id, await bcrypt.hash(corpo.nova, custo)]);
+        [u.id, await senhas.gerar(corpo.nova)]);
       return sessao(n);
     },
 
-    // Sempre responde igual, para não revelar quais e-mails têm conta.
+    // Sempre responde igual e no mesmo tempo, para não revelar quais e-mails têm conta: a busca e o envio
+    // acontecem depois da resposta.
     'POST /esqueci': async ({req, corpo}) => {
       if (!enviarEmail) throw new Erro(503, 'A recuperação de senha por e-mail ainda não está disponível.');
       const email = normEmail(corpo.email);
@@ -387,40 +452,43 @@ export function criarApp(o) {
       const kIp = 'esq:' + ipDe(req), kConta = 'esqc:' + email;
       if (lim.estourou(kIp, 10)) throw new Erro(429, MSG.muitas);
       lim.contar(kIp, HORA);
-      const u = await um('SELECT id, nome FROM usuarios WHERE email = $1', [email]);
-      if (u && !lim.estourou(kConta, 3)) {
+      const mandar = async () => {
+        const u = await um('SELECT id, nome FROM usuarios WHERE email = $1', [email]);
+        if (!u || lim.estourou(kConta, 3)) return;
         lim.contar(kConta, HORA);
         const token = randomBytes(32).toString('hex');
+        await db.query('DELETE FROM tokens WHERE expira_em < now()');
         await db.query(`INSERT INTO tokens (hash, usuario_id, tipo, expira_em) VALUES ($1, $2, 'senha', now() + interval '1 hour')`,
           [sha256(token), u.id]);
-        const link = `${siteUrl}#redefinir-${token}`;
-        try {
-          await enviarEmail({para: email, ...emailRedefinir(u.nome, link)});
-        } catch (e) {
-          console.error('[esqueci] falha ao enviar e-mail:', e.message);
-        }
-      }
+        await enviarEmail({para: email, ...emailRedefinir(u.nome, `${siteUrl}#redefinir-${token}`)});
+      };
+      mandar().catch(e => console.error('[esqueci] falha ao enviar e-mail:', e.message));
       return {ok: true};
     },
 
     'POST /redefinir': async ({req, corpo}) => {
-      const kIp = 'red:' + ipDe(req);
+      const ip = ipDe(req), kIp = 'red:' + ip;
       if (lim.estourou(kIp, 20)) throw new Erro(429, MSG.muitas);
       if (typeof corpo.token !== 'string' || !/^[0-9a-f]{64}$/.test(corpo.token)) {
         lim.contar(kIp, HORA);
         throw new Erro(400, 'Link inválido. Peça outro em "Esqueci minha senha".');
       }
       if (!senhaOk(corpo.senha)) throw new Erro(400, MSG.senha, {campo: 'senha'});
-      const t = await um(`DELETE FROM tokens WHERE hash = $1 AND tipo = 'senha' RETURNING usuario_id, expira_em`, [sha256(corpo.token)]);
-      if (!t || new Date(t.expira_em).getTime() < Date.now()) {
-        lim.contar(kIp, HORA);
-        throw new Erro(400, 'Esse link expirou ou já foi usado. Peça outro em "Esqueci minha senha".');
-      }
+      lim.contar(kIp, HORA);
+      const vencido = () => new Erro(400, 'Esse link expirou ou já foi usado. Peça outro em "Esqueci minha senha".');
+      const doLink = [sha256(corpo.token)];
+      if (!await um(`SELECT 1 AS x FROM tokens WHERE hash = $1 AND tipo = 'senha' AND expira_em > now()`, doLink)) throw vencido();
+      // A senha é preparada antes de gastar o link: se o servidor estiver cheio, o link continua valendo.
+      const hash = await senhas.gerar(corpo.senha);
+      const t = await um(`DELETE FROM tokens WHERE hash = $1 AND tipo = 'senha' AND expira_em > now() RETURNING usuario_id`, doLink);
+      if (!t) throw vencido();
+      lim.devolver(kIp);
       await db.query(`DELETE FROM tokens WHERE usuario_id = $1 AND tipo = 'senha'`, [t.usuario_id]);
       const u = await um(
         `UPDATE usuarios SET senha_hash = $2, versao_sessao = versao_sessao + 1, email_verificado = true
-         WHERE id = $1 RETURNING *`, [t.usuario_id, await bcrypt.hash(corpo.senha, custo)]);
+         WHERE id = $1 RETURNING *`, [t.usuario_id, hash]);
       if (!u) throw new Erro(400, 'Essa conta não existe mais.');
+      lembrar(u, ip);
       return sessao(u);
     },
 
@@ -430,26 +498,24 @@ export function criarApp(o) {
         throw new Erro(400, 'Digite o seu nome exatamente como aparece para confirmar.');
       }
       await db.query('DELETE FROM usuarios WHERE id = $1', [u.id]);
+      ranking = null;
       return {ok: true};
     },
 
     'GET /ranking': async () => {
-      const cs = await db.query(
-        `SELECT nome, fav, cs_max, cs_vitorias, cs_chutes FROM usuarios WHERE cs_max > 0
-         ORDER BY cs_max DESC, cs_vitorias DESC, (cs_chutes::real / GREATEST(cs_vitorias, 1)) ASC, id ASC LIMIT 50`);
-      const dj = await db.query(
-        `SELECT nome, fav, dj_nota, dj_dias, dj_vitorias, dj_partidas FROM usuarios WHERE dj_partidas > 0
-         ORDER BY dj_nota DESC, dj_dias DESC, dj_vitorias DESC, id ASC LIMIT 50`);
-      return {
-        cs: cs.rows.map(r => ({nome: r.nome, fav: r.fav, max: r.cs_max, vitorias: r.cs_vitorias, media: media(r)})),
-        dj: dj.rows.map(r => ({nome: r.nome, fav: r.fav, nota: nota1(r.dj_nota), dias: r.dj_dias, vitorias: r.dj_vitorias, partidas: r.dj_partidas}))
-      };
+      if (!ranking || Date.now() - ranking.em > 30_000) {
+        const novo = ranking = {em: Date.now(), lista: lerRanking()};
+        novo.lista.catch(() => { if (ranking === novo) ranking = null; }); // falhou: a próxima visita tenta de novo
+      }
+      return ranking.lista;
     },
 
     'GET /torcedor': async ({partes}) => {
       let nome;
       try { nome = decodeURIComponent(partes[1] || ''); } catch { nome = ''; }
-      const r = nome.length <= 40 ? await um('SELECT * FROM usuarios WHERE nome_chave = $1', [chaveNome(nome)]) : null;
+      const r = nome.length <= 40 ? await um(
+        `SELECT nome, fav, criado_em, cs_max, cs_vitorias, cs_chutes, dj_nota, dj_dias, dj_vitorias, dj_partidas
+         FROM usuarios WHERE nome_chave = $1`, [chaveNome(nome)]) : null;
       if (!r) throw new Erro(404, 'Não encontramos esse torcedor.');
       const pos = async (sql, p) => Number((await um(sql, p)).n) + 1;
       return {
@@ -491,12 +557,19 @@ export function criarApp(o) {
       const chave = `${req.method} /${partes[0] || ''}`;
       const rota = rotas[chave];
       if (!rota || (partes.length > 1 && chave !== 'GET /torcedor')) throw new Erro(404, 'Endereço não encontrado.');
-      const corpo = req.method === 'POST' || req.method === 'PUT' || req.method === 'DELETE' ? await lerCorpo(req) : {};
+      if (chave !== 'GET /saude') {
+        const kGeral = 'ger:' + ipDe(req);
+        if (lim.estourou(kGeral, limiteGeral)) throw new Erro(429, 'Muitos pedidos seguidos. Espere um minuto e tente de novo.');
+        lim.contar(kGeral, MIN);
+      }
+      const corpo = req.method === 'POST' || req.method === 'PUT' || req.method === 'DELETE'
+        ? await lerCorpo(req, chave === 'PUT /progresso' ? 300_000 : 16_000) : {};
       const out = await rota({req, corpo, partes});
       responder(res, 200, out, PUBLICAS.has(chave) ? {...cab, 'cache-control': 'public, max-age=30'} : cab);
     } catch (e) {
       // 413: o resto do corpo não foi lido, então a conexão não pode ser reaproveitada.
       if (e instanceof Erro) return responder(res, e.status, {erro: e.message, ...(e.extra || {})}, e.status === 413 ? {...cab, connection: 'close'} : cab);
+      if (e instanceof FilaCheia) return responder(res, 503, {erro: 'O servidor está cheio agora. Tente de novo em alguns segundos.'}, {...cab, 'retry-after': '5'});
       console.error(`[${req.method} ${req.url}]`, e);
       responder(res, 500, {erro: 'Erro no servidor. Tente de novo em instantes.'}, cab);
     }
