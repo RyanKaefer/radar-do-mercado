@@ -1,25 +1,22 @@
-Rodada de 21/12/2026, 13:05:35
+Rodada de 21/12/2026, 14:05:18
 
-Coleta: 61 de 61 feeds responderam, 2287 itens.
+Coleta: 61 de 61 feeds responderam, 2288 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 19 manchetes de mercado em fonte confiável. Fora: 715 antigas, 1488 já vistas, 32 de fonte não confiável, 23 sem relação com negociação.
-+ ATUALIZA  Luiz Araújo → Grêmio [negociação] Gazeta Esportiva: "Grêmio inclui jovem lateral em negociação com o Flamengo por Luiz Araújo"
-+ ATUALIZA  Patrick → São Paulo [negociação] CNN Brasil: "São Paulo avança por Patrick e aguarda acerto com Novorizontino"
-+ ATUALIZA  Yuri Alberto → Flamengo [sondagem] Coluna do Fla: "Yuri Alberto pede cerca de R$ 2,2 milhões por mês para jogar no Flamengo; valor deve travar negociação"
-  foto de Lorenzo: foto em campo, legenda cita o jogador, https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/21/cruzeiro-faz-investida-de-quase-r-20-milhoes-por-lorenzo-do-cuiaba.ghtml
-★ NOVA      Lorenzo: Cuiabá → Cruzeiro [negociação] 1 fonte: "Cruzeiro faz investida de quase R$ 20 milhões por Lorenzo, do Cuiabá"
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 713 antigas, 1486 já vistas, 40 de fonte não confiável, 21 sem relação com negociação.
++ ATUALIZA  Luiz Araújo → Grêmio [negociação] Lance!: "Flamengo negocia troca de Luiz Araújo por joia do Grêmio"
++ ATUALIZA  Gui Negão → Novorizontino [negociação] Meu Timão: "Corinthians alinha condições com Novorizontino e encaminha empréstimo de Gui Negão"
 … AGUARDA  Telasco Segovia: Inter Miami → Vasco: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
 7 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Gazeta Esportiva: "De volta ao Palmeiras, Robson mira terceira Copinha e destaca versatilidade"
-   (não identifiquei o jogador) O Dia: "Alvo do Vasco, Richarlison encaminha ida para clube turco"
-   (sem clube de destino) O Globo: "Botafogo acerta contratação de Rodrigo Caetano como CEO do futebol"
-   (não identifiquei o jogador) Terra: "Palmeiras negocia joia do Grêmio agenciada pelo irmão de Ronaldinho Gaúcho"
-   (sem clube de destino) Terra: "Grupo City define proposta por Breno Bidon, do Corinthians"
-   (não identifiquei o jogador) Correio Braziliense: "R$ 19,8 milhões! Pedrinho abre o bolso e faz proposta por lateral de 19 anos"
+   (não identifiquei o jogador) ge: "Após não renovar com o Vasco, Daniel Fuzato acerta com a Portuguesa"
+   (sem clube de origem) ge: "Corinthians encaminha venda de Duda Sampaio ao Kansas City por R$ 6,37 milhões"
+   (não identifiquei o jogador) Bolavip: "Palmeiras retoma interesse em Tuta, do Al-Duhail, e prioriza zagueiro para 2027"
+   (não identifiquei o jogador) Correio Braziliense: "Nada de Vasco ou Inter! Atacante cobiçado no futebol brasileiro é oferecido ao São Paulo para 2027"
    (não identifiquei o jogador) Rádio Itatiaia: "'Cria' do Palmeiras desembarca em Curitiba para assinar com o Athletico-PR"
+   (não identifiquei o jogador) Furacao.com: "Lateral chega a Curitiba para assinar com o Athletico-PR"
+   (não identifiquei o jogador) Rádio Itatiaia: "Bahia avança por contratação de titular rebaixado com o Internacional"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (2), msn.com (2), instagram.com (2), tribunadejundiai.com.br (1), soutigrao.com (1), somoscolorados.com (1), revistakdea360.com.br (1), vietnam.vn (1), bahiaeconomica.com.br (1), folhadoleste.com.br (1), cartacapital.com.br (1), jornalopiniao.net (1), spfc.net (1), tribunadosertao.com.br (1), tufutbolero.com (1), focuspoder.com.br (1), revistaoeste.com (1), netlusa.com.br (1), diariodegoias.com.br (1), bahianoticias.com.br (1), jm-madeira.pt (1), futebolinterior.com.br (1), ocafezinho.com (1), portaldogremista.com.br (1), tribunadoplanalto.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ecbahia.com (3), esportenewsmundo.com.br (2), flashscore.pt (1), tvfoco.uai.com.br (1), lnfoficial.com.br (1), onefootball.com (1), clicportela.com.br (1), esportegoiano.com.br (1), bnewssaopaulo.com.br (1), pensarpiaui.com (1), fatopaulista.com.br (1), tribuna.com (1), jornalopiniao.net (1), abcdoabc.com.br (1), tviplayer.iol.pt (1), instagram.com (1), rtiesporte.com.br (1), 24noticias.sapo.pt (1), olivre.com.br (1), spfc.net (1), cartacapital.com.br (1), identidadecorinthiana.com (1), surgiu.com.br (1), mundoba.com.br (1), n1n.com.br (1)
 
-Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
