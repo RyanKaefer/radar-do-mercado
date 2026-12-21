@@ -4,7 +4,7 @@
 //   DATABASE_URL          Postgres do Railway (referência ${{Postgres.DATABASE_URL}}). Sem ela, usa um banco local em ./dados-local
 //   SESSION_SECRET        texto aleatório de 32+ caracteres; trocar derruba todas as sessões
 //   GOOGLE_CLIENT_ID      ID do cliente OAuth (Google Cloud → APIs e serviços → Credenciais). Vazio = sem botão do Google
-//   SITE_URL              endereço do site, para os links dos e-mails (padrão: o GitHub Pages)
+//   SITE_URL              endereço do site, para os links dos e-mails (padrão: o domínio próprio)
 //   ORIGENS               sites extras que podem chamar a API, separados por vírgula (ex.: um domínio próprio)
 //   RESEND_API_KEY        chave do Resend para mandar o e-mail de "Esqueci minha senha" (opcional)
 //   EMAIL_FROM            remetente verificado no Resend, ex.: Radar do Brasileirão <no-reply@seudominio.com.br>
@@ -36,8 +36,8 @@ const verificarGoogle = async cred => (await jwtVerify(cred, jwksGoogle, {
   audience: googleClientId
 })).payload;
 
-const siteUrl = (env.SITE_URL || (producao ? 'https://ryankaefer.github.io/radar-do-mercado/' : 'http://127.0.0.1:8766/')).trim();
-const origens = [new URL(siteUrl).origin, 'https://ryankaefer.github.io',
+const siteUrl = (env.SITE_URL || (producao ? 'https://radardobrasileirao.com.br/' : 'http://127.0.0.1:8766/')).trim();
+const origens = [new URL(siteUrl).origin, 'https://radardobrasileirao.com.br', 'https://www.radardobrasileirao.com.br', 'https://ryankaefer.github.io',
   ...(env.ORIGENS || '').split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean)];
 
 let enviarEmail;
