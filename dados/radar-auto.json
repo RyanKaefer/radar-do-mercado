@@ -1,5 +1,5 @@
 {
- "now": 1797809498918,
+ "now": 1797831366415,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -387,6 +387,15 @@
    "net": "Portal",
    "url": "https://paponacolina.com.br/",
    "c": "#0f766e"
+  },
+  "atarde.com.br": {
+   "h": "atarde.com.br",
+   "n": "A Tarde",
+   "w": 30,
+   "role": "Jornal de Salvador",
+   "net": "Jornal",
+   "c": "#c2410c",
+   "url": "https://atarde.com.br/esportes"
   }
  },
  "neg": [
@@ -1090,6 +1099,13 @@
      "st": 3,
      "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
      "u": "https://www.nsctotal.com.br/esportes/ex-palmeiras-e-cruzeiro-atacante-bruno-rodrigues-e-anunciado-em-time-da-serie-a"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797811711000,
+     "st": 3,
+     "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWk9TR3lvd1d5U0k0VTROVXgzX0oxZnE0blZhdWc5bU1CY1hpMk5kc29OU3dYcDVxWGcycGY4aEwwb3kyZnpvQktRazMtQ3VyN2Z0bGc3d3RyZXRCUm5GaEdoV2V6ZU1fUmRNc3lOcklDNnJKS3BWaFFtRDlqMWVPX0lvajc0dmVTZWVMMTVKUWhieUV4b1JLZ050cDlNV2FRYXcyekh2OFJwcjlfbEdMS3Z6VDJuT1FHdW1oWHpBZDBtNElvakhEYXpMa25tYVkwTDEzNTU2azhlajl0T016bTN1cVB1b05Xd29HbEYxZzY3VDkwQjZXenY5X29ZRnE3NGNwS0dxWWNuVGRLcGpKb29aeE90NENCa2c?oc=5"
     }
    ]
   },
@@ -2395,6 +2411,20 @@
      "st": 1,
      "t": "Bahia fez proposta por Bruno Gomes, do Internacional. Valor citado: R$ 24 mi.",
      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS0pNaFdIS3dwdkZ5akxHdnJXSlg5Wm9HTEc5dFhfTHU0Y1hqeF9UeldkLVJ1RWFlVk9HT3NPNkF5eXVUTW1DeG1RZDBvd20tcE8tRUNHOEtoYTVhR0h2VGl1cDZqdmM3SUpUWFhSQmdvVWJMMm5UY29FYnlsRkpXUU9ISkpHVDNGaHgtUTJGb0p1TEVkSnhBcDJiN3R2VTJnT3NyQU03ZkNia1J0R1JPczh5ZE4yd2J1azBXVENTXzVsZlNzLUE?oc=5"
+    },
+    {
+     "h": "atarde.com.br",
+     "d": 1797772080000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Bruno Gomes, do Internacional.",
+     "u": "https://atarde.com.br/esportes/bahia-encaminha-contratacao-de-bruno-gomes-do-internacional-1413276"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797816480000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Bruno Gomes, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcVRFMzNKMnZMdTNPc2VoaGFWdm1GVHpjMGVfQUQ3MXc2R2poUjlBbm5uZEhKQS1SMllMZzlWbTdkYkdlaGFmQnA1LWJQa2NwbkhfVENhYmpYaEhVTUdBSkFLZ0NwaGViRzBraGZaUUl3bkpGeG9xM3l4elhlQ1RZUjROejA1ZW9fYzA1SFlYOU9pYm01WksyQ2UxMEpxd1NFNlM1X0tjRDZYYTJuakNzTlVNYVVCcUh1YnVwUXdYeWRhdS1kblBXLTc1MGNUOGVkaDE3bW9mMXE0ampadVhjczJSMUZSWVFBVDNxY1lXUllYQzlDZlE?oc=5"
     }
    ]
   },
@@ -3162,6 +3192,26 @@
      "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/criciuma-contrata-o-atacante-renato-marques-do-mirassol.ghtml"
     }
    ]
+  },
+  {
+   "id": "fab>vno",
+   "k": "fab",
+   "to": "vno",
+   "novo": {
+    "p": "Fabinho",
+    "pos": "Atacante",
+    "fr": "cfc",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797809537000,
+     "st": 1,
+     "t": "Vila Nova negocia a contratação de Fabinho, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWRUekRsaTNSMjdHbk01c3pnamhVREg5Q2hheWQwcHdDUDhxV3BXSGh2Y2tBTzBSZ1E4eGNpR0xwQ2IzRHo0amhuU3Y4ZDA4TXl4b0lWbzh2WWdWbWxfRS1BRC1sYUwxVF9vNkU4U2ZBMlUxSUpCaFE5UGhIZWJTaExqU053VWt4SDAwR2tsRVU1WG1pekJXV2tIRFNxZnhfYzFwQlgwUW9BZjY4akh6TGpIc0hmUUg4UGhiWtIBywFBVV95cUxPRTlIOEF3MFFjSWtTRkMyTk5xWG5sdWdnYzRyaFJtZE1NTERzRXM3MWRTTGhYYWpGbEhzZ3lZLV9ob3pMZHRaVC1aOXgwc1FEM0x5RS1uNk03ZzlfVUJfRERWYlM5cFJDNnJlNGZEYXl0R24wRDhxYW9Vb0g5V2Z5WjlEa2NzVGVLWWMxUlRWbTNmN0J0QzB5alRMOTlCUDRrcnkzckVLc0xMdXJpSGVHTW5sTTEwajIxSGhYZEpqaG4yRTVPalhIWkRtSQ?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -3419,6 +3469,11 @@
    "Reprodução",
    "Esporte Goiano",
    "https://esportegoiano.com.br/vila-nova-anuncia-contratacao-atacante-ex-mirassol/"
+  ],
+  "fab": [
+   "Foto oficial",
+   "Coritiba",
+   "https://www.coritiba.com.br/elenco/masculino-profissional"
   ]
  }
 }

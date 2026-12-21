@@ -1,43 +1,41 @@
-Rodada de 20/12/2026, 20:31:38
+Rodada de 21/12/2026, 02:36:06
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 52 de 61 feeds responderam, 1735 itens.
+Coleta: 61 de 61 feeds responderam, 2253 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 35 manchetes de mercado em fonte confiável. Fora: 688 antigas, 862 já vistas, 78 de fonte não confiável, 48 sem relação com negociação.
-↺ VOLTA AO SITE Baralhas → São Paulo: notícia nova em Gazeta Esportiva.
-+ ATUALIZA  Baralhas → São Paulo [sondagem] Gazeta Esportiva: "São Paulo sonda situação do volante Baralhas, do Vitória"
-+ ATUALIZA  Luiz Araújo → Grêmio [negociação] Correio do Povo: "Grêmio negocia contratação de Luiz Araújo, do Flamengo"
-↺ VOLTA AO SITE Yuri Alberto → Flamengo: notícia nova em R7.
-+ ATUALIZA  Yuri Alberto → Flamengo [sondagem] R7: "Corinthians perde Yuri Alberto. Ele abriu mão de receber R$ 19 milhões em atrasos. E mais R$ 145 milhões até 2030. Não quer o Flamengo. Busca clube europeu"
-+ ATUALIZA  Luiz Araújo → Grêmio [negociação] O Globo: "Grêmio negocia com o Flamengo a contratação de Luiz Araújo"
-+ ATUALIZA  Spinelli → Mirassol [acerto] Lance!: "Vasco aceita proposta do Mirassol por Spinelli, mas atacante ainda avalia saída"
-+ ATUALIZA  Jacy → Santos [negociação] Bem Paraná: "Santos sinaliza oferta de R$ 16 milhões por Jacy, mas Coritiba tenta segurar zagueiro"
+Filtro: 37 manchetes de mercado em fonte confiável. Fora: 702 antigas, 1356 já vistas, 84 de fonte não confiável, 32 sem relação com negociação.
++ ATUALIZA  Bruno Gomes → Bahia [acerto] A Tarde: "Bahia encaminha contratação de Bruno Gomes, do Internacional"
++ ATUALIZA  Bruno Rodrigues → Cruzeiro [assinado] Terra: "Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio - GIRO VOZ DO ESPORTE"
++ ATUALIZA  Bruno Gomes → Bahia [acerto] Terra: "Bahia encaminha contratação de Bruno Gomes, do Internacional"
 … AGUARDA  Kevin Serna: Fluminense → Athletico-PR: só odia.ig.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Douglas Mendes: Vila Nova → Cruzeiro: só br.bolavip.com noticiou; espero uma segunda fonte.
+  foto de Fabinho: miniatura do elenco (baixa resolução, trocar), https://www.coritiba.com.br/elenco/masculino-profissional
+★ NOVA      Fabinho: Coritiba → Vila Nova [negociação] 1 fonte: "Vila Nova negocia a contratação do atacante Fabinho, do Coritiba"
 
-21 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Caso Nike: MP pede condenação de Armando Mendonça por irregularidades no Corinthians"
+23 manchetes de mercado ficaram de fora por falta de dado:
    (sem clube de destino) ge: "Corinthians e Yuri Alberto fecham acordo para encerrar briga judicial"
-   (não identifiquei o jogador) ge: "Corinthians anuncia saída de maior artilheira do clube e de outras três jogadoras"
-   (sem clube de destino) ge: "Yuri Alberto se despede do Corinthians depois de acordo: "Não sairia pela porta dos fundos""
-   (sem clube de destino) Gazeta Esportiva: "Corinthians anuncia acordo com Yuri Alberto e acerta saída do atacante em janeiro"
+   (não identifiquei o jogador) GZH: "REFORÇO CHEGANDO! SÃO PAULO ENCAMINHA CONTRATAÇÃO E NÃO PARA: BARALHAS, BOBADILLA E PATRICK APURADOS"
+   (não identifiquei o jogador) Terra: "Cruzeiro acerta contratações vindas do Flamengo e do Palmeiras"
+   (não identifiquei o jogador) Terra: "Grêmio supera Cruzeiro e acerta contratação de atacante do Palmeiras"
+   (sem clube de destino) ge: "Amuzu diz que está longe de renovar com o Grêmio e revela interesse de outros três clubes"
+   (sem clube de origem) Coluna do Fla: "São Paulo divulga bastidores de negociação com Filipe Luís, ídolo do Flamengo"
+   (não identifiquei o jogador) O Globo: "Fortaleza deve contratar cerca de 6 mil funcionários no comércio durante o fim do ano"
+   (não identifiquei o jogador) Jornal Cruzeiro do Sul: "Corinthians monitora camisa 9 do Bragantino; Palmeiras encaminha acerto com goleiro"
+   (sem clube de origem) Futebol Baiano: "Botafogo define preço milionário por Montoro, alvo do Bahia"
+   (sem clube de origem) ESPN: "Palmeiras negocia contratação de joia do Grêmio descoberta por Luís Castro"
+   (não identifiquei o jogador) Jogada10: "Palmeiras negocia joia do Grêmio agenciada pelo irmão de Ronaldinho Gaúcho"
+   (não identifiquei o jogador) GZH: "Grêmio exerce opção de compra de destaque da Copa do Brasil"
    (não identifiquei o jogador) Bem Paraná: "Atacante na mira do Coritiba fica perto de novo clube, mas pede tempo para pensar"
-   (sem clube de origem) NSC Total: "Ex-Avaí e Coritiba, atacante Alef Manga é anunciado em novo clube brasileiro"
-   (sem clube de origem) Bem Paraná: "Paraná encaminha contratação de ex-Coritiba e fica perto do décimo reforço para 2027"
    (sem clube de origem) ge: "Paraná Clube acerta a contratação do atacante Ruan Assis, ex-Coritiba"
+   (não identifiquei o jogador) Terra: "Danilo: Trabzonspor volta a fazer contato e prepara proposta pelo volante do Botafogo"
    (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série B anuncia contratação de atacante com passagens pelo futebol mineiro"
+   (sem clube de origem) NSC Total: "Ex-Avaí e Coritiba, atacante Alef Manga é anunciado em novo clube brasileiro"
    (não identifiquei o jogador) Rádio Itatiaia: "Grêmio tenta a contratação de atacante do Flamengo para 2027"
-   (sem clube de origem) UOL: "Corinthians faz acordo com Yuri e tem até 4 de janeiro para vender atacante"
-   (sem clube de destino) Estadão: "Corinthians e Yuri Alberto fecham acordo para evitar rescisão: ‘Jamais sairia pela porta dos fundos’"
-   (sem clube de destino) UOL: "Corinthians e Yuri Alberto fecham acordo para evitar rescisão: 'Jamais sairia pelos fundos'"
-   (sem clube de origem) NetVasco: "Vasco em nenhum momento teve interesse na contratação de Rodrigo Caetano"
-   (sem clube de destino) Terra: "Flamengo revê oferta e pode negociar Pedro em 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "Coritiba anuncia a contratação de zagueiro como primeiro reforço para 2027"
-   (não identifiquei o jogador) Terra: "Grêmio anuncia contratação de atacante do Palmeiras"
-   (sem clube de origem) O Dia: "São Paulo tentou contratação de Filipe Luís após saída do Flamengo"
-   (sem clube de origem) NSC Total: "Ex-Grêmio e Atlético-MG, atacante Cristian Pavón é anunciado em novo clube"
-   (sem clube de destino) Terra: "Grupo City define proposta por Breno Bidon, do Corinthians"
+   (sem clube de origem) Vasco Notícias: "Vasco faz boa proposta salarial por Segovia, mas negócio segue travado"
+   (sem clube de origem) Bem Paraná: "Paraná encaminha contratação de ex-Coritiba e fica perto do décimo reforço para 2027"
+   (sem clube de origem) Futebol Baiano: "Cadu Santoro aceita proposta do Atlético-MG e deve deixar o Bahia"
+   (sem clube de destino) NetVasco: "Barra-SC anuncia o ex-vascaíno Zé Vitor como reforço para 2027"
+   (não identifiquei o jogador) Terra: "Cadu Santoro deixa o Bahia e encaminha acordo com o Atlético"
 
-Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (7), tufutbolero.com (3), netflu.com.br (3), bahianoticias.com.br (3), ogol.com.br (2), portaldozacarias.com.br (2), esporte.ig.com.br (2), jornalopiniao.net (2), instagram.com (2), spacemoney.com.br (2), folhadecuritiba.com.br (2), supervasco.com (1), oaltoacre.com (1), diarinho.net (1), tvfoco.uai.com.br (1), msn.com (1), esbrasil.com.br (1), obairrista.news (1), flashscore.pt (1), billboard.com.br (1), gcmais.com.br (1), bahiacomenta.com.br (1), 96fm.com.br (1), bra1.com.br (1), rtiesporte.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): opopular.com.br (6), agoralitoral.com.br (4), jornalopiniao.net (4), netfla.com.br (3), spfc.net (3), esporte.ig.com.br (3), jornaldeangola.ao (2), ncnews.com.br (2), saopaulo.blog (2), portalhortolandia.com.br (2), supervasco.com (2), t.co (2), tufutbolero.com (2), spacemoney.com.br (1), portaltri.com.br (1), portaln10.com.br (1), tribunadosertao.com.br (1), diariodoestadogo.com.br (1), esportenewsmundo.com.br (1), torcidaflamengo.com.br (1), independente.com.br (1), poder82.com.br (1), portalgoleada.com.br (1), opiniaoce.com.br (1), vietnam.vn (1)
 
-Resultado: 0 negociações novas, 6 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
