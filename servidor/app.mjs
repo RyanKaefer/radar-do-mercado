@@ -9,6 +9,7 @@ import bcrypt from 'bcryptjs';
 import {SignJWT, jwtVerify} from 'jose';
 import {criarSenhas, FilaCheia} from './senhas.mjs';
 import {conexao} from './conexao.mjs';
+import {escreverCopia} from './copia.mjs';
 
 // ---------- Regras ----------
 
@@ -148,6 +149,7 @@ const ehDuplicado = e => e && e.code === '23505';
  * @param {string} o.siteUrl                 endereço do site, para os links dos e-mails
  * @param {string[]} o.origens               sites que podem chamar a API pelo navegador
  * @param {boolean} [o.producao]
+ * @param {(tok: string) => Promise<boolean>} [o.verificarCopia]  confere quem pede a cópia de segurança (vazio = sem cópia)
  * @param {boolean} [o.soCloudflare]         recusa quem chega sem passar pelo Cloudflare
  * @param {(m: {para: string, assunto: string, html: string, texto: string}) => Promise<void>} [o.enviarEmail]
  */
@@ -242,6 +244,21 @@ export function criarApp(o) {
 
   const rotas = {
     'GET /saude': async ({req}) => ({ok: true, cloudflare: conexao(req, producao).cf, ...(radar ? {radar: radar.estado()} : {})}),
+
+    // Cópia de segurança diária, criptografada (ver copia.mjs). Só a tarefa do repositório privado de backup recebe.
+    'GET /copia': async ({req}) => {
+      if (!o.verificarCopia) throw new Erro(404, 'Endereço não encontrado.');
+      const kIp = 'cop:' + ipDe(req);
+      if (lim.estourou(kIp, 10)) throw new Erro(429, MSG.muitas);
+      lim.contar(kIp, HORA);
+      const m = /^Bearer\s+(\S+)$/.exec(req.headers.authorization || '');
+      try { if (!m || !await o.verificarCopia(m[1])) throw 0; } catch { throw new Erro(401, 'Sem permissão.'); }
+      return async res => {
+        res.writeHead(200, {'content-type': 'application/octet-stream', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff'});
+        // Se falhar no meio, a conexão cai: quem busca vê o erro em vez de guardar uma cópia pela metade.
+        try { await escreverCopia(db, res); } catch (e) { console.error('[copia]', e.message); res.destroy(); }
+      };
+    },
 
     'GET /config': async () => ({google: googleClientId || null, email: !!enviarEmail}),
 
@@ -560,6 +577,7 @@ export function criarApp(o) {
       const corpo = req.method === 'POST' || req.method === 'PUT' || req.method === 'DELETE'
         ? await lerCorpo(req, chave === 'PUT /progresso' ? 300_000 : 16_000) : {};
       const out = await rota({req, corpo, partes});
+      if (typeof out === 'function') return await out(res);
       responder(res, 200, out, PUBLICAS.has(chave) ? {...cab, 'cache-control': 'public, max-age=30'} : cab);
     } catch (e) {
       // 413: o resto do corpo não foi lido, então a conexão não pode ser reaproveitada.

@@ -40,6 +40,13 @@ const verificarGoogle = async cred => (await jwtVerify(cred, jwksGoogle, {
   audience: googleClientId
 })).payload;
 
+// Cópia de segurança: o GitHub assina um documento para cada tarefa, dizendo de qual repositório ela é.
+const jwksGithub = createRemoteJWKSet(new URL('https://token.actions.githubusercontent.com/.well-known/jwks'));
+const verificarCopia = async tok => {
+  const {payload: p} = await jwtVerify(tok, jwksGithub, {issuer: 'https://token.actions.githubusercontent.com', audience: 'radar-backup'});
+  return p.repository === 'RyanKaefer/radar-backup' && p.repository_owner_id === '183779820' && p.ref === 'refs/heads/main';
+};
+
 const siteUrl = (env.SITE_URL || (producao ? 'https://radardobrasileirao.com.br/' : 'http://127.0.0.1:8766/')).trim();
 const origens = [new URL(siteUrl).origin, 'https://radardobrasileirao.com.br', 'https://www.radardobrasileirao.com.br', 'https://ryankaefer.github.io',
   ...(env.ORIGENS || '').split(',').map(s => s.trim().replace(/\/+$/, '')).filter(Boolean)];
@@ -62,7 +69,7 @@ if (env.RESEND_API_KEY) {
 
 const db = await abrirBanco({url: env.DATABASE_URL, pasta: env.DATABASE_URL ? undefined : fileURLToPath(new URL('./dados-local', import.meta.url))});
 const radar = criarRadar({chave: producao ? (env.GITHUB_RADAR_TOKEN || '').trim() : ''});
-const lidar = criarApp({radar, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, soCloudflare: env.SO_CLOUDFLARE === '1'});
+const lidar = criarApp({radar, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, verificarCopia, soCloudflare: env.SO_CLOUDFLARE === '1'});
 
 const servidor = http.createServer(lidar);
 // Quem abre conexão e manda o pedido a conta-gotas não segura o servidor por minutos.

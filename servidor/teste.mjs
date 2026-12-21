@@ -8,6 +8,9 @@ import {SignJWT} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarRadar, espera} from './radar.mjs';
 import {criarApp, estatisticas, senhaOk, normNome} from './app.mjs';
+import {generateKeyPairSync} from 'node:crypto';
+import {Writable} from 'node:stream';
+import {abrirCopia, chavePublica, escreverCopia, restaurarCopia} from './copia.mjs';
 import {agrupar, conexao, doCloudflare} from './conexao.mjs';
 
 let srv, base, db;
@@ -372,4 +375,42 @@ test('só Cloudflare: quem chega direto é recusado, menos a conferência do Rai
   assert.equal((await pedir('200.1.1.1', 'GET', '/ranking', null, null, {'cf-connecting-ip': '1.2.3.4'})).status, 403);
   assert.equal((await pedir('1.2.3.4', 'GET', '/ranking', null, null, {'x-forwarded-for': '172.68.1.1, 100.64.0.2', 'cf-connecting-ip': '1.2.3.4'})).status, 200);
   assert.equal((await pedir('200.1.1.1', 'GET', '/saude')).status, 200);
+}));
+
+test('cópia de segurança: sai criptografada e volta igual num banco novo', async () => {
+  const par = generateKeyPairSync('rsa', {modulusLength: 2048, publicKeyEncoding: {type: 'spki', format: 'pem'}, privateKeyEncoding: {type: 'pkcs8', format: 'pem'}});
+  const outra = generateKeyPairSync('rsa', {modulusLength: 2048, publicKeyEncoding: {type: 'spki', format: 'pem'}, privateKeyEncoding: {type: 'pkcs8', format: 'pem'}});
+  const de = await abrirBanco();
+  for (let i = 1; i <= 120; i++) await de.query('INSERT INTO usuarios (nome, nome_chave, email, senha_hash, progresso, progresso_em, dj_nota) VALUES ($1, $2, $3, $4, $5, now(), 7.3)',
+    ['Zé' + i, 'zé' + i, `z${i}@segredo.com`, '$2b$hash' + i, i % 3 ? JSON.stringify({g: {st: {w: i}}, t: 'ação "x"\nfim'}) : null]);
+  await de.query('DELETE FROM usuarios WHERE id IN (7, 60)');
+  await de.query(`INSERT INTO sessoes_encerradas VALUES ('viva', now() + interval '1 day'), ('velha', now() - interval '1 day')`);
+  const partes = [];
+  await escreverCopia(de, new Writable({write(c, _, ok) { partes.push(c); ok(); }}), par.publicKey);
+  const arq = Buffer.concat(partes);
+  assert.ok(!arq.includes('segredo.com') && !arq.includes('hash'));
+  assert.throws(() => abrirCopia(arq, outra.privateKey));
+  assert.throws(() => abrirCopia(arq.subarray(0, -40), par.privateKey), 'cortada');
+  const mexida = Buffer.from(arq); mexida[arq.length - 60] ^= 1;
+  assert.throws(() => abrirCopia(mexida, par.privateKey), 'mexida');
+
+  const c = abrirCopia(arq, par.privateKey), para = await abrirBanco();
+  await restaurarCopia(para, c);
+  const tudo = async b => (await b.query('SELECT * FROM usuarios ORDER BY id')).rows;
+  const [a, b] = [await tudo(de), await tudo(para)];
+  assert.equal(b.length, 118);
+  assert.deepEqual(b, a);
+  assert.deepEqual((await para.query('SELECT sid FROM sessoes_encerradas')).rows, [{sid: 'viva'}]);
+  assert.equal((await para.query(`INSERT INTO usuarios (nome, nome_chave) VALUES ('Novo', 'novo') RETURNING id`)).rows[0].id, 121, 'conta nova não repete número');
+  await assert.rejects(restaurarCopia(para, c), /já tem contas/);
+  assert.match(chavePublica(), /BEGIN PUBLIC KEY/);
+});
+
+test('cópia de segurança: só entrega para quem o GitHub confirma', () => comApi({verificarCopia: async t => { if (t === 'erro') throw new Error('x'); return t === 'bom'; }}, async pedir => {
+  assert.equal((await pedir('3.3.3.1', 'GET', '/copia')).status, 401);
+  assert.equal((await pedir('3.3.3.1', 'GET', '/copia', null, 'ruim')).status, 401);
+  assert.equal((await pedir('3.3.3.1', 'GET', '/copia', null, 'erro')).status, 401);
+  assert.equal((await pedir('3.3.3.1', 'GET', '/copia', null, 'bom')).status, 200);
+  for (let i = 0; i < 10; i++) await pedir('3.3.3.2', 'GET', '/copia', null, 'ruim');
+  assert.equal((await pedir('3.3.3.2', 'GET', '/copia', null, 'bom')).status, 429);
 }));
