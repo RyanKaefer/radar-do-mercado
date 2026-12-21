@@ -390,6 +390,10 @@ button{font:inherit;color:inherit}
 .fx.me{background:color-mix(in srgb,var(--red) 12%,transparent)}
 .fx .h,.fx .a{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px}
 .fx .h{justify-content:flex-end;text-align:right}
+.fx.of input{border-color:transparent;background:transparent;cursor:default}
+.sbt .btn:disabled{opacity:.5;cursor:default}
+.fxo{grid-column:1/-1;text-align:center;color:var(--mut);font-size:12px}
+.plp{display:block;color:var(--mut);font:600 11px/1 "Sofia Sans",sans-serif;text-align:center}
 .fx .x{color:var(--mut);text-align:center}
 .fx input{width:46px;height:44px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:var(--ink);font:900 22px "Sofia Sans Extra Condensed",sans-serif;text-align:center}
 .cd{display:none}
@@ -1032,6 +1036,7 @@ select.aberto{border-color:var(--ink)}
   <div class="dlg acc" id="lovd" role="dialog" aria-modal="true" aria-labelledby="lovt"></div>
 </div>
 <script src="dados/radar-auto.js"></script>
+<script src="dados/resultados.js"></script>
 <script>
 // Outro site não pode mostrar este dentro dele (serve para enganar cliques): esconde e tenta abrir a página de verdade.
 if(top!==self){document.documentElement.style.display='none';try{top.location=self.location.href}catch(e){}}
@@ -1171,6 +1176,10 @@ const GP=[["Abel Braga","","flu,fig,vas,cru,bot","D",0,"RJ",1952,187,0,"","1971-
 const S={fav:null,seen:false,ss:{},rd:0,g:null,f:'all',club:'',sort:'rec',q:''};
 try{Object.assign(S,JSON.parse(localStorage.getItem('radar-v4')||'{}'))}catch(e){}
 if(S.fav&&!CM[S.fav])S.fav=null;S.q='';delete S.sc;if(!S.ss||typeof S.ss!=='object')S.ss={};if(!S.esc||typeof S.esc!=='object')S.esc={};
+// Resultados oficiais (dados/resultados.js, gravado por ferramentas/resultados). RO = só jogos encerrados; SS = oficiais por cima dos palpites.
+const RO=(()=>{const o={},j=(window.RESULTADOS||{}).j||{};FX.forEach(({k})=>{const x=j[k];if(Array.isArray(x)&&x.length===2&&x.every(n=>Number.isInteger(n)&&n>=0&&n<100))o[k]=x});return o})();
+const ROn=Object.keys(RO).length,ROd=ROn?new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(+window.RESULTADOS.now||Date.now())).replace(', ',' às '):'';
+const SS=()=>({...S.ss,...RO});
 const save=()=>{try{const{q,...k}=S;localStorage.setItem('radar-v4',JSON.stringify(k))}catch(e){}acMarcar()};
 const $=q=>document.querySelector(q);
 const lum=h=>{const n=parseInt(h.slice(1),16);return(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255};
@@ -1228,7 +1237,7 @@ const pitch=`<svg class="pitch" viewBox="0 0 400 400" preserveAspectRatio="xMidY
 const clubRumors=id=>R.filter(r=>r.fr===id||r.to===id);
 const sorted=L=>[...L].sort(S.sort==='conf'?(a,b)=>b.cf-a.cf||a.m-b.m:(a,b)=>a.m-b.m);
 const avgCf=L=>L.length?Math.round(L.reduce((s,r)=>s+r.cf,0)/L.length):0;
-const gameRows=id=>FX.map((f,i)=>({...f,i})).filter(f=>f.h===id||f.a===id).map(f=>{const x=S.ss[f.k],sc=x&&x[0]!==''&&x[1]!==''&&x[0]!=null&&x[1]!=null?`${x[0]} × ${x[1]}`:'×';return `<div class="row" style="grid-template-columns:92px minmax(0,1fr) auto minmax(0,1fr)"><small><b>R${f.r}</b><span class="gdt">${DR[f.r-1]}</span></small><span class="tm" style="justify-content:flex-end">${nm(CM[f.h])}${crest(CM[f.h],28)}</span><b style="font:900 22px 'Sofia Sans Extra Condensed',sans-serif">${sc}</b><span class="tm">${crest(CM[f.a],28)}${nm(CM[f.a])}</span></div>`}).join('');
+const gameRows=id=>FX.map((f,i)=>({...f,i})).filter(f=>f.h===id||f.a===id).map(f=>{const of=RO[f.k],x=of||S.ss[f.k],sc=hasSc(x)?`${x[0]} × ${x[1]}${of?'':'<small class="plp">palpite</small>'}`:'×';return `<div class="row" style="grid-template-columns:92px minmax(0,1fr) auto minmax(0,1fr)"><small><b>R${f.r}</b><span class="gdt">${DR[f.r-1]}</span></small><span class="tm" style="justify-content:flex-end">${nm(CM[f.h])}${crest(CM[f.h],28)}</span><b style="font:900 22px 'Sofia Sans Extra Condensed',sans-serif">${sc}</b><span class="tm">${crest(CM[f.a],28)}${nm(CM[f.a])}</span></div>`}).join('');
 const heroPick=()=>{const L=[...R].filter(r=>r.st<3).sort((a,b)=>b.cf-a.cf||a.m-b.m),out=[],n={};for(const r of L){if(out.length>=5)break;if((n[r.to]||0)>=2)continue;n[r.to]=(n[r.to]||0)+1;out.push(r)}for(const r of L){if(out.length>=Math.min(5,L.length))break;if(!out.includes(r))out.push(r)}return out};
 const hxIco=d=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 function heroHtml(L){
@@ -1272,7 +1281,7 @@ function heroInit(){
 function jgHome(){
   gInit();
   // simulador: sem palpites, a próxima rodada em branco; com palpites, a ponta da tabela simulada
-  const all=FX.filter(f=>hasSc(S.ss[f.k])).length,rd=firstOpen(),st=standings(S.ss);
+  const X=SS(),pal=FX.some(f=>!RO[f.k]&&hasSc(S.ss[f.k])),all=pal?FX.filter(f=>hasSc(X[f.k])).length:0,rd=firstOpen(),st=standings(X);
   const isF=f=>f.h===S.fav||f.a===S.fav,G=[...rdGames(rd)].sort((a,b)=>isF(b)-isF(a)).slice(0,4);
   const fi=st.findIndex(r=>r.id===S.fav),L5=st.map((r,i)=>[r,i]).filter(([,i])=>i<(fi>4?4:5)||i===fi);
   const sim=all?`<div class="jgt"><div class="jgh"><b>Sua classificação</b><span>Pts</span></div>${L5.map(([r,i])=>`<div class="jgr${r.id===S.fav?' me':''}" style="--z:${zone(i)}"><i>${i+1}</i>${crest(CM[r.id],26)}<span>${CM[r.id].n}</span><b>${r.p}</b></div>`).join('')}</div>`
@@ -1406,29 +1415,29 @@ const drawEsc=()=>{const b=$('#esc');if(b)b.innerHTML=escHtml(b.dataset.club)};
 const tblRow=(r,i)=>`<tr class="${S.fav===r.id?'me':''}"><td class="ps" style="--z:${zone(i)}">${i+1}</td><td class="cl"><a class="tm" href="#clube-${r.id}">${crest(CM[r.id],28)}${nm(CM[r.id])}${orgTag(CM[r.id])}</a></td><td><b>${r.p}</b></td><td>${r.j}</td><td>${r.v}</td><td>${r.e}</td><td>${r.d}</td><td>${r.gp}</td><td>${r.gc}</td><td>${r.sg>0?'+':''}${r.sg}</td></tr>`;
 const thead=`<thead><tr><th style="text-align:center">#</th><th>Clube</th><th>P</th><th>J</th><th>V</th><th>E</th><th>D</th><th>GP</th><th>GC</th><th>SG</th></tr></thead>`;
 function vTabela(sim){
-  const head=`<section class="ph"><div class="wrap"><span class="lbl">Série A 2027 · pré-temporada</span><h1>${sim?'Simulador do Brasileirão 2027':'Classificação 2027'}</h1><p class="lede">${sim?'Chute os placares das 38 rodadas, em turno e returno, e veja a classificação mudar na hora. Seus palpites ficam salvos neste navegador.':'A temporada 2027 ainda não começou: os 20 clubes partem do zero. Use o simulador para chutar as 38 rodadas.'}</p><nav class="stabs" aria-label="Tabela"><a href="#tabela"${sim?'':' aria-current="page"'}>Classificação</a><a href="#simulador"${sim?' aria-current="page"':''}>Simulador</a></nav></div></section>`;
-  if(!sim)return head+`<div class="wrap sec"><div class="scroll"><table class="tbl">${thead}<tbody>${standings({}).map(tblRow).join('')}</tbody></table></div>${zleg}<p class="note">Faixas de classificação de exemplo. Em caso de empate em tudo, a ordem é alfabética.</p></div>`;
-  if(!(S.rd>=1&&S.rd<=RD))S.rd=firstOpen();
+  const head=`<section class="ph"><div class="wrap"><span class="lbl">Série A 2027 · ${ROn?plural(ROn,'jogo encerrado','jogos encerrados'):'pré-temporada'}</span><h1>${sim?'Simulador do Brasileirão 2027':'Classificação 2027'}</h1><p class="lede">${sim?'Chute os placares das 38 rodadas, em turno e returno, e veja a classificação mudar na hora. Seus palpites ficam salvos neste navegador.':ROn?'Calculada com os resultados oficiais. Cada jogo encerrado entra sozinho na conta. Use o simulador para chutar os que faltam.':'A temporada 2027 ainda não começou: os 20 clubes partem do zero. Quando a bola rolar, cada resultado entra aqui sozinho. Use o simulador para chutar as 38 rodadas.'}</p><nav class="stabs" aria-label="Tabela"><a href="#tabela"${sim?'':' aria-current="page"'}>Classificação</a><a href="#simulador"${sim?' aria-current="page"':''}>Simulador</a></nav></div></section>`;
+  if(!sim)return head+`<div class="wrap sec"><div class="scroll"><table class="tbl">${thead}<tbody>${standings(RO).map(tblRow).join('')}</tbody></table></div>${zleg}<p class="note">${ROn?`Último resultado incluído em ${ROd}. Placares: ESPN. `:''}Faixas de classificação de exemplo. Em caso de empate em tudo, a ordem é alfabética.</p></div>`;
+  if(!(S.rd>=1&&S.rd<=RD)||rdGames(S.rd).every(f=>RO[f.k]))S.rd=firstOpen();
   return head+`<div class="wrap">${AVISO}</div><div class="wrap sim"><div class="simt"><h3>Classificação simulada</h3><div class="scroll"><table class="tbl">${thead}<tbody id="tb"></tbody></table></div>${zleg}</div><div class="fxw" id="fxp">${fxPanel()}</div></div>`;
 }
 
 /* ---------- Simulador: temporada inteira (tabela oficial da CBF) ---------- */
 const RD=38,rdGames=n=>FX.filter(f=>f.r===n);
 const hasSc=x=>x&&x[0]!==''&&x[1]!==''&&x[0]!=null&&x[1]!=null;
-const AVISO=`<div class="aviso of" role="note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><p><b>Tabela oficial da CBF.</b> Os confrontos das 38 rodadas foram divulgados em 19/12/2026. O dia exato e o horário de cada jogo ainda serão definidos. O campeonato vai de 27/01 a 01/12/2027, com pausa durante a Copa do Mundo Feminina. <a class="lnk" href="https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/cbf-divulga-tabela-do-campeonato-brasileiro-serie-a-2027" target="_blank" rel="noopener">Ver na CBF ↗</a></p></div>`;
-const firstOpen=()=>{for(let n=1;n<=RD;n++)if(rdGames(n).some(f=>!hasSc(S.ss[f.k])))return n;return RD};
+const AVISO=`<div class="aviso of" role="note"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M7.5 12.5l3 3 6-6.5"/></svg><p><b>Tabela oficial da CBF.</b> Os confrontos das 38 rodadas foram divulgados em 19/12/2026. O dia exato e o horário de cada jogo ainda serão definidos. O campeonato vai de 27/01 a 01/12/2027, com pausa durante a Copa do Mundo Feminina. Jogo encerrado entra aqui sozinho, com o placar oficial, e você simula os que faltam. <a class="lnk" href="https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-a/a/cbf-divulga-tabela-do-campeonato-brasileiro-serie-a-2027" target="_blank" rel="noopener">Ver na CBF ↗</a></p></div>`;
+const firstOpen=()=>{const X=SS();for(let n=1;n<=RD;n++)if(rdGames(n).some(f=>!hasSc(X[f.k])))return n;return RD};
 function fxPanel(){
-  const n=S.rd,G=rdGames(n),done=G.filter(f=>hasSc(S.ss[f.k])).length,all=FX.filter(f=>hasSc(S.ss[f.k])).length;
+  const X=SS(),n=S.rd,G=rdGames(n),done=G.filter(f=>hasSc(X[f.k])).length,all=FX.filter(f=>hasSc(X[f.k])).length,fim=G.every(f=>RO[f.k]);
   return `<div class="rnav"><button class="ib" data-rd="-1" aria-label="Rodada anterior"${n<=1?' disabled':''}>‹</button><label class="rsel"><span class="sr">Escolher rodada</span><select id="rdsel">${Array.from({length:RD},(_,i)=>`<option value="${i+1}"${i+1===n?' selected':''}>Rodada ${i+1}</option>`).join('')}</select></label><button class="ib" data-rd="1" aria-label="Próxima rodada"${n>=RD?' disabled':''}>›</button></div>
 <p class="rinfo"><span>${n<=19?'1º turno':'2º turno'} · ${DR[n-1]}</span><span id="rdone">${done} de 10 com placar</span></p>
-${G.map(f=>{const x=S.ss[f.k]||['',''],H=CM[f.h],A=CM[f.a];return `<div class="fx${S.fav&&(f.h===S.fav||f.a===S.fav)?' me':''}"><span class="h">${nm(H)}${crest(H,28)}</span><input aria-label="Gols do ${H.n} contra o ${A.n}" inputmode="numeric" autocomplete="off" data-k="${f.k}" data-s="0" value="${x[0]}"><span class="x">×</span><input aria-label="Gols do ${A.n} contra o ${H.n}" inputmode="numeric" autocomplete="off" data-k="${f.k}" data-s="1" value="${x[1]}"><span class="a">${crest(A,28)}${nm(A)}</span></div>`}).join('')}
-<div class="sbt"><button class="btn pri" data-simr>Simular esta rodada</button><button class="btn" data-clrr>Limpar rodada</button></div>
+${G.map(f=>{const of=RO[f.k],p=S.ss[f.k],x=of||p||['',''],H=CM[f.h],A=CM[f.a];return `<div class="fx${of?' of':''}${S.fav&&(f.h===S.fav||f.a===S.fav)?' me':''}"><span class="h">${nm(H)}${crest(H,28)}</span><input aria-label="Gols do ${H.n} contra o ${A.n}" inputmode="numeric" autocomplete="off" data-k="${f.k}" data-s="0" value="${x[0]}"${of?' readonly':''}><span class="x">×</span><input aria-label="Gols do ${A.n} contra o ${H.n}" inputmode="numeric" autocomplete="off" data-k="${f.k}" data-s="1" value="${x[1]}"${of?' readonly':''}><span class="a">${crest(A,28)}${nm(A)}</span>${of?`<small class="fxo">Encerrado${hasSc(p)?` · seu palpite: ${p[0]} × ${p[1]}`:''}</small>`:''}</div>`}).join('')}
+<div class="sbt"><button class="btn pri" data-simr${fim?' disabled':''}>Simular esta rodada</button><button class="btn" data-clrr${fim?' disabled':''}>Limpar rodada</button></div>
 <div class="prog"><div class="pbar"><i id="pbar" style="width:${(all/3.8).toFixed(1)}%"></i></div><span id="pall">${all} de 380 jogos com placar</span></div>
 <div class="sbt"><button class="btn" data-sima>Simular o resto da temporada</button><button class="btn ghost" data-clra>Limpar tudo</button></div>`;
 }
 const drawFx=()=>{const p=$('#fxp');if(p)p.innerHTML=fxPanel()};
-const updProg=()=>{const G=rdGames(S.rd),done=G.filter(f=>hasSc(S.ss[f.k])).length,all=FX.filter(f=>hasSc(S.ss[f.k])).length;const a=$('#rdone'),b=$('#pbar'),c=$('#pall');if(a)a.textContent=`${done} de 10 com placar`;if(b)b.style.width=(all/3.8).toFixed(1)+'%';if(c)c.textContent=`${all} de 380 jogos com placar`};
-const simFill=L=>{L.forEach(f=>{if(!hasSc(S.ss[f.k]))S.ss[f.k]=[String(goals(CM[f.h].str+.1)),String(goals(CM[f.a].str))]});save();drawFx();drawTable()};
+const updProg=()=>{const X=SS(),G=rdGames(S.rd),done=G.filter(f=>hasSc(X[f.k])).length,all=FX.filter(f=>hasSc(X[f.k])).length;const a=$('#rdone'),b=$('#pbar'),c=$('#pall');if(a)a.textContent=`${done} de 10 com placar`;if(b)b.style.width=(all/3.8).toFixed(1)+'%';if(c)c.textContent=`${all} de 380 jogos com placar`};
+const simFill=L=>{L.forEach(f=>{if(!RO[f.k]&&!hasSc(S.ss[f.k]))S.ss[f.k]=[String(goals(CM[f.h].str+.1)),String(goals(CM[f.a].str))]});save();drawFx();drawTable()};
 
 /* ---------- Chute o Craque ---------- */
 const GCX={bot:['Botafogo','BOT','#111111','#ffffff','escudos/bot.png'],int:['Internacional','INT','#e30613','#ffffff','escudos/int.png'],cha:['Chapecoense','CHA','#00843d','#ffffff','escudos/cha.png'],rem:['Remo','REM','#0b2a5b','#ffffff','escudos/rem.png'],spt:['Sport','SPT','#d71920','#111111'],goi:['Goiás','GOI','#006437','#ffffff'],gua:['Guarani','GUA','#00843d','#ffffff'],pon:['Ponte Preta','PON','#111111','#ffffff'],cea:['Ceará','CEA','#111111','#ffffff'],amg:['América-MG','AMG','#00843d','#111111'],acg:['Atlético-GO','ACG','#c8102e','#111111'],cui:['Cuiabá','CUI','#006b3f','#f2c200'],ava:['Avaí','AVA','#0057a8','#ffffff'],fig:['Figueirense','FIG','#111111','#ffffff'],par:['Paraná','PAR','#0033a0','#d6001c'],por:['Portuguesa','POR','#d6001c','#00843d'],nau:['Náutico','NAU','#c8102e','#ffffff'],stc:['Santa Cruz','STC','#111111','#d6001c'],cri:['Criciúma','CRI','#f6c400','#111111']};
@@ -2207,9 +2216,9 @@ function djAct(a){
   else if(a==='share'&&D.run&&D.run.end){const txt=djShare(),cp=$('#djcp');const ok=()=>{if(cp)cp.textContent='Resultado copiado. É só colar no grupo!'};const no=()=>{if(!cp)return;cp.innerHTML='<textarea readonly rows="5" style="width:100%;margin-top:8px;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px"></textarea>';const ta=cp.querySelector('textarea');ta.value=txt;ta.focus();ta.select()};try{navigator.clipboard.writeText(txt).then(ok,no)}catch(err){no()}}
 }
 
-function drawTable(){const tb=$('#tb');if(!tb)return;tb.innerHTML=standings(S.ss).map(tblRow).join('')}
+function drawTable(){const tb=$('#tb');if(!tb)return;tb.innerHTML=standings(SS()).map(tblRow).join('')}
 function head(v,club){
-  $('#strip').innerHTML=`<div><small>Série A 2027</small><b>Pré-temporada</b><small>20 clubes</small></div><div><small>Mercado</small><b>${R.length}</b><small>negociações<span class="xh"> · ${R.filter(r=>r.tp===0).length} quentes</span></small></div>`;
+  $('#strip').innerHTML=`<div><small>Série A 2027</small><b>${ROn?`Rodada ${Math.max(...FX.filter(f=>RO[f.k]).map(f=>f.r))}`:'Pré-temporada'}</b><small>${ROn?plural(ROn,'jogo','jogos'):'20 clubes'}</small></div><div><small>Mercado</small><b>${R.length}</b><small>negociações<span class="xh"> · ${R.filter(r=>r.tp===0).length} quentes</span></small></div>`;
   $('#rail').innerHTML=C.map(c=>`<a href="#clube-${c.id}" class="${club===c.id?'cur':''}${S.fav===c.id?' me':''}" aria-label="${c.n}">${crest(c,34)}<span>${c.s}</span></a>`).join('');
   const fc=S.fav?CM[S.fav]:null,rs=document.documentElement.style;
   rs.setProperty('--red',fc?fc.ac:'#d4143a');rs.setProperty('--on',fc?fc.on:'#ffffff');
@@ -2256,8 +2265,8 @@ document.addEventListener('click',e=>{
   else if('rd' in d){S.rd=Math.min(RD,Math.max(1,S.rd+(+d.rd)));save();drawFx()}
   else if('simr' in d)simFill(rdGames(S.rd));
   else if('sima' in d)simFill(FX);
-  else if('clrr' in d){rdGames(S.rd).forEach(f=>delete S.ss[f.k]);save();drawFx();drawTable()}
-  else if('clra' in d){S.ss={};save();drawFx();drawTable()}
+  else if('clrr' in d){rdGames(S.rd).forEach(f=>{if(!RO[f.k])delete S.ss[f.k]});save();drawFx();drawTable()}
+  else if('clra' in d){FX.forEach(f=>{if(!RO[f.k])delete S.ss[f.k]});save();drawFx();drawTable()}
   else if('guess' in d)gGuess(+d.guess);
   else if('dj' in d)djAct(d.dj);
   else if('gm' in d){S.g.m=d.gm;save();route();window.scrollTo(0,0)}
@@ -2272,7 +2281,7 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('input',e=>{
   const t=e.target;
-  if(t.matches('.fx input')){t.value=t.value.replace(/\D/g,'').slice(0,2);const k=t.dataset.k;S.ss[k]=S.ss[k]||['',''];S.ss[k][+t.dataset.s]=t.value;if(S.ss[k][0]===''&&S.ss[k][1]==='')delete S.ss[k];save();drawTable();updProg()}
+  if(t.matches('.fx input')&&!t.readOnly){t.value=t.value.replace(/\D/g,'').slice(0,2);const k=t.dataset.k;S.ss[k]=S.ss[k]||['',''];S.ss[k][+t.dataset.s]=t.value;if(S.ss[k][0]===''&&S.ss[k][1]==='')delete S.ss[k];save();drawTable();updProg()}
   else if(t.id==='gq')gSuggest();
   else if(t.id==='q'){S.q=t.value;if(location.hash!=='#mercado')location.hash='mercado';else{const q2=$('#q2');if(q2)q2.value=S.q;mGrid()}}
   else if(t.id==='q2'){S.q=t.value;$('#q').value=S.q;mGrid()}

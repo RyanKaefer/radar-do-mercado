@@ -21,6 +21,17 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      # Resultados dos jogos: em toda chance (leva segundos), antes do Radar e sem depender dele.
+      # Se a fonte falhar, o site fica com os últimos placares e o Radar roda normalmente.
+      - name: Buscar os resultados do Brasileirão
+        continue-on-error: true
+        run: |
+          node ferramentas/resultados/teste.mjs
+          node ferramentas/resultados/rodar.mjs
+          git config user.name "radar-automatico"
+          git config user.email "radar-automatico@users.noreply.github.com"
+          git add dados/resultados.js
+          git diff --cached --quiet || { git commit -m "Resultados do Brasileirão" && { git push || { git pull --rebase && git push; }; }; }
       - name: Ver se já é hora de rodar
         id: vez
         run: |
