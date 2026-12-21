@@ -1,5 +1,5 @@
 {
- "now": 1797883535891,
+ "now": 1797887143560,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1392,13 +1392,6 @@
      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd05GOFc1S082MlpmVjVTSFdQM2VjZktQd0E2YUxWa3FuRVNWWXRxV1F4ZkFUUzBxSWZ2aFRPbG9rUGF2SC1fS2FHMExuM3NWeGNMUGNoRmtNYWVNWHB0c2lqZlR2MVV3MlJobktRMTR1aXpwTU1FMmQ5TDVUM0l3elJpSE9pUGY1V1d0Q1MtUlhqTDJVU3hFQVpoaXFLWUY0TUNwTm04MmRDWUk4cHZNWEdXclVNdUJfcHFWSFdzeHFJTmhZY3ZoT0YtdTlRQ2Jxb2tib08ydFY5a1dBeXRKQkxpZEhwckt5bTRtYTVtZDNMV3llS2s5UVdHSkM?oc=5"
     },
     {
-     "h": "tupi.fm",
-     "d": 1796969640000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás. Valor citado: R$ 28 mi.",
-     "u": "https://www.tupi.fm/esportes/vasco-acerta-contratacao-de-lucas-rodrigues-por-r-28-milhoes-e-supera-concorrencia-de-quatro-clubes/"
-    },
-    {
      "h": "br.bolavip.com",
      "d": 1797007135000,
      "st": 2,
@@ -1432,6 +1425,13 @@
      "st": 2,
      "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://www.tupi.fm/esportes/vasco-apresenta-garantias-bancarias-ao-goias-e-fica-mais-perto-de-fechar-contratacao-de-lucas-rodrigues/"
+    },
+    {
+     "h": "globo.com",
+     "d": 1797855060000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
+     "u": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/vasco-fecha-contratacao-de-lucas-rodrigues-depois-de-irritar-goias-e-quase-perder-reforco.ghtml"
     }
    ]
   },
@@ -1991,6 +1991,13 @@
      "st": 2,
      "t": "Athletico-PR encaminha o acerto com Luan Cândido, do Vitória.",
      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTG5QWnpKaGFaY00yeE5idTBPRXBtNnV1M1Z4ZTVLUHlHRTlqQnh2RDlGVVNHLUFMMlV3WTNxMTdBMDN1LXRFOFlZdnZGdzRRWmdsZE5GYXppRExhY3NxVV94WHZVYktudlNBOVNmaWg3aXppa2RnaVNPNGFqeThwcUEybkRBZk5WOTdiUXNjd2c1S2E0QmIxNUhENzhXdWlLLVBqajc4RXp0UQ?oc=5"
+    },
+    {
+     "h": "bemparana.com.br",
+     "d": 1797885180000,
+     "st": 1,
+     "t": "Athletico-PR negocia a contratação de Luan Cândido, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdFI0Mkh5LUYxbVZhdWF4ZlBCMG1RX1Q4MXNLdlg1S21tdXFpUjduWktILXEzd1BqQV9kR3NRWTNPWjY0bnpxeDBjLTdiRFVkdEFjcnFxNTNzMjhaM05FaVIwbkFuSXp1WDdRYXFVZjBtcHY2MHBHSWl3Rk9OTEpKUVVxV01EWTlQVTZ4WWhVNDFxdUxfYUkxa1FYVVlqbzI1RUNJb2RHSlZvaTA3ZzUyQUFYRnhreDQ3bFU00gHAAUFVX3lxTE1mNjZzdWNyWnVoZHFpRUNmUE55VkNTeFQydlZKNUxsRzdQMnF6a3RmNklhOG5zN2ZhMjhBRVhzVkVBYUNFaWY3UjQ0R201YVhLcDBGdzhVMnRDQzdmaUtUWkFGeHpKSHlJcHFLd21pUmtNSS1mQmZod19HZTZqMmFJa2FpcVlBaTZvQjl2ZTJNRDctYjhRaDg0bS1Tbl9kVDVpVmpqTElJOE9TaTRueTlkZTZia1plMi1SZ1ZPc3duMA?oc=5"
     }
    ]
   },
@@ -2856,6 +2863,13 @@
      "st": 1,
      "t": "Novorizontino negocia a contratação de Gui Negão, do Corinthians. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM00zWWV6ZWR6cHBjYWVqQ0MwV3VxZDNIWjNqdk5HYmNkUVgwQVpVck5KdmhJUXdzUmdwRW1jeXRxQk40WUdOSnNPVWVoMXhuQURlWmVJSkhXcXVacFg4TlFuZnYtMWU2YUNHendmTVl5a2pEWVlYamJNSU9MSmdVdDdtZE1DZ2ZjcjMtRjRSUzhjV0Z3NTFrN3d6dy1aRkQ1OGFVblJqaWJXZkZMTXJhZm83a1MtNmN1Rlp6OG94aDdOVXZuei1HajJkQlVxVW9wVUIwYjNzZHA?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797884269000,
+     "st": 1,
+     "t": "Novorizontino fez proposta por Gui Negão, do Corinthians.",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/21/gui-negao-do-corinthians-acerta-termos-com-o-novorizontino-mas-ainda-espera-oferta-da-turquia.ghtml"
     }
    ]
   },
@@ -3753,6 +3767,26 @@
      "u": "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/21/cruzeiro-faz-investida-de-quase-r-20-milhoes-por-lorenzo-do-cuiaba.ghtml"
     }
    ]
+  },
+  {
+   "id": "gia>Napoli (ITA)",
+   "k": "gia",
+   "to": "Napoli (ITA)",
+   "novo": {
+    "p": "Giay",
+    "pos": "Meio-campista",
+    "fr": "pal",
+    "to": "Napoli (ITA)"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797885097000,
+     "st": 1,
+     "t": "Napoli fez proposta por Giay, do Palmeiras.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml"
+    }
+   ]
   }
  ],
  "fora": {
@@ -4143,6 +4177,11 @@
    "Reprodução",
    "ge",
    "https://ge.globo.com/mt/futebol/times/cuiaba/noticia/2026/12/21/cruzeiro-faz-investida-de-quase-r-20-milhoes-por-lorenzo-do-cuiaba.ghtml"
+  ],
+  "gia": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml"
   ]
  }
 }

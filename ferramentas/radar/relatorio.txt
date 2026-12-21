@@ -1,23 +1,26 @@
-Rodada de 21/12/2026, 17:05:35
+Rodada de 21/12/2026, 18:05:43
 
 · Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 50 de 61 feeds responderam, 1610 itens.
+Coleta: 47 de 61 feeds responderam, 1433 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 17 manchetes de mercado em fonte confiável. Fora: 718 antigas, 831 já vistas, 29 de fonte não confiável, 13 sem relação com negociação.
-+ ATUALIZA  Lucas Barbosa → Palmeiras [negociação] CNN Brasil: "Lucas Barbosa treina em separado no Bragantino; negociação avança com Palmeiras"
-+ ATUALIZA  Kaio Jorge → Manchester United [sondagem] Lance!: "Manchester United faz sondagem por Kaio Jorge, do Cruzeiro"
-+ ATUALIZA  Bruno Gomes → Bahia [acerto] Portal Salvador FM: "Bahia aumenta oferta e fica perto de contratar Bruno Gomes"
-… AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 722 antigas, 670 já vistas, 12 de fonte não confiável, 9 sem relação com negociação.
++ ATUALIZA  Gui Negão → Novorizontino [negociação] ge: "Gui Negão, do Corinthians, acerta termos com o Novorizontino, mas ainda espera oferta da Turquia"
+  estágio baixou para 2: "contrata" sem anúncio nem assinatura no texto. "Vasco fecha contratação de Lucas Rodrigues depois de irritar Goiás e quase perder reforço"
++ ATUALIZA  Lucas Rodrigues → Vasco [acerto] O Globo: "Vasco fecha contratação de Lucas Rodrigues depois de irritar Goiás e quase perder reforço"
++ ATUALIZA  Luan Cândido → Athletico-PR [negociação] Bem Paraná: "Athletico aguarda exames para anunciar zagueiro Luan Cândido"
+  foto de Giay: foto em campo, legenda cita o jogador, https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml
+★ NOVA      Giay: Palmeiras → Napoli [negociação] 1 fonte: "Empresário cita proposta do Napoli por Giay e diz que San Lorenzo quer vender percentual ao Palmeiras"
 
-7 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Gazeta Esportiva: "Guarani anuncia contratação de Vinicius Balieiro, ex-Santos, para 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "Bahia avança por contratação de titular rebaixado com o Internacional"
-   (não identifiquei o jogador) O Dia: "Daniel Fuzato deixa o Vasco e acerta com a Portuguesa"
-   (não identifiquei o jogador) Correio Braziliense: "Renato Gaúcho escolhe atacante do Flamengo como prioridade, e Grêmio negocia troca"
-   (não identifiquei o jogador) Banda B: "Paraná Clube encaminha contratação de atacante ex-Coritiba"
-   (não identifiquei o jogador) Terra: "Cruzeiro faz alta investida por lateral revelação do Cuiabá"
-   (manchete ambígua (recusa/impasse)) Mixvale: "Coritiba recusa oferta do Santos por Jacy e negocia renovação"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Boa Informação: "Guarani contrata Ericson, ex-zagueiro do Botafogo-SP, para 2027"
+   (não identifiquei o jogador) Terra: "Náutico anuncia filho de Fernandão, ídolo do Internacional, como reforço"
+   (não identifiquei o jogador) Jogada10: "Vasco superou concorrência para contratar volante do Goiás"
+   (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série A anuncia atacante ex-Flamengo como primeiro reforço para 2027"
+   (não identifiquei o jogador) Portal Salvador FM: "Licitação da expansão do VLT recebe apenas uma proposta, de R$ 667,2 milhões"
+   (não identifiquei o jogador) Terra: "Vasco superou concorrência para contratar volante do Goiás"
+   (não identifiquei o jogador) Bem Paraná: "Rochet, goleiro do Inter, é alvo do Athletico e do Racing"
+   (não identifiquei o jogador) Terra: "Corinthians recebe proposta de R$ 680 milhões, mas presidente quer mais"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (4), msn.com (3), futebolinterior.com.br (2), dgabc.com.br (1), supervasco.com (1), esportenewsmundo.com.br (1), ocafezinho.com (1), soutigrao.com (1), folhadelondrina.com.br (1), jornaldebeltrao.com.br (1), ndmais.com.br (1), obairrista.news (1), boca.com.br (1), vavel.com (1), revistaoeste.com (1), s1live.com (1), bh24horas.com.br (1), brasileirao.com.br (1), opopular.com.br (1), 180graus.com (1), zonamista.com.br (1), sistemampa.com.br (1), avozdacidade.com (1)
+Fontes fora da lista de confiáveis (ignoradas): deolhonacidade.net (2), noataque.com.br (1), meionews.com (1), tmc.com.br (1), fatopaulista.com.br (1), ecbahia.com (1), msn.com (1), portalvoce.com (1), boca.com.br (1), tvfoco.uai.com.br (1), gcmais.com.br (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 0 aguardando.
