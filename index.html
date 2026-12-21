@@ -197,14 +197,28 @@ button{font:inherit;color:inherit}
 .ring>div{position:absolute;inset:0;display:grid;place-content:center;text-align:center;line-height:1}
 .ring b{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:900}
 .ring span{display:block;margin-top:3px;font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--ct)}
-.tick{display:flex;align-items:stretch;background:var(--blk);color:#fff;overflow:hidden;border-block:1px solid var(--line);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
-.tick>b{flex:none;display:flex;align-items:center;padding:12px 18px;background:var(--red);color:var(--on);font-weight:900;z-index:1}
-.tick .tr{flex:1;overflow:hidden}
-.tick .in{display:flex;width:max-content;animation:roll 60s linear infinite}
-.tick .in:hover{animation-play-state:paused}
-.tick a{display:flex;align-items:center;gap:10px;padding:12px 22px;color:#fff;text-decoration:none;white-space:nowrap}
-.tick a::before{content:"✦";color:#ffffff70}
-.tick a em{font-style:normal;color:var(--ct)}
+.tick{display:flex;height:84px;overflow:hidden;background:var(--blk);border-block:1px solid var(--line);color:#fff}
+.tkl{position:relative;z-index:1;flex:none;display:grid;align-content:center;gap:5px;padding:0 40px 0 calc(max(0px,(100vw - 1240px)/2) + max(4vw,16px));background:var(--red);color:var(--on);clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%);text-transform:uppercase;font:900 25px/.9 "Sofia Sans Extra Condensed",sans-serif}
+.tkl small{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14px;line-height:1;letter-spacing:.06em}
+.tkl small::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;animation:tkp 1.8s ease-in-out infinite}
+@keyframes tkp{50%{opacity:.25}}
+.tick .tr{flex:1;overflow:hidden;margin-left:-20px;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 90px),#0000);mask:linear-gradient(90deg,#000 calc(100% - 90px),#0000)}
+.tick .in{display:flex;width:max-content;height:100%;animation:roll var(--tkd,200s) linear infinite}
+.tick .in:is(:hover,:focus-within),.tick.stop .in{animation-play-state:paused}
+.tick a{display:flex;align-items:center;gap:16px;padding:0 26px 0 0;border-right:1px solid var(--line);color:#fff;text-decoration:none;white-space:nowrap;transition:background .2s}
+.tick a:hover{background:var(--surf)}
+.tick a:focus-visible{outline-offset:-3px}
+.tick .ph{width:78px;height:100%;object-fit:cover;object-position:50% 14%;background:var(--hc);border-bottom:4px solid var(--hc)}
+.tick a>.crest{margin-left:16px}
+.tick .tx{display:grid;gap:5px}
+.tick .tx b{font:800 22px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.tick .tx span{display:flex;align-items:center;gap:7px;color:var(--mut);font-size:14px;line-height:1}
+.tick .cf{margin-left:8px;display:grid;justify-items:end;gap:3px;color:var(--ct);font:900 26px/.9 "Sofia Sans Extra Condensed",sans-serif}
+.tick .cf small{font-weight:800;font-size:13px;line-height:1;text-transform:uppercase;letter-spacing:.04em}
+.tkb{flex:none;align-self:center;display:grid;place-items:center;width:40px;height:40px;margin:0 calc(max(0px,(100vw - 1240px)/2) + max(4vw,16px)) 0 12px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surf);color:#fff;cursor:pointer}
+.tkb:hover{border-color:#ffffff66}
+.tkb .pl,.stop .tkb .pa{display:none}.stop .tkb .pl{display:block}
+@media(max-width:600px){.tick{height:74px}.tkl{padding:0 28px 0 16px;font-size:19px;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}.tkl small{font-size:12px}.tick .tr{margin-left:-14px}.tick a{padding:0 16px 0 0;gap:12px}.tick .ph{width:62px}.tick .tx b{font-size:19px}.tick .cf{font-size:22px}.tkb{display:none}}
 @keyframes roll{to{transform:translateX(-50%)}}
 .sec{padding-block:48px}
 .sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 20px;margin-bottom:22px}
@@ -438,7 +452,7 @@ body{padding-bottom:68px}
 .rk{grid-template-columns:32px auto minmax(0,1fr)}.rk .pc2{grid-column:2/-1;text-align:left}
 }
 @media(max-width:600px){.strip div{gap:6px;padding:8px 12px}.strip b{font-size:18px}.strip .xh,.strip div small:first-child{display:none}.nm{display:none}.cd{display:inline}.tbl{font-size:13px}.tbl th,.tbl td{padding:8px 4px}.mybtn:not(.pick) span{display:none}.mybtn:not(.pick){padding:0 4px}.xf{padding:20px 8px}.xf .mid strong{font-size:18px}}
-@media(prefers-reduced-motion:reduce){.hx *,.hx *::before{animation:none!important;transition:none!important}.hx-t.on i{transform:none}.hx-pp{display:none}.dot,.tick .in{animation:none}.tick .tr{overflow-x:auto}.club{transition:none}.club:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.hx *,.hx *::before{animation:none!important;transition:none!important}.hx-t.on i{transform:none}.hx-pp{display:none}.dot,.tick .in,.tkl small::before{animation:none}.tick .tr{overflow-x:auto}.tkb{display:none}.club{transition:none}.club:hover{transform:none}}
 
 /* simulador temporada */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -1251,6 +1265,16 @@ function heroHtml(L){
   return `<section class="hero hx" id="hx" aria-roledescription="carrossel" aria-label="Principais negociações" style="--hxc:${X[0].to.hc}"><div class="hx-glow"></div><div class="wrap"><div class="hx-txt">${txt}</div><div class="art"><div class="hx-deck">${deck}</div><div class="hx-chips">${chips}</div></div>${nav}</div></section>`;
 }
 let hxIO;
+// a duração da volta acompanha o tamanho da lista: a velocidade é sempre a mesma, com 20 ou 200 negociações
+const TKV=45; // pixels por segundo
+// as 24 mais recentes, sem repetir as que já estão no destaque logo acima; a segunda cópia só emenda a volta
+function tickHtml(tops){
+  const L=[...R].filter(r=>!tops.includes(r)).sort((a,b)=>a.m-b.m).slice(0,24);
+  const it=h=>L.map(r=>{const f=cl(r.fr),t=cl(r.to);return `<a href="#noticia-${r.id}" class="t${r.tp}" style="--hc:${t.hc}"${h?' aria-hidden="true" tabindex="-1"':''}>${PH[r.k]?`<img class="ph" src="fotos/${r.k}.jpg" alt="" decoding="async">`:crest(t,48)}<div class="tx"><b>${r.p}</b><span>${crest(f,20)}${f.n}${arrow(13)}${crest(t,20)}${t.n}</span></div><div class="cf">${r.cf}%<small>${TN[r.tp]}</small></div></a>`}).join('');
+  return `<div class="tick"><div class="tkl"><small>Agora</small>No mercado</div><div class="tr"><div class="in">${it(0)}${it(1)}</div></div><button class="tkb" type="button" aria-label="Pausar a faixa de notícias" aria-pressed="false"><svg class="pa" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><svg class="pl" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button></div>`;
+}
+function tickMed(){const i=$('.tick .in');if(i)i.style.setProperty('--tkd',Math.round(i.scrollWidth/2/TKV)+'s')}
+function tickInit(){const b=$('.tkb');if(!b)return;tickMed();b.onclick=()=>b.setAttribute('aria-pressed',b.closest('.tick').classList.toggle('stop'))}
 function heroInit(){
   if(hxIO){hxIO.disconnect();hxIO=null}
   const el=$('#hx');if(!el)return;
@@ -1307,9 +1331,8 @@ function vHome(){
   const latest=[...R].sort((a,b)=>a.m-b.m).slice(0,7);
   const fav=S.fav?CM[S.fav]:null,fr2=fav?clubRumors(fav.id):[];
   const mov=C.map(c=>({c,n:clubRumors(c.id).length})).sort((a,b)=>b.n-a.n||a.c.n.localeCompare(b.c.n,'pt')).slice(0,6),mx=mov[0].n;
-  const tk=[...R].sort((a,b)=>a.m-b.m).map(r=>`<a href="#noticia-${r.id}" class="t${r.tp}"><em>${TN[r.tp]} ${r.cf}%</em>${hl(r)}</a>`).join('');
   return `${heroHtml(tops)}
-<div class="tick"><b>Agora no mercado</b><div class="tr"><div class="in">${tk}${tk}</div></div></div>
+${tickHtml(tops)}
 <section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Chegando</h3><a href="#mercado">Ver todos os ${inn.length} →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Saindo da Série A</h3><a href="#mercado">Ver todos os ${out.length} →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="m3 tres">${m3rows(hot.slice(0,3))}</div></div></section>
 ${jgHome()}
@@ -2269,8 +2292,9 @@ function route(){
   else html=vHome();
   $('#view').innerHTML=html;head(v,club);
   if(v==='simulador')document.querySelectorAll('.tabbar [data-v=tabela]').forEach(a=>a.setAttribute('aria-current','page'));
-  mGrid();drawTable();drawGame();drawDir();heroInit();acDepois(h);
+  mGrid();drawTable();drawGame();drawDir();heroInit();tickInit();acDepois(h);
 }
+if(document.fonts)document.fonts.ready.then(tickMed); // a largura muda quando a fonte do site chega
 const ov=$('#ov');
 const openPick=()=>{ov.hidden=false;ov.querySelector('#pg button').focus()};
 const closePick=()=>{ov.hidden=true;S.seen=true;save()};
