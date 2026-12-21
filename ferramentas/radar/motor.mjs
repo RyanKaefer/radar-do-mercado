@@ -107,6 +107,8 @@ export function jogadorDeElenco(titulo, elencos, contexto = [], noTitulo = conte
   for (const [clube, lista] of Object.entries(elencos)) {
     for (const [nome, letra] of lista) {
       if (!nome || !temNome(titulo, nome)) continue;
+      // jogador com nome de clube (o goleiro Santos): só com a posição escrita antes do nome
+      if (nomeIgualClube(nome) && !new RegExp(`${R_POSICAO} ${esc(nome)}(?![${L}])`, 'i').test(titulo)) continue;
       const fraco = NOME_FRACO(nome);
       if (fraco && !contexto.includes(clube)) continue;
       if (!/ /.test(nome)) {
@@ -183,6 +185,96 @@ export function negociacaoExistente(titulo, R, nomeClube, contexto = []) {
   return melhor ? melhor.r : null;
 }
 
+// ---------- leitura da manchete em relação à negociação ----------
+const R_POSICAO = '(?:goleiro|zagueiro|lateral|volante|meia|meio-campista|atacante|centroavante|ponta|jogador)';
+const marcar = (txt, formas, marca) => {
+  for (const f of [...formas].sort((a, b) => b.length - a.length)) txt = txt.replace(new RegExp(`(^|[^${L}_])${esc(f)}(?![${L}_])`, 'g'), (m, a) => a + marca);
+  return txt;
+};
+const nomeIgualClube = nome => Object.values(APELIDOS).flat().some(c => nrm(c) === nrm(nome));
+/** Troca nomes por papéis: jog_ (jogador), dest_ (destino), orig_ (clube atual), outr_ (outro clube da Série A). */
+function papeis(titulo, { jogador, fr, to, nome = x => x }) {
+  let x = titulo;
+  if (nomeIgualClube(jogador)) {
+    // jogador com nome de clube ("Santos"): só vale com a posição colada ao nome
+    x = x.replace(new RegExp(`(${R_POSICAO}) ${esc(jogador)}(?![${L}])`, 'gi'), '$1 jog_');
+  } else x = marcar(x, formasDoNome(jogador), 'jog_');
+  const formas = id => APELIDOS[id] || [nome(id), String(id).replace(/ \(.*\)$/, '')];
+  // "Douglas Santos", "Nuno Santos": sobrenome colado a outro nome não é o clube
+  x = x.replace(new RegExp(`([A-ZÀ-Ö][a-zà-ÿ]+) (Santos|Vitória|Bahia|Fortaleza)(?! Laguna)(?![${L}])`, 'g'), (m, a, b, i) => i === 0 || ehClube(a) || NAO_NOME.has(a) ? m : a + 'sobrenome');
+  x = x.replace(/Santos Laguna/g, to === 'Santos Laguna' || nome(to) === 'Santos Laguna' ? 'dest_' : 'outroclube');
+  x = marcar(marcar(x, formas(to), 'dest_'), formas(fr), 'orig_');
+  for (const [id, f] of Object.entries(APELIDOS)) if (id !== to && id !== fr) x = marcar(x, f, 'outr_');
+  return nrm(x).replace(/\s+/g, ' ');
+}
+const R_VERBO = /^(avalia|mira|negocia|sonda|busca|encaminha|anuncia|contrata|tenta|quer|cede|fecha|acerta|monitora|analisa|estuda|procura|oficializa|confirma|define|planeja)/;
+/** Fica com o pedaço da manchete que fala do jogador, sem o contexto ("após acordo com...", "além de..."). */
+function trecho(x) {
+  const lead = x.match(/^(apos|depois d[eao]|com|sem|de saida d[eao]|livre)\b[^,]*, (.*)$/);
+  if (lead && /jog_/.test(lead[2])) x = lead[2];
+  const cauda = x.match(/^(.*?)[,;]? (apos|depois d[eao]|antes d[eao])\b/);
+  if (cauda && /jog_/.test(cauda[1]) && /dest_|outr_/.test(cauda[1])) x = cauda[1];
+  const partes = []; let resto = x;
+  for (;;) {
+    const m = [...resto.matchAll(/(?:;|:| e(?= (?:(?:o |a )?(?:dest_|orig_|outr_) )?([a-z]+)))\s*/g)].find(k => !k[1] || R_VERBO.test(k[1]));
+    if (!m) { partes.push(resto); break; }
+    partes.push(resto.slice(0, m.index)); resto = resto.slice(m.index + m[0].length);
+  }
+  const com = partes.filter(p => /jog_/.test(p));
+  if (com.length === 1 && partes.length > 1 && !/^\s*jog_/.test(com[0]) && nivel(com[0]) >= 0) return (/dest_|orig_|outr_/.test(com[0]) ? '' : (x.match(/^(?:o )?(dest_|orig_|outr_)/)?.[1] || '') + ' ') + com[0];
+  return x;
+}
+const nivel = t => R3.test(t) ? 3 : R2.test(t) ? 2 : R1.test(t) ? 1 : R0.test(t) ? 0 : -1;
+
+/**
+ * O que a manchete diz sobre ESTA negociação (jogador, clube atual e destino), e não sobre outra coisa.
+ * Devolve {st, fraco?, forma?} | {desmente:true} | {ignorar:motivo}. fraco: "contrata/fecha", que só vale assinado se a matéria confirmar.
+ */
+export function avaliar(titulo, neg, { estrito = false } = {}) {
+  const bruto = papeis(semAspas(titulo), neg);
+  if (!/jog_/.test(bruto)) return { ignorar: 'o jogador não é o assunto da manchete' };
+  if (/\b(longe d[eao]|sem acerto com|desist\w+ d[eao]) (o |a )?jog_,? [^;]*\bdest_ (mira|busca|quer|negocia|sonda|tenta|avalia|foca|parte|procura)/.test(bruto)) return { desmente: true };
+  if (/\b(alem d[eao]|depois d[eao]|longe d[eao]|substitut\w+ (de|do|para)|reposicao (a|de|para)|no lugar de|em vez de|perda de) (o |a )?jog_,? ?(,|e |dest_|orig_|outr_)/.test(bruto)) return { ignorar: 'a manchete é sobre outro jogador' };
+  // o destino aparece só como ex-clube, ou o jogador foi para outro lugar
+  const outroLevou = /(anunciad|apresentad|confirmad|oficializad)\w+\b[^,;]{0,45} (por|pelo|pela|no|do|de|em) (o )?(outr_|novo clube|time da serie|clube)/.test(bruto) && !/(anunciad|apresentad|confirmad|oficializad)\w+\b[^,;]{0,45}dest_/.test(bruto)
+    || /\bjog_[^,;]{0,12} (assina|assinou) (com|pelo|contrato com) (o )?outr_/.test(bruto)
+    || /\boutr_ (anuncia|anunciou|oficializa|oficializou|apresenta|apresentou) [^,;]{0,45}jog_/.test(bruto);
+  if (outroLevou) return { desmente: true, forma: 'outro' };
+  if (!/dest_/.test(bruto)) return { ignorar: 'o destino não está na manchete' };
+  if (new RegExp(`jog_,? (?:${R_POSICAO} |destaque |joia |cria )?(?:d[oa]|que (?:esta|estava|joga) n[oa]) dest_`).test(bruto) && !/dest_.*dest_/.test(bruto)) return { ignorar: 'o destino aparece como clube atual do jogador' };
+  const semEx = bruto.replace(/\b(perto|proximo|a um passo) de (deixar|sair|rescindir|se despedir)( d?[oa])?\b/g, ' ').replace(/\b(ex-|ex |despede\w* d[eao]s? |deixa\w* (o |a )?|passagens? (por|pelo) |cria d[eao] |revelado (por|pelo) )(?:(?:orig_|outr_|dest_)(?:, | e )?)+/g, ' ');
+  if (/dest_/.test(bruto) && !/dest_/.test(semEx)) return { ignorar: 'o destino aparece só como ex-clube' };
+  // acerto entre o jogador e o clube ATUAL (dívida, rescisão, briga na Justiça) não é acerto com o destino
+  let x = semEx.replace(/\borig_ e jog_ [^,;]*\bacordo\b[^,;]*|\bacordo( \w+){0,2} (de|entre|com) jog_ (com|e) (o )?orig_|\borig_ [^,;]{0,25}acordo( \w+){0,2} com jog_[^,;]*|\bjog_ [^,;]{0,20}acordo( \w+){0,2} com (o )?orig_[^,;]*/g, ' jog_ ')
+    .replace(/\bfora dos planos d[eao] orig_/g, ' ').replace(/\s+/g, ' ');
+  // negociação nova: jogador e destino têm de estar na mesma parte da manchete
+  if (estrito && !x.replace(/^\s*jog_\s*:/, 'jog_ ').split(/[;:]|, e | mas /).some(p => /jog_/.test(p) && /dest_/.test(p))) return { ignorar: 'jogador e destino em partes diferentes da manchete' };
+  x = trecho(x);
+  if (/\b(justica|juiz\w*|tribunal|trt\w*)\b/.test(x)) return { ignorar: 'notícia de Justiça, não de negociação' };
+  // recuo
+  if (/\bnao quer (?:ir para |jogar n?|defender )?(?:o |no )?dest_|\bdest_ (?:nao (?:vai|quer|pretende|tem interesse|negocia|ira)|desiste|sai da disputa|perde (?:jog_|a (?:disputa|corrida)))|\bjog_ (?:recusa|rejeita|diz nao)[^,;]{0,25}dest_|\b(?:interrompe|congela|suspende|encerra)\w* [^,;]{0,25}(?:por|com|de) jog_/.test(x)) return { desmente: true };
+  if (/\b(descarta|nega|recusa)\w* (a |o |qualquer )?(venda|vender|liberar|emprestar|emprestimo|saida|negociar|perder)/.test(x)) return { ignorar: 'o clube atual resiste, mas a negociação não acabou' };
+  if (/\b(descarta|descartou|descartam)\b/.test(x) && !/\bdescart\w+ (a |o |uma )?(contratacao|contratar|negociacao|jog_|investida|acordo|proposta|compra|chegada|interesse)/.test(x)) return { ignorar: 'descarta outra coisa' };
+  if (/\brenova\w*\b/.test(x) && /dest_/.test(x) && !/orig_/.test(x)) return { ignorar: 'renovação com o próprio clube citado' };
+  if (R_DESMENTE.test(x) && !R_NAO_DESMENTE.test(x)) return { desmente: true };
+  if (R_AMBIGUO.test(x)) return { ignorar: 'manchete ambígua (recusa/impasse)' };
+  // estágio
+  let st = nivel(x), forma, fraco = false;
+  if (/\boferecido (ao|a|para o) /.test(x) || /\bem pauta\b/.test(x)) { st = 0; forma = /oferecido/.test(x) ? 'oferecido' : undefined; }
+  if (st < 0) return { ignorar: 'sem verbo de mercado sobre esta negociação' };
+  if (st === 3 && /\bapresent\w+ (uma |nova |sua )?(proposta|oferta|documento\w*|projeto|interesse)/.test(x)) st = 1;
+  if (st === 3 && /\b(perto de|proximo de|a um passo de|prestes a|deve|pode|prepara|vai|para|falta\w*)\b[^,;]{0,25}(anunci|assin|oficializ|contrat)/.test(x) && !/\b(anuncia|anunciou|anunciado|oficializa|oficializou|assina|assinou)\b/.test(x)) st = 2;
+  if (st === 3 && !/\b(anunci(?:a|ou|am|ado|ada)|oficial\w*|assin(?:a|ou|am)|apresent\w+|confirmad\w+|confirma a (?:contratacao|chegada)|regulariz\w+|bid)\b/.test(x)) fraco = true;
+  if (st === 2 && /\b(sinal verde|aval)\b[^,;]{0,25}\b(avaliar|analisar|buscar|negociar|ouvir|sondar)/.test(x)) st = 0;
+  if (st === 2 && /\b(busca\w*|buscam|tentando|esperanca|espera\w*|quer\w*|caso|se|por um|falta de|sem) [^,;]{0,45}\b(acordo|acerto|acertar)/.test(x)) st = 1;
+  // só os clubes se acertaram: o jogador ainda precisa aceitar
+  if (st === 2 && /\borig_ (ja )?(aceita|aceitou|libera|da aval)|\b(aval|sinal verde) d[eao] orig_/.test(x) && !/\b(encaminh|acert|perto de|exames)/.test(x)) { st = 1; forma = 'aceite'; }
+  if (st >= 2 && /\b(mas|que|jog_|jogador|atacante)\b[^,;]{0,20}\b(ainda (avalia|nao|quer|pensa)|hesita|pede tempo|avalia)\b/.test(x)) st = 1;
+  if (st >= 2 && R_CONDICIONAL.test(x)) st -= 1;
+  else if (st === 1 && !forma && /\b(avalia|avaliam|estuda|estudam|cogita|analisa|planeja|prepara|pode|podera|deve|estaria)\b/.test(x)) st = 0;
+  return { st, ...(fraco && st === 3 ? { fraco } : {}), ...(forma ? { forma } : {}) };
+}
+
 // ---------- vale registrar? ----------
 const DIA = 86400000;
 /**
@@ -213,17 +305,20 @@ export function valor(titulo) {
 }
 
 /** Texto do card, escrito pelo motor (não copia a manchete). */
-export function redigir({ st, desmente, jogador, de, para, titulo }) {
+export function redigir({ st, desmente, jogador, de, para, titulo, forma, cautela }) {
   const t = nrm(titulo);
   const v = valor(titulo);
   const emp = /\bemprestimo\b|\bemprestado\b/.test(t);
   const origem = de ? `, do ${de}` : '';
   let s;
   if (desmente) s = `A negociação de ${jogador} com o ${para} esfriou.`;
+  else if (forma === 'oferecido' && st === 0) s = `${jogador}${origem ? origem + ',' : ''} foi oferecido ao ${para}.`;
+  else if (forma === 'aceite' && st === 1 && de) s = `${de} aceita a proposta do ${para} por ${jogador}.`;
   else if (st === 0) s = `${para} tem interesse em ${jogador}${origem}.`;
   else if (st === 1) s = /\b(proposta|oferta|oferece|ofereceu|investida)\b/.test(t) ? `${para} fez proposta por ${jogador}${origem}.` : `${para} negocia a contratação de ${jogador}${origem}.`;
   else if (st === 2) s = /pre-contrato/.test(t) ? `${jogador} tem pré-contrato encaminhado com o ${para}.` : `${para} encaminha o acerto com ${jogador}${origem}.`;
   else s = `${jogador} é confirmado como reforço do ${para}.`;
+  if (cautela && !desmente) s += ' O clube trata o assunto com cautela.';
   if (emp && !desmente) s += ' O negócio é por empréstimo.';
   if (v && !desmente) s += ` Valor citado: ${v}.`;
   return s;

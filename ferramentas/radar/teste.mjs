@@ -124,4 +124,53 @@ ok('novidade: mesma fonte só conta se o assunto estava parado', () => { assert.
 ok('novidade: mesma fonte pode trazer de volta uma retirada', () => { assert.ok(trazNovidade(FT, { h: 'a', st: 1, d: HOJE - 4 * DD }, { d: HOJE - 4.5 * DD })); assert.ok(!trazNovidade(FT, { h: 'a', st: 1, d: HOJE - 4.8 * DD }, { d: HOJE - 4.5 * DD })); });
 ok('novidade: lista cheia perde a mais antiga de fonte repetida', () => { const s = [{ h: 'b', d: 1 }, { h: 'a', d: 2 }, { h: 'a', d: 3 }]; abrirEspaco(s, 3); assert.deepEqual(s.map(x => x.d), [1, 3]); const u = [{ h: 'b', d: 1 }, { h: 'a', d: 2 }]; abrirEspaco(u, 2); assert.deepEqual(u.map(x => x.d), [2]); });
 
+// --- manchete em relação à negociação (casos reais de dezembro de 2026) ---
+const { avaliar } = await import('./motor.mjs');
+const { lerMateria, conferirMateria } = await import('./materia.mjs');
+const NC = { fla: 'Flamengo', cor: 'Corinthians', san: 'Santos', cap: 'Athletico-PR', cru: 'Cruzeiro', pal: 'Palmeiras', gre: 'Grêmio', vas: 'Vasco', mir: 'Mirassol', bah: 'Bahia', sao: 'São Paulo', vit: 'Vitória', flu: 'Fluminense', rbb: 'Bragantino', juv: 'Juventude', cam: 'Atlético-MG', for: 'Fortaleza' };
+const av = (t, jogador, fr, to, o) => { const r = avaliar(t, { jogador, fr, to, nome: x => NC[x] || String(x).replace(/ \(.*\)$/, '') }, o); return r.ignorar ? 'ignora' : r.desmente ? 'recuo' : r.st + (r.fraco ? 'f' : ''); };
+for (const [t, j, fr, to, esp] of [
+  ['Yuri Alberto é oferecido ao Flamengo após acordo com o Corinthians', 'Yuri Alberto', 'cor', 'fla', '0'],
+  ['Acordo de Yuri Alberto com o Corinthians muda o cenário do mercado para o Flamengo', 'Yuri Alberto', 'cor', 'fla', 'ignora'],
+  ['Flamengo recebe sinal verde para avaliar contratação de Yuri Alberto', 'Yuri Alberto', 'cor', 'fla', '0'],
+  ['Yuri Alberto entra em pauta no Flamengo, que avalia o centroavante com cautela', 'Yuri Alberto', 'cor', 'fla', '0'],
+  ['Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio', 'Bruno Rodrigues', 'pal', 'cru', 'recuo'],
+  ['Bruno Rodrigues se despede de Palmeiras e Cruzeiro e é anunciado pelo Grêmio', 'Bruno Rodrigues', 'pal', 'gre', '3'],
+  ['Grêmio anuncia contratação de Bruno Rodrigues, ex-Cruzeiro e Palmeiras, até 2029', 'Bruno Rodrigues', 'pal', 'gre', '3'],
+  ['Ituano oficializa a chegada do zagueiro Jhonnathan, ex-Santos e Chapecoense', 'Santos', 'cap', 'san', 'ignora'],
+  ['Santos apresenta documentos à Prefeitura e prevê retomada de obras na Vila', 'Santos', 'cap', 'san', 'ignora'],
+  ['Zenit decide exercer opção de renovação de Douglas Santos até 2028', 'Santos', 'cap', 'san', 'ignora'],
+  ['Vasco aceita proposta do Mirassol por Spinelli, mas atacante ainda avalia saída', 'Spinelli', 'vas', 'mir', '1'],
+  ['Mirassol apresenta proposta ao Vasco por Spinelli', 'Spinelli', 'vas', 'mir', '1'],
+  ['Bahia se acerta com o Internacional e fica perto de anunciar Bruno Gomes', 'Bruno Gomes', 'Internacional (Série B)', 'bah', '2'],
+  ['Palmeiras contrata Lucas Barbosa como reforço para 2027', 'Lucas Barbosa', 'rbb', 'pal', '3f'],
+  ['Palmeiras encaminha a contratação do atacante Lucas Barbosa, do Bragantino', 'Lucas Barbosa', 'rbb', 'pal', '2'],
+  ['Baralhas é sondado pelo São Paulo, mas Vitória descarta venda', 'Baralhas', 'vit', 'sao', 'ignora'],
+  ['Mirassol avalia empréstimo do meia Lima, fora dos planos do Fluminense para 2027', 'Lima', 'flu', 'mir', '0'],
+  ['Longe de Kaio César, Vasco mira Matheus Gonçalves, ex-Flamengo, para reforçar o ataque', 'Kaio César', 'cor', 'vas', 'recuo'],
+  ['Além de Martinelli, Palmeiras tem interesse em outro jogador do Fluminense', 'Martinelli', 'flu', 'pal', 'ignora'],
+  ['Clube da Série A encaminha contratação de Bruno Rodrigues, atacante do Cruzeiro', 'Bruno Rodrigues', 'pal', 'cru', 'ignora'],
+  ['Proposta do Santos Laguna por Nuno Moreira é de 1,5 milhão de euros', 'Nuno Moreira', 'vas', 'san', 'ignora'],
+  ['David Neres perto de deixar o Napoli: Palmeiras negocia', 'David Neres', 'Napoli (ITA)', 'pal', '1'],
+  ['Corinthians busca acordo com empresário e Napoli para receber ao menos 50% da venda de André', 'André', 'cor', 'Napoli (ITA)', '1'],
+  ['Palmeiras interrompe negociação por Danilo e avalia Hércules', 'Hércules', 'flu', 'pal', '0'],
+  ['Palmeiras interrompe negociação por Danilo e avalia Hércules', 'Danilo', 'Botafogo (Série B)', 'pal', 'recuo'],
+]) ok('leitura: ' + j + ' → ' + to + ': ' + t, () => assert.equal(av(t, j, fr, to), esp));
+ok('leitura: negociação nova não junta partes soltas da manchete', () => { assert.equal(av('Galo se aproxima de Cadu Santoro, e Cruzeiro aguarda proposta por Otávio', 'Otávio', 'cru', 'cam', { estrito: true }), 'ignora'); assert.equal(av('Palmeiras negocia empréstimo de Roger, joia do Grêmio', 'Roger', 'gre', 'pal', { estrito: true }), '1'); });
+ok('leitura: jogador com nome de clube exige a posição', () => { const el = { cap: [['Santos', 'G']] }; assert.equal(jogadorDeElenco('Santos negocia zagueiro com o Athletico-PR', el, ['san', 'cap'], ['san', 'cap']), null); assert.equal(jogadorDeElenco('Goleiro Santos deixa o Athletico-PR', el, ['cap'], ['cap']).nome, 'Santos'); });
+
+// --- texto da matéria ---
+const pg = (corpo, data = '2026-12-20T10:00:00Z') => lerMateria(`<script type="application/ld+json">{"datePublished":"${data}"}</script>` + corpo.map(p => `<p>${p}</p>`).join('') + `<p>${'O clube segue o planejamento para a próxima temporada e trabalha no elenco. '.repeat(9)}</p>`);
+const cf = (m, st, x = {}) => conferirMateria(m, { jogador: 'Lucas Barbosa', para: ['Palmeiras', 'Verdão'], st, dataFeed: Date.UTC(2026, 11, 20, 12), ...x });
+ok('matéria: não cita o jogador ou o destino', () => { assert.equal(cf(pg(['O Palmeiras busca um meia para a temporada.']), 1).ok, false); assert.equal(cf(pg(['Lucas Barbosa é destaque do Bragantino.']), 1).ok, false); });
+ok('matéria: antiga que voltou a circular', () => assert.equal(cf(pg(['O Palmeiras negocia com Lucas Barbosa.'], '2026-11-20T10:00:00Z'), 1).ok, false));
+ok('matéria: "contrata" só vale assinado com anúncio no texto', () => { assert.equal(cf(pg(['O Palmeiras acertou a compra de Lucas Barbosa.']), 3, { fraco: true }).st, 2); assert.equal(cf(pg(['O Palmeiras anunciou Lucas Barbosa nesta segunda.']), 3, { fraco: true }).st, 3); });
+ok('matéria: falta o anúncio', () => assert.equal(cf(pg(['Lucas Barbosa treina no Palmeiras.', 'O clube ainda não anunciou o atacante.']), 3).st, 2));
+ok('matéria: ainda sem acordo e sem negociação', () => { assert.equal(cf(pg(['O Palmeiras avançou por Lucas Barbosa, mas ainda não há acordo.']), 2).st, 1); assert.equal(cf(pg(['Não há negociação do Palmeiras com Lucas Barbosa.']), 1).st, 0); });
+ok('matéria: cautela vira aviso, não estágio', () => { const r = cf(pg(['O Palmeiras avalia Lucas Barbosa com cautela.']), 0); assert.ok(r.cautela && r.st === 0); });
+ok('matéria: nunca aumenta o estágio', () => assert.equal(cf(pg(['O Palmeiras anunciou Lucas Barbosa.']), 0).st, 0));
+ok('matéria: acento em HTML e lista', () => { const m = lerMateria('<li>Contrata&ccedil;&atilde;o de Alvari&ntilde;o pelo Botafogo-SP</li>'); assert.match(m.frases[0], /Contratação de Alvariño/); });
+ok('matéria: bloqueada, vale a manchete, mas "contrata" cai para acerto', () => { assert.equal(cf({ completa: false }, 1).st, 1); assert.equal(cf({ completa: false }, 3, { fraco: true }).st, 2); });
+ok('texto: oferecido, aceite e cautela', () => { assert.equal(redigir({ st: 0, jogador: 'Yuri Alberto', de: 'Corinthians', para: 'Flamengo', titulo: '', forma: 'oferecido', cautela: true }), 'Yuri Alberto, do Corinthians, foi oferecido ao Flamengo. O clube trata o assunto com cautela.'); assert.equal(redigir({ st: 1, jogador: 'Spinelli', de: 'Vasco', para: 'Mirassol', titulo: '', forma: 'aceite' }), 'Vasco aceita a proposta do Mirassol por Spinelli.'); });
+
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);

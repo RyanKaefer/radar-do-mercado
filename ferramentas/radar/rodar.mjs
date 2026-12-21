@@ -8,8 +8,9 @@ import { lerSite, RAIZ } from './site.mjs';
 import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
-import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, trazNovidade, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
+import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
+import { lerMateria, conferirMateria, formasDoClube } from './materia.mjs';
 
 const SECO = process.argv.includes('--seco');
 const DIA = 86400000;
@@ -155,6 +156,16 @@ async function linkVivo(url) {
   vivos.set(url, ok);
   return ok;
 }
+/** Lê a matéria e confere jogador, clube, data e estágio. Sem acesso ao texto, vale só a manchete. */
+async function conferir(it, a, t) {
+  const alvo = { jogador: t.p, para: formasDoClube(t.to, nomeClube(t.to)), st: a.st, fraco: a.fraco, dataFeed: it.data };
+  let m = { completa: false };
+  if (!/^https:\/\/(news\.google\.com|x\.com)\//.test(it.link)) { try { m = lerMateria(await baixar(it.link, { ms: 15000 })); } catch { /* portal bloqueia robô */ } }
+  const r = conferirMateria(m, alvo);
+  if (!r.ok) diz(`✗ REPROVADA ${t.p} → ${nomeClube(t.to)}: ${r.motivo}. "${it.titulo}"`);
+  else if (r.motivo) diz(`  estágio baixou para ${r.st}: ${r.motivo}. "${it.titulo}"`);
+  return r;
+}
 /** Ajusta o estágio conforme a confiança da fonte. Devolve o estágio permitido. */
 function estagioPermitido(st, fonte, t) {
   const max = t.src.length ? Math.max(...t.src.map(s => s.st)) : -1;
@@ -188,6 +199,7 @@ diz(`Filtro: ${candidatos.length} manchetes de mercado em fonte confiável. Fora
 
 const novas = new Map();   // chave -> {nome, to, fr, itens:[]}
 let nAtual = 0, nDesm = 0;
+const papelDe = t => ({ jogador: t.p, fr: t.fr, to: t.to, nome: nomeClube });
 
 for (const c of candidatos) {
   const { it, fonte, e } = c;
@@ -196,13 +208,15 @@ for (const c of candidatos) {
   if (t) {
     estado.vistos[it.link] = agora;
     if (t.src.some(s => s.u === it.link)) continue;
+    const a = avaliar(it.titulo, papelDe(t));
+    if (a.ignorar) { c.motivo = a.ignorar; continue; }
     // outro clube da Série A citado ANTES do destino: a ação da manchete é dele, não desta negociação
     const ordemClubes = clubesNoTitulo(it.titulo);
     const iTo = ordemClubes.indexOf(t.to), iOutro = ordemClubes.findIndex(x => x !== t.to && x !== t.fr);
-    if (!e.desmente && iOutro >= 0 && (iTo < 0 || iOutro < iTo)) continue;
+    if (!a.desmente && a.st < 3 && iOutro >= 0 && (iTo < 0 || iOutro < iTo)) continue;
     const ultima = Math.max(...t.src.map(s => s.d));
     const maxSt = Math.max(...t.src.map(s => s.st));
-    if (e.desmente) {
+    if (a.desmente) {
       // só derruba negociação aberta, com fonte forte e notícia mais nova que tudo que já temos
       if (maxSt < 3 && fonte.w >= 30 && it.data > ultima && !auto.fora[t.id]) {
         auto.fora[t.id] = { d: it.data, h: fonte.h, u: it.link, p: t.p };
@@ -210,14 +224,18 @@ for (const c of candidatos) {
       }
       continue;
     }
-    const st = estagioPermitido(e.st, fonte, t);
+    if (maxSt === 3 && a.st < 3) continue;                                         // já assinou: notícia de negociação é velha
+    let st = estagioPermitido(a.st, fonte, t);
     if (!trazNovidade(t.src, { h: fonte.h, st, d: it.data }, fonte.w >= 30 && auto.fora[t.id])) continue;
     if (!await linkVivo(it.link)) { diz(`· link quebrado, ignorado: ${it.link}`); continue; }
+    const conf = await conferir(it, { ...a, st }, t);
+    if (!conf.ok) continue;
+    if (conf.st !== st) { st = conf.st; if (maxSt === 3 && st < 3 || !trazNovidade(t.src, { h: fonte.h, st, d: it.data }, fonte.w >= 30 && auto.fora[t.id])) continue; }
     const n = autoDe(t);
     if (n.src.length >= MAX_FONTES_AUTO && st <= maxSt && it.data <= ultima) continue;
     abrirEspaco(n.src, MAX_FONTES_AUTO);
     if (auto.fora[t.id] && fonte.w >= 30 && it.data > auto.fora[t.id].d) { delete auto.fora[t.id]; diz(`↺ VOLTA AO SITE ${t.p} → ${nomeClube(t.to)}: notícia nova em ${fonte.n}.`); }
-    const texto = redigir({ st, jogador: t.p, de: nomeClube(t.fr), para: nomeClube(t.to), titulo: it.titulo });
+    const texto = redigir({ st, jogador: t.p, de: nomeClube(t.fr), para: nomeClube(t.to), titulo: it.titulo, forma: a.forma, cautela: conf.cautela });
     const s = { h: fonte.h, d: it.data, st, t: texto, u: it.link };
     n.src.push(s); t.src.push({ h: s.h, d: s.d, st, u: s.u });
     auto.fontes[fonte.h] = fonte;
@@ -251,6 +269,9 @@ for (const c of candidatos) {
   // jogador que já tem negociação no site: não duplico o mesmo destino nem crio o caminho inverso
   const mesmo = todas.filter(x => formasDoNome(x.p).some(f => nrm(f) === nrm(nome)) || formasDoNome(nome).some(f => nrm(f) === nrm(x.p)));
   if (mesmo.some(x => x.to === to || (x.to === fr && x.fr === to))) { c.motivo = 'jogador já tem essa negociação no site (manchete não bateu com ela)'; continue; }
+  const a = avaliar(it.titulo, papelDe({ p: nome, fr, to }), { estrito: true });
+  if (a.ignorar || a.desmente) { c.motivo = a.ignorar || 'recuo de negociação que não está no site'; continue; }
+  c.e = a;
   const ch = nrm(nome) + '>' + to;
   if (!novas.has(ch)) novas.set(ch, { nome, fr, to, pos, itens: [], elenco: jog ? jog.clube : null });
   const g = novas.get(ch); g.itens.push(c); g.pos = g.pos || pos;
@@ -262,7 +283,11 @@ const chavesUsadas = new Set([...todas.map(t => t.k), ...fs.readdirSync(P.fotos)
 for (const [ch, g] of novas) {
   const vivosG = [];
   for (const c of g.itens) if (await linkVivo(c.it.link)) vivosG.push(c); else { estado.vistos[c.it.link] = agora; diz(`· link quebrado, ignorado: ${c.it.link}`); }
-  g.itens = vivosG;
+  g.itens = [];
+  for (const c of vivosG) {
+    c.conf = await conferir(c.it, c.e, { p: g.nome, to: g.to });
+    if (c.conf.ok) g.itens.push(c); else estado.vistos[c.it.link] = agora;
+  }
   if (!g.itens.length) continue;
   const hosts = new Set(g.itens.map(c => c.fonte.h));
   const forte = g.itens.some(c => c.fonte.w >= 36);   // sozinho, só grande veículo; os demais precisam de segunda fonte
@@ -299,8 +324,8 @@ for (const [ch, g] of novas) {
   for (const c of g.itens) {
     estado.vistos[c.it.link] = agora;
     if (n.src.some(s => s.h === c.fonte.h)) continue;
-    const st = estagioPermitido(c.e.st, c.fonte, t);
-    const s = { h: c.fonte.h, d: c.it.data, st, t: redigir({ st, jogador: g.nome, de: nomeClube(g.fr), para: nomeClube(g.to), titulo: c.it.titulo }), u: c.it.link };
+    const st = estagioPermitido(c.conf.st, c.fonte, t);
+    const s = { h: c.fonte.h, d: c.it.data, st, t: redigir({ st, jogador: g.nome, de: nomeClube(g.fr), para: nomeClube(g.to), titulo: c.it.titulo, forma: c.e.forma, cautela: c.conf.cautela }), u: c.it.link };
     n.src.push(s); t.src.push({ h: s.h, d: s.d, st, u: s.u });
     auto.fontes[c.fonte.h] = c.fonte;
     const v = valor(c.it.titulo); if (v && !n.novo.v) n.novo.v = v;

@@ -709,8 +709,8 @@
     {
      "h": "ge.globo.com",
      "d": 1797356613000,
-     "st": 2,
-     "t": "Napoli encaminha o acerto com André, do Corinthians.",
+     "st": 1,
+     "t": "La Coruña entra na disputa com o Napoli por André. O Corinthians ainda espera um acordo.",
      "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/15/la-coruna-entra-na-disputa-com-napoli-por-andre-corinthians-tem-esperanca-em-acordo.ghtml"
     },
     {
@@ -1047,55 +1047,6 @@
      "st": 0,
      "t": "Empresário de Kaio César nega acordo com o Vasco e prefere levar o jogador para a Europa.",
      "u": "https://www.tupi.fm/esportes/vasco-da-gama/vasco-kaio-cesar-empresario-descarta-europa/"
-    }
-   ]
-  },
-  {
-   "id": "bro>cru",
-   "k": "bro",
-   "to": "cru",
-   "src": [
-    {
-     "h": "terra.com.br",
-     "d": 1796739660000,
-     "st": 2,
-     "t": "Cruzeiro encaminha o acerto com Bruno Rodrigues, do Palmeiras.",
-     "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWlhDUnVkUXZhMjFCa1NDMUE3T2RZdFB3dVRCOHlKN2xKYXlodW10ZmdodWZFTWZ4Z2Z4SGptYkh0RDJaWHA5QXNyVWlmMHJrQmg0MmVqci0tYllsbEhTeHJRZ1JDQWRSUl96Q3B4U3QtQVFHUDlGcV9NOGlHZnJpZElQYWhNdTd0M1VKTDNsdEF3cFZKaGwxOU55d21xWGl5R1VTZHdOSnZLRjYtV3JqczZBT2ctTVFWYjBhOXY4X1A0Xy1YbURyTU11LVRFRG1DMGZucGMyTFJCVkx5dXpaUlJhQWN3cTBxU3EtcTNzV09FRUY2YUNaVFlrQUVPNkJuOGU2YmczZl8?oc=5"
-    },
-    {
-     "h": "espn.com.br",
-     "d": 1796993400000,
-     "st": 1,
-     "t": "Cruzeiro negocia a contratação de Bruno Rodrigues, do Palmeiras.",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR0xmMmZidGhVeFduVmtxeFVNM2d0Vi1HVEplT1ZFTXFBandmaGxEOEk4TU9FSUJqb2lHcE9seWtXaGJLZU56TEtBY3BuX0VxaHRHUFRmUldDUWtvV0t1anItVXYtSVh1S21JWkphTnZHcnNNRUJNM2JXT2Y5N19rOGYxd1BBMkdzMldfSnFPZmwwWVZoNmk3aDh1Z2wtdHhVRGstaEFPTlJ3SHRSRDRQWnpXQU5ZSGhVLW9Ha3Q4bWI?oc=5"
-    },
-    {
-     "h": "itatiaia.com.br",
-     "d": 1797708075000,
-     "st": 2,
-     "t": "Cruzeiro encaminha o acerto com Bruno Rodrigues, do Palmeiras.",
-     "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNzI0NGgteWdIMTR1WkRuWkVOYlh6NEcwRmo0Z0RVTzV0cURjeDVTZjRHYlhFQ2h6LTdFaUlYS0hRRFhOUVc1aHJ0cnFVV0dIVjF6MGJXQXVjanlxNG1Zblp0SzlnQ3UxWkhzenNsNTgxZ25hODhnRkplcHRZMWNpTlY5WmJrZUxVdmhxYlhXWnhKd2NiWVZkTklzLThVWjJDTnB1ZGVOd1FFc2UzQUJUeTI2TzRFVXFFQ1M1VGtHQ1FVWVJNZ0JJVkhHajRwRV8tZGE3SGthS1ZkSm1TSHhnRVdIUjRZMUpBblNnSXBjQTdoZDFQUUk1TU93?oc=5"
-    },
-    {
-     "h": "gazetaesportiva.com",
-     "d": 1797776784000,
-     "st": 3,
-     "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
-     "u": "https://www.gazetaesportiva.com/times/gremio/bruno-rodrigues-se-despede-palmeiras-cruzeiro-anunciado-gremio/"
-    },
-    {
-     "h": "nsctotal.com.br",
-     "d": 1797752160000,
-     "st": 3,
-     "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
-     "u": "https://www.nsctotal.com.br/esportes/ex-palmeiras-e-cruzeiro-atacante-bruno-rodrigues-e-anunciado-em-time-da-serie-a"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797811711000,
-     "st": 3,
-     "t": "Bruno Rodrigues é confirmado como reforço do Cruzeiro.",
-     "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQWk9TR3lvd1d5U0k0VTROVXgzX0oxZnE0blZhdWc5bU1CY1hpMk5kc29OU3dYcDVxWGcycGY4aEwwb3kyZnpvQktRazMtQ3VyN2Z0bGc3d3RyZXRCUm5GaEdoV2V6ZU1fUmRNc3lOcklDNnJKS3BWaFFtRDlqMWVPX0lvajc0dmVTZWVMMTVKUWhieUV4b1JLZ050cDlNV2FRYXcyekh2OFJwcjlfbEdMS3Z6VDJuT1FHdW1oWHpBZDBtNElvakhEYXpMa25tYVkwTDEzNTU2azhlajl0T016bTN1cVB1b05Xd29HbEYxZzY3VDkwQjZXenY5X29ZRnE3NGNwS0dxWWNuVGRLcGpKb29aeE90NENCa2c?oc=5"
     }
    ]
   },
@@ -2007,75 +1958,6 @@
    ]
   },
   {
-   "id": "san>san",
-   "k": "san",
-   "to": "san",
-   "novo": {
-    "p": "Santos",
-    "pos": "Goleiro",
-    "fr": "cap",
-    "to": "san"
-   },
-   "src": [
-    {
-     "h": "gazetaesportiva.com",
-     "d": 1797492261000,
-     "st": 0,
-     "t": "Santos tem interesse em Santos, do Athletico-PR.",
-     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLTVrVXVJR2JCZHYySjk0SDdzTTE3b1hhUGljaUJycDhNTWJYUVU2eUhEMy1xSDhMVXd5RnVJRnEtd0h5NVJpUDU3cWtyWEo0dUVWQnNlQ2xpQzZFVmM1NjVYVWMwWlg5STBrQXZkSzk4a3NHN1p4ZlBGUFBacUlVZlRhUGc0X2NNeG9STnppcXd5RkpVS20yT3kyeXNJUl9vMFd2aU04cDZncXBrVmtsSWV3MmRsZ1Nub2fSAboBQVVfeXFMUC01a1V1SUdiQmR2Mko5NEg3c00xN29YYVBpY2lCcnA4TU1iWFFVNnlIRDMtcUg4TFV3eUZ1SUZxLXdIeTVSaVA1N3FrclhKNHVFVkJzZUNsaUM2RVZjNTY1WFVjMFpYOUkwa0F2ZEs5OGtzRzdaeGZQRlBQWnFJVWZUYVBnNF9jTXhvUk56aXF3eUZKVUttMk95MnlzSVJfbzBXdmlNOHA2Z3Fwa1ZrbElldzJkbGdTbm9n?oc=5"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797609600000,
-     "st": 1,
-     "t": "Santos negocia a contratação de Santos, do Athletico-PR.",
-     "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOExmWTVqZnBoUHBrUWl0MjdUUlJDeU1CbFpBQ0Q0YjQxQTZ4SjFXdEF1Smxybl90dTMxSHdrb01nOEI5RnY5Q1hkOEJCQ3FlWFR1U0FZRVNPaDF2V2ZKX1hFUjBDTzdUNGFEYVNWUTRrdG53V0pGM2YtNHBzSGZJNWJYenlheHBJeEVLMnRFY3RfRlYxVzhhM1V0djhuTEZtTG10R0FtTWFzSkFiSzRiSktwdjZDZkVSYkJRN0hyMTU2bW9BSVhjdE5NTENmdnVpd2hZZDRYWGxGZ1RTMEFlYzJObnRYQ0lRdzRfTVExR0ZkWk5f?oc=5"
-    },
-    {
-     "h": "gazetaesportiva.com",
-     "d": 1797627978000,
-     "st": 3,
-     "t": "Santos é confirmado como reforço do Santos.",
-     "u": "https://www.gazetaesportiva.com/times/santos/santos-apresenta-documentos-a-prefeitura-e-preve-retomada-de-obras-na-vila/"
-    },
-    {
-     "h": "itatiaia.com.br",
-     "d": 1797587460000,
-     "st": 3,
-     "t": "Santos é confirmado como reforço do Santos.",
-     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-nordeste/ceara-sc/cria-do-santos-e-ex-america-clube-da-serie-b-anuncia-mais-duas-contratacoes/"
-    },
-    {
-     "h": "correiobraziliense.com.br",
-     "d": 1797620984000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Santos, do Athletico-PR.",
-     "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSldRNWxSWWhaVEdKTjdyUE5YaVdrR01ibkR0OEJEUGxBVkVRTTBLOV9SeF85OC1oTHhGaHprU283RmJ1LTA1RHRFV2gyTkpaTzZpNmJPWl9WdWdWLVpobnE2TUd0OHZGcmg0LW1WWE1kaHlobUp6R3BGZ0ZwbXc1b1d4OWZSRHJPdGJldXV2VGVXVElNdklXSV91aWJwSzRaa3RmTTBNcWhNLWJEbHdvYWx0M0NTNHNIX29uNVM4cUVLa0lYNVRZVFp5czEycmh0eE14RTBYWU9GODFjM1Z6UVBmNGRpb3pX?oc=5"
-    },
-    {
-     "h": "br.bolavip.com",
-     "d": 1797663600000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Santos, do Athletico-PR.",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1oeWh3NDl2Y25LV2dWLThRUFc4WTVGS1JvaHViVTdQMmhVank2VVVkNHhGZ1dIUGZTUDdDNjN5WGwxb191VS1SZWFDdmpReGNBWmV4SWtlUDlNbjNNM1BNNDFIMXFYSGllUGFsc1VZeUpuZ1B4bFpmWXpB?oc=5"
-    },
-    {
-     "h": "boainformacao.com.br",
-     "d": 1797651000000,
-     "st": 3,
-     "t": "Santos é confirmado como reforço do Santos.",
-     "u": "https://boainformacao.com.br/2026/12/ituano-contrata-zagueiro-jhonnathan-ex-figueirense-e-santos/"
-    },
-    {
-     "h": "ge.globo.com",
-     "d": 1797683307000,
-     "st": 3,
-     "t": "Santos é confirmado como reforço do Santos.",
-     "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOejRuZVJKbVdrMGhKRFZLWHdhZXktSmVnWTZ1RnJmeW9od004REtMU1dab0JDRWs5SDNtemlGQWx0STZOTEx1TG5kTVVmM3ZlM1FzaTFDNUN3eENQMDVlS0tuT05YQ0dHWDlNczdZemVaYi15aVd4c2h5NElVZ0k4VG4zX1p4SFFCRnFBcHhNeEY0ZzVDNkU3QzVuZDJUbzhiNjlDUTJuZEk2T3RNZ2pxN0d5ZkI5QlU2Q1BPb0RUTXRGM2ZJMXhkdkV1RXdJNWhTaE5VclRubFpUWHZKS2lfZFhLYXRvMEJvMVdFetIB-wFBVV95cUxNZWdINXE2MnJGUV9Sdk5CeGFJMzZEQnBUeFBKYmxFb0R0dDlkN2hlbFNNRDN1M2U0cHFCRzBxaEp1UThjZ0FISUM2YkdBN3hwekRfZFBOdFFySjU5OVNsYlJ4cG56Y3Z3T1hWT1prS1JxV2lkdE5wbVFpVTlJUzJwajRWNnNKNGpvZ1V1Y3JqSHdPei11OUt0Qmo2SzF1Wk1USWpxU2JzTDhRRXVDX3N2U1l2eGRmSTQtcEgzLUx0RHVxY3VQdUE3VUplQWpFNWpnUzFTUlRwOHFnLThXSjJrU01RaTh6VGprdnVhaEJtUmppX0lIdS1pRl9hWQ?oc=5"
-    }
-   ]
-  },
-  {
    "id": "ceb>gre",
    "k": "ceb",
    "to": "gre",
@@ -2326,13 +2208,6 @@
      "st": 1,
      "t": "Internacional negocia a contratação de Pedro Raul, do Corinthians. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTTJOSmJuSmxNanFZekxha2VwU0xGTlNwdDloM2EwcDBmTk9TNFJNOUY5OHFGQmVtYkVTUUp6Y3Z5MHM1SE9NSkpvOWdRVDl3MWtGZjlZQTYwd3o1T3ZjdkpPaFBiSE1ybmdjYmVPTzhkZXlzQ3JBYnJLdnFVOXplSmt6YlgtcXItRTludTRWYy04TzFOSzNpN0xGeUVTV2ZZbF9wWWltQkRhNk4y?oc=5"
-    },
-    {
-     "h": "br.bolavip.com",
-     "d": 1797703367000,
-     "st": 2,
-     "t": "Internacional encaminha o acerto com Pedro Raul, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5R0JTbko3eHdqQlEydWpydUFMdW1QNUw1TDBLZmJicG1VOXhwME5XYnRKNUowdjRISndNbDRTVUxQdnFTMmZuT1pWRjQ3VEVoV0s5US1jUG9rdEh1T0dxNmRTV0U4Vjd3MzktOVMtVFdNYlAzZXc?oc=5"
     },
     {
      "h": "lance.com.br",
@@ -2808,7 +2683,7 @@
      "h": "terra.com.br",
      "d": 1797778800000,
      "st": 0,
-     "t": "Zenit aciona a renovação automática de Douglas Santos até 2028. O negócio com o Flamengo esfria, mas não acabou.",
+     "t": "Zenit aciona a renovação automática de Douglas Santos até 2028. O Flamengo segue de olho e agora depende de um acordo com o clube russo.",
      "u": "https://www.terra.com.br/esportes/flamengo/zenit-ativa-renovacao-automatica-com-douglas-santos-lateral-ainda-pode-acertar-com-o-flamengo,eaeb6075051a715680adf291ce23e03cunqukmqo.html"
     }
    ]
@@ -3153,15 +3028,15 @@
     {
      "h": "ge.globo.com",
      "d": 1797346800000,
-     "st": 3,
-     "t": "Rezende começa a pré-temporada no Juventude.",
+     "st": 2,
+     "t": "Rezende já treina no Juventude, mas o clube ainda não o anunciou. O vínculo com o Qingdao acaba no dia 31.",
      "u": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/15/juventude-inicia-pre-temporada-com-dois-reforcos.ghtml"
     },
     {
      "h": "obairrista.news",
      "d": 1797433200000,
-     "st": 3,
-     "t": "Ex-Bahia, Rezende assina em definitivo com o Juventude.",
+     "st": 2,
+     "t": "Rezende, ex-Bahia, se reapresenta com o elenco do Juventude.",
      "u": "https://obairrista.news/materia/juventude-se-reapresenta-com-rezende-e-adriano-amorim-gauchao-comeca-em-janeiro-dd47be"
     }
    ]
@@ -3181,15 +3056,15 @@
     {
      "h": "ge.globo.com",
      "d": 1797346800000,
-     "st": 3,
-     "t": "Adriano Amorim começa a pré-temporada no Juventude.",
+     "st": 2,
+     "t": "Adriano Amorim já treina no Juventude, mas o clube ainda não o anunciou. Chega por empréstimo do Raków.",
      "u": "https://ge.globo.com/rs/futebol/times/juventude/noticia/2026/12/15/juventude-inicia-pre-temporada-com-dois-reforcos.ghtml"
     },
     {
      "h": "obairrista.news",
      "d": 1797433200000,
-     "st": 3,
-     "t": "Adriano Amorim chega ao Juventude por empréstimo do Raków.",
+     "st": 2,
+     "t": "Adriano Amorim, do Raków, se reapresenta com o elenco do Juventude.",
      "u": "https://obairrista.news/materia/juventude-se-reapresenta-com-rezende-e-adriano-amorim-gauchao-comeca-em-janeiro-dd47be"
     },
     {
@@ -3785,6 +3660,12 @@
    "h": "odia.ig.com.br",
    "u": "https://odia.ig.com.br/esporte/vasco/2026/12/7332973-vasco-encaminha-venda-de-nuno-moreira-para-clube-mexicano.html",
    "p": "Nuno Moreira"
+  },
+  "kce>vas": {
+   "d": 1797832800000,
+   "h": "ge.globo.com",
+   "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/21/longe-de-kaio-cesar-vasco-mira-matheus-goncalves-ex-flamengo-para-refo",
+   "p": "Kaio César"
   }
  },
  "fotos": {
@@ -3917,11 +3798,6 @@
    "Reprodução",
    "Portal Salvador FM",
    "https://www.portalsalvadorfm.com.br/esportes/ex-vitoria-luan-candido-encaminha-acerto-com-athletico-pr/"
-  ],
-  "san": [
-   "Reprodução",
-   "iG Esporte",
-   "https://esporte.ig.com.br/futebol/2026-12-04/goleiro-santos-nao-aceita-corte-salarial-e-deixa-o-athletico.html"
   ],
   "pat": [
    "Reprodução",
