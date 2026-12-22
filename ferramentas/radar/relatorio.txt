@@ -1,21 +1,21 @@
-Rodada de 22/12/2026, 09:05:21
+Rodada de 22/12/2026, 10:05:16
 
-Coleta: 61 de 61 feeds responderam, 2243 itens.
+Coleta: 61 de 61 feeds responderam, 2251 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 723 antigas, 1472 já vistas, 27 de fonte não confiável, 9 sem relação com negociação.
-+ ATUALIZA  Gui Negão → Novorizontino [negociação] Lance!: "Gui Negão se acerta com Novorizontino; Corinthians aguarda propostas do exterior"
-· a manchete fala em troca por Jacy, mas não achei o outro jogador em fonte confiável.
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 719 antigas, 1483 já vistas, 21 de fonte não confiável, 15 sem relação com negociação.
++ ATUALIZA  Henry Mosquera → Vasco [assinado] Rádio Itatiaia: "Vasco finaliza trâmites e assina com Mosquera por quatro temporadas"
++ ATUALIZA  Spinelli → Mirassol [negociação] Vasco Notícias: "Vasco aceita empréstimo de Spinelli e dividirá salários com o Mirassol"
+✗ SAI DO SITE  Danilo → Palmeiras: desmentido/recuo em CNN Brasil. "Danilo recebe sondagens da Europa, e Palmeiras fica no limite com Botafogo"
++ ATUALIZA  Wagner Leonardo → Bahia [acerto] Mixvale: "Bahia encaminha contratação de Wagner Leonardo junto ao Grêmio"
++ ATUALIZA  Martinelli → Palmeiras [negociação] Jogada10: "Fluminense tenta blindar Martinelli do interesse do Palmeiras"
+  estágio baixou para 2: "contrata" sem confirmação no texto. "Bahia fecha a contratação de Wagner Leonardo, do Grêmio"
++ ATUALIZA  Wagner Leonardo → Bahia [acerto] ESPN: "Bahia fecha a contratação de Wagner Leonardo, do Grêmio"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-7 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Justiça argentina anuncia nesta terça-feira sentença sobre a morte de Maradona"
-   (sem clube de origem) Terra: "Corinthians e Athletico-PR tentam dar balão no River Plate por Bernabei"
-   (sem clube de origem) Terra: "Vasco aceita proposta por Spinelli, mas família pesa contra a saída"
-   (não identifiquei o jogador) Banda B: "Em busca de goleiro, Athletico tem arqueiro de seleção oferecido ao clube"
-   (assunto de técnico, dirigente ou fora de campo) Lance!: "Tigres, do México, anuncia contratação de técnico ex-Corinthians"
-   (assunto de técnico, dirigente ou fora de campo) O Tempo: "Tigres, do México, anuncia contratação de técnico ex-Corinthians"
-   (sem verbo de mercado sobre esta negociação) UmDois Esportes: "Cuca abre o jogo sobre Jacy e cita três atletas do Santos para eventual troca"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) Gazeta Esportiva: "Corinthians avalia retorno de Cássio para a temporada de 2027"
+   (assunto de técnico, dirigente ou fora de campo) Vasco Notícias: "Vasco negocia com a Nike mudança importante no uniforme"
 
-Fontes fora da lista de confiáveis (ignoradas): bra1.com.br (3), noticiasaominuto.com.br (2), ofluminense.com.br (2), supervasco.com (2), faroldabahia.com.br (1), mancheteesportiva.com.br (1), soufortaleza.com (1), ecbahia.com (1), costanorte.com.br (1), noataque.com.br (1), boca.com.br (1), fatopaulista.com.br (1), portalsilvalima.com.br (1), redeutv.com.br (1), diariodopeixe.com.br (1), bahiaeconomica.com.br (1), bnews.com.br (1), bahianoticias.com.br (1), povonarua.com.br (1), netflu.com.br (1), galaticosonline.com (1), mthoje.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), boca.com.br (1), integritymagazine.co.mz (1), portaldopalestra.com.br (1), supervasco.com (1), rtiesporte.com.br (1), tvsimbrasil.com.br (1), abcdjornal.com.br (1), saopaulo.blog (1), noticiasaominuto.com.br (1), diariodoestadogo.com.br (1), ecbahia.com (1), spfc.net (1), midiabahia.com.br (1), bahianoticias.com.br (1), prensamercosur.org (1), araraquaranews.com.br (1), netflu.com.br (1), torcidaflamengo.com.br (1), n1n.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 5 atualizações, 1 retiradas, 1 aguardando.
