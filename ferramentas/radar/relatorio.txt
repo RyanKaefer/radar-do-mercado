@@ -1,37 +1,25 @@
-Rodada de 22/12/2026, 16:05:19
+Rodada de 22/12/2026, 17:05:22
 
-Coleta: 61 de 61 feeds responderam, 2304 itens.
+Coleta: 61 de 61 feeds responderam, 2310 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 34 manchetes de mercado em fonte confiável. Fora: 699 antigas, 1507 já vistas, 37 de fonte não confiável, 12 sem relação com negociação.
-+ ATUALIZA  André → Napoli [sondagem] Gazeta Esportiva: "Imprensa italiana põe André na mira de Napoli e Benfica; jornal português desmente"
-+ ATUALIZA  Wagner Leonardo → Bahia [acerto] Jogada10: "Grêmio está perto de negociar Wagner Leonardo com o Bahia"
-↺ VOLTA AO SITE Danilo → Palmeiras: notícia nova em Terra.
-+ ATUALIZA  Danilo → Palmeiras [negociação] Terra: "Palmeiras muda postura nas negociações por Danilo, do Botafogo"
-+ ATUALIZA  Jamerson → Coritiba [acerto] Mixvale: "Coritiba acerta venda de Jamerson ao Vitória em definitivo"
-+ ATUALIZA  Felipe Anderson → Athletico-PR [sondagem] Furacao.com: "Athletico sonda Felipe Anderson; Palmeiras não descarta saída"
-+ ATUALIZA  Carlos Eduardo → Novorizontino [assinado] ge: "Novorizontino anuncia a contratação de Eduardo, ex-Mirassol"
+Filtro: 16 manchetes de mercado em fonte confiável. Fora: 687 antigas, 1548 já vistas, 36 de fonte não confiável, 14 sem relação com negociação.
++ ATUALIZA  Spinelli → Mirassol [negociação] O Tempo: "Vasco aceita proposta do Mirassol por Spinelli, mas atacante ainda avalia saída"
++ ATUALIZA  Nicolas Careca → Ceará [assinado] O Povo: "Nicolas Careca é apresentado no Ceará e prega força do grupo na Série B"
++ ATUALIZA  Spinelli → Mirassol [acerto] Rádio Itatiaia: "Spinelli aceita oferta e será emprestado pelo Vasco ao Mirassol por um ano"
++ ATUALIZA  Spinelli → Mirassol [acerto] Terra: "Vasco encaminha o empréstimo de Spinelli para o Mirassol"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-17 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) A Tarde: "Vitória acerta a compra em definitivo de Diego Tarzia"
-   (não identifiquei o jogador) Terra: "Cruzeiro quer se livrar de atacante que custou US$ 20 milhões"
-   (não identifiquei o jogador) Banda B: "Coritiba sonda lateral argentino que disputou a final da última Libertadores"
-   (não identifiquei o jogador) UmDois Esportes: "Coritiba pode negociar atacante ex-Athletico com rival da Série A"
-   (não identifiquei o jogador) Banda B: "Paraná Clube encaminha contratação de atacante ex-Coritiba"
-   (não identifiquei o jogador) Terra: "Renato Gaúcho pede e Grêmio se movimenta para contratar Everton Ribeiro"
-   (assunto de técnico, dirigente ou fora de campo) Bolavip: "Palmeiras tenta contratar Bernabei, mas o Inter não quer que a dívida seja abatida na venda"
-   (sem clube de destino) ge: "Reforço do Avaí já teve multa rescisória maior que a de Neymar no Santos e foi interesse de Barcelona"
-   (não identifiquei o jogador) Placar: "Bahia avança por defensor ex-capitão do Vitória"
-   (não identifiquei o jogador) Rádio Itatiaia: "Novorizontino anuncia terceiro jogador ex-Cruzeiro e chega a sete reforços para 2027"
-   (sem clube de destino) UmDois Esportes: "Athletico encaminha empréstimo do atacante Renan Peixoto a rival da Série A"
-   (não identifiquei o jogador) Correio Braziliense: "Paulinho age e Cruzeiro quer contratação de lateral-esquerdo do futebol europeu"
-   (renovação com o próprio clube citado) Correio Braziliense: "Proposta na mesa! Santos avança para renovar com Gabigol e propõe termos"
-   (não identifiquei o jogador) Terra: "São Paulo abre conversas para contratar dois jogadores do Flamengo"
-   (não identifiquei o jogador) Terra: "Fluminense e clube paraguaio se acertam por futuro de meia"
-   (sem clube de destino) O Povo: "Maracanã negocia com Ciel, mas despista sobre acerto"
-   (não identifiquei o jogador) O Povo: "Fortaleza manifesta interesse em permanência de Mailton, mas não formaliza proposta"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Vini Jr revela como quer ser lembrado e admite: "Meu maior sonho é poder voltar para o Flamengo""
+   (não identifiquei o jogador) Mais Goiás: "Vila Nova encaminha contratação de atacante do Athletico"
+   (não identifiquei o jogador) Jogada10: "Jovem do Grêmio na mira do Flamengo tem estilo ofensivo"
+   (sem clube de origem) Terra: "Vasco intensifica reformulação do elenco para 2027 e prepara nova investida por Matheus Gonçalves"
+   (assunto de técnico, dirigente ou fora de campo) A Tarde: "Gigante da Série A negocia com BYD naming rights de estádio em 2027"
+   (não identifiquei o jogador) GZH: "Atlético-MG faz sondagem por atacante do Inter"
+   (sem clube de origem) NetVasco: "Vasco tem interesse no zagueiro Joaquim, mas ainda não fez proposta oficial"
+   (não identifiquei o jogador) ge: "Vila Nova encaminha contratação de atacante que estava no Athletico-PR"
 
-Fontes fora da lista de confiáveis (ignoradas): noataque.com.br (2), netflu.com.br (2), oestadoce.com.br (2), netfla.com.br (2), n1n.com.br (2), jornaldebeltrao.com.br (1), diariodaregiao.com.br (1), sistemampa.com.br (1), soutimao.com.br (1), alterosa.com.br (1), abcdoabc.com.br (1), dm.com.br (1), tufutbolero.com (1), esporte.ig.com.br (1), futebolinterior.com.br (1), t.co (1), vascaino.net (1), agendadopoder.com.br (1), diariodoaco.com.br (1), paranahoje.com.br (1), seliguebahia.com.br (1), explosaotricolor.com.br (1), instagram.com (1), ogol.com.br (1), gcmais.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): msn.com (2), noataque.com.br (2), ofutebolero.com.br (2), tufutbolero.com (2), dol.com.br (2), aquidauananoticias.com.br (1), gazetadoparana.com.br (1), 180graus.com (1), ecbahia.com (1), netlusa.com.br (1), atlaspublico.com.br (1), futebolnews.com.br (1), portaln10.com.br (1), cartacapital.com.br (1), abcdjornal.com.br (1), soutimao.com.br (1), rede98.com.br (1), diariodaregiao.com.br (1), zonamista.com.br (1), bnews.com.br (1), gremionews.com.br (1), anoticiadoceara.com.br (1), regiaonoroeste.com (1), netflu.com.br (1), opopular.com.br (1)
 
-Resultado: 0 negociações novas, 6 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 4 atualizações, 0 retiradas, 2 aguardando.

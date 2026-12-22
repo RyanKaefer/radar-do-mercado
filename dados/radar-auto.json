@@ -1,5 +1,5 @@
 {
- "now": 1797966319763,
+ "now": 1797969922345,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -594,6 +594,15 @@
    "net": "Portal",
    "c": "#b91c1c",
    "url": "https://furacao.com/"
+  },
+  "opovo.com.br": {
+   "h": "opovo.com.br",
+   "n": "O Povo",
+   "w": 30,
+   "role": "Jornal",
+   "net": "Portal",
+   "url": "https://opovo.com.br/",
+   "c": "#c2410c"
   }
  },
  "neg": [
@@ -1893,6 +1902,27 @@
      "st": 2,
      "t": "Mirassol encaminha o acerto com Spinelli, do Vasco. O negócio é por empréstimo.",
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/vasco-encaminha-emprestimo-de-spinelli-ao-mirassol.ghtml"
+    },
+    {
+     "h": "otempo.com.br",
+     "d": 1797799482000,
+     "st": 1,
+     "t": "Vasco aceita a proposta do Mirassol por Spinelli.",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbU9fZ3dtczFhX3B1MWlMd1d2QVVOZVNUcGpZUThoV3R5Rmt1M0pDbEZSdFNEamlBS0RvdHVVQURmOS1ySF93SXIwQXN5ZWtINXBDdmtNYWw2ZGNST2xYWHVyOUVBX1ZuaExNZmhHaFVMMGlFSEc2RnhwWVZvdWo0eUdwX1RDQmU2XzJZR1RGRjhTNi1vaDhGUE5wa3lYSUlsVGFVR0tvMl85UGxQYy1paUh2dWtiLURYb1IzeDljWUNpMWZUVmNSUVNHMHVtSGxqM3FBbmVIQ0duYUJkYnc?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797968998000,
+     "st": 2,
+     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZmlRWlpFQ1o5U1I0V2syQnNIaXhvSWt3QUFqTkJkQkRJVl9ENkI1UjZEX19nbGFBYXNzQV9jSHVLV3AwbW5PYldUcjNJQmgxM0FfQ1BqNVZSY0oyc3lQQ2pCTnJ4WFlQaXN0QmhmSWV1NmV3cEFoNnJaMlQ0T0FTYTJMeG1OZllkLTlZVkRIYS1TcE9lbTB5WTExWWZfenJ6M2k4VTZKMG1LTVAwR18zTEVWMGJNb3AyVUJYbXpjN1R5ZmRRaVBjeEdFR0FVU1VnQTR5b2JBUF92ZnFxaEljVnlWOTJXaENBLXBkSjAzTDg?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797969600000,
+     "st": 2,
+     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeGg3dkMxV2pURWxENVdmZS00RXduc283MVVDWWJuVl9qbHZKVDM5c0hKYVVJZEJHYUQyX2R2bjRXYkdqR0NQdFJHbXdsRndxWWktUmU0TWZPeVVheGhZXzl5N3N3VGpBZkZ0RXhOSDlfaWtQUXVKUXBWQlZIdWcxVUE2Tko1VDVxNzZqWkNtT01ReV9lYTcwbWkwMEZucXhpVTlITjVVTDVURFRlbmlUbnNtcG11T0Jjcl81MWdLaXpGb0RwWTAtOXdXVmlCcXdidWhEd3ltbUNzcGFiMjFTcFZvbTFuWUNyTm1ScHplMENIQQ?oc=5"
     }
    ]
   },
@@ -4204,6 +4234,20 @@
      "st": 0,
      "t": "Athletico-PR tem interesse em Felipe Anderson, do Palmeiras.",
      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UQTlRWGd3S25NTEt1ZGsyYXVSTEpDTk5RaDZVVGpwa1hUZXBrWHNNNGdhbFJwLUh6UE4yWGQ2T3ZPdjRkMFpfb3NYb19PNEg0MG1tdUJ4cDBzSndxekxmZEVR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "nca>Ceará",
+   "k": "nca",
+   "to": "Ceará",
+   "src": [
+    {
+     "h": "opovo.com.br",
+     "d": 1797966299000,
+     "st": 3,
+     "t": "Nicolas Careca é confirmado como reforço do Ceará.",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQW5NcXFJc1dNUHhaMzA3RWlqUmlFbEVic1c2TzU2WlBXY1FTblM3d05WUkh3WDRtY0VYSGhmVGlYalN1MlhiZmV2U2llMWhVTFZxMGNjZ2k5a0xtQ3RJbGNPazhiSDlqOEpxblhmNTJ0TFRrc18xVURxeExwRThmTW1iOVJMaUNHOXh4VUNmVlhzbnh0Umx6SFZ2bVA2alFYejVGSFplNWdvLTM5aTlpUGk4d1gyTFhrTzFsZmNqQm1xQlpRM0lIaHNPTWktLVZ1ck9aYXNVM1o?oc=5"
     }
    ]
   }
