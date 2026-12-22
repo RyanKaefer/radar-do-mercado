@@ -1074,10 +1074,10 @@ select.aberto{border-color:var(--ink)}
 .lv i{width:9px;height:9px;border-radius:50%;background:#4fd88a;animation:lvp 1.8s infinite}
 @keyframes lvp{0%{box-shadow:0 0 0 0 #4fd88a99}70%,100%{box-shadow:0 0 0 9px #4fd88a00}}
 .cband{padding-top:44px}
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:28px 56px;align-items:center}
-.cinfo h2{margin:12px 0 0;font-size:clamp(36px,4.2vw,52px)}
-.cinfo>p{max-width:50ch;margin:12px 0 0;color:var(--mut);font-size:17px}
-.cinfo .note{font-size:13px}
+.calc{display:grid;grid-template-columns:minmax(0,760px);justify-content:center;gap:16px}
+.cinfo{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 14px}
+.cinfo h2{margin:0;font-size:26px}
+.cnota{margin:0;color:var(--mut);font-size:11px;line-height:1.5;text-align:center;text-wrap:pretty}
 @property --ca{syntax:'<angle>';inherits:false;initial-value:0deg}
 .cdev{position:relative;display:grid;gap:12px;padding:18px;border-radius:26px;background:linear-gradient(160deg,#25252b,#121215 62%);box-shadow:0 40px 70px -40px #000,inset 0 1px 0 #ffffff17}
 .cdev::before{content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;background:conic-gradient(from var(--ca),#ffffff12 0 62%,var(--red) 76%,#4fd88a 88%,#ffffff12 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:cgira 7s linear infinite;pointer-events:none}
@@ -1089,7 +1089,7 @@ select.aberto{border-color:var(--ink)}
 .cl1 small+small{color:#6f8478;letter-spacing:.04em}
 .cl0{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
 .cl0 .cop{color:#4fd88a;font:900 64px/1 "Sofia Sans Extra Condensed",sans-serif;opacity:.7}
-.cbig{color:#ecfff3;font:900 clamp(58px,8vw,100px)/1 "Sofia Sans Extra Condensed",sans-serif;text-shadow:0 0 22px #4fd88a4d}
+.cbig{color:#ecfff3;font:900 clamp(58px,11vw,128px)/1 "Sofia Sans Extra Condensed",sans-serif;text-shadow:0 0 22px #4fd88a4d}
 .clcd.up .cbig{animation:cbri 1.4s ease-out}
 @keyframes cbri{0%,25%{color:#7dffb0;text-shadow:0 0 34px #4fd88acc}100%{color:#ecfff3;text-shadow:0 0 22px #4fd88a4d}}
 .odo{display:inline-flex;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -1119,7 +1119,7 @@ select.aberto{border-color:var(--ink)}
 @keyframes clanca{from{opacity:0;transform:translateY(-16px) scale(.98)}}
 @keyframes cflash{0%,35%{background:#4fd88a26}100%{background:transparent}}
 @keyframes csai{to{opacity:0;transform:translateY(10px)}}
-@media(max-width:900px){.calc{grid-template-columns:1fr}}
+@media(max-width:900px){.calc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.cdev{padding:12px;border-radius:20px}.clcd{padding:12px 14px 14px}.ck{padding:10px 10px 11px 46px}.ck .cop{left:10px;width:26px;height:26px;font-size:19px}.ck b{font-size:24px}.ck small{font-size:11px}.ctp li a{grid-template-columns:76px minmax(0,1fr)}.ctp li em{display:none}.ctp li b{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.lv i,.cdev::before,.clcd.up .cbig,.ctp li.in,.ctp li.in a{animation:none}.od>span{transition:none}}
 /* projeção 2027 (aba da Tabela) */
@@ -1487,7 +1487,7 @@ const clubRumors=id=>R.filter(r=>r.fr===id||r.to===id);
 // ---------- Calculadora do mercado (no início) ----------
 // Soma o dinheiro das compras e vendas dos clubes da Série A com os valores que a imprensa publicou.
 // Entram os acertos e os contratos assinados. A cada 5 minutos confere se o robô trouxe dados novos e soma na tela.
-const COT={'R$':1,'€':6.2,'US$':5.4,'£':7.3},COTX='€ 1 = R$ 6,20 · US$ 1 = R$ 5,40 · £ 1 = R$ 7,30';
+const COT={'R$':1,'€':6.2,'US$':5.4,'£':7.3},COTX='€ 1 = R$ 6,20 · US$ 1 = R$ 5,40 · £ 1 = R$ 7,30'.replace(/ (?!·)(?<!· )/g,'\u00a0');
 const VRX=/(R\$|US\$|€|£)\s?(\d+(?:[.,]\d+)?)(?:\s?(?:a|e|-)\s?(?:(?:R\$|US\$|€|£)\s?)?(\d+(?:[.,]\d+)?))?\s?(bilhões|bilhão|bi|milhões|milhão|mi|mil)\b|(\d+(?:[.,]\d+)?)\s?(milhões|milhão) de (euros|dólares|reais|libras)/i;
 const vNum=x=>+x.replace(',','.');
 // Primeiro valor em dinheiro do texto, em milhões de reais. Faixa ("€ 7 a 8 mi") vale pelo meio.
@@ -1521,10 +1521,11 @@ const calcLi=d=>{const f=cl(d.r.fr),t=cl(d.r.to);return `<a${d.id!=null?` href="
 // Lança uma linha na fita: entra por cima e a mais antiga sai por baixo
 function calcLanca(d){const ol=$('#ctape');if(!ol)return;const li=document.createElement('li');li.className='in';li.innerHTML=calcLi(d);ol.prepend(li);
   [...ol.children].slice(4).forEach(x=>{x.classList.add('sai');setTimeout(()=>x.remove(),450)})}
-function calcBand(){return `<div class="cinfo"><span class="lv"><i></i>Ao vivo</span><h2>Calculadora do mercado</h2><p>Todo o dinheiro que os 20 clubes da Série A já acertaram em compras e vendas para 2027, com os valores publicados pela imprensa. A cada negociação nova, a conta soma sozinha.</p><p class="note">Contam os acertos e os contratos assinados. Negócio sem valor divulgado não entra na soma. Negócio entre dois clubes da Série A aparece em gastos e em vendas, mas conta uma vez só no total. Moeda estrangeira pela cotação de referência: ${COTX}.</p></div>
+function calcBand(){return `<div class="cinfo"><span class="lv"><i></i>Ao vivo</span><h2>Calculadora do mercado</h2></div>
 <div class="cdev" role="group" aria-label="Calculadora do mercado"><div class="clcd"><div class="cl1"><small>Total movimentado</small><small id="chora">dados de ${calcHora()}</small></div><div class="cl0"><span class="cop" aria-hidden="true">=</span><b class="odo cbig" id="ctot"></b></div></div>
 <div class="cduo"><div class="ck g"><span class="cop" aria-hidden="true">−</span><small>Gastos em contratações</small><b class="odo" id="cgas"></b></div><div class="ck r"><span class="cop" aria-hidden="true">+</span><small>Recebido em vendas</small><b class="odo" id="crec"></b></div></div>
-<div class="ctp"><small>Últimos lançamentos</small><ol id="ctape"></ol></div></div>`}
+<div class="ctp"><small>Últimos lançamentos</small><ol id="ctape"></ol></div></div>
+<p class="cnota">Todo o dinheiro que os 20 clubes da Série A já acertaram em compras e vendas para 2027, com os valores publicados pela imprensa. A cada negociação nova, a conta soma sozinha. Contam os acertos e os contratos assinados. Negócio sem valor divulgado não entra na soma. Negócio entre dois clubes da Série A aparece em gastos e em vendas, mas conta uma vez só no total. Moeda estrangeira pela cotação de referência: ${COTX}.</p>`}
 // Na primeira vez que o início abre, a conta começa sem os últimos negócios e soma um por um, como numa calculadora
 function drawCalc(){const b=$('#cband');if(!b)return;const T=calcSoma();CALC.T=T;b.innerHTML=calcBand();
   const U=T.V.slice(0,4),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
