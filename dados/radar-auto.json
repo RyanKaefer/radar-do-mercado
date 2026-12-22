@@ -1,5 +1,5 @@
 {
- "now": 1797930318236,
+ "now": 1797933763793,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2373,13 +2373,6 @@
    },
    "src": [
     {
-     "h": "gauchazh.clicrbs.com.br",
-     "d": 1797717374000,
-     "st": 1,
-     "t": "Grêmio fez proposta por Luiz Araújo, do Flamengo.",
-     "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNLUxITDBUVGd4U3RhaHdvcUtQajhQWnJ5SUtYNzlvcml6bUZmZ3Q0Q3F3X251dFpLNFNvZ2hLR18xZnJ3eEJVMWVWWU1HYkFibGE1aEVFLWZfR0pERXFLay03TXpqYnZkUG5DalBOdk1zUzQtc08tT25TdDdoeTRJczRURFczRW9ZVzdnMWFtUHJ0eGNGVk5OajVxUGNCLXF5SWk1QW1IRFVaQ09WbVNHSFRpNE01SEN3NEdJbnV6NmhKSE5oRlp1TmFGV1JhMjNzZmpPdHVNelVTOHBpTW93TGxiUEM4TElCaGdpMXR4bEtHblNLdHJhMWZoNTJpUVBQRnVFWU9CUmtScVpFTjdnQ1BIeFhUc25JS1Vr?oc=5"
-    },
-    {
      "h": "correiodopovo.com.br",
      "d": 1797758580000,
      "st": 1,
@@ -2443,6 +2436,13 @@
      "st": 0,
      "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WckhHRUdvUDhXV25xWTd2ZWxxc2JVbkpQeGhOQTc5OUxfZHg4ZXo2VDU4c3QtdVdQeGsxdVlpMnA2OThEcXdRZEgwMC1LUmwyNzN4UGRIcEFGX3ZjQVZDZ1hwb0pTVzA?oc=5"
+    },
+    {
+     "h": "nsctotal.com.br",
+     "d": 1797933600000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSW1UTG5wUmQwNDhtbkt6RlZVbU5tRXNVY0RpRDRfR18tY1RYSmtJeXZLbE1kT1MzckpWblZ1ZEFKcFhRalJ2X3h1OGhDWE9mNnU5bVdOSFNqQXZnU3NZVlk3bHpWendTOTg2N2diU0FYbll0RzBFRE5TQWtlaTZwcXdYZHJkVHhJcDhYdUFkQjdUd2dVLUw3ZG1LLTRIdUQ3eUo4c2tEbEVKZUlQSUJQRDBEZVo4YnJmWERGdXd6TjVWTjVuRldVMmtKMkJDZ2VBUndjd1k2WkJQR09yaGc?oc=5"
     }
    ]
   },
@@ -3891,6 +3891,13 @@
      "st": 0,
      "t": "Bahia tem interesse em Wagner Leonardo, do Grêmio.",
      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWUktRFBNY2NJZVZucmJ3ZjhzYlBUcVNISFd3aTU4cXJPX3FoTmcxQkV1d2E5V3hSZ1JxQ1MzR0RIb2ZGRHJxNlc0YzFJTWRtTzQxVG1GN0g5V2FrR3dkUmY2LTdQN0kwZU9NU2c5MDI5X3RYSzM1S2xiekRhR0ZEY2J0S3N5aXUzOW41OFpjMDg0Uk80N3R0dUUwT0o5aU0yaFNlMVZJcW5IME9NQ3p3WTBhRU1pVW9FM3pVUUpWVVl0N2pVSGJKR0ZydnVNUWxsMkJ0dlFfN0RPV1k0cnlBazVXV0FZZmEzUTJtbEtFeU9VSzJvcG5IaGo0cEFHRUhrT3c?oc=5"
+    },
+    {
+     "h": "portalsalvadorfm.com.br",
+     "d": 1797932957000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUZqVTlWdWxxTGI5Zmk1WUhMYlJpeHZvMjdFaXZMaG0xTHRkeDF1clI2MHVSem9yTE0tT0ZwZU9rVWxFTzNFbmdZaHdBUnVfMjFDdTljSlFSLUFwT2kta3BXUDF4enJlcXRwOHJ3WnlaaUxJemhIeEFTSnFNM3EtV2Rvd1RjX3A0RW1ublB3QjlqV19nTWZv?oc=5"
     }
    ]
   }
