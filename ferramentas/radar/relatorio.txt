@@ -1,31 +1,28 @@
-Rodada de 22/12/2026, 13:05:14
+Rodada de 22/12/2026, 14:05:18
 
-Coleta: 61 de 61 feeds responderam, 2286 itens.
+Coleta: 61 de 61 feeds responderam, 2285 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 22 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1483 já vistas, 46 de fonte não confiável, 17 sem relação com negociação.
-+ ATUALIZA  Júnior Santos → Juventude [sondagem] Diário do Nordeste: "Júnior Santos negocia com o Juventude e deve deixar o Botafogo em 2027"
+Filtro: 20 manchetes de mercado em fonte confiável. Fora: 696 antigas, 1514 já vistas, 24 de fonte não confiável, 15 sem relação com negociação.
++ ATUALIZA  Spinelli → Mirassol [acerto] ge: "Vasco encaminha empréstimo de Spinelli ao Mirassol"
++ ATUALIZA  Júnior Santos → Juventude [acerto] Jogada10: "Júnior Santos deixa o Botafogo e encaminha acerto com Juventude"
++ ATUALIZA  Neto Moura → Novorizontino [assinado] O Globo: "Novorizontino oficializa contratação do volante Neto Moura, ex-Mirassol"
++ ATUALIZA  Lucas Barbosa → Palmeiras [acerto] Lance!: "Lucas Barbosa realiza exames médicos e se aproxima do Palmeiras"
+  foto de Barletta: foto em campo, legenda cita o jogador, https://ge.globo.com/pe/futebol/noticia/2026/12/22/sao-paulo-demonstra-interesse-na-contratacao-de-barletta-do-sport.ghtml
+★ NOVA      Barletta: Sport → São Paulo [sondagem] 1 fonte: "São Paulo demonstra interesse na contratação de Barletta, do Sport"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só nossopalestra.com.br noticiou; espero uma segunda fonte.
-★ NOVA      Júnior Santos: Atlético-MG → Botafogo [negociação] 1 fonte: "Rebaixado com o Botafogo, Júnior Santos negocia com time da Série A"
 
-15 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Saúl avalia temporada de 2026 e se mostra animado com a sequência no Flamengo: "Vai ser um bom ano""
-   (assunto de técnico, dirigente ou fora de campo) ge: "Corinthians acerta retorno de Lúcio Blanco como chefe da administração da Neo Química Arena"
-   (não identifiquei o jogador) Gazeta Esportiva: "No Everest, alpinista alemão tenta uma “viagem ao desconhecido”"
-   (não identifiquei o jogador) Goal: "Ryan Reynolds recebe recado sobre contratações em janeiro após vitória crucial do Wrexham sobre o QPR; Phil Parkinson revela conversas com coproprietário"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) A Tarde: "Bahia fica perto de anunciar dois reforços para a temporada 2027"
+   (sem clube de destino) Terra: "Palmeiras faz exigência ao Everton por Vitor Roque; Barcelona está de olho"
+   (sem clube de destino) ge: "Treze negocia permanência do meia Hiago Monteiro e analisa possíveis saídas antes de 2027"
+   (sem clube de destino) Gazeta Esportiva: "Ferrari avalia contratação de Christian Horner para substituir Vasseur na Fórmula 1"
+   (sem clube de origem) Bolavip: "Depay conversa com Neymar para trocar Corinthians por Santos em 2027"
    (não identifiquei o jogador) GZH: "Juventude negocia contratação de atacante do Atlético-MG, campeão da Libertadores da América de 2024"
-   (sem clube de destino) ge: "Novorizontino encaminha permanência do volante Matheus Bianqui para 2027"
-   (não identifiquei o jogador) O Tempo: "Atlético tem interesse no atacante argentino Luciano Gondou"
-   (não identifiquei o jogador) Lance!: "Flamengo tenta pela segunda vez contratar joia do futebol brasileiro"
-   (sem clube de destino) Meu Timão: "Corinthians negocia com gigante chinesa | André Ramalho perto de renovar | Janikian promete dinheiro"
-   (não identifiquei o jogador) Terra: "Vasco acerta empréstimo de atacante para clube da Série A, diz canal"
-   (assunto de técnico, dirigente ou fora de campo) GZH: "Dirigente do Nacional-URU admite interesse em atacante do Grêmio: “É sempre real”"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR vê concorrência crescer por meia que tenta sair do Ceará"
-   (sem clube de origem) Terra: "Curtinhas: Vasco intensifica reformulação do elenco para 2027 e prepara nova investida por Matheus Gonçalves"
-   (assunto de técnico, dirigente ou fora de campo) O Povo: "Marcelo Sant'Ana no Fortaleza foi contratado por "escolha técnica", diz conselheira"
-   (não identifiquei o jogador) UmDois Esportes: "Paraná Clube negocia com goleiro ex-Grêmio e Ceará para 2027"
+   (sem clube de destino) Estadão: "Casas Bahia negocia empréstimo de até R$ 1 bilhão para viabilizar recuperação judicial"
+   (não identifiquei o jogador) Rádio Itatiaia: "Vila Nova-GO supera Novorizontino e avança por contratação de atacante do Athletico-PR"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), futebolinterior.com.br (3), n3news.com.br (2), esporte.ig.com.br (2), tufutbolero.com (2), onefootball.com (1), noticiasaominuto.com.br (1), spfc.net (1), bahiaeconomica.com.br (1), diariodepernambuco.com.br (1), abcmais.com (1), jornalnoroeste.com.br (1), canaanoticias.com.br (1), crusoe.com.br (1), vietnam.vn (1), cartacapital.com.br (1), faroldabahia.com.br (1), sobralonline.com.br (1), jornalopiniao.net (1), folha.qconcursos.com (1), acrenews.com.br (1), tmc.com.br (1), bnews.com.br (1), atleticomg.net (1), dragaogoiano.com (1)
+Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (3), bnews.com.br (2), aratuon.com.br (1), noataque.com.br (1), mthoje.com.br (1), ogol.com.br (1), futebolinterior.com.br (1), tribunadosertao.com.br (1), supervasco.com (1), atleticomg.net (1), esmeraldino.com (1), metronews.com.br (1), soufortaleza.com (1), identidadecorinthiana.com (1), inmagazine.ig.com.br (1), abcdoabc.com.br (1), instagram.com (1), spacemoney.com.br (1), nossoflu.com.br (1), oacreagora.com (1), netflu.com.br (1)
 
-Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 1 negociações novas, 4 atualizações, 0 retiradas, 3 aguardando.
