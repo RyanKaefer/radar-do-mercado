@@ -1,17 +1,14 @@
-Rodada de 21/12/2026, 23:59:24
+Rodada de 22/12/2026, 00:05:17
 
-Coleta: 61 de 61 feeds responderam, 2242 itens.
+Coleta: 61 de 61 feeds responderam, 2249 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 6 manchetes de mercado em fonte confiável. Fora: 711 antigas, 1505 já vistas, 11 de fonte não confiável, 5 sem relação com negociação.
-+ ATUALIZA  Yuri Alberto → Flamengo [acerto] Terra: "Yuri Alberto faz exigência para assinar com o Flamengo"
-+ ATUALIZA  Wagner Leonardo → Bahia [sondagem] Terra: "Grêmio negocia Wagner Leonardo com o Bahia, mas ainda deve ao Vitória"
-· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 711 antigas, 1519 já vistas, 10 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
 2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) O Globo: "CRB anuncia a contratação de ex-Vasco Riquelme"
    (não identifiquei o jogador) Terra: "Adeus! Palmeiras acerta a saída de dois atacantes"
+   (assunto de técnico, dirigente ou fora de campo) ge: "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão"
 
-Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (2), oaltoacre.com (1), msn.com (1), jornalfolhadoestado.com (1), esporte.ig.com.br (1), antenadosnofutebol.com.br (1), zonamista.com.br (1), diariodopeixe.com.br (1), portaldopalestra.com.br (1), tribunadosertao.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (2), leouve.com.br (1), msn.com (1), leonino.pt (1), torcidaflamengo.com.br (1), tufutbolero.com (1), explosaotricolor.com.br (1), onefootball.com (1), jornalfolhadoestado.com (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
