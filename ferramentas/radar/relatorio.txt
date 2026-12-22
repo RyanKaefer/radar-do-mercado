@@ -1,25 +1,20 @@
-Rodada de 22/12/2026, 17:05:22
+Rodada de 22/12/2026, 18:05:15
 
-Coleta: 61 de 61 feeds responderam, 2310 itens.
+Coleta: 61 de 61 feeds responderam, 2297 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 16 manchetes de mercado em fonte confiável. Fora: 687 antigas, 1548 já vistas, 36 de fonte não confiável, 14 sem relação com negociação.
-+ ATUALIZA  Spinelli → Mirassol [negociação] O Tempo: "Vasco aceita proposta do Mirassol por Spinelli, mas atacante ainda avalia saída"
-+ ATUALIZA  Nicolas Careca → Ceará [assinado] O Povo: "Nicolas Careca é apresentado no Ceará e prega força do grupo na Série B"
-+ ATUALIZA  Spinelli → Mirassol [acerto] Rádio Itatiaia: "Spinelli aceita oferta e será emprestado pelo Vasco ao Mirassol por um ano"
-+ ATUALIZA  Spinelli → Mirassol [acerto] Terra: "Vasco encaminha o empréstimo de Spinelli para o Mirassol"
+Filtro: 12 manchetes de mercado em fonte confiável. Fora: 693 antigas, 1540 já vistas, 30 de fonte não confiável, 12 sem relação com negociação.
++ ATUALIZA  Spinelli → Mirassol [acerto] Jogada10: "Vasco encaminha o empréstimo de Spinelli para o Mirassol"
++ ATUALIZA  Barletta → São Paulo [sondagem] O Tempo: "São Paulo mira contratação de Chrystian Barletta, destaque do Sport"
++ ATUALIZA  Barletta → São Paulo [sondagem] Terra: "São Paulo tem interesse em Chrystian Barletta"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Vini Jr revela como quer ser lembrado e admite: "Meu maior sonho é poder voltar para o Flamengo""
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Sport anuncia Fábio Matias como técnico para a temporada de 2027"
+   (não identifiquei o jogador) NSC Total: "Reforço milionário do São Paulo depende de tradicional clube da Série D antes do atleta assinar contrato"
    (não identifiquei o jogador) Mais Goiás: "Vila Nova encaminha contratação de atacante do Athletico"
-   (não identifiquei o jogador) Jogada10: "Jovem do Grêmio na mira do Flamengo tem estilo ofensivo"
-   (sem clube de origem) Terra: "Vasco intensifica reformulação do elenco para 2027 e prepara nova investida por Matheus Gonçalves"
-   (assunto de técnico, dirigente ou fora de campo) A Tarde: "Gigante da Série A negocia com BYD naming rights de estádio em 2027"
-   (não identifiquei o jogador) GZH: "Atlético-MG faz sondagem por atacante do Inter"
-   (sem clube de origem) NetVasco: "Vasco tem interesse no zagueiro Joaquim, mas ainda não fez proposta oficial"
-   (não identifiquei o jogador) ge: "Vila Nova encaminha contratação de atacante que estava no Athletico-PR"
+   (não identifiquei o jogador) Lance!: "São Paulo mira contratação de ex-Corinthians que se destacou em 2026"
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (2), noataque.com.br (2), ofutebolero.com.br (2), tufutbolero.com (2), dol.com.br (2), aquidauananoticias.com.br (1), gazetadoparana.com.br (1), 180graus.com (1), ecbahia.com (1), netlusa.com.br (1), atlaspublico.com.br (1), futebolnews.com.br (1), portaln10.com.br (1), cartacapital.com.br (1), abcdjornal.com.br (1), soutimao.com.br (1), rede98.com.br (1), diariodaregiao.com.br (1), zonamista.com.br (1), bnews.com.br (1), gremionews.com.br (1), anoticiadoceara.com.br (1), regiaonoroeste.com (1), netflu.com.br (1), opopular.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (2), portaldogremista.com.br (2), vtvnews.com.br (1), centraldatoca.com.br (1), boqnews.com (1), ecbahia.com (1), zeiro.com.br (1), msn.com (1), abcmais.com (1), bnews.com.br (1), galaticosonline.com (1), esportenewsmundo.com.br (1), tribunadejundiai.com.br (1), sports.sbt.com.br (1), dol.com.br (1), netlusa.com.br (1), cartacapital.com.br (1), meuvitoria.com.br (1), bahianoticias.com.br (1), tribunadosertao.com.br (1), nossofla.com.br (1), meubotafogo.com.br (1), spacemoney.com.br (1), opopular.com.br (1), tvsimbrasil.com.br (1)
 
-Resultado: 0 negociações novas, 4 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
