@@ -1,29 +1,29 @@
-Rodada de 22/12/2026, 11:05:19
+Rodada de 22/12/2026, 12:05:19
 
-Coleta: 61 de 61 feeds responderam, 2268 itens.
+Coleta: 61 de 61 feeds responderam, 2281 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 17 manchetes de mercado em fonte confiável. Fora: 717 antigas, 1472 já vistas, 35 de fonte não confiável, 14 sem relação com negociação.
-+ ATUALIZA  Bruno Rodrigues → Grêmio [assinado] ge: "Anunciado pelo Grêmio, Bruno Rodrigues desabafa: "Cruzeiro não me quis""
-+ ATUALIZA  Henry Mosquera → Vasco [assinado] O Dia: "Destaque do Brasileirão, Henry Mosquera assina com Vasco"
-+ ATUALIZA  Martinelli → Palmeiras [negociação] Mixvale: "Com Palmeiras de olho, Fluminense tenta segurar Martinelli"
-+ ATUALIZA  Jacy → Santos [negociação] Terra: "Cuca vê espaço para troca e cita trio do Santos em negociação por Jacy"
-+ ATUALIZA  Henry Mosquera → Vasco [assinado] CNN Brasil: "Vasco finaliza trâmites e assina com Mosquera por quatro temporadas"
-+ ATUALIZA  Neto Moura → Novorizontino [assinado] ge: "Novorizontino oficializa a contratação do volante Neto Moura"
-· a manchete fala em troca por Jacy, mas não achei o outro jogador em fonte confiável.
+Filtro: 19 manchetes de mercado em fonte confiável. Fora: 705 antigas, 1474 já vistas, 43 de fonte não confiável, 25 sem relação com negociação.
++ ATUALIZA  Wagner Leonardo → Bahia [acerto] Gazeta Esportiva: "Ex-Vitória, Wagner Leonardo encaminha ida ao Bahia"
+  foto de Júnior Santos: foto em campo, legenda cita o jogador, https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/22/atletico-mg-negocia-emprestimo-de-junior-santos-ao-juventude.ghtml
+★ NOVA      Júnior Santos: Atlético-MG → Juventude [negociação] 1 fonte: "Atlético-MG negocia empréstimo de Júnior Santos ao Juventude"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só nossopalestra.com.br noticiou; espero uma segunda fonte.
+  foto de Jamerson: foto em campo, legenda cita o jogador, https://atarde.com.br/esportes/jamerson-ve-retorno-ao-vitoria-como-inicio-de-nova-fase-na-carreira-1375601
+★ NOVA      Jamerson: Vitória → Coritiba [acerto] 1 fonte: "Coritiba aceita proposta do Vitória e encaminha venda de Jamerson"
 
-9 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Gazeta Esportiva: "Ferrari avalia contratação de Christian Horner para substituir Vasseur na Fórmula 1"
-   (o destino aparece só como ex-clube) Bem Paraná: "Matheus Bianqui deixa o Coritiba e acerta com o campeão da Série B"
-   (não identifiquei o jogador) Terra: "Bahia acerta com jogador do Grêmio em contrato extenso"
-   (sem clube de destino) Terra: "Grupo City define proposta por Breno Bidon, do Corinthians"
-   (sem verbo de mercado sobre esta negociação) Bem Paraná: "Cuca sugere três jogadores do Santos em troca por zagueiro Jacy do Coritiba"
-   (não identifiquei o jogador) A Tarde: "Jogador do Vitória entra na mira do Internacional para 2027"
-   (não identifiquei o jogador) Terra: "Jovem do Grêmio na mira do Flamengo tem estilo ofensivo"
-   (sem clube de origem) GZH: "Inter negocia contratação de volante do Vitória"
-   (sem clube de origem) UOL: "De saída do Corinthians, lateral Hugo tem proposta do futebol japonês"
+11 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) Correio Braziliense: "Ex-joia do São Paulo acerta retorno ao Brasil e é anunciado por clube da Série B"
+   (não identifiquei o jogador) Correio Braziliense: "Mercado da bola: Corinthians fica de olho, mas Palmeiras pode atravessar caminho por reforço do Inter"
+   (não identifiquei o jogador) Lance!: "Éverton Ribeiro comenta sobre interesse do Grêmio e possível volta ao Flamengo"
+   (sem clube de destino) ge: "Atlético-GO acerta contratação de volante Bruno Matias e meia Ray Breno"
+   (não identifiquei o jogador) UOL: "Atacante Vitinho, do Internacional, entra na mira do Atlético-MG"
+   (sem clube de destino) Jogada10: "Robson tem saída encaminhada do Palmeiras para o futebol chinês"
+   (assunto de técnico, dirigente ou fora de campo) UOL: "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas"
+   (não identifiquei o jogador) Furacao.com: "Athletico-PR oferece R$ 28 milhões, mas vê meia perto do Vasco"
+   (sem clube de destino) Rádio Itatiaia: "Atlético negocia empréstimo de Júnior Santos com clube da Série A para 2027"
+   (não identifiquei o jogador) Correio Braziliense: "Seedorf libera e lateral do Corinthians tem proposta para jogar no exterior"
+   (sem clube de origem) NSC Total: "Ex-Cruzeiro e Mirassol, volante Neto Moura é anunciado em novo clube da Série A"
 
-Fontes fora da lista de confiáveis (ignoradas): spfc.net (2), identidadecorinthiana.com (2), tribunadosertao.com.br (2), lnfoficial.com.br (1), supervasco.com (1), crusoe.com.br (1), fogaonet.com (1), ofutebolero.com.br (1), tmc.com.br (1), esportenewsmundo.com.br (1), sobralonline.com.br (1), rtiesporte.com.br (1), pagina1.com.br (1), tvfoco.uai.com.br (1), letsmoney.com.br (1), instagram.com (1), centrotv.sapo.pt (1), meuvozao.com (1), opopular.com.br (1), bra1.com.br (1), boca.com.br (1), revistaoeste.com (1), vitorianews.com.br (1), povonarua.com.br (1), portaldopalestra.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): futebolinterior.com.br (4), tufutbolero.com (3), tmc.com.br (2), fogaonet.com (2), maisfutebol.iol.pt (1), brasileirao.com.br (1), faroldabahia.com.br (1), leonino.pt (1), soutigrao.com (1), esporte.ig.com.br (1), sobralonline.com.br (1), msn.com (1), vavel.com (1), boca.com.br (1), futebolnews.com.br (1), cartacapital.com.br (1), oestadoce.com.br (1), netfla.com.br (1), netlusa.com.br (1), abcdjornal.com.br (1), supervasco.com (1), vgnoticias.com.br (1), yaconews.com (1), portalsbn.com.br (1), plantaobrasil.net (1)
 
-Resultado: 0 negociações novas, 6 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 2 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
