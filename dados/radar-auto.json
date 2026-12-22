@@ -1,5 +1,5 @@
 {
- "now": 1797962735961,
+ "now": 1797966319763,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -585,6 +585,15 @@
    "net": "Jornal",
    "c": "#b91c1c",
    "url": "https://diariodonordeste.verdesmares.com.br/jogada"
+  },
+  "furacao.com": {
+   "h": "furacao.com",
+   "n": "Furacao.com",
+   "w": 26,
+   "role": "Site de notícias do Athletico",
+   "net": "Portal",
+   "c": "#b91c1c",
+   "url": "https://furacao.com/"
   }
  },
  "neg": [
@@ -593,13 +602,6 @@
    "k": "dan",
    "to": "pal",
    "src": [
-    {
-     "h": "placar.com.br",
-     "d": 1796744579000,
-     "st": 1,
-     "t": "Palmeiras fez proposta por Danilo, do Botafogo.",
-     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNam02V1hOU1R4a196Q3k4STJGdU5Nd3hJQ2JCNDhwX3h5aEhaTGdiZkxHNHNMWmo0akNEVnVVa09YU3RTTGJSYzdHVXVVQ0ZDVjYwcGVuVTdzTmhQYTUyRzc4cFNQTGFIRmFoUlZ4VDA5ZEpYamhWb01XMFpXYTdjMTItYlhGX0tsSFpacjZuV2didXFXd3ZXbjBLcDNIRDc4N29v?oc=5"
-    },
     {
      "h": "br.bolavip.com",
      "d": 1796901280000,
@@ -662,6 +664,13 @@
      "st": 2,
      "t": "Palmeiras encaminha o acerto com Danilo, do Botafogo. Valor citado: R$ 93 mi.",
      "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-hoje-contratacao-de-lucas-barbosa-encaminhada-limite-de-r-93-milhoes-por-danilo-mais-romulo-2-anos-de-suspensao-de-jefte-desistencia-de-vitinho-interesse-por-martinelli-e-possiveis-saidas-de-jogadores,4452e69e13bdc30bf8e4794864cf4debjiyj2oyn.html"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797957960000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Danilo, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQazBhMmtCc1JzaE9NdkRDMFZlRExOS013bzRVa3pYZDlQeV9lSlotQkJ6R3loWnhRU0xOQTJuX2dxRWlmNXB5UU5TOWJDbDY4Ql85Q0ZGYk1PR0FWcGN1dDE4WWtabXZJQWxfLUFGLWhzQUlRcEZTblRZR0YwNDk0VFlQUnU2bkZGMG5iLXFuei1jdmd3UnlyUm1KV2dpUUhNdG55N3kyT19wYU9TcEU2QllOQ3BWUkd4LS1rWE9faWxXTGRMUjFMcDc0TGNzNnJZdzJzcXd5NEtpT2FOZVpSZ2VzTkxYZw?oc=5"
     }
    ]
   },
@@ -705,13 +714,6 @@
    "k": "and",
    "to": "Napoli (ITA)",
    "src": [
-    {
-     "h": "ge.globo.com",
-     "d": 1796475622000,
-     "st": 1,
-     "t": "Napoli fez proposta por André, do Corinthians. Valor citado: € 15 mi.",
-     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/05/corinthians-recebe-proposta-do-napoli-por-andre-de-15-milhoes-de-euros.ghtml"
-    },
     {
      "h": "placar.com.br",
      "d": 1796993431000,
@@ -774,6 +776,13 @@
      "st": 2,
      "t": "André tem acordo verbal com o Napoli. O Corinthians ainda discute a forma de pagamento.",
      "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17654630/andre-napoli-acordo-verbal-corinthians-ainda-tenta-reduzir-forma-pagamento-venda"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797962812000,
+     "st": 0,
+     "t": "Napoli tem interesse em André, do Corinthians.",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/benfica-nega-interesse-andre-corinthians-napoli/"
     }
    ]
   },
@@ -1629,6 +1638,13 @@
      "st": 3,
      "t": "Carlos Eduardo é confirmado como reforço do Novorizontino.",
      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTjlJektoNzF1REEzQkxnTURkSGc2UlpJdkN0R1pKQ2ptc01JNUhoSWhsdTB3aHRrY3BTZUczLThPYlpiZ2JMQXYtczBaajA2dkJZZUd5eW1zTG9oTXhtaGhOTXRpTE9zU3oyUHFKTE5lck9lNGlFbXRwSFFBWlJmUm5CWU1IUHlvRUhYbnNqTXh0aEVxOUNRaG4tVnVERzJIOGR4RFg3QWdSQjNtRm1GY0pfdGtQRmE0aERPanVScnJ5UXJuMDlXM3pydUlmNFZDLVZFYUVNT1ktYnVxc2szcjZYYmY3b2tFR29LanQ3Q0RaRTJRaEYxMUtTbmp6eExQanfSAYICQVVfeXFMT045SXpLaDcxdURBM0JMZ01EZEhnNlJaSXZDdEdaSkNqbXNNSTVIaElobHUwd2h0a2NwU2VHMy04T2JaYmdiTEF2LXMwWmowNnZCWWVHeXltc0xvaE14bWhoTk10aUxPc1N6MlBxSkxOZXJPZTRpRW10cEhRQVpSZlJuQllNSFB5b0VIWG5zak14dGhFcTlDUWhuLVZ1REcySDhkeERYN0FnUkIzbUZtRmNKX3RrUEZhNGhET2p1UnJyeVFybjA5VzN6cnVJZjRWQy1WRWFFTU9ZLWJ1cXNrM3I2WGJmN29rRUdvS2p0N0NEWkUyUWhGMTFLU25qenhMUGp3?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1797964734000,
+     "st": 3,
+     "t": "Carlos Eduardo é confirmado como reforço do Novorizontino.",
+     "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcDRnTkFuM09aSC1IaGRlU25rRDBmWUJUSTJwV1oxblczMXlCOXNpM2RzanNyNWZBS1lZcVRFX2JhVFdxa0piNlE5YXRvazdVWXpBa1FOYk56bVVwLTAwV0J0QXUtQ1hBazhVZGVTLW0xT1RPYl9VV0JlTHlnZ044dlBvNHlJcXpqMWxNdFNZYVBmaVZnbDU3V2lwNnNIY3BRbWw3MUUxZWhtV3ZTamw2ZEc3aVYtcE1xN0xHalJON1RHaFJJck84Y1dZSVhNSFVmZ2N4TDBGamtsMFpBMHpSbtIB7wFBVV95cUxOc19YQ2RSWThhbGJXajBfSnB0Qlpld3dmNHlwMUh1eHlOeGppbjhncGNkbFhZYjdidTJZT1hRSjVFMlJnb2ZfSUl3RWcxNDZNcW5QUlE2RzAwTVpsc043WFZzR0xCRnBFaVRjdWIyY3VfMmU2N3ZyQWdaMkczaDNvLWY4UUdKN2RTZXBDcFV1UEpIVkM3TWJZakluVDJZWW5rSUhqUG9TYXJacWtsZXM0RjdrWElvRHVKaXR6cWZ3QXNRTU1UNWNyNkdJZXVoMTJkNEhubFQzX2Y4WkNodEZZUjJNUVo0Nko0MDUtZ1Jvaw?oc=5"
     }
    ]
   },
@@ -4005,6 +4021,13 @@
      "st": 2,
      "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-esta-perto-de-negociar-wagner-leonardo-com-o-bahia,16c723636e0951dca00efed830573bfe27obe02g.html"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1797933360000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
+     "u": "https://jogada10.com.br/gremio-esta-perto-de-negociar-wagner-leonardo-com-o-bahia/"
     }
    ]
   },
@@ -4080,6 +4103,13 @@
      "st": 2,
      "t": "Coritiba encaminha o acerto com Jamerson, do Vitória.",
      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWN1RzJhbkJjLUIyUFE1WlRRRXQ1bkk3d1p6NmxFT2NsNC1FSF9WSUVLZm10T3pabHh0OG5Lb3JYWEVyR2g2eVdPLUtvVUl3bWxnU2dOWFFLcnZ5WC1GTU9VdkdwMjVtUEFfb21TS204dkdnbmhaX2FYRmVTYWZTSXNGaVRqczJzbW5ianBMa09QTndBbFE2czBEY0dmOVYyeXFWSFNmWVFaMUdlODFqaTJPel9URjJEVERvMFNNSdIBzgFBVV95cUxPdno0TkpQNWR4cjFTQTNubHRZVEp5ZEFKanRodmoyVklJOHpWNjRlVk5JNFd6b05sZTVubng2VkVsNFR4d1RrZmY4c3hvb3RIRFdxUHZJV3NtNkZXT3JWbFRkSWtRR01PcVVvbGhwakxzcHQ1aGh6cEczMzRiMXNINV9UNWNjc2QtU0c1cl9nM0JfLWFhLWE2X1FoRFZiUnpBaWN4eXZNd0lVZ1U1cVRXTWZ1MG1MLWNYaXJwNmdQTldqTWJuMG5KY2ZwTDJDdw?oc=5"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1797962800000,
+     "st": 2,
+     "t": "Coritiba encaminha o acerto com Jamerson, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1sT25KdnBwUl9yMEZEY3VEanZTRkFXdDFXd2FkbmFzakoyX0lTN3Y3S1p0ZDY5UDBWcU5tdjk3c19obWxxNWFaUWhkZDBqVFBWMWhPY0pBTjFIY2EyX2p3enJLRnFJQnVIbEJNclNndG1ybUQxVnRZSDZQQ2FnM0xUVWJTZlNXTmxfclIzRHYyajZTOUFGVkdQNkZpQQ?oc=5"
     }
    ]
   },
@@ -4167,6 +4197,13 @@
      "st": 0,
      "t": "Athletico-PR tem interesse em Felipe Anderson, do Palmeiras.",
      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFhMLXdmemlQRy1sSHNOUW5uNk1sTjl0Q01ITWlzM21VdzJVZ01qS3gwcERFeGthLXlHOU02ak1RVmFHM1ZoOTJVSjlXbFlwVHFzMmk0NXpUeG80WmVScTI5RVU3SFozejloQTNUUzFnekdoUnpYMkpUMGhWMEtVQjkxMHFNajJzV2dBMWx3Z2s2N0xCX2xnSExuR2JtZDJjenZZb2N3eDNHZk1xcGJ5U3JBeVIzQndkRWln?oc=5"
+    },
+    {
+     "h": "furacao.com",
+     "d": 1797964020000,
+     "st": 0,
+     "t": "Athletico-PR tem interesse em Felipe Anderson, do Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UQTlRWGd3S25NTEt1ZGsyYXVSTEpDTk5RaDZVVGpwa1hUZXBrWHNNNGdhbFJwLUh6UE4yWGQ2T3ZPdjRkMFpfb3NYb19PNEg0MG1tdUJ4cDBzSndxekxmZEVR?oc=5"
     }
    ]
   }
@@ -4207,12 +4244,6 @@
    "h": "ge.globo.com",
    "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/21/longe-de-kaio-cesar-vasco-mira-matheus-goncalves-ex-flamengo-para-refo",
    "p": "Kaio César"
-  },
-  "dan>pal": {
-   "d": 1797932099000,
-   "h": "cnnbrasil.com.br",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlE2Y1RGdjJieVktZzFIZ3NYZkxibHU0b3hHc2xJQWNaejR6WUZ5WWJlalByMXh2NDFDYnpHMlBzcXdnNl91NmRtalpXTFZLbGFUaHVYaVdaNkxON0VTYmlIbFRCRFRIX2ZHUFFfYjg5WE5jX3ZMQXBMRWxGVHpjLVNYVHF0Y1RHU3dzdUctMjJXMVE5YVlwbzdzVDRoWlhzVWxvMVN1dG1SWUpNZ1dLUFh6MjR2YTVFalNOUkRPWElGckd1c0htUWpn?oc=5",
-   "p": "Danilo"
   }
  },
  "fotos": {

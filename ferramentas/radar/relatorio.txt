@@ -1,32 +1,37 @@
-Rodada de 22/12/2026, 15:05:35
+Rodada de 22/12/2026, 16:05:19
 
-Coleta: 61 de 61 feeds responderam, 2298 itens.
+Coleta: 61 de 61 feeds responderam, 2304 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 28 manchetes de mercado em fonte confiável. Fora: 690 antigas, 1492 já vistas, 45 de fonte não confiável, 16 sem relação com negociação.
-+ ATUALIZA  Lucas Barbosa → Palmeiras [assinado] Rádio Itatiaia: "Perto de ser anunciado como reforço, Lucas Barbosa posa com ídolo do Palmeiras"
-+ ATUALIZA  Wagner Leonardo → Bahia [acerto] Terra: "Grêmio está perto de negociar Wagner Leonardo com o Bahia"
-+ ATUALIZA  Júnior Santos → Juventude [acerto] O Tempo: "Atlético encaminha empréstimo de Júnior Santos ao Juventude após passagem pelo Botafogo"
-+ ATUALIZA  Júnior Santos → Juventude [negociação] Mixvale: "Atlético-MG negocia saída de Júnior Santos ao Juventude em 2027"
-+ ATUALIZA  Júnior Santos → Juventude [negociação] Placar: "De saída do Botafogo, Júnior Santos negocia com o Juventude"
+Filtro: 34 manchetes de mercado em fonte confiável. Fora: 699 antigas, 1507 já vistas, 37 de fonte não confiável, 12 sem relação com negociação.
++ ATUALIZA  André → Napoli [sondagem] Gazeta Esportiva: "Imprensa italiana põe André na mira de Napoli e Benfica; jornal português desmente"
++ ATUALIZA  Wagner Leonardo → Bahia [acerto] Jogada10: "Grêmio está perto de negociar Wagner Leonardo com o Bahia"
+↺ VOLTA AO SITE Danilo → Palmeiras: notícia nova em Terra.
++ ATUALIZA  Danilo → Palmeiras [negociação] Terra: "Palmeiras muda postura nas negociações por Danilo, do Botafogo"
++ ATUALIZA  Jamerson → Coritiba [acerto] Mixvale: "Coritiba acerta venda de Jamerson ao Vitória em definitivo"
++ ATUALIZA  Felipe Anderson → Athletico-PR [sondagem] Furacao.com: "Athletico sonda Felipe Anderson; Palmeiras não descarta saída"
++ ATUALIZA  Carlos Eduardo → Novorizontino [assinado] ge: "Novorizontino anuncia a contratação de Eduardo, ex-Mirassol"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-  foto de Alexsander: foto em campo, legenda cita o jogador, https://jogada10.com.br/alexsander-desfalca-o-fluminense-contra-o-palmeiras/
-★ NOVA      Alexsander: Atlético-MG → Palmeiras [negociação] 1 fonte: "Palmeiras oferece dinheiro e dois jogadores ao Atlético-MG por Alexsander"
-★ NOVA      Felipe Anderson: Palmeiras → Athletico-PR [negociação] 2 fontes: "Athletico-PR negocia com Felipe Anderson, de saída do Palmeiras"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-11 manchetes de mercado ficaram de fora por falta de dado:
+17 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) A Tarde: "Vitória acerta a compra em definitivo de Diego Tarzia"
+   (não identifiquei o jogador) Terra: "Cruzeiro quer se livrar de atacante que custou US$ 20 milhões"
+   (não identifiquei o jogador) Banda B: "Coritiba sonda lateral argentino que disputou a final da última Libertadores"
+   (não identifiquei o jogador) UmDois Esportes: "Coritiba pode negociar atacante ex-Athletico com rival da Série A"
+   (não identifiquei o jogador) Banda B: "Paraná Clube encaminha contratação de atacante ex-Coritiba"
+   (não identifiquei o jogador) Terra: "Renato Gaúcho pede e Grêmio se movimenta para contratar Everton Ribeiro"
+   (assunto de técnico, dirigente ou fora de campo) Bolavip: "Palmeiras tenta contratar Bernabei, mas o Inter não quer que a dívida seja abatida na venda"
+   (sem clube de destino) ge: "Reforço do Avaí já teve multa rescisória maior que a de Neymar no Santos e foi interesse de Barcelona"
    (não identifiquei o jogador) Placar: "Bahia avança por defensor ex-capitão do Vitória"
-   (não identifiquei o jogador) Rádio Itatiaia: "Vila Nova-GO supera Novorizontino e avança por contratação de atacante do Athletico-PR"
    (não identifiquei o jogador) Rádio Itatiaia: "Novorizontino anuncia terceiro jogador ex-Cruzeiro e chega a sete reforços para 2027"
-   (não identifiquei o jogador) Lance!: "Yuri Alberto chega a acordo com Corinthians, abre mão de R$ 164 milhões e prepara saída do clube"
-   (sem clube de destino) ge: "Santa Cruz negocia com zagueiro Darlan Dutra, ex-Vitória"
-   (assunto de técnico, dirigente ou fora de campo) Correio Braziliense: "R$ 1 bilhão! Janikian parte para fechar acordo pela Arena do Corinthians"
-   (sem clube de origem) Bolavip: "Atlético-MG abre conversas por Vitinho, e salário alto pode pesar no negócio com o Inter"
-   (sem clube de destino) Estadão: "Casas Bahia negocia empréstimo de até R$ 1 bilhão para viabilizar recuperação judicial"
-   (não identifiquei o jogador) NSC Total: "Reforço milionário do São Paulo depende de tradicional clube da Série D antes do atleta assinar contrato"
-   (não identifiquei o jogador) Placar: "Corinthians avança para renovar contrato com zagueiro"
-   (não identifiquei o jogador) Bolavip: "São Paulo abre negociações pela contratação de artilheiro do Sport"
+   (sem clube de destino) UmDois Esportes: "Athletico encaminha empréstimo do atacante Renan Peixoto a rival da Série A"
+   (não identifiquei o jogador) Correio Braziliense: "Paulinho age e Cruzeiro quer contratação de lateral-esquerdo do futebol europeu"
+   (renovação com o próprio clube citado) Correio Braziliense: "Proposta na mesa! Santos avança para renovar com Gabigol e propõe termos"
+   (não identifiquei o jogador) Terra: "São Paulo abre conversas para contratar dois jogadores do Flamengo"
+   (não identifiquei o jogador) Terra: "Fluminense e clube paraguaio se acertam por futuro de meia"
+   (sem clube de destino) O Povo: "Maracanã negocia com Ciel, mas despista sobre acerto"
+   (não identifiquei o jogador) O Povo: "Fortaleza manifesta interesse em permanência de Mailton, mas não formaliza proposta"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (5), n1n.com.br (3), tribunadejundiai.com.br (2), abcdoabc.com.br (2), vavel.com (2), obairrista.news (1), portaldozacarias.com.br (1), sports.sbt.com.br (1), soutigrao.com (1), dragaogoiano.com (1), msn.com (1), dm.com.br (1), zeiro.com.br (1), thefootball.com.br (1), ecbahia.com (1), futebolinterior.com.br (1), t.co (1), rtiesporte.com.br (1), portaldogremista.com.br (1), faroldabahia.com.br (1), olhardireto.com.br (1), portalhortolandia.com.br (1), mediotejo.net (1), aratuon.com.br (1), bra1.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): noataque.com.br (2), netflu.com.br (2), oestadoce.com.br (2), netfla.com.br (2), n1n.com.br (2), jornaldebeltrao.com.br (1), diariodaregiao.com.br (1), sistemampa.com.br (1), soutimao.com.br (1), alterosa.com.br (1), abcdoabc.com.br (1), dm.com.br (1), tufutbolero.com (1), esporte.ig.com.br (1), futebolinterior.com.br (1), t.co (1), vascaino.net (1), agendadopoder.com.br (1), diariodoaco.com.br (1), paranahoje.com.br (1), seliguebahia.com.br (1), explosaotricolor.com.br (1), instagram.com (1), ogol.com.br (1), gcmais.com.br (1)
 
-Resultado: 2 negociações novas, 5 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 6 atualizações, 0 retiradas, 2 aguardando.
