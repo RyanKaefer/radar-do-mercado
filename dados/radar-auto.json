@@ -1,5 +1,5 @@
 {
- "now": 1797959118297,
+ "now": 1797962735961,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1893,13 +1893,6 @@
    },
    "src": [
     {
-     "h": "nossopalestra.com.br",
-     "d": 1797554880000,
-     "st": 1,
-     "t": "Palmeiras negocia a contratação de Lucas Barbosa, do Bragantino.",
-     "u": "https://nossopalestra.com.br/noticias/palmeiras-abre-conversas-com-rb-bragantino-por-lucas-barbosa/"
-    },
-    {
      "h": "uol.com.br",
      "d": 1797564900000,
      "st": 0,
@@ -1961,6 +1954,13 @@
      "st": 2,
      "t": "Palmeiras encaminha o acerto com Lucas Barbosa, do Bragantino.",
      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdE5udVV6RGpsdTNCdnV2TmFJY0RBNjBpb2V5X0I1bXotUURldndyYmJocERrQjNZVjM0UGJaUTVrWmlWMmZDdk00OUFlQjFWREJuTXZ6RUdzZG1fSjdQUkRFcktGREhBbHAzTHEydzViaGNLZ2Z0TkJSYS12Q25NT1pQZDJyNWRJODZmRFBncEpCdGc4LTFkVkowZHg1T21LWTZhYTdwckRzUQ?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1797932760000,
+     "st": 3,
+     "t": "Lucas Barbosa é confirmado como reforço do Palmeiras.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/perto-de-ser-anunciado-como-reforco-lucas-barbosa-posa-com-idolo-do-palmeiras/"
     }
    ]
   },
@@ -3998,6 +3998,13 @@
      "st": 2,
      "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
      "u": "https://www.gazetaesportiva.com/times/bahia/ex-vitoria-wagner-leonardo-encaminha-ida-ao-bahia/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797933420000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-esta-perto-de-negociar-wagner-leonardo-com-o-bahia,16c723636e0951dca00efed830573bfe27obe02g.html"
     }
    ]
   },
@@ -4032,6 +4039,27 @@
      "st": 2,
      "t": "Juventude encaminha o acerto com Júnior Santos, do Atlético-MG.",
      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM1JHSHA5VUtnSVNqS3RyOG5jamFGRF9WbWstTVZodk5hWmxBSVJiakVQamVTZThWY2Y5cVJjV2NDMWRLcWdoN2xHVXhlS3E3UTBGX3gxc1ZBbmZzU05DOUtCSjl3bmJkMmJrNkFxbmdGUTB5MzY1cjhielktdi1STlhyVk9aUk92WmExQWJ5aHA1Z9IBlwFBVV95cUxOSURnUndkckdqd1Rja2JzeG9VWmFSS2VHUVl2UnVLR0xSOUZFc0plbUk4eC1SQmp4YWxIWW1VU0dZQV9WTnkyelVGYUhieURuLWlVTDdaTzJJTXAxQ2RvTVlmUDdmeHBDd1pjRkppY0dVcFgwbkluZHRlemlSVFpUYXIxOXdWTUpCV3lxMjNxVDVfZG1yemJV?oc=5"
+    },
+    {
+     "h": "otempo.com.br",
+     "d": 1797950283000,
+     "st": 2,
+     "t": "Juventude encaminha o acerto com Júnior Santos, do Atlético-MG. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQTROVERJZkJPcEFXUGRZT3VWZ2lvTmQ4OXU4MmZKbUY1ZHFKcEVDMFpSU2ZiMXJlQzFvSTJVbmt5dVJTS3ZzM2xIbW03QzRqUmpCSWUtSUhmSEJSTk1Hd1N0RW85ZmVRdTlWY18tR05MVVZDaWNCWnJsUlVNWmxyQzBfNGxfNHNfbHhhY2JHM1R1dU5ZVjZoak9iR1M0czJhRnZqVWhZelVPZld6WDJEbm1B?oc=5"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1797959880000,
+     "st": 1,
+     "t": "Juventude negocia a contratação de Júnior Santos, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZm9HMUthTVNCMkpLVGxreWlHbFg4TVc2YzRaNi03UzdtTVJ4eEdoSm1Nb3Q2aS1YMFZpY0dPcVJvWjBQeE9maGtUa2xLb0c5bnZtcjZuUXJUU1BQMW9SUzczdkdudExKdEpIX0NkWlVSeWk2MEZiSGJlXzlOQ0xYUEhmX29zcGItNF9DXzhsMHRKZ292NzVlZk12Z0U4czFlUl9Qeg?oc=5"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1797961417000,
+     "st": 1,
+     "t": "Juventude negocia a contratação de Júnior Santos, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdktoNk9JeFJWVjBUeGNuNWFTN01tX2pQSWFDdFpQbGl5ZVFQcEstNnhUUFhSaDJNd3NCOGg2Vkl3blBWX2Jxc29mYWthdGxuTVlyd3VZLWZ4YzBsaVI0S0pjRnM2RFlURFdXSnlrRFp5aFBWRWJicDlFVWllQUhwNjJlazNjVVVkOUxZTjl3Yzh0NlRiOWExVkhNRHdSUQ?oc=5"
     }
    ]
   },
@@ -4092,6 +4120,53 @@
      "st": 0,
      "t": "São Paulo tem interesse em Barletta, do Sport.",
      "u": "https://ge.globo.com/pe/futebol/noticia/2026/12/22/sao-paulo-demonstra-interesse-na-contratacao-de-barletta-do-sport.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "ale>pal",
+   "k": "ale",
+   "to": "pal",
+   "novo": {
+    "p": "Alexsander",
+    "pos": "Meio-campista",
+    "fr": "cam",
+    "to": "pal"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797930480000,
+     "st": 1,
+     "t": "Palmeiras fez proposta por Alexsander, do Atlético-MG.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html"
+    }
+   ]
+  },
+  {
+   "id": "fan>cap",
+   "k": "fan",
+   "to": "cap",
+   "novo": {
+    "p": "Felipe Anderson",
+    "pos": "Atacante",
+    "fr": "pal",
+    "to": "cap"
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1797932280000,
+     "st": 1,
+     "t": "Athletico-PR negocia a contratação de Felipe Anderson, do Palmeiras.",
+     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/22/athletico-pr-negocia-com-felipe-anderson-de-saida-do-palmeiras.ghtm"
+    },
+    {
+     "h": "nossopalestra.com.br",
+     "d": 1797947675000,
+     "st": 0,
+     "t": "Athletico-PR tem interesse em Felipe Anderson, do Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFhMLXdmemlQRy1sSHNOUW5uNk1sTjl0Q01ITWlzM21VdzJVZ01qS3gwcERFeGthLXlHOU02ak1RVmFHM1ZoOTJVSjlXbFlwVHFzMmk0NXpUeG80WmVScTI5RVU3SFozejloQTNUUzFnekdoUnpYMkpUMGhWMEtVQjkxMHFNajJzV2dBMWx3Z2s2N0xCX2xnSExuR2JtZDJjenZZb2N3eDNHZk1xcGJ5U3JBeVIzQndkRWln?oc=5"
     }
    ]
   }
@@ -4515,6 +4590,11 @@
    "Reprodução",
    "ge",
    "https://ge.globo.com/pe/futebol/noticia/2026/12/22/sao-paulo-demonstra-interesse-na-contratacao-de-barletta-do-sport.ghtml"
+  ],
+  "ale": [
+   "Reprodução",
+   "Jogada10",
+   "https://jogada10.com.br/alexsander-desfalca-o-fluminense-contra-o-palmeiras/"
   ]
  }
 }

@@ -1,28 +1,32 @@
-Rodada de 22/12/2026, 14:05:18
+Rodada de 22/12/2026, 15:05:35
 
-Coleta: 61 de 61 feeds responderam, 2285 itens.
+Coleta: 61 de 61 feeds responderam, 2298 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 20 manchetes de mercado em fonte confiável. Fora: 696 antigas, 1514 já vistas, 24 de fonte não confiável, 15 sem relação com negociação.
-+ ATUALIZA  Spinelli → Mirassol [acerto] ge: "Vasco encaminha empréstimo de Spinelli ao Mirassol"
-+ ATUALIZA  Júnior Santos → Juventude [acerto] Jogada10: "Júnior Santos deixa o Botafogo e encaminha acerto com Juventude"
-+ ATUALIZA  Neto Moura → Novorizontino [assinado] O Globo: "Novorizontino oficializa contratação do volante Neto Moura, ex-Mirassol"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [acerto] Lance!: "Lucas Barbosa realiza exames médicos e se aproxima do Palmeiras"
-  foto de Barletta: foto em campo, legenda cita o jogador, https://ge.globo.com/pe/futebol/noticia/2026/12/22/sao-paulo-demonstra-interesse-na-contratacao-de-barletta-do-sport.ghtml
-★ NOVA      Barletta: Sport → São Paulo [sondagem] 1 fonte: "São Paulo demonstra interesse na contratação de Barletta, do Sport"
+Filtro: 28 manchetes de mercado em fonte confiável. Fora: 690 antigas, 1492 já vistas, 45 de fonte não confiável, 16 sem relação com negociação.
++ ATUALIZA  Lucas Barbosa → Palmeiras [assinado] Rádio Itatiaia: "Perto de ser anunciado como reforço, Lucas Barbosa posa com ídolo do Palmeiras"
++ ATUALIZA  Wagner Leonardo → Bahia [acerto] Terra: "Grêmio está perto de negociar Wagner Leonardo com o Bahia"
++ ATUALIZA  Júnior Santos → Juventude [acerto] O Tempo: "Atlético encaminha empréstimo de Júnior Santos ao Juventude após passagem pelo Botafogo"
++ ATUALIZA  Júnior Santos → Juventude [negociação] Mixvale: "Atlético-MG negocia saída de Júnior Santos ao Juventude em 2027"
++ ATUALIZA  Júnior Santos → Juventude [negociação] Placar: "De saída do Botafogo, Júnior Santos negocia com o Juventude"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+  foto de Alexsander: foto em campo, legenda cita o jogador, https://jogada10.com.br/alexsander-desfalca-o-fluminense-contra-o-palmeiras/
+★ NOVA      Alexsander: Atlético-MG → Palmeiras [negociação] 1 fonte: "Palmeiras oferece dinheiro e dois jogadores ao Atlético-MG por Alexsander"
+★ NOVA      Felipe Anderson: Palmeiras → Athletico-PR [negociação] 2 fontes: "Athletico-PR negocia com Felipe Anderson, de saída do Palmeiras"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Felipe Anderson: Palmeiras → Athletico-PR: só nossopalestra.com.br noticiou; espero uma segunda fonte.
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) A Tarde: "Bahia fica perto de anunciar dois reforços para a temporada 2027"
-   (sem clube de destino) Terra: "Palmeiras faz exigência ao Everton por Vitor Roque; Barcelona está de olho"
-   (sem clube de destino) ge: "Treze negocia permanência do meia Hiago Monteiro e analisa possíveis saídas antes de 2027"
-   (sem clube de destino) Gazeta Esportiva: "Ferrari avalia contratação de Christian Horner para substituir Vasseur na Fórmula 1"
-   (sem clube de origem) Bolavip: "Depay conversa com Neymar para trocar Corinthians por Santos em 2027"
-   (não identifiquei o jogador) GZH: "Juventude negocia contratação de atacante do Atlético-MG, campeão da Libertadores da América de 2024"
-   (sem clube de destino) Estadão: "Casas Bahia negocia empréstimo de até R$ 1 bilhão para viabilizar recuperação judicial"
+11 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Placar: "Bahia avança por defensor ex-capitão do Vitória"
    (não identifiquei o jogador) Rádio Itatiaia: "Vila Nova-GO supera Novorizontino e avança por contratação de atacante do Athletico-PR"
+   (não identifiquei o jogador) Rádio Itatiaia: "Novorizontino anuncia terceiro jogador ex-Cruzeiro e chega a sete reforços para 2027"
+   (não identifiquei o jogador) Lance!: "Yuri Alberto chega a acordo com Corinthians, abre mão de R$ 164 milhões e prepara saída do clube"
+   (sem clube de destino) ge: "Santa Cruz negocia com zagueiro Darlan Dutra, ex-Vitória"
+   (assunto de técnico, dirigente ou fora de campo) Correio Braziliense: "R$ 1 bilhão! Janikian parte para fechar acordo pela Arena do Corinthians"
+   (sem clube de origem) Bolavip: "Atlético-MG abre conversas por Vitinho, e salário alto pode pesar no negócio com o Inter"
+   (sem clube de destino) Estadão: "Casas Bahia negocia empréstimo de até R$ 1 bilhão para viabilizar recuperação judicial"
+   (não identifiquei o jogador) NSC Total: "Reforço milionário do São Paulo depende de tradicional clube da Série D antes do atleta assinar contrato"
+   (não identifiquei o jogador) Placar: "Corinthians avança para renovar contrato com zagueiro"
+   (não identifiquei o jogador) Bolavip: "São Paulo abre negociações pela contratação de artilheiro do Sport"
 
-Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (3), bnews.com.br (2), aratuon.com.br (1), noataque.com.br (1), mthoje.com.br (1), ogol.com.br (1), futebolinterior.com.br (1), tribunadosertao.com.br (1), supervasco.com (1), atleticomg.net (1), esmeraldino.com (1), metronews.com.br (1), soufortaleza.com (1), identidadecorinthiana.com (1), inmagazine.ig.com.br (1), abcdoabc.com.br (1), instagram.com (1), spacemoney.com.br (1), nossoflu.com.br (1), oacreagora.com (1), netflu.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (5), n1n.com.br (3), tribunadejundiai.com.br (2), abcdoabc.com.br (2), vavel.com (2), obairrista.news (1), portaldozacarias.com.br (1), sports.sbt.com.br (1), soutigrao.com (1), dragaogoiano.com (1), msn.com (1), dm.com.br (1), zeiro.com.br (1), thefootball.com.br (1), ecbahia.com (1), futebolinterior.com.br (1), t.co (1), rtiesporte.com.br (1), portaldogremista.com.br (1), faroldabahia.com.br (1), olhardireto.com.br (1), portalhortolandia.com.br (1), mediotejo.net (1), aratuon.com.br (1), bra1.com.br (1)
 
-Resultado: 1 negociações novas, 4 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 2 negociações novas, 5 atualizações, 0 retiradas, 2 aguardando.
