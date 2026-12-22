@@ -1,21 +1,17 @@
-Rodada de 21/12/2026, 23:05:14
+Rodada de 21/12/2026, 23:59:24
 
-Coleta: 61 de 61 feeds responderam, 2251 itens.
+Coleta: 61 de 61 feeds responderam, 2242 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 13 manchetes de mercado em fonte confiável. Fora: 710 antigas, 1489 já vistas, 24 de fonte não confiável, 10 sem relação com negociação.
-+ ATUALIZA  Neto Moura → Novorizontino [assinado] Terra: "Furia Novorizontino anuncia contratação de Neto Moura para 2027"
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 711 antigas, 1505 já vistas, 11 de fonte não confiável, 5 sem relação com negociação.
++ ATUALIZA  Yuri Alberto → Flamengo [acerto] Terra: "Yuri Alberto faz exigência para assinar com o Flamengo"
++ ATUALIZA  Wagner Leonardo → Bahia [sondagem] Terra: "Grêmio negocia Wagner Leonardo com o Bahia, mas ainda deve ao Vitória"
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) ge: "Flamengo vence Osasco pouco depois de anunciar a saída de Anton Cook"
-   (sem clube de origem) Jogada10: "Santos recebe investida por Luisão, mas Cuca tenta evitar saída do zagueiro"
-   (não identifiquei o jogador) Correio Braziliense: "Palmeiras prepara investida milionária por pedido de Abel Ferreira e pode contratar astro do futebol"
-   (assunto de técnico, dirigente ou fora de campo) O Tempo: "Palmeiras negocia contratação de atacante do Grêmio para base"
-   (não identifiquei o jogador) Jogada10: "Vasco superou concorrência para contratar volante do Goiás"
-   (sem clube de origem) Lance!: "Petkovic avalia chegada de Joaquín Papa e alerta sobre pressão no Flamengo: 'Não é bem assim'"
-   (não identifiquei o jogador) Rádio Itatiaia: "Novorizontino contrata ex-volante do Cruzeiro para disputa inédita da Série A do Brasileiro"
-   (não identifiquei o jogador) É o Time do Povo: "Presidente do Corinthians avisa publicamente que não aceita menos que R$ 1 bi pelo NR"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) O Globo: "CRB anuncia a contratação de ex-Vasco Riquelme"
+   (não identifiquei o jogador) Terra: "Adeus! Palmeiras acerta a saída de dois atacantes"
 
-Fontes fora da lista de confiáveis (ignoradas): tribunadejundiai.com.br (2), costanorte.com.br (1), paraibaonline.com.br (1), onefootball.com (1), atalaiapop.com (1), avantemeutricolor.com.br (1), jm-madeira.pt (1), saopaulo.blog (1), ogol.com.br (1), dgrj.com.br (1), jangadeiro.com (1), galaticosonline.com (1), rtiesporte.com.br (1), faroldabahia.com.br (1), diario.dopovo.com.br (1), alojuca.com.br (1), bnews.com.br (1), reportermaceio.com.br (1), netfla.com.br (1), jornaldotocantins.com.br (1), portaldopalestra.com.br (1), instagram.com (1), antenadosnofutebol.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (2), oaltoacre.com (1), msn.com (1), jornalfolhadoestado.com (1), esporte.ig.com.br (1), antenadosnofutebol.com.br (1), zonamista.com.br (1), diariodopeixe.com.br (1), portaldopalestra.com.br (1), tribunadosertao.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 1 aguardando.
