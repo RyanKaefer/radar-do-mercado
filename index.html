@@ -1007,6 +1007,59 @@ select.aberto{border-color:var(--ink)}
 .g3.big{display:block}.g3.big .g3f{aspect-ratio:1/.86}.g3x{padding:14px 2px 0}.g3x .mcn :is(h3,.pcf){font-size:26px}
 }
 @media(prefers-reduced-motion:reduce){.g3,.g3 *{transition:none!important}}
+/* Calculadora do mercado */
+.lv{display:inline-flex;align-items:center;gap:7px;color:#4fd88a;font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.lv i{width:9px;height:9px;border-radius:50%;background:#4fd88a;animation:lvp 1.8s infinite}
+@keyframes lvp{0%{box-shadow:0 0 0 0 #4fd88a99}70%,100%{box-shadow:0 0 0 9px #4fd88a00}}
+.cband{padding-top:44px}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:28px 56px;align-items:center}
+.cinfo h2{margin:12px 0 0;font-size:clamp(36px,4.2vw,52px)}
+.cinfo>p{max-width:50ch;margin:12px 0 0;color:var(--mut);font-size:17px}
+.cinfo .note{font-size:13px}
+@property --ca{syntax:'<angle>';inherits:false;initial-value:0deg}
+.cdev{position:relative;display:grid;gap:12px;padding:18px;border-radius:26px;background:linear-gradient(160deg,#25252b,#121215 62%);box-shadow:0 40px 70px -40px #000,inset 0 1px 0 #ffffff17}
+.cdev::before{content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;background:conic-gradient(from var(--ca),#ffffff12 0 62%,var(--red) 76%,#4fd88a 88%,#ffffff12 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:cgira 7s linear infinite;pointer-events:none}
+@keyframes cgira{to{--ca:360deg}}
+.clcd{position:relative;padding:14px 20px 16px;border-radius:16px;background:radial-gradient(130% 150% at 0 0,#1c2b22,#0a0e0c 58%);box-shadow:inset 0 3px 12px #000d,inset 0 0 0 1px #ffffff0b;overflow:hidden}
+.clcd::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 3px);pointer-events:none}
+.cl1{display:flex;justify-content:space-between;gap:12px}
+.cl1 small,.ck small,.ctp>small{color:#93ab9d;font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.cl1 small+small{color:#6f8478;letter-spacing:.04em}
+.cl0{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
+.cl0 .cop{color:#4fd88a;font:900 64px/1 "Sofia Sans Extra Condensed",sans-serif;opacity:.7}
+.cbig{color:#ecfff3;font:900 clamp(58px,8vw,100px)/1 "Sofia Sans Extra Condensed",sans-serif;text-shadow:0 0 22px #4fd88a4d}
+.clcd.up .cbig{animation:cbri 1.4s ease-out}
+@keyframes cbri{0%,25%{color:#7dffb0;text-shadow:0 0 34px #4fd88acc}100%{color:#ecfff3;text-shadow:0 0 22px #4fd88a4d}}
+.odo{display:inline-flex;white-space:nowrap;font-variant-numeric:tabular-nums}
+.odw{display:inline-flex}
+.od{display:inline-block;height:1em;overflow:hidden;line-height:1}
+.od>span{display:block;transition:transform 1.2s cubic-bezier(.16,.9,.24,1)}
+.od i{display:block;height:1em;font-style:normal}
+.os{display:inline-block;white-space:pre;line-height:1}
+.cduo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ck{position:relative;padding:12px 14px 13px 54px;border-radius:14px;background:linear-gradient(180deg,#2b2b31,#1c1c21);box-shadow:inset 0 1px 0 #ffffff14,0 3px 0 #08080a}
+.ck .cop{position:absolute;left:13px;top:50%;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#ff5a70;color:#fff;font:900 22px/1 "Sofia Sans Extra Condensed",sans-serif;transform:translateY(-50%)}
+.ck.r .cop{background:#2fbf6f}
+.ck b{display:block;margin-top:5px;font:900 32px/1 "Sofia Sans Extra Condensed",sans-serif}
+.ck.g b{color:#ff8a9a}.ck.r b{color:#5fe39a}
+.ctp{padding:12px 14px 6px;border-radius:14px;background:#0d0d10;box-shadow:inset 0 0 0 1px #ffffff0e}
+.ctp ol{display:grid;align-content:start;min-height:152px;margin:6px 0 0;padding:0;list-style:none}
+.ctp li a{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:baseline;gap:12px;padding:9px 4px;border-top:1px dashed #ffffff1c;border-radius:6px;color:inherit;text-decoration:none}
+.ctp li:first-child a{border-top-color:transparent}
+.ctp li a[href]:hover{background:#ffffff0a}
+.ctp li b{color:#5fe39a;font:900 20px/1 "Sofia Sans Extra Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ctp li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
+.ctp li span small{color:var(--mut);font-weight:500;font-size:13px}
+.ctp li em{color:var(--mut);font-size:12px;font-style:normal;white-space:nowrap}
+.ctp li.in{animation:clanca .7s cubic-bezier(.16,.9,.24,1)}
+.ctp li.in a{animation:cflash 2s ease-out}
+.ctp li.sai{animation:csai .45s ease-in forwards}
+@keyframes clanca{from{opacity:0;transform:translateY(-16px) scale(.98)}}
+@keyframes cflash{0%,35%{background:#4fd88a26}100%{background:transparent}}
+@keyframes csai{to{opacity:0;transform:translateY(10px)}}
+@media(max-width:900px){.calc{grid-template-columns:1fr}}
+@media(max-width:600px){.cdev{padding:12px;border-radius:20px}.clcd{padding:12px 14px 14px}.ck{padding:10px 10px 11px 46px}.ck .cop{left:10px;width:26px;height:26px;font-size:19px}.ck b{font-size:24px}.ck small{font-size:11px}.ctp li a{grid-template-columns:76px minmax(0,1fr)}.ctp li em{display:none}.ctp li b{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.lv i,.cdev::before,.clcd.up .cbig,.ctp li.in,.ctp li.in a{animation:none}.od>span{transition:none}}
 </style>
 </head>
 <body>
@@ -1134,15 +1187,21 @@ const SC=['#9a9a9a','#f2a900','#e4002b','#14a452'];
 // O que o robô traz de fora entra no HTML das páginas: tira os sinais que virariam código e só aceita link http(s).
 // Roda uma vez, antes de qualquer uso. O ">" fica: ele separa jogador e destino nas chaves ("cvi>vas") e sozinho não abre nada.
 const limpar=x=>typeof x==='string'?(/^\s*(javascript:|vbscript:|data:[a-z]+\/)/i.test(x)?'#':x.replace(/</g,'‹').replace(/"/g,/^https?:/i.test(x)?'%22':'”')):Array.isArray(x)?x.map(limpar):x&&typeof x==='object'?Object.fromEntries(Object.entries(x).map(([k,v])=>[limpar(k),limpar(v)])):x;
-{const A=limpar(window.RADAR_AUTO);if(A){const ji=h=>{let i=J.findIndex(x=>x.h===h||x.h==='www.'+h);if(i<0){const f=A.fontes[h]||{n:h,w:20};J.push({n:f.n,h,net:f.net||'Portal',w:f.w,role:f.role||'Portal de notícias',c:f.c||'#475569',url:f.url||'https://'+h+'/'});i=J.length-1}return i};
-A.neg.forEach(n=>{let r=R.find(x=>x.k===n.k&&x.to===n.to);if(!r){if(!n.novo)return;r={k:n.k,...n.novo,src:[]};R.push(r)}n.src.forEach(s=>r.src.push([ji(s.h),Math.max(0,Math.round((NOW-s.d)/60000)),s.st,s.t,s.u]))});
-Object.assign(PH,A.fotos||{});const F=A.fora||{};for(let i=R.length-1;i>=0;i--)if(F[R[i].k+'>'+R[i].to])R.splice(i,1)}}
 // Esfriamento: dias sem notícia até a nota começar a cair e até a negociação sair do site, por estágio
 // (sondagem, negociação, acerto). Notícia nova traz de volta sozinha. Assinado não esfria.
 const FRIO=[[7,15],[7,15],[10,30]],DIAM=1440;
+// Junta o que o robô trouxe às negociações escritas à mão e calcula o estágio de cada uma. Roda na abertura
+// e de novo quando a calculadora do mercado acha dados novos, sem recarregar a página.
+function montar(L,A,now){if(A){const ji=h=>{let i=J.findIndex(x=>x.h===h||x.h==='www.'+h);if(i<0){const f=A.fontes[h]||{n:h,w:20};J.push({n:f.n,h,net:f.net||'Portal',w:f.w,role:f.role||'Portal de notícias',c:f.c||'#475569',url:f.url||'https://'+h+'/'});i=J.length-1}return i};
+A.neg.forEach(n=>{let r=L.find(x=>x.k===n.k&&x.to===n.to);if(!r){if(!n.novo)return;r={k:n.k,...n.novo,src:[]};L.push(r)}n.src.forEach(s=>r.src.push([ji(s.h),Math.max(0,Math.round((now-s.d)/60000)),s.st,s.t,s.u]))});
+Object.assign(PH,A.fotos||{});const F=A.fora||{};for(let i=L.length-1;i>=0;i--)if(F[L[i].k+'>'+L[i].to])L.splice(i,1)}
 // O estágio vale pelo que saiu na semana da última notícia: relato antigo não segura estágio alto
-R.forEach(r=>{r.src=r.src.map(([j,m,st,t,u])=>({j,m,st,t,u})).sort((a,b)=>a.m-b.m);r.m=r.src[0].m;r.st=r.src.some(s=>s.st===3)?3:Math.max(...r.src.filter(s=>s.m<=r.m+7*DIAM).map(s=>s.st));r.pd=Math.floor(r.m/DIAM);r.fr0=r.st===3?0:3*Math.max(0,r.pd-FRIO[r.st][0])});
-if(window.RADAR_AUTO)for(let i=R.length-1;i>=0;i--)if(R[i].st<3&&R[i].pd>=FRIO[R[i].st][1])R.splice(i,1);
+L.forEach(r=>{r.src=r.src.map(([j,m,st,t,u])=>({j,m,st,t,u})).sort((a,b)=>a.m-b.m);r.m=r.src[0].m;r.st=r.src.some(s=>s.st===3)?3:Math.max(...r.src.filter(s=>s.m<=r.m+7*DIAM).map(s=>s.st));r.pd=Math.floor(r.m/DIAM);r.fr0=r.st===3?0:3*Math.max(0,r.pd-FRIO[r.st][0])});
+if(A)for(let i=L.length-1;i>=0;i--)if(L[i].st<3&&L[i].pd>=FRIO[L[i].st][1])L.splice(i,1);
+return L}
+// Cópia das negociações escritas à mão, antes da junta: a base para refazer a conta quando chegam dados novos
+const RB=R.map(r=>({...r,src:r.src.map(x=>x.slice())}));
+montar(R,limpar(window.RADAR_AUTO),NOW);
 R.forEach((r,i)=>{r.id=i;r.fn=new Set(r.src.map(s=>s.j)).size;r.rel=Math.max(...r.src.map(s=>J[s.j].w));r.bk=r.st===3?null:{f:r.rel,e:[8,18,30][r.st],c:(r.fn-1)*7};r.cf=r.st===3?100:Math.max(5,Math.min(95,r.bk.f+r.bk.e+r.bk.c)-r.fr0);r.tp=r.st===3?3:r.cf>=75?0:r.cf>=50?1:2});
 const base=C.map(c=>({id:c.id,j:0,v:0,e:0,d:0,gp:0,gc:0}));
 // Tabela básica oficial do Brasileirão 2027 (CBF, 19/12/2026): uma linha por rodada, "datas|mandante-visitante ..."
@@ -1249,6 +1308,65 @@ const zone=i=>i<4?'#14a452':i<6?'#7fd1a0':i<12?'#2f6fdf':i>=16?'#dc2626':'transp
 const zleg=`<div class="zl"><span><i style="--z:#14a452"></i>Libertadores</span><span><i style="--z:#7fd1a0"></i>Pré-Libertadores</span><span><i style="--z:#2f6fdf"></i>Sul-Americana</span><span><i style="--z:#dc2626"></i>Rebaixamento</span></div>`;
 const pitch=`<svg class="pitch" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#ffffff2e" stroke-width="2"><circle cx="200" cy="200" r="80"/><line x1="0" y1="200" x2="400" y2="200"/><rect x="110" y="-2" width="180" height="70"/><rect x="110" y="332" width="180" height="70"/></g><circle cx="200" cy="200" r="4" fill="#ffffff40"/></svg>`;
 const clubRumors=id=>R.filter(r=>r.fr===id||r.to===id);
+// ---------- Calculadora do mercado (no início) ----------
+// Soma o dinheiro das compras e vendas dos clubes da Série A com os valores que a imprensa publicou.
+// Entram os acertos e os contratos assinados. A cada 5 minutos confere se o robô trouxe dados novos e soma na tela.
+const COT={'R$':1,'€':6.2,'US$':5.4,'£':7.3},COTX='€ 1 = R$ 6,20 · US$ 1 = R$ 5,40 · £ 1 = R$ 7,30';
+const VRX=/(R\$|US\$|€|£)\s?(\d+(?:[.,]\d+)?)(?:\s?(?:a|e|-)\s?(?:(?:R\$|US\$|€|£)\s?)?(\d+(?:[.,]\d+)?))?\s?(bilhões|bilhão|bi|milhões|milhão|mi|mil)\b|(\d+(?:[.,]\d+)?)\s?(milhões|milhão) de (euros|dólares|reais|libras)/i;
+const vNum=x=>+x.replace(',','.');
+// Primeiro valor em dinheiro do texto, em milhões de reais. Faixa ("€ 7 a 8 mi") vale pelo meio.
+function vAch(t){const m=t.match(VRX);if(!m)return null;let moe,n,u;
+  if(m[1]){moe=m[1].toUpperCase();n=m[3]?(vNum(m[2])+vNum(m[3]))/2:vNum(m[2]);u=m[4]}
+  else{moe={euros:'€',dólares:'US$',reais:'R$',libras:'£'}[m[7].toLowerCase()];n=vNum(m[5]);u=m[6]}
+  const mi=/^bi/i.test(u)?n*1000:/^mil$/i.test(u)?n/1000:n;return{r:mi*COT[moe]}}
+// Valor de cada negociação: primeiro o resumo do site, depois a notícia mais recente que cita valor.
+// Salário, multa e luvas não contam: não são o preço do jogador. Sem custo e empréstimo não somam.
+function vDe(r){const v=r.v||'',neg=/\bnão (usa|será|vai)|desist/i.test(v);
+  if(!neg){const a=vAch(v);if(a)return a}
+  if(neg||/sem custo|fim do empréstimo|\blivre\b|pré-contrato/i.test(v))return{r:0};
+  if(/empréstimo/i.test(v)&&!/compra/i.test(v))return null;
+  for(const s of r.src)for(const f of s.t.split(/\.\s+/)){if(/salári|por mês|mensa|multa|rescis|luvas|dívida|folha/i.test(f))continue;const a=vAch(f);if(a)return a}
+  return null}
+const CALC={L:R,now:NOW,T:null,vis:0};
+// Um jogador conta uma vez só, pela negociação mais adiantada (ou a mais recente, se empatar)
+function calcLista(L){const by={};L.forEach(r=>{if(!CM[r.fr]&&!CM[r.to])return;const o=by[r.k];if(!o||r.st>o.st||r.st===o.st&&r.m<o.m)by[r.k]=r});
+  return Object.values(by).filter(r=>r.st>=2).map(r=>{const x=vDe(r),v=x&&x.r||0;return{r,v,k:r.k+'>'+r.to,g:CM[r.to]?v:0,e:CM[r.fr]?v:0,id:r.id!=null?r.id:(R.find(y=>y.k===r.k&&y.to===r.to)||{}).id}})}
+function calcSoma(){const D=calcLista(CALC.L),T={tot:0,gas:0,rec:0,D,V:D.filter(d=>d.v).sort((a,b)=>a.r.m-b.r.m)};D.forEach(d=>{T.tot+=d.v;T.gas+=d.g;T.rec+=d.e});return T}
+const brl=x=>{x=Math.max(0,x);const f=(n,d)=>n.toLocaleString('pt-BR',{maximumFractionDigits:d});return x>=1000?`R$ ${f(x/1000,2)} bi`:`R$ ${f(x,x<10?1:0)} mi`};
+const calcHa=m=>{const t=Math.max(0,Math.round((Date.now()-(CALC.now-m*60000))/60000));return t<60?`há ${Math.max(1,t)} min`:t<1440?`há ${Math.round(t/60)} h`:t<2880?'ontem':`há ${Math.floor(t/1440)} dias`};
+const calcHora=()=>new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(CALC.now)).replace(', ',' às ');
+// Contador de rolo: cada algarismo é uma coluna de 0 a 9 que gira até o número certo
+function odo(el,txt){if(!el)return;const fm=txt.replace(/\d/g,'0');let w=el.querySelector('.odw');
+  if(el.dataset.f!==fm){el.innerHTML=`<span class="vh"></span><span class="odw" aria-hidden="true">${[...txt].map(c=>/\d/.test(c)?`<span class="od"><span>${'0123456789'.split('').map(n=>`<i>${n}</i>`).join('')}</span></span>`:`<span class="os">${c}</span>`).join('')}</span>`;el.dataset.f=fm;w=el.querySelector('.odw');void w.offsetWidth}
+  el.firstChild.textContent=txt;const ds=txt.match(/\d/g)||[],C2=w.querySelectorAll('.od span');
+  C2.forEach((c,i)=>{c.style.transitionDelay=(C2.length-1-i)*80+'ms';c.style.transform=`translateY(-${ds[i]*10}%)`})}
+const calcNum=(t,g,r,pulsa)=>{odo($('#ctot'),brl(t));odo($('#cgas'),brl(g));odo($('#crec'),brl(r));const l=$('.clcd');if(pulsa&&l){l.classList.remove('up');void l.offsetWidth;l.classList.add('up')}};
+const calcLi=d=>{const f=cl(d.r.fr),t=cl(d.r.to);return `<a${d.id!=null?` href="#noticia-${d.id}"`:''}><b>+ ${brl(d.v)}</b><span>${d.r.p} <small>${f.n} → ${t.n}</small></span><em>${calcHa(d.r.m)}</em></a>`};
+// Lança uma linha na fita: entra por cima e a mais antiga sai por baixo
+function calcLanca(d){const ol=$('#ctape');if(!ol)return;const li=document.createElement('li');li.className='in';li.innerHTML=calcLi(d);ol.prepend(li);
+  [...ol.children].slice(4).forEach(x=>{x.classList.add('sai');setTimeout(()=>x.remove(),450)})}
+function calcBand(){return `<div class="cinfo"><span class="lv"><i></i>Ao vivo</span><h2>Calculadora do mercado</h2><p>Todo o dinheiro que os 20 clubes da Série A já acertaram em compras e vendas para 2027, com os valores publicados pela imprensa. A cada negociação nova, a conta soma sozinha.</p><p class="note">Contam os acertos e os contratos assinados. Negócio sem valor divulgado não entra na soma. Moeda estrangeira pela cotação de referência: ${COTX}.</p></div>
+<div class="cdev" role="group" aria-label="Calculadora do mercado"><div class="clcd"><div class="cl1"><small>Total movimentado</small><small id="chora">dados de ${calcHora()}</small></div><div class="cl0"><span class="cop" aria-hidden="true">=</span><b class="odo cbig" id="ctot"></b></div></div>
+<div class="cduo"><div class="ck g"><span class="cop" aria-hidden="true">−</span><small>Gastos em contratações</small><b class="odo" id="cgas"></b></div><div class="ck r"><span class="cop" aria-hidden="true">+</span><small>Recebido em vendas</small><b class="odo" id="crec"></b></div></div>
+<div class="ctp"><small>Últimos lançamentos</small><ol id="ctape"></ol></div></div>`}
+// Na primeira vez que o início abre, a conta começa sem os últimos negócios e soma um por um, como numa calculadora
+function drawCalc(){const b=$('#cband');if(!b)return;const T=calcSoma();CALC.T=T;b.innerHTML=calcBand();
+  const U=T.V.slice(0,4),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(red||CALC.vis++||!U.length){$('#ctape').innerHTML=U.map(d=>`<li>${calcLi(d)}</li>`).join('');calcNum(T.tot,T.gas,T.rec);return}
+  let t=T.tot,g=T.gas,r=T.rec;U.forEach(d=>{t-=d.v;g-=d.g;r-=d.e});calcNum(t,g,r);
+  const fila=[...U].reverse(),tp=$('#ctape');let i=0;
+  const passo=()=>{if(!document.body.contains(tp))return;const d=fila[i++];if(!d)return;t+=d.v;g+=d.g;r+=d.e;calcLanca(d);
+    if(i===fila.length)calcNum(T.tot,T.gas,T.rec,1);else calcNum(t,g,r,1);setTimeout(passo,1300)};
+  setTimeout(passo,1500)}
+// Confere se o robô publicou dados novos. Achou: refaz a junta e a conta e lança na fita o que chegou com valor.
+async function calcChecar(){try{const j=await fetch('dados/radar-auto.json?t='+Date.now(),{cache:'no-store'}).then(x=>x.ok?x.json():null);
+    if(!j||!(j.now>CALC.now))return;const mv=Math.round((j.now-NOW)/60000);
+    const L=montar(RB.map(r=>({...r,src:r.src.map(x=>{const c=x.slice();c[1]+=mv;return c})})),limpar(j),j.now);
+    const an=new Set(calcLista(CALC.L).filter(d=>d.v).map(d=>d.k));CALC.L=L;CALC.now=j.now;const T=calcSoma();CALC.T=T;
+    if(!$('#cband'))return;const h=$('#chora');if(h)h.textContent='dados de '+calcHora();
+    T.V.filter(d=>!an.has(d.k)).reverse().forEach(calcLanca);calcNum(T.tot,T.gas,T.rec,1)}catch(e){}}
+setInterval(calcChecar,5*60e3);let calcUlt=Date.now();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-calcUlt>5*60e3){calcUlt=Date.now();calcChecar()}});
 const sorted=L=>[...L].sort(S.sort==='conf'?(a,b)=>b.cf-a.cf||a.m-b.m:(a,b)=>a.m-b.m);
 const avgCf=L=>L.length?Math.round(L.reduce((s,r)=>s+r.cf,0)/L.length):0;
 const gameRows=id=>FX.map((f,i)=>({...f,i})).filter(f=>f.h===id||f.a===id).map(f=>{const of=RO[f.k],x=of||S.ss[f.k],sc=hasSc(x)?`${x[0]} × ${x[1]}${of?'':'<small class="plp">palpite</small>'}`:'×';return `<div class="row" style="grid-template-columns:92px minmax(0,1fr) auto minmax(0,1fr)"><small><b>R${f.r}</b><span class="gdt">${DR[f.r-1]}</span></small><span class="tm" style="justify-content:flex-end">${nm(CM[f.h])}${crest(CM[f.h],28)}</span><b style="font:900 22px 'Sofia Sans Extra Condensed',sans-serif">${sc}</b><span class="tm">${crest(CM[f.a],28)}${nm(CM[f.a])}</span></div>`}).join('');
@@ -1333,6 +1451,7 @@ function vHome(){
   const mov=C.map(c=>({c,n:clubRumors(c.id).length})).sort((a,b)=>b.n-a.n||a.c.n.localeCompare(b.c.n,'pt')).slice(0,6),mx=mov[0].n;
   return `${heroHtml(tops)}
 ${tickHtml(tops)}
+<section class="cband"><div class="wrap calc" id="cband"></div></section>
 <section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Chegando</h3><a href="#mercado">Ver todos os ${inn.length} →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Saindo da Série A</h3><a href="#mercado">Ver todos os ${out.length} →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="m3 tres">${m3rows(hot.slice(0,3))}</div></div></section>
 ${jgHome()}
@@ -2292,7 +2411,7 @@ function route(){
   else html=vHome();
   $('#view').innerHTML=html;head(v,club);
   if(v==='simulador')document.querySelectorAll('.tabbar [data-v=tabela]').forEach(a=>a.setAttribute('aria-current','page'));
-  mGrid();drawTable();drawGame();drawDir();heroInit();tickInit();acDepois(h);
+  mGrid();drawCalc();drawTable();drawGame();drawDir();heroInit();tickInit();acDepois(h);
 }
 if(document.fonts)document.fonts.ready.then(tickMed); // a largura muda quando a fonte do site chega
 const ov=$('#ov');
