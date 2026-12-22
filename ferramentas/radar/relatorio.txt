@@ -1,10 +1,10 @@
-Rodada de 22/12/2026, 05:05:19
+Rodada de 22/12/2026, 06:05:18
 
-Coleta: 61 de 61 feeds responderam, 2227 itens.
+Coleta: 61 de 61 feeds responderam, 2221 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 1 manchetes de mercado em fonte confiável. Fora: 716 antigas, 1494 já vistas, 8 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 712 antigas, 1497 já vistas, 6 de fonte não confiável, 2 sem relação com negociação.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): atlaspublico.com.br (2), msn.com (1), noticiasaominuto.com (1), ogol.com.br (1), portalmarcossantos.com.br (1), onefootball.com (1), tufutbolero.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esportegoiano.com.br (1), spfc.net (1), onefootball.com (1), gp1.com.br (1), netfla.com.br (1), tribunadejundiai.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
