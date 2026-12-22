@@ -1,5 +1,5 @@
 {
- "now": 1797973515930,
+ "now": 1797977138954,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1447,6 +1447,13 @@
      "st": 2,
      "t": "Flamengo encaminha o acerto com Yuri Alberto, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHlsQk9QNmdOTHI4dXVLc1dleGk4WHE5ekpja3FvR1d1cjlFRDhNTlFfUGs1TDNBMXUxb19iVXBuOTNlbEZMU1VfY2p0Z2V0ZzF0VzlQWXN1OVJ6RVBDNzJMRTRjWVZYOTJuU1B5MXdUOXYtdWFTUHdSSkhBbU55d0E5UktYd3dSVW15SmVSUWoxN1p5cHd1U1k2dmxVODNhck5EVDhFSlRQY0JFcE56Y0RCeHdHd1Mwd2Q0c1FNNmZmMnV4LTg0end0NDZjNzQ0cm1ZU2lkeDdZX1k?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1797975492000,
+     "st": 1,
+     "t": "Flamengo negocia a contratação de Yuri Alberto, do Corinthians.",
+     "u": "https://www.gazetaesportiva.com/times/corinthians/flamengo-sondagem-yuri-alberto-corinthians/"
     }
    ]
   },
@@ -4271,6 +4278,26 @@
      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQW5NcXFJc1dNUHhaMzA3RWlqUmlFbEVic1c2TzU2WlBXY1FTblM3d05WUkh3WDRtY0VYSGhmVGlYalN1MlhiZmV2U2llMWhVTFZxMGNjZ2k5a0xtQ3RJbGNPazhiSDlqOEpxblhmNTJ0TFRrc18xVURxeExwRThmTW1iOVJMaUNHOXh4VUNmVlhzbnh0Umx6SFZ2bVA2alFYejVGSFplNWdvLTM5aTlpUGk4d1gyTFhrTzFsZmNqQm1xQlpRM0lIaHNPTWktLVZ1ck9aYXNVM1o?oc=5"
     }
    ]
+  },
+  {
+   "id": "vol>vas",
+   "k": "vol",
+   "to": "vas",
+   "novo": {
+    "p": "Tiago Volpi",
+    "pos": "Goleiro",
+    "fr": "rbb",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797946200000,
+     "st": 0,
+     "t": "Vasco tem interesse em Tiago Volpi, do Bragantino.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/bragantino-define-futuro-de-tiago-volpi-apos-interesse-do-vasco,0e48ae5a21a91ab08fa20be06519c3d5no4bhqx7.html"
+    }
+   ]
   }
  ],
  "fora": {
@@ -4691,6 +4718,11 @@
    "Reprodução",
    "Jogada10",
    "https://jogada10.com.br/alexsander-desfalca-o-fluminense-contra-o-palmeiras/"
+  ],
+  "vol": [
+   "Reprodução",
+   "UOL",
+   "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/tiago-volpi-esfria-papo-com-vasco-e-indica-renovacao-no-bragantino.ghtm"
   ]
  }
 }
