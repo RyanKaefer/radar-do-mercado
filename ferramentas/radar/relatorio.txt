@@ -1,20 +1,21 @@
-Rodada de 21/12/2026, 22:05:18
+Rodada de 21/12/2026, 23:05:14
 
-Coleta: 61 de 61 feeds responderam, 2261 itens.
+Coleta: 61 de 61 feeds responderam, 2251 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 708 antigas, 1503 já vistas, 19 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  Yuri Alberto → Flamengo [negociação] Terra: "Flamengo hoje: custo superior a R$ 3 milhões mensais por Yuri Alberto, troca de Luiz Araújo por Pedro Gabriel, proposta por Tagliafico, futuro de Gonzalo Plata, críticas de Landim a Bap e dois possíveis jogos em Brasília"
-· a manchete fala em troca por Lucas Rodrigues, mas não achei o outro jogador em fonte confiável.
-· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
+Filtro: 13 manchetes de mercado em fonte confiável. Fora: 710 antigas, 1489 já vistas, 24 de fonte não confiável, 10 sem relação com negociação.
++ ATUALIZA  Neto Moura → Novorizontino [assinado] Terra: "Furia Novorizontino anuncia contratação de Neto Moura para 2027"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (assunto de técnico, dirigente ou fora de campo) ge: "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) ge: "Flamengo vence Osasco pouco depois de anunciar a saída de Anton Cook"
+   (sem clube de origem) Jogada10: "Santos recebe investida por Luisão, mas Cuca tenta evitar saída do zagueiro"
+   (não identifiquei o jogador) Correio Braziliense: "Palmeiras prepara investida milionária por pedido de Abel Ferreira e pode contratar astro do futebol"
+   (assunto de técnico, dirigente ou fora de campo) O Tempo: "Palmeiras negocia contratação de atacante do Grêmio para base"
+   (não identifiquei o jogador) Jogada10: "Vasco superou concorrência para contratar volante do Goiás"
+   (sem clube de origem) Lance!: "Petkovic avalia chegada de Joaquín Papa e alerta sobre pressão no Flamengo: 'Não é bem assim'"
    (não identifiquei o jogador) Rádio Itatiaia: "Novorizontino contrata ex-volante do Cruzeiro para disputa inédita da Série A do Brasileiro"
-   (não identifiquei o jogador) Meu Timão: "Presidente eleito do Corinthians confirma reunião com a Hypera Pharma e a oferta de R$ 680 milhões"
-   (não identifiquei o jogador) Terra: "Atlético-MG acerta contratação vinda do Bahia"
-   (não identifiquei o jogador) GZH: "Grêmio negocia saída de zagueiro para adversário da Série A"
+   (não identifiquei o jogador) É o Time do Povo: "Presidente do Corinthians avisa publicamente que não aceita menos que R$ 1 bi pelo NR"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (2), gazetaweb.com (1), alojuca.com.br (1), gpsbrasilia.com.br (1), msn.com (1), diario.dopovo.com.br (1), abcdoabc.com.br (1), netflu.com.br (1), esporte.ig.com.br (1), ofutebolero.com.br (1), jornalmassa.com.br (1), jcce.com.br (1), tmc.com.br (1), spfc.net (1), tufutbolero.com (1), deolhonacidade.net (1), maisregiao.com.br (1), tribunadosertao.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): tribunadejundiai.com.br (2), costanorte.com.br (1), paraibaonline.com.br (1), onefootball.com (1), atalaiapop.com (1), avantemeutricolor.com.br (1), jm-madeira.pt (1), saopaulo.blog (1), ogol.com.br (1), dgrj.com.br (1), jangadeiro.com (1), galaticosonline.com (1), rtiesporte.com.br (1), faroldabahia.com.br (1), diario.dopovo.com.br (1), alojuca.com.br (1), bnews.com.br (1), reportermaceio.com.br (1), netfla.com.br (1), jornaldotocantins.com.br (1), portaldopalestra.com.br (1), instagram.com (1), antenadosnofutebol.com.br (1)
 
 Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
