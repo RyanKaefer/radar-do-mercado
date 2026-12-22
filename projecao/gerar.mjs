@@ -464,7 +464,8 @@ const times = C.map(c => ({
   r: leituraCurta(c),
 }));
 
-const saida = { gerado: Date.now(), dadosDe: w.RADAR_AUTO?.now || null, sims: SIMS, negocios: R.length, times };
+// Sem hora de geração: a conta é fixa (mesma semente), então o arquivo só muda quando o mercado muda.
+const saida = { dadosDe: w.RADAR_AUTO?.now || null, sims: SIMS, negocios: R.length, times };
 fs.writeFileSync(path.join(AQUI, 'dados.js'), '// Gerado por projecao/gerar.mjs. Não editar à mão.\nwindow.PROJ=' + JSON.stringify(saida) + ';\n');
 const tab = times.slice().sort((a, b) => a.M.pos - b.M.pos);
 console.log('pos  time            força(A→M)  pts  tít   G6    Z4   (sem mercado)');

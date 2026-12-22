@@ -58,12 +58,16 @@ jobs:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_MAX_POSTS_MES: ${{ vars.X_MAX_POSTS_MES }}
         run: node ferramentas/radar/rodar.mjs
+      - name: Atualizar a projeção 2027
+        if: steps.vez.outputs.rodar == 'sim'
+        # Refaz a simulação com o mercado novo. Se der erro, a rodada do Radar segue e a projeção fica como estava.
+        run: node projecao/gerar.mjs || (echo "::warning::A projeção não foi atualizada nesta rodada" && git checkout -- projecao/dados.js)
       - name: Gravar o resultado no repositório
         if: steps.vez.outputs.rodar == 'sim'
         run: |
           git config user.name "radar-automatico"
           git config user.email "radar-automatico@users.noreply.github.com"
-          git add dados fotos ferramentas/radar/estado.json ferramentas/radar/relatorio.txt
+          git add dados fotos projecao/dados.js ferramentas/radar/estado.json ferramentas/radar/relatorio.txt
           git diff --cached --quiet || git commit -m "Radar: rodada automática"
           # se alguém publicou no site durante a rodada, junta antes de enviar
           git push || (git pull --rebase && git push)
