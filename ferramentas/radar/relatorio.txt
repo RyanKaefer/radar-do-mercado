@@ -1,20 +1,19 @@
-Rodada de 21/12/2026, 20:05:19
+Rodada de 21/12/2026, 21:05:19
 
-Coleta: 61 de 61 feeds responderam, 2265 itens.
+Coleta: 61 de 61 feeds responderam, 2253 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 13 manchetes de mercado em fonte confiável. Fora: 711 antigas, 1455 já vistas, 45 de fonte não confiável, 19 sem relação com negociação.
-+ ATUALIZA  Patrick → São Paulo [acerto] Band: "São Paulo encaminha contratação de Patrick, zagueiro do Novorizontino"
-+ ATUALIZA  Lucas Barbosa → Palmeiras [acerto] Band: "Palmeiras encaminha contratação de Lucas Barbosa, do Bragantino"
-+ ATUALIZA  Patrick → São Paulo [acerto] Rádio Itatiaia: "São Paulo, Novorizontino e Patrick se acertam, e detalhe separa transferência"
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 713 antigas, 1476 já vistas, 29 de fonte não confiável, 13 sem relação com negociação.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
+  foto de Wagner Leonardo: foto em campo, legenda cita o jogador, https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/02/arbitro-acertou-na-expulsao-de-wagner-leonardo-no-jogo-do-gremio-contra-o-sao-paulo-veja-a-analise-cmlit5ha301g30150mvg8lede.html
+★ NOVA      Wagner Leonardo: Grêmio → Bahia [acerto] 3 fontes: "Bahia está próximo de fechar contratação de Wagner Leonardo"
 
 5 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Bolavip: "Renato Gaúcho tenta, mas Arthur avisa que deseja permanecer no Santos"
-   (não identifiquei o jogador) Lance!: "Clube da Série A anuncia contratação de ex-Flamengo que estava no CRB"
-   (não identifiquei o jogador) SouGremio: "Grêmio acerta chegada de reforço e Grupo City mira titular do elenco"
-   (não identifiquei o jogador) O Globo: "CRB anuncia a contratação de ex-Vasco Riquelme"
-   (não identifiquei o jogador) GZH: "Com lesão, Juventude decide não contratar volante ex-Bahia"
+   (não identifiquei o jogador) bahia.ba: "Ex-ídolo do Vitória está em negociação com o Bahia para 2027"
+   (não identifiquei o jogador) Terra: "Atlético-MG acerta contratação vinda do Bahia"
+   (não identifiquei o jogador) Futebol Baiano: "Além do São Paulo, volante do Vitória entra na mira de clube da MLS"
+   (jogador já tem essa negociação no site (manchete não bateu com ela)) Terra: "Grêmio encaminha contratação de substituto de Carlos Vinícius"
+   (não identifiquei o jogador) Terra: "Especulado no Fluminense, Yuri Alberto define prioridade para sua carreira"
 
-Fontes fora da lista de confiáveis (ignoradas): tmc.com.br (4), bnews.com.br (3), gremionews.com.br (2), abcdoabc.com.br (2), ogol.com.br (2), ofutebolero.com.br (2), dgabc.com.br (1), tribunadejundiai.com.br (1), galaticosonline.com (1), jornalmassa.com.br (1), fatopaulista.com.br (1), bahianoticias.com.br (1), tribunadosertao.com.br (1), m.supervasco.com (1), esporte.ig.com.br (1), lnfoficial.com.br (1), tufutbolero.com (1), noataque.com.br (1), br104.com.br (1), t.co (1), abcmais.com (1), alagoas24horas.com.br (1), arede.info (1), deolhonacidade.net (1), dragaogoiano.com (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), tmc.com.br (2), tufutbolero.com (2), diariodegoias.com.br (2), agorarn.com.br (1), zonamista.com.br (1), bnews.com.br (1), diario.dopovo.com.br (1), portaldogremista.com.br (1), mthoje.com.br (1), gremionews.com.br (1), abcdoabc.com.br (1), gazetaweb.com (1), jornalmassa.com.br (1), galaticosonline.com (1), portalhortolandia.com.br (1), bahianoticias.com.br (1), jornalopiniao.net (1), avantemeutricolor.com.br (1), seliguebahia.com.br (1), bandnewsfmcuritiba.com (1), folha.qconcursos.com (1), dm.com.br (1), agendadopoder.com.br (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.

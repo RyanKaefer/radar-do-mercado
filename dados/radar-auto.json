@@ -1,5 +1,5 @@
 {
- "now": 1797894319050,
+ "now": 1797897919147,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -567,6 +567,15 @@
    "net": "Portal",
    "url": "https://metropoles.com/",
    "c": "#0891b2"
+  },
+  "bahia.ba": {
+   "h": "bahia.ba",
+   "n": "bahia.ba",
+   "w": 20,
+   "role": "Portal de notícias da Bahia",
+   "net": "Portal",
+   "c": "#2563eb",
+   "url": "https://bahia.ba/esporte/"
   }
  },
  "neg": [
@@ -3815,6 +3824,40 @@
      "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml"
     }
    ]
+  },
+  {
+   "id": "leo>bah",
+   "k": "leo",
+   "to": "bah",
+   "novo": {
+    "p": "Wagner Leonardo",
+    "pos": "Defensor",
+    "fr": "gre",
+    "to": "bah"
+   },
+   "src": [
+    {
+     "h": "atarde.com.br",
+     "d": 1797892851000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbzhRbFZFY0ZTZWh1QXZZWlJtY3JYV01vYzlBTkI1QlFEWFY2MVFfTHBQYk9QckxwMm5tRWY2a3gtckNZNFpLbjhBejNfZndNZDVhUkQ0b1QxeGxUWHpYNkV5bHROWGFMZHFTQ25wTEJmQXc3ZnlneUFYZVRGU1F6SHAwX2oxcXhYcHpKcE9GdlpYeVcwQjNzZ0dvd2Y5T0l2ZWxLMFFia0N0d9IBsgFBVV95cUxPdjlCRkJzcW8xLW41UHhwLUhTWm9Wd3otVGViNHF0dmg5RzRpbzVqSFlodWdFeXNZNzhVa3IyOHp1X0FUZkFPVHhtMS01bUNZekZyLXMyRFcxNlVVYmtuV1MtRENhelFjZmNYRFpGY0FRM1NCa2FkcF9zeEd1NHd0MWpTWW5jU3JjZ1NLeFE5NFZHRkszZUFlTUwzMHhPTUxHVVJpZVplUEtEVkt4b180S2RB?oc=5"
+    },
+    {
+     "h": "bahia.ba",
+     "d": 1797895424000,
+     "st": 1,
+     "t": "Bahia negocia a contratação de Wagner Leonardo, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDJrZWhkU0tsTDIyY0czRl91RzUyQlFjakxSbGVGYTVEU1JDM0pBR3ROX1d6YU5CVG1jaldfdUJnTzFPa3BHUHNpR0ZxT2ZSUUNVZ1RZb0lDOTEtU21SalJoZWlWZGN2cnBUR3dvOGYwZzVMTTNUdnR4d2IxVGJmR2tRdWwwcTI4Qmdac1FtZw?oc=5"
+    },
+    {
+     "h": "futebolbaiano.com.br",
+     "d": 1797896460000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMk82NkY1dVZ3c2IxS2lFLThvSlRHbDBha0s1My1Tc3pxVVdsdE5DZ1FNcmxMZ3JNeTJTUWt5QUpvbEN5VDJORlBPZGkwZm5EWlhBZ3l4Vmw4Zm1GdWpQYVZ6VTFpVmRyZG9LNGgzaGdFNVJhSS1GQUVDZVJDRDJ0OVZTVlZSU0RadGFXV2l3NC1ncFA2NW84THo2X0VrWmMxQk1Ya3NxV0xwdUxR?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -4210,6 +4253,11 @@
    "Reprodução",
    "ge",
    "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/21/empresario-cita-proposta-do-napoli-por-giay-e-diz-que-san-lorenzo-quer-vender-percentual-ao-palmeiras.ghtml"
+  ],
+  "leo": [
+   "Reprodução",
+   "GZH",
+   "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/02/arbitro-acertou-na-expulsao-de-wagner-leonardo-no-jogo-do-gremio-contra-o-sao-paulo-veja-a-analise-cmlit5ha301g30150mvg8lede.html"
   ]
  }
 }
