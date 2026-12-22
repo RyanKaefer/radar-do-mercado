@@ -1,16 +1,10 @@
-Rodada de 22/12/2026, 07:02:43
+Rodada de 22/12/2026, 07:05:20
 
-Coleta: 61 de 61 feeds responderam, 2227 itens.
+Coleta: 61 de 61 feeds responderam, 2232 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 719 antigas, 1482 já vistas, 11 de fonte não confiável, 7 sem relação com negociação.
-+ ATUALIZA  Wagner Leonardo → Bahia [acerto] Portal Salvador FM: "Bahia encaminha contratação de Wagner Leonardo"
-+ ATUALIZA  Luiz Araújo → Grêmio [sondagem] NSC Total: "Grêmio de Renato Portaluppi aceita perder joia para superar transfer ban e contratar Luiz Araújo do Flamengo"
+Filtro: 1 manchetes de mercado em fonte confiável. Fora: 721 antigas, 1505 já vistas, 3 de fonte não confiável, 1 sem relação com negociação.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Jogada10: "Luiz Henrique admite interesse do Flamengo e explica negativa: “Zenit não quis”"
-   (não identifiquei o jogador) O Globo: "Juventude anuncia reforço para 2027"
+Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (1), diario.dopovo.com.br (1), netflu.com.br (1)
 
-Fontes fora da lista de confiáveis (ignoradas): agorarn.com.br (2), onefootball.com (2), pnba.com.br (1), esportenewsmundo.com.br (1), jaulacursos.com.br (1), tufutbolero.com (1), portalhortolandia.com.br (1), portalabrantes.com.br (1), noticiasaominuto.com.br (1)
-
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
