@@ -1,7 +1,7 @@
 // Projeção do Brasileirão 2027: lê clubes, escalações e negociações do próprio site
 // (index.html + dados/radar-auto.js), mede quanto o mercado muda cada elenco e
 // simula o campeonato inteiro, jogo a jogo, pela tabela oficial. Sem API externa.
-// Uso: node projecao/gerar.mjs  → grava projecao/dados.js
+// Uso: node projecao/gerar.mjs  → grava projecao/dados.js (lido pela aba Projeção do site, em index.html)
 import fs from 'fs';
 import vm from 'vm';
 import path from 'path';

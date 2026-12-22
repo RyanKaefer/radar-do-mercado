@@ -35,7 +35,7 @@ export function comTrava(html) {
 }
 
 const pasta = process.argv[2];
-if (pasta) for (const f of ['index.html', 'privacidade.html', 'projecao/index.html']) {
+if (pasta) for (const f of ['index.html', 'privacidade.html']) {
   const arq = path.join(pasta, f);
   fs.writeFileSync(arq, comTrava(fs.readFileSync(arq, 'utf8')));
   console.log('trava aplicada em', f);

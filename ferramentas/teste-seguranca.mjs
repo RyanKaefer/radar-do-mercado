@@ -24,7 +24,7 @@ assert.equal(d.PH.zzz[2], '#');
 const auto = JSON.parse(fs.readFileSync(new URL('../dados/radar-auto.json', import.meta.url), 'utf8')), real = lerSite(auto);
 assert.ok(real.R.length > 20 && real.R.every(x => !/[<"]/.test(x.p)));
 // 4. A trava libera exatamente os scripts da página, e o script principal é válido.
-for (const f of ['index.html', 'privacidade.html', 'projecao/index.html']) {
+for (const f of ['index.html', 'privacidade.html']) {
   const html = comTrava(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'));
   const regra = html.match(/Content-Security-Policy" content="([^"]+)"/)[1];
   assert.ok(!/script-src[^;]*unsafe/.test(regra));

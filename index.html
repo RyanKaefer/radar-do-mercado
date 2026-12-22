@@ -1122,6 +1122,113 @@ select.aberto{border-color:var(--ink)}
 @media(max-width:900px){.calc{grid-template-columns:1fr}}
 @media(max-width:600px){.cdev{padding:12px;border-radius:20px}.clcd{padding:12px 14px 14px}.ck{padding:10px 10px 11px 46px}.ck .cop{left:10px;width:26px;height:26px;font-size:19px}.ck b{font-size:24px}.ck small{font-size:11px}.ctp li a{grid-template-columns:76px minmax(0,1fr)}.ctp li em{display:none}.ctp li b{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.lv i,.cdev::before,.clcd.up .cbig,.ctp li.in,.ctp li.in a{animation:none}.od>span{transition:none}}
+/* projeção 2027 (aba da Tabela) */
+.pjx{--pg:#3ccf7e;--pa:#ffc23d;--pb:#5c9dff;--pz:#e4163f;--pd:#6c6c75;--pc:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;padding-top:26px;padding-bottom:56px}
+.pjx .pj-n{font-variant-numeric:tabular-nums}
+.pj-meta{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--mut);margin:14px 0 0}
+.pj-meta b{color:var(--ink);font:800 20px/1 var(--pc);margin-right:4px}
+.pj-pano{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:30px}
+.pj-pc{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:16px 18px 12px;position:relative;overflow:hidden}
+.pj-pc::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--c)}
+.pj-pc h2{font:800 14px var(--pc);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+.pj-pl{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
+.pj-pc h2+.pj-pl{border-top:0}
+.pj-pl img{width:26px;height:26px;object-fit:contain}
+.pj-pl span{font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.pj-pl b{font:800 22px/1 var(--pc)}
+.pj-pl small{display:block;font-size:12px;color:var(--mut);font-weight:500}
+.pj-ctl{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.pj-ctl h2{font:800 28px/1 var(--pc);text-transform:uppercase;margin:0}
+.pj-seg{display:inline-flex;background:var(--surf);border:1px solid var(--line);border-radius:99px;padding:3px}
+.pj-seg button{border:0;background:none;padding:8px 16px;border-radius:99px;font:700 14px "Sofia Sans",sans-serif;color:var(--mut);cursor:pointer}
+.pj-seg button[aria-pressed=true]{background:var(--ink);color:#111}
+.pj-leg{display:flex;gap:16px;font-size:12px;color:var(--mut);flex-wrap:wrap;margin:0 0 10px}
+.pj-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.pj-tab{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.pj-row{display:grid;grid-template-columns:40px 30px minmax(150px,1.3fr) 76px 44px minmax(180px,1.6fr) 62px 20px;align-items:center;gap:12px;padding:10px 16px;border:0;border-top:1px solid var(--line);width:100%;background:none;text-align:left;color:var(--ink);font:16px/1.5 "Sofia Sans",sans-serif;cursor:pointer}
+.pj-row.pj-h{border-top:0;font:700 11px "Sofia Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--pd);background:var(--surf);padding-block:9px;cursor:default}
+.pj-h .pj-r{text-align:right}.pj-h .pj-mv{font:inherit}
+button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
+.pj-pos{font:900 26px/1 var(--pc);text-align:center}
+.pj-pos.pj-g{color:var(--pg)}.pj-pos.pj-s{color:var(--pb)}.pj-pos.pj-z{color:var(--pz)}
+.pj-esc{width:30px;height:30px;object-fit:contain}
+.pj-nm{font-weight:700;font-size:16px;display:flex;flex-direction:column;line-height:1.15}
+.pj-nm small{font-weight:500;color:var(--mut);font-size:12px;margin-top:2px}
+.pj-pts{font:900 26px/1 var(--pc)}
+.pj-pts small{display:block;font:500 11px "Sofia Sans",sans-serif;color:var(--pd);margin-top:2px}
+.pj-mv{font:800 15px var(--pc);text-align:center}
+.pj-up{color:var(--pg)}.pj-dn{color:#ff5c7a}.pj-eq{color:var(--pd)}
+.pj-bar{display:flex;height:10px;border-radius:99px;overflow:hidden;background:#222227;gap:2px}
+.pj-bar i{display:block;height:100%}
+.pj-bar .pj-g{background:var(--pg)}.pj-bar .pj-s{background:var(--pb)}.pj-bar .pj-m{background:#3a3a42}.pj-bar .pj-z{background:var(--pz)}
+.pj-sl{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:5px;white-space:nowrap}
+.pj-sl em{font-style:normal}.pj-sl .pj-gz{color:var(--pg)}.pj-sl .pj-zz{color:#ff5c7a}
+.pj-tit{text-align:right;font:800 20px/1 var(--pc)}
+.pj-tit.pj-o{color:var(--pd);font-weight:700;font-size:16px}
+.pj-chev{color:var(--pd);transition:transform .2s;font-size:18px}
+.pj-row[aria-expanded=true] .pj-chev{transform:rotate(90deg);color:var(--ink)}
+.pj-zona{padding:5px 16px;font:700 11px "Sofia Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;border-top:1px solid var(--line);background:#101013;display:flex;align-items:center;gap:8px;color:var(--c)}
+.pj-zona::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--c)}
+.pj-det{border-top:1px solid var(--line);background:#0f0f12;padding:20px 20px 22px;display:grid;grid-template-columns:1.1fr 1fr;gap:26px}
+.pj-det[hidden]{display:none}
+.pj-hd{display:flex;align-items:center;gap:16px;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.pj-big{flex:none;font:900 58px/.85 var(--pc)}
+.pj-big small{display:block;font:700 13px var(--pc);letter-spacing:.08em;color:var(--mut);text-transform:uppercase;margin-top:6px}
+.pj-mt{font:800 21px/1.1 var(--pc);text-transform:uppercase}
+.pj-sm{font-size:13px;color:var(--mut);margin-top:5px}
+.pj-blk h3{font:800 14px var(--pc);letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:20px 0 10px}
+.pj-por{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pj-por li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start;font-size:15px;line-height:1.4}
+.pj-por li span{color:#e6e6ea}
+.pj-por i{font-style:normal;font:800 12px/22px var(--pc);text-align:center;border-radius:6px;height:22px}
+.pj-por .pj-tbase i,.pj-por .pj-teq i{background:#232328;color:var(--mut)}.pj-por .pj-tup i{background:#3ccf7e26;color:var(--pg)}.pj-por .pj-tdn i{background:#e4163f2e;color:#ff5c7a}
+.pj-hist{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;align-items:end;height:76px}
+.pj-hist i{display:block;border-radius:3px 3px 0 0;background:#3a3a42;min-height:2px}
+.pj-hist i.pj-g{background:var(--pg)}.pj-hist i.pj-s{background:var(--pb)}.pj-hist i.pj-z{background:var(--pz)}
+.pj-hx{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;font-size:10px;color:var(--pd);text-align:center;margin-top:4px}
+.pj-vz{color:var(--mut);font-size:14px;margin:0 0 10px}
+.pj-lei,.pj-fora{margin-top:14px;font-size:13px;color:var(--mut)}
+.pj-lei summary,.pj-fora summary{cursor:pointer;font-weight:700;color:#cfcfd4}
+.pj-lei p{margin:8px 0 0;font-size:14px;color:#cfcfd4}
+.pj-fora ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.pj-fora li{background:var(--surf);border:1px solid var(--line);border-radius:99px;padding:3px 10px;font-size:12px}
+.pj-p{background:var(--surf);border:1px solid var(--line);border-radius:12px;margin-bottom:6px}
+.pj-p summary{list-style:none;display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:8px 12px;cursor:pointer}
+.pj-p summary::-webkit-details-marker{display:none}
+.pj-p[open]{border-color:#3a3a42}
+.pj-pn{font-weight:700;font-size:15px;line-height:1.2}
+.pj-pn small{display:block;font-weight:500;color:var(--mut);font-size:12.5px;margin-top:3px}
+.pj-pn small b{color:var(--pa);font-weight:700}
+.pj-im{text-align:right;font:800 19px/1 var(--pc)}
+.pj-im small{display:block;font:500 11px "Sofia Sans",sans-serif;color:var(--pd);margin-top:3px}
+.pj-bd{padding:0 14px 12px 64px;font-size:13.5px;color:#d6d6dc;display:flex;flex-direction:column;gap:6px}
+.pj-bd a{color:var(--mut)}
+.pj-bd .pj-q{border-left:2px solid var(--pa);padding-left:8px}
+.pj-p img,.pj-p .pj-ini{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 22%;background:#26262b;display:grid;place-items:center;font:800 14px var(--pc);color:var(--mut)}
+.pj-chip{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-radius:99px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+.pj-c3{background:#3ccf7e26;color:var(--pg)}.pj-c2{background:#e4163f2e;color:#ff7a92}.pj-c1{background:#ffc23d26;color:var(--pa)}.pj-c0{background:#9a9a9a26;color:#cfcfd4}
+.pj-met{margin:30px 0 0;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.pj-met summary{cursor:pointer;padding:16px 20px;font:800 22px var(--pc);text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.pj-met summary::-webkit-details-marker{display:none}
+.pj-met summary::after{content:"+";color:var(--mut);font-size:26px}
+.pj-met[open] summary::after{content:"–"}
+.pj-met ul{margin:0;padding:0 20px 18px 38px;color:var(--mut);font-size:14px}
+.pj-met li{margin-bottom:6px}.pj-met li b{color:var(--ink)}
+.pj-load{padding:40px 0;color:var(--mut)}
+@media (max-width:860px){.pj-pano{grid-template-columns:1fr}.pj-det{grid-template-columns:1fr}}
+@media (max-width:640px){
+  .pj-row{grid-template-columns:26px 24px 1fr 38px minmax(84px,1fr) 36px;gap:8px;padding:10px}
+  .pj-row .pj-mv,.pj-row .pj-chev{display:none}
+  .pj-pos{font-size:20px}.pj-esc{width:24px;height:24px}
+  .pj-nm{font-size:14px}
+  .pj-pts{font-size:21px}.pj-pts small{display:none}
+  .pj-sl{font-size:11px}.pj-sl em{display:none}
+  .pj-tit{font-size:16px}
+  .pj-zona{padding-inline:10px}
+  .pj-det{padding:14px 12px}
+  .pj-big{font-size:46px}
+  .pj-bd{padding-left:14px}
+}
 </style>
 </head>
 <body>
@@ -1142,7 +1249,7 @@ select.aberto{border-color:var(--ink)}
 <footer class="foot">
   <div class="wrap">
     <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p></div>
-    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="projecao/">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="privacidade.html">Política de Privacidade</a></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="privacidade.html">Política de Privacidade</a></div>
     <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
   </div>
 </footer>
@@ -1625,8 +1732,9 @@ function escHtml(id){
 const drawEsc=()=>{const b=$('#esc');if(b)b.innerHTML=escHtml(b.dataset.club)};
 const tblRow=(r,i)=>`<tr class="${S.fav===r.id?'me':''}"><td class="ps" style="--z:${zone(i)}">${i+1}</td><td class="cl"><a class="tm" href="#clube-${r.id}">${crest(CM[r.id],28)}${nm(CM[r.id])}${orgTag(CM[r.id])}</a></td><td><b>${r.p}</b></td><td>${r.j}</td><td>${r.v}</td><td>${r.e}</td><td>${r.d}</td><td>${r.gp}</td><td>${r.gc}</td><td>${r.sg>0?'+':''}${r.sg}</td></tr>`;
 const thead=`<thead><tr><th style="text-align:center">#</th><th>Clube</th><th>P</th><th>J</th><th>V</th><th>E</th><th>D</th><th>GP</th><th>GC</th><th>SG</th></tr></thead>`;
+const tabStabs=k=>`<nav class="stabs" aria-label="Tabela">${[['tabela','Classificação'],['simulador','Simulador'],['projecao','Projeção']].map(([h,l])=>`<a href="#${h}"${k===h?' aria-current="page"':''}>${l}</a>`).join('')}</nav>`;
 function vTabela(sim){
-  const head=`<section class="ph"><div class="wrap"><span class="lbl">Série A 2027 · ${ROn?plural(ROn,'jogo encerrado','jogos encerrados'):'pré-temporada'}</span><h1>${sim?'Simulador do Brasileirão 2027':'Classificação 2027'}</h1><p class="lede">${sim?'Chute os placares das 38 rodadas, em turno e returno, e veja a classificação mudar na hora. Seus palpites ficam salvos neste navegador.':ROn?'Calculada com os resultados oficiais. Cada jogo encerrado entra sozinho na conta. Use o simulador para chutar os que faltam.':'A temporada 2027 ainda não começou: os 20 clubes partem do zero. Quando a bola rolar, cada resultado entra aqui sozinho. Use o simulador para chutar as 38 rodadas.'}</p><nav class="stabs" aria-label="Tabela"><a href="#tabela"${sim?'':' aria-current="page"'}>Classificação</a><a href="#simulador"${sim?' aria-current="page"':''}>Simulador</a><a href="projecao/">Projeção</a></nav></div></section>`;
+  const head=`<section class="ph"><div class="wrap"><span class="lbl">Série A 2027 · ${ROn?plural(ROn,'jogo encerrado','jogos encerrados'):'pré-temporada'}</span><h1>${sim?'Simulador do Brasileirão 2027':'Classificação 2027'}</h1><p class="lede">${sim?'Chute os placares das 38 rodadas, em turno e returno, e veja a classificação mudar na hora. Seus palpites ficam salvos neste navegador.':ROn?'Calculada com os resultados oficiais. Cada jogo encerrado entra sozinho na conta. Use o simulador para chutar os que faltam.':'A temporada 2027 ainda não começou: os 20 clubes partem do zero. Quando a bola rolar, cada resultado entra aqui sozinho. Use o simulador para chutar as 38 rodadas.'}</p>${tabStabs(sim?'simulador':'tabela')}</div></section>`;
   if(!sim)return head+`<div class="wrap sec"><div class="scroll"><table class="tbl">${thead}<tbody>${standings(RO).map(tblRow).join('')}</tbody></table></div>${zleg}<p class="note">${ROn?`Último resultado incluído em ${ROd}. Placares: ESPN. `:''}Faixas de classificação de exemplo. Em caso de empate em tudo, a ordem é alfabética.</p></div>`;
   if(!(S.rd>=1&&S.rd<=RD)||rdGames(S.rd).every(f=>RO[f.k]))S.rd=firstOpen();
   return head+`<div class="wrap">${AVISO}</div><div class="wrap sim"><div class="simt"><h3>Classificação simulada</h3><div class="scroll"><table class="tbl">${thead}<tbody id="tb"></tbody></table></div>${zleg}</div><div class="fxw" id="fxp">${fxPanel()}</div></div>`;
@@ -2463,6 +2571,121 @@ function head(v,club){
   if(S.fav){b.className='mybtn';b.innerHTML=`${crest(CM[S.fav],30)}<span>Meu time</span>`;b.dataset.go='clube-'+S.fav;delete b.dataset.pick}else{b.className='mybtn pick';b.innerHTML='<span>Escolher meu time</span>';b.dataset.pick='';delete b.dataset.go}
   document.querySelectorAll('[data-v]').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
 }
+/* ---------- Projeção 2027 (aba da Tabela): dados em projecao/dados.js, gerados pela rodada do Radar ---------- */
+const PJ={modo:'M',aberto:new Set(),pedido:false};
+const pjE=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pjNb=x=>String(x).replace('.',',');
+const pjPct=x=>x>=99.95?'100%':x<0.05?'0%':(x<1?pjNb(x.toFixed(1)):Math.round(x))+'%';
+const pjData=ms=>new Date(ms).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+const pjOrigem=t=>t.h26.liga==='B'?(t.h26.pos===1?'Campeão da Série B':t.h26.pos===2?'Vice da Série B':'Subiu nos playoffs da B'):t.h26.pos===1?'Campeão de 2026':t.h26.pos+'º em 2026';
+// Foto que não carrega vira as iniciais (sem evento escrito no HTML, que a trava de segurança bloqueia)
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.dataset.pjini!=null){const sp=document.createElement('span');sp.className='pj-ini';sp.textContent=i.dataset.pjini;i.replaceWith(sp)}},true);
+function pjPessoa(x){
+  const ini=x.p.split(' ').map(w=>w[0]).slice(0,2).join(''),ent=x.lado==='in',c=x.cond||{};
+  const im=Math.abs(x.imp)<0.05?'0':(x.imp>0?'+':'')+pjNb(x.imp.toFixed(1));
+  return `<details class="pj-p"><summary><img src="fotos/${pjE(x.k)}.jpg" alt="" loading="lazy" data-pjini="${pjE(ini)}">
+  <div class="pj-pn">${pjE(x.p)}<span class="pj-chip pj-c${x.st}">${pjE(x.stN)}</span>
+   <small>${ent?'Chega de '+pjE(x.frN):'Sai para '+pjE(x.toN)} · <b>${pjE(x.valT)}</b>${x.curto?' · '+pjE(x.curto):''}</small></div>
+  <div class="pj-im"><span class="${Math.abs(x.imp)<0.05?'pj-eq':x.imp>0?'pj-up':'pj-dn'}">${im}</span><small>${x.st===3?'assinado':x.cf+'% confiança'}</small></div></summary>
+  <div class="pj-bd"><div>${pjE(x.cmp)}</div>
+   ${c.t?`<div><b>Rendimento ${Math.round(c.f*100)}%:</b> ${pjE(c.t)}.</div>`:''}
+   ${c.imprensa?`<div class="pj-q">Imprensa${c.imprensa.f!==1?` (${c.imprensa.f>1?'+':'−'}${Math.round(Math.abs(c.imprensa.f-1)*100)}%)`:''}: ${pjE(c.imprensa.t)}. ${c.imprensa.l.map(([n,u])=>`<a href="${pjE(u)}" target="_blank" rel="noopener">${pjE(n)}</a>`).join(' · ')}</div>`:''}
+   <div style="color:var(--mut)">${pjE(x.fato)} <a href="${pjE(x.url)}" target="_blank" rel="noopener">${pjE(x.fonte)}</a></div></div></details>`;
+}
+function pjDetalhe(P,t){
+  const m=PJ.modo,S=t[m],r=t.r,maxD=Math.max(...S.dist);
+  const bars=S.dist.map((v,i)=>`<i class="${i<6?'pj-g':i<12?'pj-s':i>=16?'pj-z':''}" style="height:${Math.max(2,v/maxD*100)}%" title="${i+1}º: ${pjPct(v)}"></i>`).join('');
+  const todos=[...t.in.map(x=>({...x,lado:'in'})),...t.out.map(x=>({...x,lado:'out'}))];
+  const contam=todos.filter(x=>x.conta).sort((a,b)=>Math.abs(b.imp)-Math.abs(a.imp)||b.st-a.st);
+  const fora=todos.filter(x=>!x.conta&&x.pr>=15);
+  const ic={base:'•',up:'▲',dn:'▼',eq:'='};
+  const outro=m==='M'?`Sem o mercado: ${t.A.pos}º, ${t.A.pts} pts`:`Com o mercado: ${t.M.pos}º, ${t.M.pts} pts`;
+  return `<div class="pj-det" id="pjd-${t.id}" ${PJ.aberto.has(t.id)?'':'hidden'}>
+   <div class="pj-blk">
+    <div class="pj-hd"><div class="pj-big">${S.pos}º<small>${S.pts} pts</small></div><div><div class="pj-mt">${pjE(m==='M'?r.meta:'Elenco de 2026, sem mercado')}</div><div class="pj-sm">${outro} · fica entre ${S.faixa[0]}º e ${S.faixa[1]}º em 8 de cada 10</div></div></div>
+    <h3>Por quê</h3>
+    <ul class="pj-por">${r.mot.map(x=>`<li class="pj-t${x.tom}"><i>${ic[x.tom]}</i><span>${pjE(x.t)}</span></li>`).join('')}</ul>
+    <h3>Onde termina em ${P.sims.toLocaleString('pt-BR')} campeonatos</h3>
+    <div class="pj-hist">${bars}</div><div class="pj-hx">${S.dist.map((_,i)=>`<span>${i+1}</span>`).join('')}</div>
+    <details class="pj-lei"><summary>Ler a análise completa</summary><p>${pjE(t.txt)}</p></details>
+   </div>
+   <div class="pj-blk">
+    <h3 style="margin-top:0">Mercado que entra na conta (${contam.length})</h3>
+    ${contam.length?contam.map(pjPessoa).join(''):'<p class="pj-vz">Nada assinado ou quase fechado ainda.</p>'}
+    ${fora.length?`<details class="pj-fora"><summary>Em conversa, fora da conta (${fora.length})</summary><ul>${fora.map(x=>`<li>${x.lado==='in'?'↘':'↗'} ${pjE(x.p)} · ${pjE(x.stN.toLowerCase())}</li>`).join('')}</ul></details>`:''}
+   </div>
+  </div>`;
+}
+function pjLinha(P,t){
+  const m=PJ.modo,S=t[m],O=t[m==='M'?'A':'M'],dv=O.pos-S.pos;
+  const cls=S.pos<=6?'pj-g':S.pos<=12?'pj-s':S.pos>=17?'pj-z':'';
+  const mv=m==='M'?(dv>0?`<span class="pj-up">▲${dv}</span>`:dv<0?`<span class="pj-dn">▼${-dv}</span>`:'<span class="pj-eq">–</span>'):'';
+  const meio=Math.max(0,100-S.g6-S.sul-S.z4);
+  return `<button class="pj-row" aria-expanded="${PJ.aberto.has(t.id)}" aria-controls="pjd-${t.id}" data-pjid="${t.id}">
+   <span class="pj-pos ${cls}">${S.pos}</span><img class="pj-esc" src="escudos/${t.id}.png" alt="">
+   <span class="pj-nm">${pjE(t.n)}<small>${pjOrigem(t)}</small></span>
+   <span class="pj-pts pj-n">${S.pts}<small>${S.ptsF[0]} a ${S.ptsF[1]}</small></span>
+   <span class="pj-mv">${mv}</span>
+   <span><span class="pj-bar" title="G-6 ${pjPct(S.g6)} · 7º a 12º ${pjPct(S.sul)} · 13º a 16º ${pjPct(meio)} · Z-4 ${pjPct(S.z4)}"><i class="pj-g" style="flex:${S.g6}"></i><i class="pj-s" style="flex:${S.sul}"></i><i class="pj-m" style="flex:${meio}"></i><i class="pj-z" style="flex:${S.z4}"></i></span>
+    <span class="pj-sl pj-n"><span class="pj-gz"><em>G-6 </em>${pjPct(S.g6)}</span><span class="pj-zz"><em>Z-4 </em>${pjPct(S.z4)}</span></span></span>
+   <span class="pj-tit pj-n ${S.tit<1?'pj-o':''}">${pjPct(S.tit)}</span>
+   <span class="pj-chev">›</span></button>${pjDetalhe(P,t)}`;
+}
+function pjCorpo(){
+  const P=window.PROJ;
+  if(!P){
+    if(!PJ.pedido){PJ.pedido=true;const s=document.createElement('script');s.src='projecao/dados.js';s.onload=()=>{const b=$('#pjb');if(b)b.innerHTML=pjCorpo()};s.onerror=()=>{PJ.pedido=false;const b=$('#pjb');if(b)b.innerHTML='<p class="pj-load">Não foi possível carregar a projeção agora. Tente de novo em instantes.</p>'};document.head.appendChild(s)}
+    return '<p class="pj-load">Carregando a projeção…</p>';
+  }
+  const T=P.times,m=PJ.modo;
+  const lista=T.slice().sort((a,b)=>a[m].pos-b[m].pos);
+  const tit=T.slice().sort((a,b)=>b[m].tit-a[m].tit).slice(0,3);
+  const z4=T.slice().sort((a,b)=>b[m].z4-a[m].z4).slice(0,3);
+  const ganhou=T.slice().sort((a,b)=>b.d-a.d).slice(0,2),perdeu=T.slice().sort((a,b)=>a.d-b.d)[0];
+  const pl=(t,v,sub,cl='')=>`<div class="pj-pl"><img src="escudos/${t.id}.png" alt=""><div><span>${pjE(t.n)}</span>${sub?`<small>${sub}</small>`:''}</div><b class="pj-n ${cl}">${v}</b></div>`;
+  const zona=(cor,txt)=>`<div class="pj-zona" style="--c:${cor}">${txt}</div>`;
+  const linhas=[];
+  lista.forEach((t,i)=>{
+    if(i===0)linhas.push(zona('var(--pg)','Libertadores · 1º ao 6º'));
+    if(i===6)linhas.push(zona('var(--pb)','Sul-Americana · 7º ao 12º'));
+    if(i===12)linhas.push(zona('var(--mut)','Meio de tabela · 13º ao 16º'));
+    if(i===16)linhas.push(zona('var(--pz)','Rebaixamento · 17º ao 20º'));
+    linhas.push(pjLinha(P,t));
+  });
+  return `<section class="pj-pano">
+   <div class="pj-pc" style="--c:var(--pa)"><h2>Briga pelo título</h2>${tit.map(t=>pl(t,pjPct(t[m].tit),`${t[m].pts} pontos`)).join('')}</div>
+   <div class="pj-pc" style="--c:var(--pg)"><h2>Mercado que mais muda</h2>${ganhou.map(t=>pl(t,'+'+pjNb(t.d.toFixed(1)),`${t.A.pos}º → ${t.M.pos}º com o mercado`,'pj-up')).join('')}${pl(perdeu,pjNb(perdeu.d.toFixed(1)),`${perdeu.A.pos}º → ${perdeu.M.pos}º com o mercado`,'pj-dn')}</div>
+   <div class="pj-pc" style="--c:var(--pz)"><h2>Risco de rebaixamento</h2>${z4.map(t=>pl(t,pjPct(t[m].z4),`${t[m].pts} pontos`)).join('')}</div>
+  </section>
+  <div class="pj-ctl"><h2>Classificação projetada</h2>
+   <div class="pj-seg" role="group" aria-label="Cenário">
+    <button data-pjm="M" aria-pressed="${m==='M'}">Com o mercado</button>
+    <button data-pjm="A" aria-pressed="${m==='A'}">Sem o mercado</button>
+   </div></div>
+  <div class="pj-leg"><span><i style="background:var(--pg)"></i>G-6</span><span><i style="background:var(--pb)"></i>7º a 12º</span><span><i style="background:#3a3a42"></i>13º a 16º</span><span><i style="background:var(--pz)"></i>Z-4</span><span>Toque num time para ver o porquê</span></div>
+  <div class="pj-tab">
+   <div class="pj-row pj-h"><span>#</span><span></span><span>Time</span><span>Pontos</span><span class="pj-mv">${m==='M'?'Mercado':''}</span><span>Onde termina</span><span class="pj-r">Título</span><span class="pj-chev"></span></div>
+   ${linhas.join('')}
+  </div>
+  <p class="pj-meta"><span><b>${P.sims.toLocaleString('pt-BR')}</b>campeonatos simulados</span><span><b>${P.negocios}</b>negociações lidas</span>${P.dadosDe?`<span>Mercado lido em ${pjData(P.dadosDe)}</span>`:''}</p>
+  <details class="pj-met"><summary>Como a conta é feita</summary><ul>
+   <li><b>Ponto de partida:</b> metade campanha, metade elenco. A campanha é a classificação final da Série A 2026: cada time vale metade pelos pontos e metade pelos pontos que o saldo de gols indica, porque o saldo prevê melhor o ano seguinte, e a conta guarda 70% da distância para a média, porque um ano só tem sorte e azar. O elenco é a força dos titulares de 2026 de cada clube, pela nota de cada jogador. Assim, um time grande que foi mal num ano não fica igual a um time pequeno que foi bem.</li>
+   <li><b>Quem subiu:</b> Novorizontino, Juventude, Vila Nova e Fortaleza entram pela campanha na Série B, convertida para a Série A: 66 pontos na B valem cerca de 43 na A, e cada ponto a mais vale meio ponto.</li>
+   <li><b>Qualidade de cada jogador:</b> valor de mercado no Transfermarkt (temporada 2026), corrigido pela idade, porque o valor cai com a idade mesmo quando o jogador ainda rende e sobe em jovens pela promessa.</li>
+   <li><b>Rendimento, além do valor:</b> a nota também leva em conta quanto o jogador jogou em 2026 (quem passou de 3 mil minutos vale inteiro; quem quase não jogou cai até 70%), se está lesionado agora (lesão grave recente derruba a nota pela metade do ano que vai perder) e se vem de lesões (40 dias ou mais fora no último ano tiram de 5% a 15%). Para quem ataca (centroavantes, pontas e meias ofensivos), conta também a produção: gols e assistências por jogo em 2026, comparados com a média da posição na Série A, com o mesmo peso do valor de mercado; quem jogou pouco é puxado para a média. Para os jogadores das negociações, entra também o que a imprensa publicou, elogio ou crítica, de 5% a 10%, sempre com o link da matéria. Minutos, gols, assistências e lesões são do Transfermarkt.</li>
+   <li><b>Mercado, posição por posição:</b> o time titular de cada clube num 4-3-3 é quem mais jogou em 2026 em cada posição, o time de verdade, e não o mais caro. Um reforço só entra no time se render mais que o titular mais fraco da posição; se render menos, vira reserva e muda pouco. Quando sai um titular, a vaga fica com quem jogou mais depois dele, ou com o reforço que chegou para a posição.</li>
+   <li><b>Quais negócios entram:</b> só o que já foi assinado ou está quase fechado, com 85% ou mais de confiança no Radar. Sondagem e negociação em aberto aparecem no painel do clube, mas ficam fora da conta até fechar.</li>
+   <li><b>Jogos:</b> cada uma das 380 partidas da tabela oficial é sorteada, time contra time, com gols pela diferença de força e pelo mando de campo. Desempate por pontos, vitórias e saldo de gols.</li>
+   <li><b>Limites:</b> é uma projeção estatística, não uma certeza. Lesões que ainda vão acontecer, troca de técnico e reforços que ainda não apareceram no noticiário ficam de fora. A conta é refeita a cada rodada do Radar.</li>
+  </ul></details>`;
+}
+function vProjecao(){
+  return `<section class="ph"><div class="wrap"><span class="lbl">Série A 2027 · projeção</span><h1>Como cada time termina</h1><p class="lede">O campeonato inteiro jogado 20 mil vezes, time contra time, pela tabela oficial. A base é a campanha de 2026 somada à força de cada elenco; em cima disso, entra só o mercado que já fechou ou está perto de fechar.</p>${tabStabs('projecao')}</div></section><div class="wrap pjx" id="pjb">${pjCorpo()}</div>`;
+}
+document.addEventListener('click',e=>{
+  const m=e.target.closest('[data-pjm]');if(m){PJ.modo=m.dataset.pjm;const b=$('#pjb');if(b)b.innerHTML=pjCorpo();return}
+  const r=e.target.closest('button.pj-row[data-pjid]');if(r){const id=r.dataset.pjid;PJ.aberto.has(id)?PJ.aberto.delete(id):PJ.aberto.add(id);const d=document.getElementById('pjd-'+id);if(d)d.hidden=!PJ.aberto.has(id);r.setAttribute('aria-expanded',PJ.aberto.has(id))}
+});
 function route(){
   const h=location.hash.slice(1),p=h.split('-');let v='inicio',html,club='';
   if(p[0]==='noticia'){v='mercado';html=vNoticia(+p[1])}
@@ -2471,6 +2694,7 @@ function route(){
   else if(h==='clubes'){v='clubes';html=vClubes()}
   else if(h==='tabela'){v='tabela';html=vTabela(false)}
   else if(h==='simulador'){v='simulador';html=vTabela(true)}
+  else if(h==='projecao'){v='tabela';html=vProjecao()}
   else if(h==='jogo'){v='jogo';html=vJogo()}
   else if(h==='diretor'){v='jogo';html=vDiretor()}
   else if(h==='conta'){v='conta';html=vConta()}

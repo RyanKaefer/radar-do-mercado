@@ -34,7 +34,7 @@ jobs:
         run: |
           mkdir _site
           cp -r index.html privacidade.html dados fotos escudos marca marca-brasileirao _site/
-          mkdir _site/projecao && cp projecao/index.html projecao/dados.js _site/projecao/
+          mkdir _site/projecao && cp projecao/dados.js _site/projecao/
           touch _site/.nojekyll
       - name: Ligar a trava de segurança das páginas
         run: node ferramentas/teste-seguranca.mjs && node ferramentas/csp.mjs _site
