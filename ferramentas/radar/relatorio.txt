@@ -1,10 +1,11 @@
-Rodada de 22/12/2026, 03:05:15
+Rodada de 22/12/2026, 04:05:18
 
-Coleta: 61 de 61 feeds responderam, 2242 itens.
+Coleta: 61 de 61 feeds responderam, 2224 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 1 manchetes de mercado em fonte confiável. Fora: 714 antigas, 1516 já vistas, 8 de fonte não confiável, 2 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 717 antigas, 1489 já vistas, 6 de fonte não confiável, 6 sem relação com negociação.
++ ATUALIZA  Martinelli → Palmeiras [sondagem] ge: "Em meio ao interesse do Palmeiras, Fluminense prioriza a permanência de Martinelli"
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): diariodegoias.com.br (1), msn.com (1), explosaotricolor.com.br (1), metro1.com.br (1), saopaulo.blog (1), ogol.com.br (1), comunhao.com.br (1), tufutbolero.com (1)
+Fontes fora da lista de confiáveis (ignoradas): msn.com (1), diario.dopovo.com.br (1), sports.sbt.com.br (1), atlaspublico.com.br (1), onefootball.com (1), m.dongqiudi.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
