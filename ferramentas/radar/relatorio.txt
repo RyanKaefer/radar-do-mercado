@@ -1,19 +1,20 @@
-Rodada de 21/12/2026, 21:05:19
+Rodada de 21/12/2026, 22:05:18
 
-Coleta: 61 de 61 feeds responderam, 2253 itens.
+Coleta: 61 de 61 feeds responderam, 2261 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 713 antigas, 1476 já vistas, 29 de fonte não confiável, 13 sem relação com negociação.
+Filtro: 11 manchetes de mercado em fonte confiável. Fora: 708 antigas, 1503 já vistas, 19 de fonte não confiável, 6 sem relação com negociação.
++ ATUALIZA  Yuri Alberto → Flamengo [negociação] Terra: "Flamengo hoje: custo superior a R$ 3 milhões mensais por Yuri Alberto, troca de Luiz Araújo por Pedro Gabriel, proposta por Tagliafico, futuro de Gonzalo Plata, críticas de Landim a Bap e dois possíveis jogos em Brasília"
+· a manchete fala em troca por Lucas Rodrigues, mas não achei o outro jogador em fonte confiável.
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Thiago Silva: Fluminense → Santos: só br.bolavip.com noticiou; espero uma segunda fonte.
-  foto de Wagner Leonardo: foto em campo, legenda cita o jogador, https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2026/02/arbitro-acertou-na-expulsao-de-wagner-leonardo-no-jogo-do-gremio-contra-o-sao-paulo-veja-a-analise-cmlit5ha301g30150mvg8lede.html
-★ NOVA      Wagner Leonardo: Grêmio → Bahia [acerto] 3 fontes: "Bahia está próximo de fechar contratação de Wagner Leonardo"
 
 5 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) bahia.ba: "Ex-ídolo do Vitória está em negociação com o Bahia para 2027"
+   (assunto de técnico, dirigente ou fora de campo) ge: "Presidente eleito do Corinthians quer venda de naming rights da Arena por mais de R$ 1 bilhão"
+   (não identifiquei o jogador) Rádio Itatiaia: "Novorizontino contrata ex-volante do Cruzeiro para disputa inédita da Série A do Brasileiro"
+   (não identifiquei o jogador) Meu Timão: "Presidente eleito do Corinthians confirma reunião com a Hypera Pharma e a oferta de R$ 680 milhões"
    (não identifiquei o jogador) Terra: "Atlético-MG acerta contratação vinda do Bahia"
-   (não identifiquei o jogador) Futebol Baiano: "Além do São Paulo, volante do Vitória entra na mira de clube da MLS"
-   (jogador já tem essa negociação no site (manchete não bateu com ela)) Terra: "Grêmio encaminha contratação de substituto de Carlos Vinícius"
-   (não identifiquei o jogador) Terra: "Especulado no Fluminense, Yuri Alberto define prioridade para sua carreira"
+   (não identifiquei o jogador) GZH: "Grêmio negocia saída de zagueiro para adversário da Série A"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), tmc.com.br (2), tufutbolero.com (2), diariodegoias.com.br (2), agorarn.com.br (1), zonamista.com.br (1), bnews.com.br (1), diario.dopovo.com.br (1), portaldogremista.com.br (1), mthoje.com.br (1), gremionews.com.br (1), abcdoabc.com.br (1), gazetaweb.com (1), jornalmassa.com.br (1), galaticosonline.com (1), portalhortolandia.com.br (1), bahianoticias.com.br (1), jornalopiniao.net (1), avantemeutricolor.com.br (1), seliguebahia.com.br (1), bandnewsfmcuritiba.com (1), folha.qconcursos.com (1), dm.com.br (1), agendadopoder.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (2), gazetaweb.com (1), alojuca.com.br (1), gpsbrasilia.com.br (1), msn.com (1), diario.dopovo.com.br (1), abcdoabc.com.br (1), netflu.com.br (1), esporte.ig.com.br (1), ofutebolero.com.br (1), jornalmassa.com.br (1), jcce.com.br (1), tmc.com.br (1), spfc.net (1), tufutbolero.com (1), deolhonacidade.net (1), maisregiao.com.br (1), tribunadosertao.com.br (1)
 
-Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
