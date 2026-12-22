@@ -67,13 +67,11 @@ button{font:inherit;color:inherit}
 .pf figcaption{position:absolute;right:14px;bottom:12px;z-index:1;max-width:62%;text-align:right;font-size:11px;line-height:1.3;color:#ffffffb3}
 .pf figcaption a,.fphoto a,.credits a{color:inherit}
 .swr{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:4px 0 16px}
-.swh{display:flex;align-items:center;gap:10px;margin:0;font:900 28px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
-.swh i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-style:normal}
-.swh i svg{width:16px;height:16px}
-.swh i.in{background:#1fb15a24;color:#3ad27a}
-.swh i.out{background:#e0303a24;color:#ff5b63}
-.swh i.out svg{transform:rotate(-45deg)}
-.swh i.in svg{transform:rotate(45deg)}
+.swh{display:flex;align-items:center;gap:12px;margin:0;font:900 28px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.dir{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:12px;color:#fff;font-style:normal;background:linear-gradient(145deg,var(--d1),var(--d2));box-shadow:inset 0 1px 0 #ffffff40,inset 0 0 0 1px #ffffff1a,0 8px 22px -8px var(--d1)}
+.dir svg{width:20px;height:20px}
+.dir.in{--d1:#22c46a;--d2:#0b6b36}.dir.out{--d1:#ff4655;--d2:#8f0f1c}
+.swc{display:inline-grid;place-items:center;height:24px;padding:0 9px;border-radius:999px;background:var(--surf);border:1px solid var(--line);color:var(--mut);font:800 14px/1 "Sofia Sans Extra Condensed",sans-serif;letter-spacing:.03em}
 .swr a{color:var(--mut);font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;text-decoration:none;white-space:nowrap}
 .swr a:hover{color:var(--ink)}
 .pgrid+.swr{margin-top:40px}
@@ -85,7 +83,7 @@ button{font:inherit;color:inherit}
 .pcard:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hc) 70%,#fff),0 22px 44px -22px var(--hc)}
 .pcard:hover>img{transform:scale(1.05)}
 .pnp{position:absolute;inset:0 0 30%;z-index:-2;display:grid;place-items:center}
-.pst{position:absolute;left:12px;top:12px;padding:6px 9px;border-radius:8px;background:#0000008c;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pst{position:absolute;left:12px;top:12px;display:flex}
 .pov{position:absolute;left:0;right:0;bottom:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:2px 10px;padding:16px 16px 18px}
 .pnm{min-width:0}
 .pnm h3{margin:0;font:900 30px/.92 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.005em;text-shadow:0 2px 14px #0009}
@@ -98,7 +96,7 @@ button{font:inherit;color:inherit}
 .pxf .crest{flex:none}
 @media(max-width:1060px){.pnm h3{font-size:26px}.pcf{font-size:36px}}
 @media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.logo svg{height:32px}.pgrid{gap:10px}.pcard{border-radius:14px}.pov{padding:11px 11px 13px}.pnm h3{font-size:19px}.pcf i{font-size:15px}.pxf{gap:4px;font-size:11.5px}.pxf span{display:none}.pst{left:7px;top:7px;padding:3px 6px;border-radius:6px}.pst .tag{font-size:11px;gap:4px}.pst .tag::before{transform:scale(.8)}.pnm small{display:none}.pcf{font-size:26px}.pxf{margin-top:8px;padding-top:8px}.swh{font-size:23px}.swh i{width:26px;height:26px}.swr a{font-size:12px}}
+@media(max-width:600px){.logo svg{height:32px}.pgrid{gap:10px}.pcard{border-radius:14px}.pov{padding:11px 11px 13px}.pnm h3{font-size:19px}.pcf i{font-size:15px}.pxf{gap:4px;font-size:11.5px}.pxf span{display:none}.pst{left:7px;top:7px}.pst .hb{height:22px;gap:4px;padding-right:8px;font-size:11px}.pst .hb i{width:16px;height:16px}.pst .hb i svg{width:10px;height:10px}.pnm small{display:none}.pcf{font-size:26px}.pxf{margin-top:8px;padding-top:8px}.swh{font-size:23px}.dir{width:34px;height:34px;border-radius:10px}.dir svg{width:17px;height:17px}.swr a{font-size:12px}}
 .cpl{display:flex;align-items:center;gap:12px}
 .face{flex:none;display:inline-grid;place-items:center;border-radius:50%;object-fit:cover;object-position:50% 22%;background:var(--surf);border:2px solid var(--line);font:800 15px "Sofia Sans Extra Condensed",sans-serif;color:var(--mut)}
 .fphoto{margin:-4px -4px 16px}
@@ -222,8 +220,9 @@ button{font:inherit;color:inherit}
 @keyframes roll{to{transform:translateX(-50%)}}
 .sec{padding-block:48px}
 .sh{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 20px;margin-bottom:22px}
-.sh h2{display:flex;align-items:baseline;gap:12px;font-size:clamp(32px,3.6vw,42px)}
-.sh h2 .no{font-size:17px;font-weight:900;color:var(--rink)}
+.sh h2{display:flex;align-items:center;gap:16px;font-size:clamp(32px,3.6vw,42px)}
+.sh h2 .no{display:flex;flex:none;align-items:center;gap:16px;color:transparent;-webkit-text-stroke:1.6px var(--red);paint-order:stroke fill;font-weight:900;letter-spacing:.02em}
+.sh h2 .no::after{content:"";width:2px;height:.8em;border-radius:2px;background:linear-gradient(var(--red),transparent)}
 .sh p{margin:6px 0 0;color:var(--mut);font-size:15px}
 .sh .r{display:flex;align-items:center;gap:8px}
 .ib{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer;font-size:18px}
@@ -235,6 +234,69 @@ button{font:inherit;color:inherit}
 .tag{display:inline-flex;align-items:center;gap:6px;padding:0;border-radius:0;background:none;color:var(--ct);font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
 .tag::before{content:"";flex:none;width:11px;height:11px;margin-top:-2px;--o:#ffffff24;background:linear-gradient(var(--b1,var(--c)),var(--b1,var(--c))) 0 100%/3px 45% no-repeat,linear-gradient(var(--b2,var(--c)),var(--b2,var(--c))) 4px 100%/3px 72% no-repeat,linear-gradient(var(--b3,var(--c)),var(--b3,var(--c))) 8px 100%/3px 100% no-repeat}
 .tag.t1::before{--b3:var(--o)}.tag.t2::before{--b2:var(--o);--b3:var(--o)}
+.hk0{--k:#e4002b}.hk1{--k:#f2a900;--kt:#2a1c00}.hk2{--k:#2f6fdf}.hk3{--k:#14a452}
+.hb{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 11px 0 4px;border-radius:999px;background:linear-gradient(180deg,color-mix(in srgb,var(--k) 92%,#fff),color-mix(in srgb,var(--k) 82%,#000));color:var(--kt,#fff);font:900 14px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap;box-shadow:inset 0 1px 0 #ffffff4d,0 6px 16px -6px var(--k),0 0 0 1px #0000004d}
+.hb i{display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:#ffffff33;font-style:normal}
+.hb.hk1 i{background:#00000026}
+.hb i svg{width:13px;height:13px}
+.lfc{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 18px}
+.lfc button{height:34px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--mut);font:800 14px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;cursor:pointer}
+.lfc button:hover{color:var(--ink);border-color:var(--mut)}
+.lfc button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.lfc button i{display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%;background:var(--k);vertical-align:1px}
+.la{display:grid;gap:10px}
+.ra{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 18px 14px 16px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(90deg,color-mix(in srgb,var(--k) 10%,transparent),transparent 34%),var(--card);color:inherit;text-decoration:none;overflow:hidden;transition:border-color .2s,transform .2s}
+.ra::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--k);box-shadow:0 0 12px var(--k)}
+.ra:hover{border-color:color-mix(in srgb,var(--k) 55%,var(--line));transform:translateX(3px)}
+.pair{position:relative;display:flex;align-items:center;width:100px;height:52px;padding:0 8px;border-radius:12px;background:#0b0b0d;box-shadow:inset 0 0 0 1px #ffffff12}
+.pair .crest{width:32px;height:32px}
+.pair .crest:first-child{opacity:.55;filter:grayscale(.6) drop-shadow(0 2px 3px #0009)}
+.pair .crest:last-child{margin-left:auto}
+.pair svg{position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px 0 0 -9px;padding:3px;border-radius:50%;background:var(--k);color:#fff;box-shadow:0 0 0 3px #0b0b0d}
+.ra .tx b{display:block;font-size:17px;line-height:1.25}
+.ra .mt{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px;color:var(--mut);font-size:13.5px}
+.ra .via{display:inline-flex;align-items:center;gap:6px;padding:2px 9px 2px 3px;border-radius:999px;background:var(--surf);border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:12.5px}
+.ra .via i{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--vc,#555);color:#fff;font:900 10px/1 "Sofia Sans Extra Condensed",sans-serif;font-style:normal;text-transform:uppercase}
+.gauge{display:flex;align-items:center;gap:12px}
+.gauge .hb{min-width:112px}
+.cring{position:relative;width:58px;height:58px}
+.cring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.cring circle{fill:none;stroke-width:5}
+.cring .bg{stroke:var(--rt)}
+.cring .fg{stroke:var(--k);stroke-linecap:round;filter:drop-shadow(0 0 4px color-mix(in srgb,var(--k) 70%,transparent))}
+.cring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:900 21px/1 "Sofia Sans Extra Condensed",sans-serif}
+.cring b i{font-style:normal;font-size:11px;opacity:.7;margin-left:1px}
+.ca{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.ca .top{position:relative;display:flex;align-items:center;gap:14px;padding:22px 20px;background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--hc) 75%,#fff) 0%,var(--hc) 40%,color-mix(in srgb,var(--hc) 30%,#000) 100%);overflow:hidden}
+.ca .top::after{content:"";position:absolute;right:-30px;top:-30px;width:160px;height:160px;background:var(--cr) center/contain no-repeat;opacity:.14;transform:rotate(-12deg)}
+.ca .top .crest{position:relative;z-index:1;width:62px;height:62px}
+.ca .top div{position:relative;z-index:1}
+.ca .top h3{font-size:30px;font-weight:900}
+.ca .top small{display:block;margin-top:4px;color:#ffffffcc;font-size:13.5px}
+.ca .cst{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px 20px 6px}
+.ca .cst div{padding:14px;border-radius:12px;background:var(--surf);border:1px solid var(--line)}
+.ca .cst b{display:flex;align-items:center;gap:8px;font:900 36px/1 "Sofia Sans Extra Condensed",sans-serif}
+.ca .cst b svg{width:18px;height:18px}
+.ca .cst .in b svg{color:#3ad27a}.ca .cst .out b svg{color:#ff5b63}
+.ca .cst small{display:block;margin-top:6px;color:var(--mut);font-size:13px}
+.ca .split{display:flex;gap:3px;height:6px;margin:12px 20px 0;border-radius:3px;overflow:hidden}
+.ca .split i{background:#22c46a}.ca .split i+i{background:#ff4655}
+.ca .ft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:16px 20px 20px;color:var(--mut);font-size:13px}
+.wdh{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px}
+.wdh h3,.wd .wdh h3{margin:0;font-size:24px}
+.wdh small{color:var(--mut);font-size:13px}
+.mvr{display:grid;grid-template-columns:30px auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.wdh+.mvr{border-top:0}
+.mvr .ps{font:900 24px/1 "Sofia Sans Extra Condensed",sans-serif;color:transparent;-webkit-text-stroke:1.2px var(--mut)}
+.wdh+.mvr .ps{-webkit-text-stroke-color:var(--red)}
+.mvr .crest{width:30px;height:30px}
+.mvr b{font-size:15.5px}
+.mvr small{display:block;color:var(--mut);font-size:12.5px}
+.mvr .n{font:900 26px/1 "Sofia Sans Extra Condensed",sans-serif}
+.mvr .bar{grid-column:3/-1;height:5px;border-radius:3px;background:var(--rt);overflow:hidden}
+.mvr .bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,color-mix(in srgb,var(--bc) 60%,transparent),var(--bc))}
+.mvr:hover b{color:var(--rink)}
+@media(max-width:600px){.ra{grid-template-columns:auto minmax(0,1fr);gap:12px;padding:12px 14px}.ra{row-gap:8px}.pair{align-self:start;width:80px;height:46px}.pair .crest{width:26px;height:26px}.ra .tx b{font-size:16px}.gauge{grid-column:2;gap:10px}.gauge .hb{min-width:0}.cring{width:44px;height:44px}.cring b{font-size:16px}.cring b i{font-size:9px}}
 .org{display:inline-flex;align-items:center;gap:4px;padding:0;color:var(--mut);font:800 13px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap;vertical-align:middle}
 .org svg{flex:none;width:12px;height:12px}.org.up svg{color:#3ccf7d}
 .org.camp{color:#e9c46a}.org.camp svg{color:#f2b630}
@@ -1260,7 +1322,7 @@ const ago=m=>{const d=new Date(NOW-m*60000);return `em ${String(d.getUTCDate()).
 const ageTxt=r=>r.age?`, ${r.age} anos`:'';
 const credit=k=>{const c=PH[k];if(c&&/^https?:/.test(c[2]))return `Foto: ${c[0]} · <a href="${c[2]}" target="_blank" rel="noopener">${c[1]}</a>`;return c?`Foto: ${c[0]} · ${c[1]} · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[2])}" target="_blank" rel="noopener">Wikimedia Commons</a>`:''};
 const face=(r,z)=>PH[r.k]?`<img class="face" src="fotos/${r.k}.jpg" width="${z}" height="${z}" alt="" loading="lazy">`:`<span class="face nf" style="width:${z}px;height:${z}px">${ini(r.p)}</span>`;
-const pcard=r=>{const fr=cl(r.fr),to=cl(r.to);return `<a class="pcard" href="#noticia-${r.id}" style="--hc:${to.hc}" aria-label="${r.p}: ${fr.n} para ${to.n}, ${r.cf}%">${PH[r.k]?`<img src="fotos/${r.k}.jpg" alt="" loading="lazy" title="Foto: ${PH[r.k][0]}">`:`<div class="pnp">${crest(to,110)}</div>`}<span class="pst">${tag(r)}</span><div class="pov"><div class="pnm"><h3>${r.p}</h3><small>${r.pos}${ageTxt(r)}</small></div><b class="pcf">${r.cf}<i>%</i></b><div class="pxf">${crest(fr,20)}<span>${fr.n}</span>${arrow(12)}${crest(to,20)}<span>${to.n}</span></div></div></a>`};
+const pcard=r=>{const fr=cl(r.fr),to=cl(r.to);return `<a class="pcard" href="#noticia-${r.id}" style="--hc:${to.hc}" aria-label="${r.p}: ${fr.n} para ${to.n}, ${r.cf}%">${PH[r.k]?`<img src="fotos/${r.k}.jpg" alt="" loading="lazy" title="Foto: ${PH[r.k][0]}">`:`<div class="pnp">${crest(to,110)}</div>`}<span class="pst">${hb(r.tp)}</span><div class="pov"><div class="pnm"><h3>${r.p}</h3><small>${r.pos}${ageTxt(r)}</small></div><b class="pcf">${r.cf}<i>%</i></b><div class="pxf">${crest(fr,20)}<span>${fr.n}</span>${arrow(12)}${crest(to,20)}<span>${to.n}</span></div></div></a>`};
 const heroArt=(r,to)=>PH[r.k]?`<figure class="pf" style="--hc:${to.hc}">${pitch}<img class="pimg" src="fotos/${r.k}.jpg" alt="${r.p}"><span class="pbadge">${crest(to,58)}</span><figcaption>${credit(r.k)}</figcaption></figure>`:`<div class="disc" style="--hc:${to.hc}">${pitch}<img class="big crest sh" src="${hd(to)}" alt="Escudo ${to.n}"></div>`;
 const nm=c=>`<span class="nm">${c.n}</span><span class="cd">${c.s}</span>`;
 const ini=n=>n.split(' ').map(w=>w[0]).slice(0,2).join('');
@@ -1301,7 +1363,14 @@ document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse'||!e.targe
 document.addEventListener('pointerout',e=>{const w=e.target.closest&&e.target.closest('.r3');if(!w||w.contains(e.relatedTarget))return;clearTimeout(m3T);m3abre(w)});
 document.addEventListener('focusin',e=>{if(e.target.matches('.g3:focus-visible'))m3abre(e.target.parentNode,e.target)});
 document.addEventListener('focusout',e=>{const w=e.target.closest('.r3');if(w&&!w.contains(e.relatedTarget))m3abre(w)});
-const row=r=>`<a class="row" href="#noticia-${r.id}">${xfer(r,30)}<span><b>${hl(r)}</b><small>via ${J[r.src[0].j].n} · ${ago(r.m)}</small></span><span class="r t${r.tp}">${r.cf}%${tag(r)}</span></a>`;
+const HBI=['<path d="M12 2.5c.7 3 3.6 4.9 4.6 8 1.3 4-1.3 8-4.6 8s-5.6-2.7-5.3-6c.2-2 1.2-3.3 2.3-4.3.1 1.8.8 3 2 3.5-.4-3.3-.1-6.3 1-9.2z" fill="currentColor"/>','<path d="M10 4.5a2 2 0 1 1 4 0v8.8a4.2 4.2 0 1 1-4 0z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="16.8" r="2" fill="currentColor"/><path d="M12 9.5v5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>','<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9M9.5 4.5 12 6.5l2.5-2M9.5 19.5 12 17.5l2.5 2" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>','<path d="m6.5 12.5 3.7 3.7L17.8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>'];
+const hb=t=>`<span class="hb hk${t}"><i><svg viewBox="0 0 24 24" aria-hidden="true">${HBI[t]}</svg></i>${TN[t]}</span>`;
+const ICIN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h3.5A2.5 2.5 0 0 1 20 6.5v11a2.5 2.5 0 0 1-2.5 2.5H14M9 16.5 13.5 12 9 7.5M13.5 12H3.5"/></svg>';
+const ICOUT='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 20H6.5A2.5 2.5 0 0 1 4 17.5v-11A2.5 2.5 0 0 1 6.5 4H10M15 16.5l4.5-4.5L15 7.5M19.5 12H9.5"/></svg>';
+const cring=v=>{const C=2*Math.PI*24;return `<span class="cring"><svg viewBox="0 0 58 58" aria-hidden="true"><circle class="bg" cx="29" cy="29" r="24"/><circle class="fg" cx="29" cy="29" r="24" stroke-dasharray="${(C*v/100).toFixed(1)} ${C.toFixed(1)}"/></svg><b>${v}<i>%</i></b></span>`};
+const row=r=>{const fr=cl(r.fr),to=cl(r.to),j=J[r.src[0].j]||{n:'?'};return `<a class="ra hk${r.tp}" href="#noticia-${r.id}" aria-label="${hl(r)}, ${r.cf}%, ${TN[r.tp]}"><span class="pair">${crest(fr,32)}${arrow(12)}${crest(to,32)}</span><span class="tx"><b>${hl(r)}</b><span class="mt"><span class="via" style="--vc:${j.c||'#555'}"><i>${j.n[0]}</i>${j.n}</span><span>${ago(r.m)}</span></span></span><span class="gauge">${cring(r.cf)}${hb(r.tp)}</span></a>`};
+const ultimas=f=>[...R].filter(r=>f===''||r.tp===+f).sort((a,b)=>a.m-b.m).slice(0,7);
+const barCor=c=>{const h=(c.hc||'#888').replace('#','');const v=parseInt(h.length===3?h.replace(/./g,'$&$&'):h,16);return ((v>>16&255)*.299+(v>>8&255)*.587+(v&255)*.114)<60?'#9a9aa2':c.hc};
 const secH=(n,t,p,right)=>`<div class="sh"><div><h2><span class="no">${n}</span>${t}</h2>${p?`<p>${p}</p>`:''}</div>${right?`<div class="r">${right}</div>`:''}</div>`;
 function standings(sc){const t={};base.forEach(b=>t[b.id]={...b});FX.forEach(f=>{const x=sc[f.k];if(!x||x[0]===''||x[1]===''||x[0]==null||x[1]==null)return;const g=+x[0],h=+x[1],H=t[f.h],A=t[f.a];H.j++;A.j++;H.gp+=g;H.gc+=h;A.gp+=h;A.gc+=g;if(g>h){H.v++;A.d++}else if(g<h){A.v++;H.d++}else{H.e++;A.e++}});return Object.values(t).map(r=>({...r,p:r.v*3+r.e,sg:r.gp-r.gc})).sort((a,b)=>b.p-a.p||b.v-a.v||b.sg-a.sg||b.gp-a.gp||CM[a.id].n.localeCompare(CM[b.id].n,'pt'))}
 const zone=i=>i<4?'#14a452':i<6?'#7fd1a0':i<12?'#2f6fdf':i>=16?'#dc2626':'transparent';
@@ -1446,18 +1515,18 @@ function vHome(){
   const tops=heroPick(),top=tops[0];
   const hot=[...R].filter(r=>!tops.includes(r)&&r.tp<=1).sort((a,b)=>b.cf-a.cf);
   const rec=(a,b)=>(b.st>1)-(a.st>1)||a.m-b.m,inn=R.filter(r=>CM[r.to]).sort(rec),out=R.filter(r=>CM[r.fr]&&!CM[r.to]).sort(rec);
-  const latest=[...R].sort((a,b)=>a.m-b.m).slice(0,7);
+  const latest=ultimas('');
   const fav=S.fav?CM[S.fav]:null,fr2=fav?clubRumors(fav.id):[];
   const mov=C.map(c=>({c,n:clubRumors(c.id).length})).sort((a,b)=>b.n-a.n||a.c.n.localeCompare(b.c.n,'pt')).slice(0,6),mx=mov[0].n;
   return `${heroHtml(tops)}
 ${tickHtml(tops)}
 <section class="cband"><div class="wrap calc" id="cband"></div></section>
-<section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Chegando</h3><a href="#mercado">Ver todos os ${inn.length} →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Saindo da Série A</h3><a href="#mercado">Ver todos os ${out.length} →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
+<section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="dir in">${ICIN}</i>Chegando<span class="swc">${inn.length}</span></h3><a href="#mercado">Ver todos →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="dir out">${ICOUT}</i>Saindo da Série A<span class="swc">${out.length}</span></h3><a href="#mercado">Ver todos →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="m3 tres">${m3rows(hot.slice(0,3))}</div></div></section>
 ${jgHome()}
-<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('04','Últimas do mercado','Levantamento de 13/11 a 05/12/2026, com posts do X.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}${latest.map(row).join('')}</div>
-<aside class="side"><div class="wd">${fav?`<div style="display:flex;align-items:center;gap:14px;margin-bottom:14px">${crest(fav,60)}<div><h3 style="margin:0">${fav.n}</h3><span class="sub">${orgTxt(fav)}</span></div></div><div class="kp"><div><b>${fr2.filter(r=>r.to===fav.id).length}</b><span>Podem chegar</span></div><div><b>${fr2.filter(r=>r.fr===fav.id).length}</b><span>Podem sair</span></div></div><a class="ul lnk" href="#clube-${fav.id}">Página do ${fav.n} ↗</a>`:`<h3>Seu time do coração</h3><p class="sub" style="margin-bottom:16px">Escolha o seu time para ver as notícias dele em destaque.</p><button class="btn pri" data-pick>Escolher meu time</button>`}</div>
-<div class="wd"><h3>Mais movimentados</h3>${mov.map(({c,n})=>`<a class="src" href="#clube-${c.id}">${crest(c,30)}<span><b>${c.n}</b><small>${orgTxt(c)}</small></span><b>${n}</b><span class="meter"><i style="width:${n/mx*100}%"></i></span></a>`).join('')}<a class="ul lnk" href="#clubes">Todos os clubes ↗</a></div></aside></div></section>`;
+<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('04','Últimas do mercado','Levantamento de 13/11 a 05/12/2026, com posts do X.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}<div class="lfc" role="group" aria-label="Filtrar pela temperatura"><button type="button" data-lf="" aria-pressed="true">Todas</button><button type="button" data-lf="0" aria-pressed="false"><i class="hk0"></i>Quentes</button><button type="button" data-lf="1" aria-pressed="false"><i class="hk1"></i>Mornas</button><button type="button" data-lf="3" aria-pressed="false"><i class="hk3"></i>Confirmadas</button></div><div class="la" id="ult">${latest.map(row).join('')}</div></div>
+<aside class="side">${fav?(()=>{const ni=fr2.filter(r=>r.to===fav.id).length,no=fr2.filter(r=>r.fr===fav.id).length;return `<div class="ca" style="--hc:${fav.hc};--cr:url(${fav.img})"><div class="top">${crest(fav,62)}<div><h3>${fav.n}</h3><small>Seu time · ${orgTxt(fav)}</small></div></div><div class="cst"><div class="in"><b>${ICIN}${ni}</b><small>Podem chegar</small></div><div class="out"><b>${ICOUT}${no}</b><small>Podem sair</small></div></div>${ni+no?`<div class="split"><i style="flex:${ni}"></i><i style="flex:${no}"></i></div>`:''}<div class="ft"><span>${plural(fr2.length,'negociação','negociações')} no radar</span><a class="ul" href="#clube-${fav.id}">Página do ${fav.n} ↗</a></div></div>`})():`<div class="wd"><h3>Seu time do coração</h3><p class="sub" style="margin-bottom:16px">Escolha o seu time para ver as notícias dele em destaque.</p><button class="btn pri" data-pick>Escolher meu time</button></div>`}
+<div class="wd"><div class="wdh"><h3>Mais movimentados</h3><small>negociações</small></div>${mov.map(({c,n},i)=>`<a class="mvr" href="#clube-${c.id}" style="--bc:${barCor(c)}"><span class="ps">${String(i+1).padStart(2,'0')}</span>${crest(c,30)}<span><b>${c.n}</b><small>${orgTxt(c)}</small></span><span class="n">${n}</span><span class="bar"><i style="width:${mx?n/mx*100:0}%"></i></span></a>`).join('')}<a class="ul lnk" href="#clubes">Todos os clubes ↗</a></div></aside></div></section>`;
 }
 function mList(){let L=R;if(S.f==='meu')L=S.fav?clubRumors(S.fav):[];else if(S.f!=='all')L=L.filter(r=>r.tp===+S.f);if(S.club)L=L.filter(r=>r.fr===S.club||r.to===S.club);const q=S.q.trim().toLowerCase();if(q)L=L.filter(r=>[r.p,cl(r.fr).n,cl(r.to).n,...r.src.map(s=>J[s.j].n)].join(' ').toLowerCase().includes(q));return sorted(L)}
 // Por data, a lista vem em faixas de tempo; por confiança, em faixas de temperatura
@@ -1505,7 +1574,7 @@ function vClube(id,sub){
   const list=L=>`<div class="${L.length?'m3':'grid'}" style="padding-block:28px 56px">${L.length?m3rows(L):'<div class="empty"><p>Nada no radar por enquanto. A busca automática continua de olho.</p></div>'}</div>`;
   let body;
   if(sub==='escalacao')body=`<div class="sec">${secH('01','Escalação 2027',`Como o ${c.n} pode entrar em campo em 2027, já com os reforços. Toque num jogador para montar o seu time.`)}<div id="esc" data-club="${id}">${escHtml(id)}</div></div>`;else if(sub==='chegadas')body=list(ins);else if(sub==='saidas')body=list(outs);else if(sub==='jogos')body=`<div class="sec" style="max-width:760px">${secH('01','Os 38 jogos de 2027')}${games}</div>`;
-  else body=`<div class="two sec"><div>${secH('01','No radar',`Todas as negociações que envolvem o ${c.n}.`)}${sorted(all).map(row).join('')||'<div class="empty"><p>Nenhuma negociação no radar.</p></div>'}</div><aside class="side"><div class="wd"><h3>Mercado do clube</h3><div class="kp"><div><b>${ins.length}</b><span>Podem chegar</span></div><div><b>${outs.length}</b><span>Podem sair</span></div><div><b>${hot}</b><span>Quentes</span></div><div><b>${avgCf(all)}%</b><span>Confiança média</span></div></div><p class="sub" style="margin-top:14px">${orgTxt(c)}.</p></div><div class="wd"><h3>Primeiras rodadas</h3>${games}</div></aside></div>`;
+  else body=`<div class="two sec"><div>${secH('01','No radar',`Todas as negociações que envolvem o ${c.n}.`)}${all.length?`<div class="la">${sorted(all).map(row).join('')}</div>`:'<div class="empty"><p>Nenhuma negociação no radar.</p></div>'}</div><aside class="side"><div class="wd"><h3>Mercado do clube</h3><div class="kp"><div><b>${ins.length}</b><span>Podem chegar</span></div><div><b>${outs.length}</b><span>Podem sair</span></div><div><b>${hot}</b><span>Quentes</span></div><div><b>${avgCf(all)}%</b><span>Confiança média</span></div></div><p class="sub" style="margin-top:14px">${orgTxt(c)}.</p></div><div class="wd"><h3>Primeiras rodadas</h3>${games}</div></aside></div>`;
   return `<section class="ch" style="--hc:${c.hc};--ht:${ht}"><div class="wrap">${crest(c,160)}<div><div class="lbl"><a href="#clubes">Clubes</a> / Série A 2027</div><h1>${c.n}</h1><div class="stats"><div><b>${c.org==='camp'?'Campeão':c.org==='up'?'Acesso':'Série A'}</b><span>${c.org==='camp'?'brasileiro de 2026':c.org==='up'?'subiu da Série B':'em 2026'}</span></div><div><b>${ins.length}</b><span>podem chegar</span></div><div><b>${outs.length}</b><span>podem sair</span></div><div><b>${hot}</b><span>notícias quentes</span></div></div><div class="ctas"><button class="btn${me?' on':''}" data-fav="${id}" aria-pressed="${me}">${me?'♥ Meu time':'♡ Definir como meu time'}</button><a class="btn" href="#tabela">Ver na tabela</a></div></div></div></section>
 <section class="ph"><div class="wrap" style="padding-top:0"><nav class="stabs ctabs" style="margin-top:0" aria-label="Seções do clube">${tabs.map(([k,l])=>`<a href="#clube-${id}${k==='geral'?'':'-'+k}"${(sub||'geral')===k?' aria-current="page"':''}>${l}</a>`).join('')}</nav></div></section><div class="wrap">${body}</div>`;
 }
@@ -2419,6 +2488,7 @@ const openPick=()=>{ov.hidden=false;ov.querySelector('#pg button').focus()};
 const closePick=()=>{ov.hidden=true;S.seen=true;save()};
 $('#pg').innerHTML=C.map(c=>`<button data-fav="${c.id}">${crest(c,52)}${c.n}</button>`).join('');
 const goals=s=>{let k=0,p=1;const L=Math.exp(-(.6+s*1.4));do{k++;p*=Math.random()}while(p>L);return k-1};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-lf]'),u=$('#ult');if(!b||!u)return;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));u.innerHTML=ultimas(b.dataset.lf).map(row).join('')||'<div class="empty"><p>Nenhuma negociação com essa temperatura agora.</p></div>'});
 document.addEventListener('click',e=>{
   const t=e.target.closest('[data-go],[data-f],[data-fav],[data-pick],[data-close],[data-scroll],[data-setf],[data-clear],[data-rd],[data-simr],[data-sima],[data-clrr],[data-clra],[data-guess],[data-gm],[data-hint],[data-share],[data-new],[data-give],[data-eslot],[data-ef],[data-er],[data-dj]');
   if(!e.target.closest('.gin')){const gb=$('#gsug');if(gb&&!gb.hidden){gb.hidden=true;$('#gq').setAttribute('aria-expanded','false')}}
