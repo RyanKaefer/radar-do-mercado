@@ -1,16 +1,18 @@
-Rodada de 22/12/2026, 22:05:22
+Rodada de 22/12/2026, 23:05:14
 
-Coleta: 61 de 61 feeds responderam, 2302 itens.
+Coleta: 61 de 61 feeds responderam, 2320 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 693 antigas, 1572 já vistas, 14 de fonte não confiável, 7 sem relação com negociação.
+Filtro: 10 manchetes de mercado em fonte confiável. Fora: 695 antigas, 1577 já vistas, 25 de fonte não confiável, 8 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ayrton Lucas: Flamengo → São Paulo: só correiobraziliense.com.br noticiou; espero uma segunda fonte.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) R7: "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante"
-   (não identifiquei o jogador) Terra: "Após negociação frustrada com o Corinthians, Internacional pode fechar com o Atlético-MG"
-   (não identifiquei o jogador) Mais Goiás: "Rio Verde anuncia contratação de volante ex-Goiás para a disputa do Campeonato Goiano"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Grêmio encaminha permanência de mais um jogador para 2027"
+   (não identifiquei o jogador) Terra: "É oficial! Fluminense confirma cinco renovações de contrato de uma única vez"
+   (não identifiquei o jogador) UOL: "'Bombear água do rio Tietê para o Pinheiros é retrocesso', diz leitor sobre proposta de Tarcísio"
+   (sem clube de destino) GZH: "Inter encaminha a contratação de atacante do CRB"
+   (assunto de técnico, dirigente ou fora de campo) Mais Goiás: "Sem disputa na Justiça: Tadeu perdoa dívida milionária com o Goiás para assinar com o Inter"
 
-Fontes fora da lista de confiáveis (ignoradas): spfc.net (2), portaldopalestra.com.br (2), temporealrj.com (1), n1n.com.br (1), cbngoiania.com.br (1), portaldogremista.com.br (1), abcdoabc.com.br (1), netfla.com.br (1), bh24horas.com.br (1), onefootball.com (1), diariodoestadogo.com.br (1), ogol.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), netfla.com.br (2), spacemoney.com.br (2), brasileirao.com.br (1), diarioceleste.com.br (1), arede.info (1), diadejogo.pt (1), opopular.com.br (1), abcmais.com (1), avantemeutricolor.com.br (1), esportenewsmundo.com.br (1), abcdoabc.com.br (1), onefootball.com (1), conexao424.com.br (1), acreagora.com (1), portalagita.com.br (1), bnews.com.br (1), supervasco.com (1), deolhonacidade.net (1), identidadecorinthiana.com (1), portaldecamaqua.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
