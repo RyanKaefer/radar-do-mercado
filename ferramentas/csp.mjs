@@ -11,6 +11,8 @@ const API = process.env.API_SITE || 'https://api.radardobrasileirao.com.br';
 
 // As figurinhas usam quadros que o próprio YouTube serve.
 const IMAGENS = {'figurinhas/index.html': ['https://i.ytimg.com'], 'figurinhas/aprovar.html': ['https://i.ytimg.com']};
+// O vídeo das boas-vindas (boas-vindas/) é baixado pelo site e tocado da memória.
+const VIDEOS = {'index.html': 'blob:'};
 export const PAGINAS = ['index.html', 'privacidade.html', ...Object.keys(IMAGENS)];
 
 export function comTrava(html, pagina = '') {
@@ -26,6 +28,7 @@ export function comTrava(html, pagina = '') {
     'font-src https://fonts.gstatic.com',
     ["img-src 'self' data:", ...(IMAGENS[pagina] || [])].join(' '),
     `connect-src 'self' ${API} https://accounts.google.com/gsi/`,
+    ...(VIDEOS[pagina] ? [`media-src ${VIDEOS[pagina]}`] : []),
     'frame-src https://accounts.google.com/gsi/',
     "manifest-src 'self'",
     "base-uri 'none'",

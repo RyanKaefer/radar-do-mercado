@@ -29,6 +29,7 @@ for (const f of PAGINAS) {
   const regra = html.match(/Content-Security-Policy" content="([^"]+)"/)[1];
   assert.ok(!/script-src[^;]*unsafe/.test(regra));
   assert.equal(regra.includes('i.ytimg.com'), f.startsWith('figurinhas/'), f + ': só as figurinhas usam imagens do YouTube');
+  assert.equal((regra.match(/media-src ([^;]+)/) || [])[1], f === 'index.html' ? 'blob:' : undefined, f + ': só o site principal toca vídeo, e só da memória');
   for (const m of html.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/gi)) {
     new vm.Script(m[1]);
     assert.ok(regra.includes(createHash('sha256').update(m[1]).digest('base64')));

@@ -947,6 +947,12 @@ html.lk{overflow:hidden}
 .rkn:hover span{text-decoration:underline}
 .rkt td.ps{border-left:0;color:var(--mut)}
 .rkt tr:nth-child(-n+3) td.ps{color:var(--rink)}
+/* boas-vindas ao criar a conta */
+.bv{position:fixed;inset:0;z-index:100;background:#050507;transition:opacity .4s,transform .4s}.bv canvas{display:block;width:100%;height:100%;opacity:0}.bv.on canvas{opacity:1}
+.bv.sai{opacity:0;transform:scale(1.06);pointer-events:none}
+.bv-b{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));display:flex;gap:8px}
+.bv-b button{min-height:44px;padding:0 18px;border:1px solid #ffffff40;border-radius:8px;background:#0a0a0ccc;color:#fff;font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;cursor:pointer}.bv-b button:hover{border-color:#fff}
+@media(prefers-reduced-motion:reduce){.bv.sai{transform:none}}
 .atoast{position:fixed;left:50%;bottom:24px;z-index:60;max-width:min(92vw,480px);padding:12px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surf);color:var(--ink);box-shadow:0 12px 30px -10px #000;font-size:15px;opacity:0;pointer-events:none;transform:translate(-50%,10px);transition:opacity .2s,transform .2s}
 .atoast.on{opacity:1;transform:translate(-50%,0)}
 @media(max-width:900px){.accbtn .t{display:none}.accbtn,.accbtn.in{padding:0 5px;width:40px;justify-content:center}.accbtn.in{padding:0}.ack{grid-template-columns:repeat(2,minmax(0,1fr))}.acg,.rkg{grid-template-columns:minmax(0,1fr)}.atoast{bottom:calc(76px + env(safe-area-inset-bottom))}}
@@ -2843,10 +2849,32 @@ async function acEntrou(d,depois){
   const loc=acProg(),temL=acTem(loc),temC=acTem(d.progresso);
   if(temL&&temC&&JSON.stringify(d.progresso)!==JSON.stringify(loc)){CNT.c=1;acGuardar();acPend={d,depois};acV='escolha';acAbrir('escolha');return}
   if(d.progresso&&(temC||!temL)){acGuardar();if(depois)history.replaceState(null,'',depois);return acAdotar(d.progresso,d.progressoEm)}
+  if(d.novo)bvCarregar();
   acGuardar();acFechar();acHead();
   await acEnviar(true);
-  acAviso(d.novo?`Conta criada. Bem-vindo, ${d.usuario.nome}!`:`Você entrou como ${d.usuario.nome}.`);
+  if(d.novo)await bvTocar(d.usuario.nome);
+  acAviso(d.novo?`Conta criada. Boas-vindas, ${d.usuario.nome}!`:`Você entrou como ${d.usuario.nome}.`);
   if(depois)location.hash=depois.slice(1);else route();
+}
+// ----- Boas-vindas: a cinematic que toca só quando a conta é criada (boas-vindas/) -----
+// Baixa só o vídeo do time da pessoa. Se demorar, falhar ou a pessoa seguir navegando, ela entra direto no site.
+var bvP=null,bvT;
+function bvCarregar(){
+  const t=S.fav||'';if(bvP&&bvT===t)return bvP;bvT=t;
+  if(navigator.connection&&navigator.connection.saveData)return bvP=Promise.resolve(null);
+  const js=window.BV?1:new Promise((ok,no)=>{const s=document.createElement('script');s.src='boas-vindas/cinematic.js';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.appendChild(s)});
+  const mp4=fetch(`boas-vindas/${t||'liso'}.mp4`).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);
+  return bvP=Promise.all([js,mp4]).then(r=>({filme:r[1]&&new Uint8Array(r[1])})).catch(()=>{bvP=null;return null});
+}
+async function bvTocar(nome){
+  const h=location.hash,b=await Promise.race([bvCarregar(),new Promise(r=>setTimeout(r,4000))]);
+  if(!b||!window.BV||location.hash!==h||!lov.hidden||!ov.hidden||document.hidden)return;
+  const c=CM[S.fav],k=c&&AC[c.id],fundo=[...document.body.children].filter(e=>!e.inert),raiz=document.documentElement;
+  try{
+    const fim=BV.tocar({nome,time:c&&c.id,nomeTime:c&&c.n,pais:/^pt-br/i.test(navigator.language)?'br':'',cor:k?k[0]:undefined,sobre:k?k[1]:undefined,escudos:c?{[c.id]:`escudos/hd/${c.id}.png`}:{},reduzir:matchMedia('(prefers-reduced-motion:reduce)').matches,filme:b.filme,uniforme:!!c});
+    raiz.classList.add('lk');fundo.forEach(e=>e.inert=true);await fim;
+  }catch(e){}
+  fundo.forEach(e=>e.inert=false);raiz.classList.remove('lk');
 }
 function acSair(msg){CNT=null;acPend=null;acGuardar();clearTimeout(acT);acHead();if(/^#(conta)$/.test(location.hash))location.hash='inicio';else route();if(msg)acAviso(msg)}
 
@@ -2929,7 +2957,7 @@ document.addEventListener('submit',async e=>{
   if(bt){bt.disabled=true;bt.dataset.t=bt.textContent;bt.textContent='Aguarde…'}
   try{
     if(k==='entrar')await acEntrou(await acApi('POST','/entrar',{email:v.email,senha:v.senha}));
-    else if(k==='criar')await acEntrou(await acApi('POST','/cadastro',{nome:v.nome,email:v.email,senha:v.senha}));
+    else if(k==='criar'){bvCarregar();await acEntrou(await acApi('POST','/cadastro',{nome:v.nome,email:v.email,senha:v.senha}))}
     else if(k==='esqueci'){await acApi('POST','/esqueci',{email:v.email});f.innerHTML=`<p class="aok" role="status">Se existir uma conta com <b>${escH(v.email.trim())}</b>, o link chega em alguns minutos. Ele vale por 1 hora. Confira também a caixa de spam.</p>`}
     else if(k==='redefinir')await acEntrou(await acApi('POST','/redefinir',{token:f.dataset.tk,senha:v.senha}),'#conta');
     else if(k==='nome'){const d=await acApi('POST','/nome',{nome:v.nome});CNT.u=d.usuario;acGuardar();acHead();route();acAviso('Nome atualizado.')}
