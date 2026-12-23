@@ -1,17 +1,14 @@
-Rodada de 23/12/2026, 06:51:36
+Rodada de 23/12/2026, 07:05:21
 
-Coleta: 61 de 61 feeds responderam, 2317 itens.
+Coleta: 61 de 61 feeds responderam, 2316 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 6 manchetes de mercado em fonte confiável. Fora: 696 antigas, 1604 já vistas, 6 de fonte não confiável, 3 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1604 já vistas, 3 de fonte não confiável, 5 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Terra: "É oficial! Santos garante permanência de mais um jogador para 2027"
-   (sem clube de destino) Lance!: "Thiago Ribeiro é anunciado por novo clube e vai para sua 25ª temporada"
-   (assunto de técnico, dirigente ou fora de campo) É o Time do Povo: "BYD seria a montadora que negocia os naming rights da Arena do Corinthians"
-   (sem clube de destino) Terra: "Flamengo pode receber proposta do futebol russo por Pedro"
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Cuca dá declaração sincera sobre zagueiro que interessa ao Santos"
 
-Fontes fora da lista de confiáveis (ignoradas): sistemampa.com.br (1), msn.com (1), supervasco.com (1), nossoflu.com.br (1), revistaoeste.com (1), paranahoje.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): esmeraldino.com (1), folhape.com.br (1), esportegoiano.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
