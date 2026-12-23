@@ -1,15 +1,14 @@
-Rodada de 23/12/2026, 00:05:20
+Rodada de 23/12/2026, 01:05:23
 
-Coleta: 61 de 61 feeds responderam, 2304 itens.
+Coleta: 61 de 61 feeds responderam, 2312 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 693 antigas, 1598 já vistas, 4 de fonte não confiável, 4 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 691 antigas, 1605 já vistas, 9 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Ayrton Lucas: Flamengo → São Paulo: só correiobraziliense.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
 1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Chelsea anuncia retorno da atacante australiana Sam Kerr"
+   (sem clube de origem) Terra: "Santos recebe investida por Luisão, mas Cuca tenta evitar saída do zagueiro"
 
-Fontes fora da lista de confiáveis (ignoradas): pensarpiaui.com (1), imirante.com (1), rtiesporte.com.br (1), jornalopiniao.net (1)
+Fontes fora da lista de confiáveis (ignoradas): futebolinterior.com.br (2), noticias.lide.com.br (1), fatopaulista.com.br (1), onefootball.com (1), avantemeutricolor.com.br (1), galaticosonline.com (1), saopaulo.blog (1), brasileirao.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
