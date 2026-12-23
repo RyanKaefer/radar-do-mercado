@@ -1,5 +1,5 @@
 {
- "now": 1798056317135,
+ "now": 1798059925469,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4396,6 +4396,47 @@
      "u": "https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor"
     }
    ]
+  },
+  {
+   "id": "pei>vno",
+   "k": "pei",
+   "to": "vno",
+   "novo": {
+    "p": "Renan Peixoto",
+    "pos": "Atacante",
+    "fr": "cap",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797968810000,
+     "st": 2,
+     "t": "Vila Nova encaminha o acerto com Renan Peixoto, do Athletico-PR. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaG81aEsyTl9Bb0Y2Z3FvZHlhQlExMU9oQ21MdXhJY1IxeElaNmNVbjN0N0RxNjE0X01DZDJlUkhCQ1pQUHNHTGJ0VjZic0hSOHFxNVJNcU9VOUhncmp1cWRYTUlMMlpZampDS0Rlb2h6YTRCWXFzdWRLX2IyMzRERjUwdzI2Rnl2RVJXR29uSnJPc1hkbGFRUVFPY1lQOVNlVm9hd1gzRndSb2duMXFVYU13eUlRQ29QaVl5TG1n0gHMAUFVX3lxTE5uZkdfdDlEbXlIWWJyQzVOclpVN1VfcjNCdmZ2eGJiSXBaSEtsVnpva2xtU093UWpoOUxWZFhVYzNqS2ZfNWtUV2hJcUE1YlNCMnZrV2RIOHVtTUZyY1RoWkFrRnBWZmtOdFRYc0E1WHNjdlZDZXVlWFdOVlVCRnRmQm5IY2VVU1ZPWEptR05FR2xLRUkwWk9VODNXREk2a3k3OUIybGtJVDFzaXREX1hlNlF4ODduRXJxd204YTF0YzU4OG1GbmtxcWpVaw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "cca>River Plate (ARG)",
+   "k": "cca",
+   "to": "River Plate (ARG)",
+   "novo": {
+    "p": "Canobbio",
+    "pos": "Atacante",
+    "fr": "flu",
+    "to": "River Plate (ARG)",
+    "v": "R$ 50 mi"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798057560000,
+     "st": 1,
+     "t": "River Plate negocia a contratação de Canobbio, do Fluminense. Valor citado: R$ 50 mi.",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYVZndWtMZVRBckxpdmtfQkhQakJGX0xTWGw2Si0xMVBKaVhuQzh2dVhRNm5xczhpTHVla2t3TEhwb1VnUHBoWU5Dakl5STJLUi1wUHZNQU1vY1JwTE52bzF0QkdLc2gzaXhTVHJpVE43SnJONG1zdHNZNzJEa0RZRHNBLTdvc3JpSjlpSFJ6YkdKSUFtTks1TDZYVDVsS1RmXzU5RllwWmlOTkM3eUhZNHhhbktJMmdCNHpVZEFSeU1rbWgzbFpGNVFVUHU3MjhvZm5NZEVmbkJKdllFOFRfWTJrdTdpUQ?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -4826,6 +4867,16 @@
    "Reprodução",
    "Bolavip",
    "https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor"
+  ],
+  "pei": [
+   "Reprodução",
+   "UmDois Esportes",
+   "https://www.umdoisesportes.com.br/athletico/athletico-emprestimo-atacante-renan-peixoto-rival-serie-a/"
+  ],
+  "cca": [
+   "Reprodução",
+   "O Dia",
+   "https://odia.ig.com.br/esporte/fluminense/2026/12/7334382-river-plate-estuda-oferta-ao-fluminense-por-canobbio.html"
   ]
  }
 }

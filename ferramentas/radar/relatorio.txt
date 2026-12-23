@@ -1,16 +1,34 @@
-Rodada de 23/12/2026, 17:05:17
+Rodada de 23/12/2026, 18:05:25
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 42 de 61 feeds responderam, 1178 itens.
+Coleta: 61 de 61 feeds responderam, 2278 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 701 antigas, 455 já vistas, 9 de fonte não confiável, 9 sem relação com negociação.
+Filtro: 25 manchetes de mercado em fonte confiável. Fora: 690 antigas, 1502 já vistas, 43 de fonte não confiável, 10 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
+  foto de Renan Peixoto: foto em campo, legenda cita o jogador, https://www.umdoisesportes.com.br/athletico/athletico-emprestimo-atacante-renan-peixoto-rival-serie-a/
+★ NOVA      Renan Peixoto: Athletico-PR → Vila Nova [acerto] 1 fonte: "Athletico encaminha empréstimo de Renan Peixoto para o Vila Nova"
+… AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
+  foto de Canobbio: foto em campo, legenda cita o jogador, https://odia.ig.com.br/esporte/fluminense/2026/12/7334382-river-plate-estuda-oferta-ao-fluminense-por-canobbio.html
+★ NOVA      Canobbio: Fluminense → River Plate [negociação] 1 fonte: "River Plate monitora Canobbio, e Fluminense pede R$ 50 milhões"
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) O Dia: "Arsenal demonstra interesse em Andrey Fernandes e Vasco reage"
+16 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Flamengo define critérios para contratar reforços em 2027"
+   (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série B anuncia contratações de campeão por Vasco e ex-Botafogo para 2027"
+   (sem clube de origem) ESPN: "De troca com Botafogo a Rogério Ceni: bastidores de como São Paulo tentou manter Artur e Iago"
+   (não identifiquei o jogador) ge: "América-MG anuncia contratação de meia-atacante do Vitória por empréstimo até o fim da Série C de 2027"
+   (assunto de técnico, dirigente ou fora de campo) Terra: "Vasco hoje: interesse em Matheus Gonçalves, consulta por Joaquim, possível venda de Nuno Moreira por R$ 24 milhões, despedida de Jair, saída encaminhada de Spinelli e mudanças na SAF"
+   (não identifiquei o jogador) GZH: "Inter avalia contratação de volante revelado pelo Grêmio"
    (renovação com o próprio clube citado) Terra: "Grêmio hoje: até 10 saídas, situação de Luiz Araújo, interesse em Everton Ribeiro, negociação por João Klauss, renovação de Amuzu e chegada de Bruno Rodrigues"
-   (não identifiquei o jogador) Banda B: "Athletico encaminha saída de atacante e envolve dois jogadores em negociação"
+   (assunto de técnico, dirigente ou fora de campo) GZH: "Grêmio anuncia a saída de dirigente do futebol"
+   (não identifiquei o jogador) bahia.ba: "Bahia acerta contratação de atacante campeão paraguaio, diz jornalista"
+   (sem clube de destino) Terra: "Reserva no Fluminense, Samuel Xavier entra na mira do Vila Nova-GO"
+   (sem clube de destino) Jogada10: "Reserva no Fluminense, Samuel Xavier entra na mira do Vila Nova-GO"
+   (sem clube de destino) Lance!: "Pedrinho revela se Cruzeiro recebeu propostas por Kaio Jorge e Jonathan Jesus"
+   (não identifiquei o jogador) Correio do Povo: "Grêmio reduz preço para vender volante, que negocia com o Fortaleza"
+   (sem clube de origem) ge: "Grêmio negocia saída de Ronald para o Fortaleza"
+   (sem clube de destino) GZH: "Inter negocia com lateral e volante para a Série B"
+   (renovação com o próprio clube citado) Coluna do Fla: "Flamengo prioriza renovação de Pedro; custo pesa contra contratação de Yuri Alberto"
 
-Fontes fora da lista de confiáveis (ignoradas): noataque.com.br (1), supervasco.com (1), cartacapital.com.br (1), futebolinterior.com.br (1), abcdoabc.com.br (1), msn.com (1), soutigrao.com (1), zeiro.com.br (1), ogol.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (3), esporte.ig.com.br (2), ofutebolero.com.br (2), netflu.com.br (2), netfla.com.br (2), douradosnews.com.br (1), spacemoney.com.br (1), galaticosonline.com (1), arqtricolor.com (1), revistaoeste.com (1), jornalopiniao.net (1), correiodamanha.com.br (1), dol.com.br (1), futebolnews.com.br (1), torcidabahia.com (1), vozdabahia.com.br (1), dm.com.br (1), vamosadiante.com.br (1), sulbahianews.com.br (1), acontecenors.com.br (1), tmc.com.br (1), fortaleza.ce.gov.br (1), portalhortolandia.com.br (1), instagram.com (1), folharegionalwebtv.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 2 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
