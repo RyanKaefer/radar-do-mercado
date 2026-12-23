@@ -1,17 +1,11 @@
-Rodada de 23/12/2026, 02:05:19
+Rodada de 23/12/2026, 03:05:19
 
-Coleta: 61 de 61 feeds responderam, 2291 itens.
+Coleta: 61 de 61 feeds responderam, 2312 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 6 manchetes de mercado em fonte confiável. Fora: 698 antigas, 1582 já vistas, 4 de fonte não confiável, 0 sem relação com negociação.
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Bruno Rodrigues desabafa após deixar o Cruzeiro e assinar com o Grêmio"
+Filtro: 2 manchetes de mercado em fonte confiável. Fora: 698 antigas, 1609 já vistas, 2 de fonte não confiável, 0 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Correio Braziliense: "Com aval de Guanaes, São Paulo mira contratação de destaque da Série B"
-   (não identifiquei o jogador) UOL: "Após interesse do São Paulo, Sport adota postura firme e estipula valor para abrir negociações"
-   (não identifiquei o jogador) Placar: "André, do Corinthians, vira alvo de europeus no mercado"
-
-Fontes fora da lista de confiáveis (ignoradas): diariodegoias.com.br (1), bahianoticias.com.br (1), portaldogremista.com.br (1), futebolnews.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (1), galaticosonline.com (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
