@@ -160,3 +160,6 @@ html:has(dialog[open]){overflow:hidden}
 .zf .jogador{transform:translate(calc(sin(var(--ry))*6%),calc(sin(var(--rx))*-3%))}
 .zf .est{transform:translate(calc(sin(var(--ry))*11%),calc(sin(var(--rx))*-8%))}
 @keyframes balanca{from{--rx:5deg;--ry:-11deg}to{--rx:-4deg;--ry:11deg}}
+/* servidor: links das tarefas com cara de botão, entrada alinhada ao texto e barra do celular com a aba do dono */
+.mis li>a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:7px;background:#2a2a2f;color:#fff;font:800 17px/1 var(--cd);text-transform:uppercase;text-decoration:none}.lado>.acoes{justify-content:flex-start}.espera{padding:60px 0}
+@media(max-width:760px){.nav .dono,.nav [data-v=todas]{display:none}}

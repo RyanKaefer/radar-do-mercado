@@ -57,6 +57,38 @@ CREATE TABLE IF NOT EXISTS sessoes_encerradas (
   sid       TEXT PRIMARY KEY,
   expira_em TIMESTAMPTZ NOT NULL
 );
+
+-- Figurinhas (ver figurinhas.mjs). O rascunho espera a aprovação do dono; só as aprovadas viram fig_cartas.
+CREATE TABLE IF NOT EXISTS fig_rodadas (
+  r            INTEGER PRIMARY KEY,
+  rascunho     JSONB,                              -- fica fora da cópia de segurança: volta do repositório
+  decisoes     JSONB NOT NULL DEFAULT '{}',
+  recebido_em  TIMESTAMPTZ NOT NULL DEFAULT now(),
+  avisado_em   TIMESTAMPTZ,
+  publicado_em TIMESTAMPTZ,
+  versao       INTEGER NOT NULL DEFAULT 0          -- sobe a cada publicação: o navegador busca os recortes de novo
+);
+CREATE TABLE IF NOT EXISTS fig_cartas (
+  id      TEXT PRIMARY KEY,                        -- "3-7": rodada 3, figurinha 7
+  r       INTEGER NOT NULL,
+  n       INTEGER NOT NULL,
+  dados   JSONB NOT NULL,
+  mascara TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS fig_cartas_r ON fig_cartas (r, n);
+CREATE TABLE IF NOT EXISTS fig_album (
+  usuario_id INTEGER PRIMARY KEY REFERENCES usuarios(id) ON DELETE CASCADE,
+  dados      JSONB NOT NULL,
+  versao     INTEGER NOT NULL DEFAULT 0,
+  mudou_em   TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE TABLE IF NOT EXISTS fig_votos (
+  usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+  r          INTEGER NOT NULL,
+  carta      TEXT NOT NULL,
+  PRIMARY KEY (usuario_id, r)
+);
+CREATE INDEX IF NOT EXISTS fig_votos_r ON fig_votos (r, carta);
 `;
 
 export async function abrirBanco({url, pasta} = {}) {

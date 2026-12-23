@@ -10,6 +10,7 @@ import {SignJWT, jwtVerify} from 'jose';
 import {criarSenhas, FilaCheia} from './senhas.mjs';
 import {conexao} from './conexao.mjs';
 import {escreverCopia} from './copia.mjs';
+import {criarFigurinhas} from './figurinhas.mjs';
 import {jogar, negociosOk, novaPartida, resultado} from './diretor.mjs';
 
 // ---------- Regras ----------
@@ -146,6 +147,8 @@ const ehDuplicado = e => e && e.code === '23505';
  * @param {string[]} o.origens               sites que podem chamar a API pelo navegador
  * @param {boolean} [o.producao]
  * @param {(tok: string) => Promise<boolean>} [o.verificarCopia]  confere quem pede a cópia de segurança (vazio = sem cópia)
+ * @param {string} [o.donoEmail]            conta que aprova as figurinhas (vazio = ninguém aprova)
+ * @param {(arq: string) => Promise<object>} [o.buscarRascunho]  lê os rascunhos de figurinhas montados na nuvem
  * @param {boolean} [o.soCloudflare]         recusa quem chega sem passar pelo Cloudflare
  * @param {(m: {para: string, assunto: string, html: string, texto: string}) => Promise<void>} [o.enviarEmail]
  */
@@ -220,6 +223,9 @@ export function criarApp(o) {
   // Conexões que já entraram nesta conta: não ficam presas quando outra pessoa erra a senha de propósito.
   const kConhecida = (email, ip) => `con:${email}|${ip}`;
   const lembrar = (u, ip) => { if (u.email) lim.contar(kConhecida(u.email, ip), 30 * DIA); };
+
+  const fig = criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail: o.donoEmail, enviarEmail, buscarRascunho: o.buscarRascunho, agora: o.agoraFigurinhas,
+    pagina: siteUrl + (o.pastaFigurinhas ?? 'figurinhas/') + 'aprovar.html'});
 
   // O ranking é igual para todo mundo: uma consulta a cada 30 segundos atende qualquer quantidade de visitas.
   let ranking = null;
@@ -581,7 +587,10 @@ export function criarApp(o) {
   };
   const nota1 = n => Math.round(Number(n) * 10) / 10; // REAL pode voltar como 7.300000190734863
   const media = r => r.cs_vitorias ? Math.round(r.cs_chutes / r.cs_vitorias * 10) / 10 : null;
-  const PUBLICAS = new Set(['GET /ranking', 'GET /torcedor']);
+  Object.assign(rotas, fig.rotas);
+  // Iguais para todo mundo: segundos que o navegador pode guardar
+  const PUBLICAS = new Map([['GET /ranking', 30], ['GET /torcedor', 30], ['GET /catalogo', 30], ['GET /mascaras', 604800]]);
+  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao']);
 
   function cors(req) {
     const origem = req.headers.origin;
@@ -596,7 +605,8 @@ export function criarApp(o) {
     } : {vary: 'Origin'};
   }
 
-  return async function lidar(req, res) {
+  return Object.assign(lidar, {figurinhas: fig});
+  async function lidar(req, res) {
     const cab = cors(req);
     try {
       if (req.method === 'OPTIONS') { res.writeHead(204, cab); res.end(); return; }
@@ -604,7 +614,7 @@ export function criarApp(o) {
       const partes = url.pathname.split('/').filter(Boolean);
       const chave = `${req.method} /${partes[0] || ''}`;
       const rota = rotas[chave];
-      if (!rota || (partes.length > 1 && chave !== 'GET /torcedor' && chave !== 'POST /diretor')) throw new Erro(404, 'Endereço não encontrado.');
+      if (!rota || (partes.length > 1 && !COM_PARTE.has(chave))) throw new Erro(404, 'Endereço não encontrado.');
       if (chave !== 'GET /saude') { // o Railway confere /saude por dentro, sem passar pelo Cloudflare
         if (o.soCloudflare && !conexao(req, producao).cf) throw new Erro(403, 'Atualize a página do Radar para continuar.');
         const kGeral = 'ger:' + ipDe(req);
@@ -613,9 +623,9 @@ export function criarApp(o) {
       }
       const corpo = req.method === 'POST' || req.method === 'PUT' || req.method === 'DELETE'
         ? await lerCorpo(req, chave === 'PUT /progresso' ? 300_000 : 16_000) : {};
-      const out = await rota({req, corpo, partes});
-      if (typeof out === 'function') return await out(res);
-      responder(res, 200, out, PUBLICAS.has(chave) ? {...cab, 'cache-control': 'public, max-age=30'} : cab);
+      const out = await rota({req, corpo, partes, url});
+      if (typeof out === 'function') return await out(res, responder, cab);
+      responder(res, 200, out, PUBLICAS.has(chave) ? {...cab, 'cache-control': `public, max-age=${PUBLICAS.get(chave)}`} : cab);
     } catch (e) {
       // 413: o resto do corpo não foi lido, então a conexão não pode ser reaproveitada.
       if (e instanceof Erro) return responder(res, e.status, {erro: e.message, ...(e.extra || {})}, e.status === 413 ? {...cab, connection: 'close'} : cab);

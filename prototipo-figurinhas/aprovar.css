@@ -10,3 +10,4 @@
 .decide{display:flex;gap:12px;flex-wrap:wrap}.decide button{min-height:54px;padding:0 26px;border:0;border-radius:8px;font:900 23px/1 var(--cd);text-transform:uppercase;cursor:pointer}.sim{background:#19a35b;color:#fff}.nao-bt{background:#2a2a2f;color:#fff}
 .ap-pe{font-size:14px;color:#a1a1a8}.fecho{display:grid;gap:12px;justify-items:start;padding:20px;border-radius:12px;background:#19191d}.espera{padding:60px 0}
 @media(max-width:820px){.ap-duas{grid-template-columns:1fr;gap:22px}.ap-duas .zf{width:min(66vw,280px);margin:auto}.decide{position:sticky;bottom:0;padding:12px 0;background:#0d0d0f}.decide button{flex:1;padding:0 12px}.quatro,.ops{grid-template-columns:repeat(4,1fr);gap:8px}}
+.nomes a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #4a4a52;border-radius:7px;color:inherit;font-weight:700;text-decoration:none}.nomes a[aria-current]{background:#f2f2f2;color:#111;border-color:#f2f2f2}

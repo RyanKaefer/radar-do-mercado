@@ -18,6 +18,12 @@ import {createGzip, gunzipSync} from 'node:zlib';
 const MARCA = Buffer.from('RADARCOPIA1\n');
 const RSA = {padding: constants.RSA_PKCS1_OAEP_PADDING, oaepHash: 'sha256'};
 const LOTE = 50; // contas por consulta: com o progresso, cada uma pode ter 200 KB
+const FIGURINHAS = [
+  ['fig_rodadas', 'SELECT r, decisoes, recebido_em, avisado_em, publicado_em, versao FROM fig_rodadas ORDER BY r'],
+  ['fig_cartas', 'SELECT * FROM fig_cartas ORDER BY id'],
+  ['fig_album', 'SELECT * FROM fig_album ORDER BY usuario_id'],
+  ['fig_votos', 'SELECT * FROM fig_votos ORDER BY usuario_id, r']
+];
 export const chavePublica = () => readFileSync(new URL('./copia-chave-publica.pem', import.meta.url), 'utf8');
 
 async function* linhas(db) {
@@ -32,7 +38,16 @@ async function* linhas(db) {
   }
   // Sem isto, quem clicou em "Sair" voltaria a ter o acesso antigo valendo depois de uma restauração.
   for (const r of (await db.query('SELECT * FROM sessoes_encerradas WHERE expira_em > now()')).rows) { sessoes++; yield linha({t: 'sessoes_encerradas', r}); }
-  yield linha({t: 'fim', usuarios, sessoes});
+  // Figurinhas: o que já foi aprovado e o álbum de cada um. Os rascunhos estão no repositório do Radar.
+  let figurinhas = 0;
+  for (const [t, sql] of FIGURINHAS) {
+    for (let pula = 0; ; pula += LOTE) {
+      const {rows} = await db.query(`${sql} LIMIT ${LOTE} OFFSET ${pula}`);
+      for (const r of rows) { figurinhas++; yield linha({t, r}); }
+      if (rows.length < LOTE) break;
+    }
+  }
+  yield linha({t: 'fim', usuarios, sessoes, figurinhas});
 }
 
 /** Escreve a cópia em `saida` aos poucos, sem juntar tudo na memória. */
@@ -61,8 +76,8 @@ export function abrirCopia(arquivo, privada) {
   const texto = gunzipSync(Buffer.concat([abre.update(arquivo.subarray(p, -16)), abre.final()])).toString('utf8');
   const regs = texto.trimEnd().split('\n').map(l => JSON.parse(l));
   const fim = regs.at(-1), de = t => regs.filter(x => x.t === t).map(x => x.r);
-  const out = {em: regs[0].em, usuarios: de('usuarios'), sessoes: de('sessoes_encerradas')};
-  if (fim.t !== 'fim' || fim.usuarios !== out.usuarios.length || fim.sessoes !== out.sessoes.length) throw new Error('A cópia está incompleta.');
+  const out = {em: regs[0].em, usuarios: de('usuarios'), sessoes: de('sessoes_encerradas'), figurinhas: Object.fromEntries(FIGURINHAS.map(([t]) => [t, de(t)]))};
+  if (fim.t !== 'fim' || fim.usuarios !== out.usuarios.length || fim.sessoes !== out.sessoes.length || (fim.figurinhas ?? 0) !== Object.values(out.figurinhas).flat().length) throw new Error('A cópia está incompleta.');
   return out;
 }
 
@@ -73,6 +88,12 @@ export async function restaurarCopia(db, copia) {
   try {
     for (const u of copia.usuarios) await db.query('INSERT INTO usuarios SELECT * FROM jsonb_populate_record(NULL::usuarios, $1::jsonb)', [JSON.stringify(u)]);
     for (const s of copia.sessoes) await db.query('INSERT INTO sessoes_encerradas SELECT * FROM jsonb_populate_record(NULL::sessoes_encerradas, $1::jsonb)', [JSON.stringify(s)]);
+    // conta apagada no meio da cópia: o álbum dela não tem mais dono
+    const contas = new Set(copia.usuarios.map(u => u.id));
+    for (const [t] of FIGURINHAS) for (const x of copia.figurinhas?.[t] ?? []) {
+      if (x.usuario_id !== undefined && !contas.has(x.usuario_id)) continue;
+      await db.query(`INSERT INTO ${t} SELECT * FROM jsonb_populate_record(NULL::${t}, $1::jsonb)`, [JSON.stringify(x)]);
+    }
     await db.query(`SELECT setval(pg_get_serial_sequence('usuarios', 'id'), GREATEST((SELECT max(id) FROM usuarios), 1))`);
     await db.query('COMMIT');
   } catch (e) { await db.query('ROLLBACK'); throw e; }

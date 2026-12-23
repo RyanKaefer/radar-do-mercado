@@ -1,5 +1,5 @@
 // Quando uma rodada do Brasileirão termina, monta sozinho o rascunho das figurinhas dela. Nada vai ao ar aqui:
-// o rascunho fica em auto/rascunhos/ esperando a aprovação em aprovar.html.
+// o rascunho fica em auto/rascunhos/, o servidor busca e ele espera a aprovação em aprovar.html.
 // Uso: node auto/rodada.mjs                                  (procura rodada de 2027 que terminou e ainda não tem rascunho)
 //      node auto/rodada.mjs --teste LANCES.json VIDEOS.json RODADA PASTA   (refaz uma rodada antiga, para testar)
 import fs from 'node:fs';
@@ -31,7 +31,7 @@ export async function procura(agora = Date.now(), fonte = pede) {
   const ev = {}; for (const m of meses(agora)) for (const e of (await fonte(`${ESPN}/scoreboard?limit=100&dates=${m}`)).events || []) { if (e.season?.year !== ANO) continue; const c = e.competitions[0].competitors, t = l => CLUBES[c.find(x => x.homeAway === l).team.id]; ev[`${t('home')}-${t('away')}`] = e; }
   const FX = lerSite().FX;
   for (let r = 1; r <= 38; r++) {
-    if (fs.existsSync(path.join(RAS, r + '.js'))) continue;
+    if (fs.existsSync(path.join(RAS, r + '.json'))) continue;
     const L = FX.filter(f => f.r === r).map(f => ({ k: f.k, e: ev[f.k], data: ev[f.k]?.date, fim: ev[f.k]?.status?.type?.name === 'STATUS_FULL_TIME' }));
     if (L.length && pronta(L, agora)) { const J = []; for (const x of L.filter(x => x.fim)) J.push(await detalhe(x.e, fonte)); return { r, M: rodada(r, J) }; }
   }
@@ -43,8 +43,9 @@ async function monta({ r, M }, videos, pasta) {
   if (!M.every(m => fs.existsSync(path.join(pasta, `opcoes-${m.id}.json`)))) await roda(process.env.PYTHON || "python", [path.join(AQUI, "escolher.py"), pasta, MODELO]);   // um processo só: o modelo ocupa vários GB de memória
   const op = {}, mascaras = {}, foto = JSON.parse(fs.readFileSync(path.join(pasta, 'candidatas.json'), 'utf8'));
   for (const m of M) op[m.id] = JSON.parse(fs.readFileSync(path.join(pasta, `opcoes-${m.id}.json`), 'utf8')).map((o, i) => { mascaras[`${m.id}~${i}`] = o.mascara; const { mascara, det, arq, ...resto } = o; return { ...resto, autor: !!foto.find(q => q.id === m.id).fotos.find(q => q.arq === arq)?.autor }; });
-  fs.writeFileSync(path.join(RAS, r + '.js'), `// Rascunho gerado sozinho por auto/rodada.mjs. Não vai ao ar sem aprovação.\nwindow.RASCUNHO=${JSON.stringify({ r, feito: new Date().toISOString(), M, op, mascaras })};\n`);
-  fs.writeFileSync(path.join(RAS, 'ultima.js'), `window.ULTIMA=${r};\n`);
+  // O servidor do Radar lê estes dois arquivos do repositório, guarda o rascunho e avisa o dono (servidor/figurinhas.mjs).
+  fs.writeFileSync(path.join(RAS, r + '.json'), JSON.stringify({ r, feito: new Date().toISOString(), M, op, mascaras }));
+  fs.writeFileSync(path.join(RAS, 'lista.json'), JSON.stringify(fs.readdirSync(RAS).map(a => +(a.match(/^(\d+)\.json$/) || [])[1]).filter(Boolean).sort((a, b) => a - b)));
   const sem = M.filter(m => !op[m.id].length); console.log(`Rodada ${r}: ${M.length} figurinhas em rascunho, esperando aprovação.${sem.length ? ' Sem imagem boa: ' + sem.map(m => m.id).join(', ') : ''}`);
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

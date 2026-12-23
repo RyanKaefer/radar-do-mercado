@@ -27,6 +27,14 @@
         "servidor/servidor.mjs"
       ],
       "port": 8787
+    },
+    {
+      "name": "radar-figurinhas-previa",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "servidor/previa.mjs"
+      ],
+      "port": 8788
     }
   ]
 }

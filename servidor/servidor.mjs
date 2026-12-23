@@ -9,6 +9,7 @@
 //   RESEND_API_KEY        chave do Resend para mandar o e-mail de "Esqueci minha senha" (opcional)
 //   EMAIL_FROM            remetente verificado no Resend, ex.: Radar do Brasileirão <no-reply@seudominio.com.br>
 //   GITHUB_RADAR_TOKEN    chave do GitHub que só aciona as tarefas (Actions) do radar-do-mercado; sem ela, vale só o agendamento do GitHub
+//   DONO_EMAIL            e-mail da conta que aprova as figurinhas e recebe o aviso; sem ela, ninguém aprova
 //   SO_CLOUDFLARE         1 = só atende o que vem pelo Cloudflare (api.radardobrasileirao.com.br). Se der problema, apague a variável
 //   PORT                  o Railway define sozinho; no computador é 8787
 
@@ -18,6 +19,7 @@ import {createRemoteJWKSet, jwtVerify} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarApp} from './app.mjs';
 import {criarRadar} from './radar.mjs';
+import {doGithub} from './figurinhas.mjs';
 
 const env = process.env;
 const producao = !!(env.RAILWAY_ENVIRONMENT || env.NODE_ENV === 'production');
@@ -69,7 +71,7 @@ if (env.RESEND_API_KEY) {
 
 const db = await abrirBanco({url: env.DATABASE_URL, pasta: env.DATABASE_URL ? undefined : fileURLToPath(new URL('./dados-local', import.meta.url))});
 const radar = criarRadar({chave: producao ? (env.GITHUB_RADAR_TOKEN || '').trim() : ''});
-const lidar = criarApp({radar, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, verificarCopia, soCloudflare: env.SO_CLOUDFLARE === '1'});
+const lidar = criarApp({radar, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, verificarCopia, donoEmail: (env.DONO_EMAIL || '').trim(), buscarRascunho: producao ? doGithub() : undefined, soCloudflare: env.SO_CLOUDFLARE === '1'});
 
 const servidor = http.createServer(lidar);
 // Quem abre conexão e manda o pedido a conta-gotas não segura o servidor por minutos.
@@ -79,5 +81,7 @@ servidor.listen(porta, () => {
   console.log(`API das contas no ar na porta ${porta} (${producao ? 'produção' : 'computador'})`);
   console.log(`Sites liberados: ${origens.join(', ')}${producao ? '' : ' e localhost'}`);
   console.log(`Radar de hora em hora: ${radar.iniciar() ? 'ligado' : 'desligado'}`);
+  if (producao) lidar.figurinhas.iniciar();
+  console.log(`Figurinhas: ${env.DONO_EMAIL ? 'aprovação ligada' : 'sem dono (falta DONO_EMAIL)'}`);
   console.log(`Google: ${googleClientId ? 'ligado' : 'desligado'} · E-mail: ${enviarEmail ? 'ligado' : 'desligado'}`);
 });

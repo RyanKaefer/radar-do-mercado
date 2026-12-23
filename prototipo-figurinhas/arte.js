@@ -6,7 +6,8 @@ window.ARTE = (() => {
   const IMG = {}, cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), TAU = Math.PI * 2;
   const FOTO = {}, MASC = {}, JOG = {}, carrega = (id, u) => new Promise(r => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => { FOTO[id] = i; delete JOG[id]; r(1); }; i.onerror = () => r(0); i.src = u; });
   const doVideo = id => carrega(id, `https://i.ytimg.com/vi/${FT[id].v}/${FT[id].q}.jpg`);
-  const pronto = Promise.all([...Object.keys(FT).map(doVideo), ...Object.entries(window.MASCARAS).map(([k, u]) => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = u; MASC[k] = i; })), ...Object.entries(window.ESCUDOS).map(([k, u]) => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = u; IMG[k] = i; })),
+  const mascara = (k, u) => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = u; MASC[k] = i; });
+  const pronto = Promise.all([ ...Object.entries(window.ESCUDOS).map(([k, u]) => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = u; IMG[k] = i; })),
     ...['900 40px ', '800 40px ', '700 40px '].map(p => document.fonts.load(p + F, 'AÇ0').catch(() => 0))]);
   const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), lum = h => { const [r, g, b] = rgb(h); return (r * .299 + g * .587 + b * .114) / 255; };
   const mix = (a, b, k) => { const p = rgb(a), q = rgb(b); return '#' + p.map((v, i) => Math.round(v + (q[i] - v) * k).toString(16).padStart(2, '0')).join(''); };
@@ -144,13 +145,14 @@ window.ARTE = (() => {
     // letreiro em ouro com volume
     x.save(); x.translate(320, 744); x.transform(1, -.045, -.12, 1, 0, 0); x.textAlign = 'center'; x.lineJoin = 'round'; const T1 = 'FIGURINHAS'; cabe(x, T1, 570, 170); x.shadowColor = '#000'; x.shadowBlur = 30; x.strokeStyle = '#16020e'; x.lineWidth = 34; x.strokeText(T1, 0, 6); x.shadowBlur = 0;
     for (let i = 11; i > 0; i--) { x.fillStyle = x.strokeStyle = mix('#7a3d00', '#2a0c00', i / 11); x.lineWidth = 8; x.strokeText(T1, i * .35, i); } x.strokeStyle = metal(x, 'o', -290, -60, 290, 0); x.lineWidth = 9; x.strokeText(T1, 0, 0); const m = x.createLinearGradient(0, -112, 0, 2); [[0, '#ffffff'], [.44, '#fff3c4'], [.5, '#ffcf3a'], [.56, '#f0a010'], [1, '#fff0a6']].forEach(([a, c]) => m.addColorStop(a, c)); x.fillStyle = m; x.fillText(T1, 0, 0); x.restore();
-    x.textAlign = 'center'; x.fillStyle = '#fff'; cabe(x, 'RADAR DO BRASILEIRÃO', 420, 48, 800); x.fillText('RADAR DO BRASILEIRÃO', 320, 196); ficha(x, `RODADA ${rodada}`, 320, 812, '#d4143a', '#fff', 48); x.fillStyle = '#ffdf8a'; x.font = `800 31px ${F}`; x.fillText('5 FIGURINHAS', 320, 876); x.restore(); if (topo) return;
+    x.textAlign = 'center'; x.fillStyle = '#fff'; cabe(x, 'RADAR DO BRASILEIRÃO', 420, 48, 800); x.fillText('RADAR DO BRASILEIRÃO', 320, 196); ficha(x, rodada ? `RODADA ${rodada}` : 'SÉRIE A 2027', 320, 812, '#d4143a', '#fff', 48); x.fillStyle = '#ffdf8a'; x.font = `800 31px ${F}`; x.fillText('5 FIGURINHAS', 320, 876); x.restore(); if (topo) return;
     // solda das pontas, volume do plástico e dobras que saem da solda
     x.save(); x.globalCompositeOperation = 'source-atop'; for (const y of [0, h - 52]) { x.fillStyle = metal(x, 'o', 0, y, w, y + 52); x.fillRect(0, y, w, 52); for (let i = 0; i < 80; i++) { x.fillStyle = i % 2 ? '#fffbe038' : '#3a160060'; x.fillRect(i * 8, y, 8, 52); } const g = x.createLinearGradient(0, y, 0, y + 52); ['#ffffff50', '#ffffff00', '#2a0c0090'].forEach((c, i) => g.addColorStop(i / 2, c)); x.fillStyle = g; x.fillRect(0, y, w, 52); }
     const q = acaso(41); x.filter = 'blur(3px)'; for (let i = 0; i < 34; i++) { const cima = i % 2, X = q() * w, L = 40 + q() * 80, d = (q() - .5) * 60, y = cima ? 52 : h - 52, k = cima ? L : -L; x.fillStyle = q() > .5 ? '#ffb08a24' : '#00000048'; x.beginPath(); x.moveTo(X - 7, y); x.lineTo(X + 7, y); x.lineTo(X + d, y + k); x.fill(); } x.filter = 'none';
     const v = x.createLinearGradient(0, 0, w, 0); [[0, '#000000a0'], [.035, '#ffb8a03c'], [.085, '#ffb8a000'], [.8, '#ffb8a000'], [.9, '#ffb8a01e'], [.95, '#ffb8a000'], [1, '#000000b0']].forEach(([a, c]) => v.addColorStop(a, c)); x.fillStyle = v; x.fillRect(0, 0, w, h);
     const u = x.createLinearGradient(0, 52, 0, h - 52); [[0, '#00000070'], [.07, '#00000000'], [.93, '#00000000'], [1, '#00000080']].forEach(([a, c]) => u.addColorStop(a, c)); x.fillStyle = u; x.fillRect(0, 52, w, h - 104); x.restore();
   }
-  const troca = async (id, u) => { const ok = await (u ? carrega(id, u) : doVideo(id)); if (ok && u) FOTO[id].proprio = true; return ok; };
-  return { W, H, pronto, pinta, verso, pacote, simbolo, troca, temRecorte: f => !!f.clube || !!recorte(f), F };
+  // Traz a imagem e o contorno de uma figurinha (FOTOS[id] já preenchido). Cada uma vem uma vez só.
+  const VEM = {}, traz = (id, u) => VEM[id] ||= Promise.all([doVideo(id), mascara(id, u)]);
+  return { W, H, pronto, pinta, verso, pacote, simbolo, traz, temRecorte: f => !!f.clube || !!recorte(f), F };
 })();
