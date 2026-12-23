@@ -35,7 +35,7 @@ jobs:
           mkdir _site
           cp -r index.html privacidade.html dados fotos escudos marca marca-brasileirao _site/
           mkdir _site/projecao && cp projecao/dados.js _site/projecao/
-          mkdir _site/boas-vindas && cp boas-vindas/*.js boas-vindas/*.mp4 _site/boas-vindas/
+          mkdir _site/boas-vindas && cp boas-vindas/*.js boas-vindas/*.mp4 boas-vindas/*.mp3 _site/boas-vindas/
           mkdir _site/figurinhas && cd prototipo-figurinhas
           cp index.html aprovar.html estilo.css aprovar.css clubes.js escudos.js conta.js arte.js som.js app.js aprovar.js ../_site/figurinhas/ && cd ..
           touch _site/.nojekyll

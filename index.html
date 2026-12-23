@@ -2867,7 +2867,8 @@ function bvCarregar(){
   if(navigator.connection&&navigator.connection.saveData)return bvP=Promise.resolve(null);
   const js=window.BV?1:new Promise((ok,no)=>{const s=document.createElement('script');s.src='boas-vindas/cinematic.js';s.onload=ok;s.onerror=()=>{s.remove();no()};document.head.appendChild(s)});
   const mp4=fetch(`boas-vindas/${t||'liso'}.mp4`).then(r=>r.ok?r.arrayBuffer():null).catch(()=>null);
-  return bvP=Promise.all([js,mp4]).then(r=>({filme:r[1]&&new Uint8Array(r[1])})).catch(()=>{bvP=null;return null});
+  const sons=fetch('boas-vindas/sons.mp3').then(r=>r.ok?r.arrayBuffer():null).catch(()=>null); // não segura a entrada: se atrasar, o som entra no meio
+  return bvP=Promise.all([js,mp4]).then(r=>({sons,filme:r[1]&&new Uint8Array(r[1])})).catch(()=>{bvP=null;return null});
 }
 async function bvTocar(nome){
   const h=location.hash,b=await Promise.race([bvCarregar(),new Promise(r=>setTimeout(r,4000))]);
@@ -2875,7 +2876,7 @@ async function bvTocar(nome){
   const audio=bvA;bvA=null; // quem toca é que fecha, com o som sumindo aos poucos
   const c=CM[S.fav],k=c&&AC[c.id],fundo=[...document.body.children].filter(e=>!e.inert),raiz=document.documentElement;
   try{
-    const fim=BV.tocar({nome,audio,time:c&&c.id,nomeTime:c&&c.n,pais:/^pt-br/i.test(navigator.language)?'br':'',cor:k?k[0]:undefined,sobre:k?k[1]:undefined,escudos:c?{[c.id]:`escudos/hd/${c.id}.png`}:{},reduzir:matchMedia('(prefers-reduced-motion:reduce)').matches,filme:b.filme,uniforme:!!c});
+    const fim=BV.tocar({nome,audio,sons:b.sons,time:c&&c.id,nomeTime:c&&c.n,pais:/^pt-br/i.test(navigator.language)?'br':'',cor:k?k[0]:undefined,sobre:k?k[1]:undefined,escudos:c?{[c.id]:`escudos/hd/${c.id}.png`}:{},reduzir:matchMedia('(prefers-reduced-motion:reduce)').matches,filme:b.filme,uniforme:!!c});
     raiz.classList.add('lk');fundo.forEach(e=>e.inert=true);await fim;
   }catch(e){}
   fundo.forEach(e=>e.inert=false);raiz.classList.remove('lk');

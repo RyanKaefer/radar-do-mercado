@@ -1,27 +1,43 @@
-// Trilha própria, feita na hora pelo navegador (nenhuma música de terceiros). Tempo em batidas de 126 bpm.
+// Som da cinematic: efeitos gravados, juntos em sons.mp3 (feito por video-comercial/fonte/cinematic-som/cortes.py). Tempo em batidas de 126 bpm.
 const B = 60 / 126;
-export function trilha(audio) {
-  const C = audio && audio.state !== 'closed' ? audio : new (window.AudioContext || window.webkitAudioContext)(); let g = null;
-  const ru = (() => { const b = C.createBuffer(1, C.sampleRate * 2, C.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; })();
+// onde cada som está em sons.mp3: [início, duração, ponto forte], em segundos
+const T = {"amassa":[0.0,0.73,0.0],"rasgo":[0.81,0.93,0.0],"chega":[1.82,1.08,0.0],"v1":[2.98,0.91,0.44],"v2":[3.97,0.85,0.29],"v3":[4.9,0.86,0.38],"sobe":[5.84,1.86,1.83],"b1":[7.78,2.118,0.0],"b2":[9.978,2.228,0.0],"b3":[12.286,2.203,0.0],"bate":[14.569,1.083,0.0],"entra":[15.732,2.563,0.0],"luz":[18.375,3.1,0.226],"fundo":[21.555,5.2,0.0],"cresce":[26.835,4.3,1.6],"grito1":[31.215,5.4,0.6],"grito2":[36.695,2.72,1.2],"grito3":[39.495,4.4,0.9],"berro":[43.975,2.3,0.7],"p1":[46.355,0.346,0.006],"p2":[46.781,0.346,0.006],"p3":[47.207,0.346,0.006]};
+
+// Marca todos os sons a partir do instante z (início da cinematic). C pode ser o som da página ou um de teste, que só calcula.
+export function agenda(C, saida, buf, z, cortes, jog) {
+  const m = C.createGain(), cp = C.createDynamicsCompressor(); m.gain.value = .6; cp.threshold.value = -10; cp.knee.value = 8; cp.ratio.value = 6; cp.attack.value = .004; cp.release.value = .16; m.connect(cp).connect(saida);
+  // s = segundo em que o ponto forte do som cai; ligado no meio da cena, entra de onde deveria estar
+  const p = (nome, s, vol, { vel = 1, lado = 0, filtro } = {}) => {
+    const [ini, dur, forte] = T[nome], t = z + s - forte / vel, ja = Math.max(0, C.currentTime - t); if (ja * vel >= dur - .05) return;
+    const n = C.createBufferSource(), g = C.createGain(); n.buffer = buf; n.playbackRate.value = vel; g.gain.setValueAtTime(ja ? .0001 : vol, t + ja); if (ja) g.gain.linearRampToValueAtTime(vol, t + ja + .08);
+    let fim = n; if (filtro) { const f = C.createBiquadFilter(); f.type = 'lowpass'; f.Q.value = .4; f.frequency.setValueAtTime(filtro[0], t + ja); f.frequency.exponentialRampToValueAtTime(filtro[1], t + dur / vel); fim = n.connect(f); }
+    if (lado && C.createStereoPanner) { const l = C.createStereoPanner(); l.pan.value = lado; fim = fim.connect(l); } fim.connect(g).connect(m); n.start(t + ja, ini + ja * vel, dur - ja * vel);
+  };
+  const fim = cortes[cortes.length - 1] * B, pistas = cortes.slice(1, jog ? -2 : -1).map(k => k * B), ent = jog ? cortes[cortes.length - 2] * B : 0, p0 = pistas[0] ?? fim;
+  // o pacote chega, treme, rasga e a luz engole a tela
+  p('chega', 0, .5); p('amassa', 1.7 * B, .42); p('rasgo', 3.1 * B, .6); p('sobe', p0, .6);
+  // cada pista: pancada no corte, batida menor quando a palavra cai e o vento que leva para a próxima
+  pistas.forEach((s, i) => { p(['b1', 'b2', 'b3'][i % 3], s, 1.15); p('bate', s + .95 * B, .42, { vel: 1.15 }); p(['v1', 'v2', 'v3'][i % 3], s + 2.8 * B, .42, { lado: i % 2 ? .3 : -.3 }); });
+  if (jog) {
+    p('fundo', ent - 4.5, .3, { filtro: [300, 1500] }); // torcida abafada, como de dentro do túnel
+    p('entra', ent, .95); [.72, 1.37, 2.02].forEach((s, i) => p('p' + (i + 1), ent + s, .8, { vel: .86, lado: i % 2 ? .12 : -.12 })); // os passos caem junto com o pé do vídeo
+    p('luz', ent + 2.5 * B, 1); p('cresce', ent + 3.6 * B, .36);
+  } else p('cresce', fim - .3 * B, .36);
+  // a carta estoura e a torcida grita: várias gravações juntas, espalhadas de um lado ao outro, que somem aos poucos
+  p('v2', fim + .7 * B, .5); p('entra', fim + 1 * B, 1); p('berro', fim + 1.4 * B, .45); p('grito2', fim + 2 * B, .42, { lado: .1 }); p('grito1', fim + 1.7 * B, .48, { lado: -.45 }); p('grito3', fim + 1.9 * B, .4, { lado: .5 }); p('bate', fim + 3.9 * B, .4, { vel: 1.1 });
+}
+
+export function trilha(audio, sons) {
+  const C = audio && audio.state !== 'closed' ? audio : new (window.AudioContext || window.webkitAudioContext)(); let g = null, vez = 0;
+  const buf = Promise.resolve(sons).then(b => b && C.decodeAudioData(b.slice(0))).catch(() => null);
   return {
     // o navegador só libera som depois de um toque na página; se ele barrar, a cena segue muda e o botão continua lá
-    libera: () => Promise.race([C.resume().catch(() => {}), new Promise(r => setTimeout(r, 250))]).then(() => C.state === 'running'),
-    fecha() { this.para(); setTimeout(() => C.close().catch(() => {}), 450); },
-    para() { if (g) { const v = g; g = null; v.gain.cancelScheduledValues(C.currentTime); v.gain.setTargetAtTime(0, C.currentTime, .06); setTimeout(() => v.disconnect(), 400); } },
-    liga(pos, cortes, jog) {
-      this.para(); C.resume(); const m = g = C.createGain(), cp = C.createDynamicsCompressor(), z = C.currentTime + .03 - pos; m.gain.value = .55; m.connect(cp).connect(C.destination);
-      const em = (k, dur, f) => { const t = z + k * B; if (t < C.currentTime) return; const v = C.createGain(); v.connect(m); f(t, v, t + dur); };
-      const tom = (k, tipo, f0, f1, dur, vol) => em(k, dur, (t, v, x) => { const o = C.createOscillator(); o.type = tipo; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, x); v.gain.setValueAtTime(.0001, t); v.gain.exponentialRampToValueAtTime(vol, t + .008); v.gain.exponentialRampToValueAtTime(.0001, x); o.connect(v); o.start(t); o.stop(x); });
-      const sopro = (k, dur, f0, f1, vol, sobe) => em(k, dur, (t, v, x) => { const s = C.createBufferSource(), f = C.createBiquadFilter(); s.buffer = ru; s.loop = true; f.type = 'bandpass'; f.Q.value = .9; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, x); v.gain.setValueAtTime(sobe ? .0001 : vol, t); v.gain.exponentialRampToValueAtTime(sobe ? vol : .0001, x); s.connect(f).connect(v); s.start(t); s.stop(x); });
-      const bumbo = (k, vol) => tom(k, 'sine', 150, 42, .32, vol), acorde = (k, ns, dur, vol) => ns.forEach(n => { const f = 440 * 2 ** ((n - 69) / 12); tom(k, 'sawtooth', f, f, dur, vol); });
-      const fim = cortes[cortes.length - 1], pistas = cortes.slice(1, jog ? -2 : -1), ent = jog ? cortes[cortes.length - 2] : 0, impacto = (k, v) => { tom(k, 'sine', 95, 28, 1.5, v); sopro(k, 1.2, 5000, 300, .45 * v, false); };
-      sopro(0, 1.2 * B, 3000, 300, .2, false); for (let k = 0; k < 4; k++) bumbo(k, .4); for (let k = 1.75; k < 3.1; k += .25) tom(k, 'triangle', 90 + k * 25, 60, .09, .3); // chega e treme
-      for (let k = 3.1; k < 4.5; k += .07) sopro(k, .035, 5200 + Math.random() * 2500, 3500, .34, false); // papel metálico rasgando
-      sopro(4.3, 2.2 * B, 200, 7500, .5, true); for (const k of [5, 5.5, 5.75, 6, 6.25]) bumbo(k, .4);
-      pistas.forEach((k, i) => { impacto(k, .75); const n = [57, 60, 64][i % 3]; acorde(k, [n - 12, n, n + 7], 1.3, .07); bumbo(k + 1, .6); bumbo(k + 2, .5); sopro(k + .95, .12, 7000, 3000, .3, false); sopro(k + 2.2, .8 * B, 300, 6000, .3, true); });
-      if (jog) { impacto(ent, .9); acorde(ent, [33, 40, 45], 2.4, .09); for (let k = .9; k < 5; k += 1.05) { tom(ent + k, 'sine', 120, 45, .16, .5); sopro(ent + k, .05, 900, 400, .25, false); } // passos
-        impacto(ent + 2.5, .8); acorde(ent + 2.5, [45, 52, 57, 61, 64], 1.4, .06); em(ent + .3, 2.6, (t, v, x) => { const s = C.createBufferSource(), f = C.createBiquadFilter(); s.buffer = ru; s.loop = true; f.type = 'bandpass'; f.frequency.value = 950; f.Q.value = .5; v.gain.setValueAtTime(.0001, t); v.gain.linearRampToValueAtTime(.22, x - .5); v.gain.linearRampToValueAtTime(.0001, x); s.connect(f).connect(v); s.start(t); s.stop(x); }); sopro(ent + 4, 1 * B, 300, 7000, .4, true); } // torcida subindo
-      sopro(fim, 1 * B, 300, 6000, .3, true); impacto(fim + 1, 1); acorde(fim + 1, [45, 52, 57, 61, 64, 69], 2.6, .07); impacto(fim + 3.9, .6); acorde(fim + 4, [50, 57, 62, 66, 69], 2.4, .065); for (const k of [2, 3, 5, 6, 7]) bumbo(fim + k, .5);
+    libera: () => Promise.race([Promise.all([C.resume().catch(() => {}), buf]), new Promise(r => setTimeout(r, 400))]).then(() => C.state === 'running'),
+    fecha() { this.para(.16); setTimeout(() => C.close().catch(() => {}), 1100); },
+    para(t = .06) { vez++; if (g) { const v = g; g = null; v.gain.cancelScheduledValues(C.currentTime); v.gain.setTargetAtTime(0, C.currentTime, t); setTimeout(() => v.disconnect(), 1000); } },
+    async liga(tempo, cortes, jog) { // tempo = performance.now() em que a cinematic começou
+      this.para(); const eu = vez; C.resume(); const b = await buf; if (!b || eu !== vez) return;
+      const s = g = C.createGain(); s.connect(C.destination); agenda(C, s, b, C.currentTime - (performance.now() - tempo) / 1000 + .02, cortes, jog);
     }
   };
 }
