@@ -1,11 +1,12 @@
-Rodada de 23/12/2026, 03:05:19
+Rodada de 23/12/2026, 04:05:17
 
-Coleta: 61 de 61 feeds responderam, 2312 itens.
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 46 de 61 feeds responderam, 1408 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 698 antigas, 1609 já vistas, 2 de fonte não confiável, 0 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 700 antigas, 693 já vistas, 2 de fonte não confiável, 8 sem relação com negociação.
++ ATUALIZA  Gui Negão → Novorizontino [negociação] Jogada10: "Novorizontino avança por Gui Negão, mas Corinthians “segura” negócio"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (1), galaticosonline.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esportenewsmundo.com.br (1), noataque.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
