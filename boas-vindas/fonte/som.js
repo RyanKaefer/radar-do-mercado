@@ -1,9 +1,12 @@
 // Trilha própria, feita na hora pelo navegador (nenhuma música de terceiros). Tempo em batidas de 126 bpm.
 const B = 60 / 126;
-export function trilha() {
-  const C = new (window.AudioContext || window.webkitAudioContext)(); let g = null;
+export function trilha(audio) {
+  const C = audio && audio.state !== 'closed' ? audio : new (window.AudioContext || window.webkitAudioContext)(); let g = null;
   const ru = (() => { const b = C.createBuffer(1, C.sampleRate * 2, C.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; })();
   return {
+    // o navegador só libera som depois de um toque na página; se ele barrar, a cena segue muda e o botão continua lá
+    libera: () => Promise.race([C.resume().catch(() => {}), new Promise(r => setTimeout(r, 250))]).then(() => C.state === 'running'),
+    fecha() { this.para(); setTimeout(() => C.close().catch(() => {}), 450); },
     para() { if (g) { const v = g; g = null; v.gain.cancelScheduledValues(C.currentTime); v.gain.setTargetAtTime(0, C.currentTime, .06); setTimeout(() => v.disconnect(), 400); } },
     liga(pos, cortes, jog) {
       this.para(); C.resume(); const m = g = C.createGain(), cp = C.createDynamicsCompressor(), z = C.currentTime + .03 - pos; m.gain.value = .55; m.connect(cp).connect(C.destination);

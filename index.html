@@ -2858,7 +2858,10 @@ async function acEntrou(d,depois){
 }
 // ----- Boas-vindas: a cinematic que toca só quando a conta é criada (boas-vindas/) -----
 // Baixa só o vídeo do time da pessoa. Se demorar, falhar ou a pessoa seguir navegando, ela entra direto no site.
-var bvP=null,bvT;
+var bvP=null,bvT,bvA=null;
+// O som precisa ser liberado dentro do toque da pessoa, senão o celular barra.
+function bvSom(){try{if(!bvA||bvA.state==='closed')bvA=new (window.AudioContext||window.webkitAudioContext)();bvA.resume().catch(()=>{})}catch(e){bvA=null}}
+function bvSemSom(){if(bvA&&bvA.state!=='closed')bvA.close().catch(()=>{});bvA=null}
 function bvCarregar(){
   const t=S.fav||'';if(bvP&&bvT===t)return bvP;bvT=t;
   if(navigator.connection&&navigator.connection.saveData)return bvP=Promise.resolve(null);
@@ -2868,10 +2871,11 @@ function bvCarregar(){
 }
 async function bvTocar(nome){
   const h=location.hash,b=await Promise.race([bvCarregar(),new Promise(r=>setTimeout(r,4000))]);
-  if(!b||!window.BV||location.hash!==h||!lov.hidden||!ov.hidden||document.hidden)return;
+  if(!b||!window.BV||location.hash!==h||!lov.hidden||!ov.hidden||document.hidden)return bvSemSom();
+  const audio=bvA;bvA=null; // quem toca é que fecha, com o som sumindo aos poucos
   const c=CM[S.fav],k=c&&AC[c.id],fundo=[...document.body.children].filter(e=>!e.inert),raiz=document.documentElement;
   try{
-    const fim=BV.tocar({nome,time:c&&c.id,nomeTime:c&&c.n,pais:/^pt-br/i.test(navigator.language)?'br':'',cor:k?k[0]:undefined,sobre:k?k[1]:undefined,escudos:c?{[c.id]:`escudos/hd/${c.id}.png`}:{},reduzir:matchMedia('(prefers-reduced-motion:reduce)').matches,filme:b.filme,uniforme:!!c});
+    const fim=BV.tocar({nome,audio,time:c&&c.id,nomeTime:c&&c.n,pais:/^pt-br/i.test(navigator.language)?'br':'',cor:k?k[0]:undefined,sobre:k?k[1]:undefined,escudos:c?{[c.id]:`escudos/hd/${c.id}.png`}:{},reduzir:matchMedia('(prefers-reduced-motion:reduce)').matches,filme:b.filme,uniforme:!!c});
     raiz.classList.add('lk');fundo.forEach(e=>e.inert=true);await fim;
   }catch(e){}
   fundo.forEach(e=>e.inert=false);raiz.classList.remove('lk');
@@ -2957,13 +2961,13 @@ document.addEventListener('submit',async e=>{
   if(bt){bt.disabled=true;bt.dataset.t=bt.textContent;bt.textContent='Aguarde…'}
   try{
     if(k==='entrar')await acEntrou(await acApi('POST','/entrar',{email:v.email,senha:v.senha}));
-    else if(k==='criar'){bvCarregar();await acEntrou(await acApi('POST','/cadastro',{nome:v.nome,email:v.email,senha:v.senha}))}
+    else if(k==='criar'){bvSom();bvCarregar();await acEntrou(await acApi('POST','/cadastro',{nome:v.nome,email:v.email,senha:v.senha}))}
     else if(k==='esqueci'){await acApi('POST','/esqueci',{email:v.email});f.innerHTML=`<p class="aok" role="status">Se existir uma conta com <b>${escH(v.email.trim())}</b>, o link chega em alguns minutos. Ele vale por 1 hora. Confira também a caixa de spam.</p>`}
     else if(k==='redefinir')await acEntrou(await acApi('POST','/redefinir',{token:f.dataset.tk,senha:v.senha}),'#conta');
     else if(k==='nome'){const d=await acApi('POST','/nome',{nome:v.nome});CNT.u=d.usuario;acGuardar();acHead();route();acAviso('Nome atualizado.')}
     else if(k==='senha'){const d=await acApi('POST','/senha',{atual:v.atual,nova:v.nova});CNT.t=d.token;CNT.u=d.usuario;acGuardar();route();acAviso('Senha salva. Os outros aparelhos saíram da conta.')}
     else if(k==='excluir'){await acApi('DELETE','/conta',{confirmacao:v.confirmacao});acSair('Conta excluída. O progresso continua só neste aparelho.')}
-  }catch(x){falha(x.message,x.d&&x.d.campo)}
+  }catch(x){bvSemSom();falha(x.message,x.d&&x.d.campo)}
   finally{if(bt&&bt.isConnected){bt.disabled=false;bt.textContent=bt.dataset.t}}
 });
 document.addEventListener('click',e=>{

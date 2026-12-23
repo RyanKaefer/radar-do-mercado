@@ -224,16 +224,16 @@ async function abreVideo(dados, pronto) {
     fecha() { v.pause(); v.removeAttribute('src'); v.load(); URL.revokeObjectURL(url); } };
 }
 
-export async function tocar({ nome, time, nomeTime = '', pais = '', cor = RADAR, sobre = '#fff', escudos, som = false, reduzir = false, quadro = null, filme = null, uniforme = true }) {
+export async function tocar({ nome, time, nomeTime = '', pais = '', cor = RADAR, sobre = '#fff', escudos, som = true, audio = null, reduzir = false, quadro = null, filme = null, uniforme = true }) {
   const t0 = performance.now(), d = document.createElement('div'); d.className = 'bv'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', `Conta criada. Boas-vindas, ${nome}!`);
   d.innerHTML = '<canvas aria-hidden="true"></canvas><div class="bv-b"><button type="button" data-som></button><button type="button" data-pular>Pular</button></div>'; document.body.append(d);
   const cv = d.querySelector('canvas'), bs = d.querySelector('[data-som]'), bp = d.querySelector('[data-pular]'), antes = document.activeElement; let vivo = true, fim, raf = 0, tr = null, tempo = 0;
   const acabou = new Promise(r => fim = r);
-  const fecha = () => { if (!vivo) return; vivo = false; cancelAnimationFrame(raf); clearTimeout(limite); tr?.para(); video?.fecha(); video = null; removeEventListener('keydown', tecla, true); removeEventListener('resize', ajusta); d.classList.add('sai'); setTimeout(() => { d.remove(); R?.dispose(); R?.forceContextLoss(); R = null; Object.keys(A.crest).forEach(k => delete A.crest[k]); antes?.focus?.(); }, 420); fim(); };
+  const fecha = () => { if (!vivo) return; vivo = false; cancelAnimationFrame(raf); clearTimeout(limite); tr ? tr.fecha() : audio?.close?.().catch(() => {}); video?.fecha(); video = null; removeEventListener('keydown', tecla, true); removeEventListener('resize', ajusta); d.classList.add('sai'); setTimeout(() => { d.remove(); R?.dispose(); R?.forceContextLoss(); R = null; Object.keys(A.crest).forEach(k => delete A.crest[k]); antes?.focus?.(); }, 420); fim(); };
   const tecla = e => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); fecha(); } };
   let limite = setTimeout(() => { if (!tempo) fecha(); }, 6000); // demorou demais para abrir: segue para o site
   const rot = () => { bs.textContent = som ? 'Som ligado' : 'Ligar som'; bs.setAttribute('aria-pressed', som); };
-  rot(); bp.onclick = fecha; bs.onclick = () => { som = !som; rot(); if (som && tempo) { tr ??= trilha(); tr.liga((performance.now() - tempo) / 1000, L.map(s => s.k0), !!video); } else tr?.para(); }; addEventListener('keydown', tecla, true); bp.focus({ preventScroll: true });
+  rot(); bp.onclick = fecha; bs.onclick = () => { som = !som; rot(); if (som && tempo) { tr ??= trilha(audio); tr.liga((performance.now() - tempo) / 1000, L.map(s => s.k0), !!video); } else tr?.para(); }; addEventListener('keydown', tecla, true); bp.focus({ preventScroll: true });
   let ac, L, video = null; const ajusta = () => { const w = d.clientWidth, h = d.clientHeight, max = PC ? 2.1e6 : 1.1e6, pr = Math.min(devicePixelRatio || 1, PC ? 1.5 : 2, Math.sqrt(max / (w * h))) * esc; R.setPixelRatio(pr); R.setSize(w, h, false); ac.tam(Math.round(w * pr), Math.round(h * pr)); L?.forEach(s => { s.c.aspect = w / h; s.c.updateProjectionMatrix(); }); };
   let esc = 1; const info = {};
   try {
@@ -246,8 +246,9 @@ export async function tocar({ nome, time, nomeTime = '', pais = '', cor = RADAR,
     for (const s of L) { pinta(s.k0 + 2.2, 0); await new Promise(r => setTimeout(r)); if (!vivo) return acabou.then(() => info); } // aquece cada cena antes de começar, para não engasgar
     if (video) { await (quadro === null && !reduzir ? video.aquece(() => pinta(KJ + 1, 0)) : video.vai(0)); if (!vivo) return acabou.then(() => info); pinta(KJ + 1, 0); } info.preparo = Math.round(performance.now() - t0); info.jogador = !!video; window.__bv = { pinta, video, L, info, cortes };
     if (quadro !== null) { pinta(quadro, 1); tempo = 1; d.classList.add('on'); return acabou.then(() => info); }
-    if (reduzir) { pinta(FIM - 1, 1); tempo = 1; d.classList.add('on'); setTimeout(fecha, 3200); return acabou.then(() => info); } // sem movimento: só a imagem parada
-    d.classList.add('on'); tempo = performance.now(); if (som) { tr = trilha(); tr.liga(0, cortes, !!video); }
+    if (reduzir) { bs.hidden = true; pinta(FIM - 1, 1); tempo = 1; d.classList.add('on'); setTimeout(fecha, 3200); return acabou.then(() => info); } // sem movimento: só a imagem parada
+    if (som) { try { tr = trilha(audio); som = await tr.libera(); } catch { som = false; } rot(); if (!vivo) return acabou.then(() => info); }
+    d.classList.add('on'); tempo = performance.now(); if (som) tr.liga(0, cortes, !!video);
     let n = 0, ult = tempo, lento = 0; const passo = agora => { if (!vivo) return; const k = (agora - tempo) / 1000 / B; if (k >= FIM) { info.fps = Math.round(n / ((agora - tempo) / 1000)); return fecha(); }
       if (n > 6) lento = agora - ult > 26 ? lento + 1 : Math.max(0, lento - 1); ult = agora; if (lento > 14 && esc > .5) { esc *= .75; lento = 0; ajusta(); } // aparelho fraco: baixa a resolução na hora
       if (video && k >= KJ) video.toca(); pinta(Math.max(0, k), n++); raf = requestAnimationFrame(passo); }; raf = requestAnimationFrame(passo);
