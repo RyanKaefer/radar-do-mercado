@@ -1,17 +1,16 @@
-Rodada de 22/12/2026, 21:05:17
+Rodada de 22/12/2026, 22:05:22
 
-Coleta: 61 de 61 feeds responderam, 2297 itens.
+Coleta: 61 de 61 feeds responderam, 2302 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 8 manchetes de mercado em fonte confiável. Fora: 695 antigas, 1547 já vistas, 36 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 7 manchetes de mercado em fonte confiável. Fora: 693 antigas, 1572 já vistas, 14 de fonte não confiável, 7 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Ayrton Lucas: Flamengo → São Paulo: só correiobraziliense.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Mais Goiás: "Atlético acerta contratação de meia ex-Vasco e volante ex-Chapecoense"
-   (não identifiquei o jogador) Lance!: "Presidente de clube uruguaio revela interesse em jogador do Cruzeiro"
-   (não identifiquei o jogador) Rádio Caxias: "Juventude negocia com lateral que pertence ao Vitória"
-   (não identifiquei o jogador) Mais Goiás: "Vila anuncia empréstimo de volantes para clube da Série B; atacante também deixa o Tigrão"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) R7: "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante"
+   (não identifiquei o jogador) Terra: "Após negociação frustrada com o Corinthians, Internacional pode fechar com o Atlético-MG"
+   (não identifiquei o jogador) Mais Goiás: "Rio Verde anuncia contratação de volante ex-Goiás para a disputa do Campeonato Goiano"
 
-Fontes fora da lista de confiáveis (ignoradas): jornalopiniao.net (3), instagram.com (2), explosaotricolor.com.br (2), abcdoabc.com.br (2), ogol.com.br (1), sports.sbt.com.br (1), maisqueumjogo.com.br (1), dgabc.com.br (1), msn.com (1), spfc.net (1), bh24horas.com.br (1), tvsimbrasil.com.br (1), diariodaregiao.com.br (1), esporte.ig.com.br (1), cartacapital.com.br (1), somosfanaticos.fans (1), atleticomg.net (1), arqtricolor.com (1), ofutebolero.com.br (1), sopacultural.com (1), netflu.com.br (1), tribunadejundiai.com.br (1), paranahoje.com.br (1), noataque.com.br (1), galaticosonline.com (1)
+Fontes fora da lista de confiáveis (ignoradas): spfc.net (2), portaldopalestra.com.br (2), temporealrj.com (1), n1n.com.br (1), cbngoiania.com.br (1), portaldogremista.com.br (1), abcdoabc.com.br (1), netfla.com.br (1), bh24horas.com.br (1), onefootball.com (1), diariodoestadogo.com.br (1), ogol.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
