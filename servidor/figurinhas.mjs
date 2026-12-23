@@ -5,21 +5,26 @@
 // Caminho de uma rodada: a nuvem do GitHub monta o rascunho (prototipo-figurinhas/auto) → este servidor busca,
 // guarda e avisa o dono por e-mail → ele aprova carta por carta → só as aprovadas entram nos pacotes.
 
-import {randomInt} from 'node:crypto';
+import {createHash, randomBytes, randomInt} from 'node:crypto';
 
 export const VERSOES = ['c', 'p', 'o', 'l'];                 // comum, prata, ouro, lendária
 export const CHANCES = {c: 780, p: 170, o: 42, l: 8};        // em mil
-export const REGRAS = {semana: 60, garante: 20, favor: 40, inicio: 4, diasVoto: 3, porPacote: 5, troca: 5, pagina: 3, semanaCheia: 3};
+// A troca precisa custar bem mais do que vem num pacote. Quando cinco repetidas viravam um pacote de cinco,
+// dava para girar as mesmas figurinhas até quase não sobrar repetida, e o álbum enchia no primeiro dia.
+export const REGRAS = {semana: 60, garante: 20, favor: 40, inicio: 2, diasVoto: 3, porPacote: 5, troca: 20, pagina: 3, semanaCheia: 3, rodada: 2, fica: 7, anuncios: 5, querAte: 5};
+// Como nos jogos de card: cada figurinha tem um nível, e o sorteio escolhe primeiro o nível, pela porcentagem, e depois
+// uma figurinha dentro dele. `parte` é quanto da página é daquele nível; `chance` é em mil. Normal, difícil, muito difícil.
+export const NIVEIS = [{parte: .6, chance: 840}, {parte: .3, chance: 140}, {parte: .1, chance: 20}];
 export const CLUBES = ['cap', 'cam', 'bah', 'rbb', 'cor', 'cfc', 'cru', 'fla', 'flu', 'for', 'gre', 'juv', 'mir', 'nov', 'pal', 'san', 'sao', 'vas', 'vno', 'vit'];
 const DIA = 864e5, QUADROS = ['maxresdefault', 'maxres1', 'maxres2', 'maxres3'];
-const um = l => l[randomInt(l.length)];
 const zero = () => ({c: 0, p: 0, o: 0, l: 0});
 const melhor = v => VERSOES.findLast(k => v[k] > 0) || '';
+const porPeso = l => [...l].sort((a, b) => b.peso - a.peso || a.n - b.n);   // do lance mais falado para o menos falado
 const doClube = id => id.startsWith('c-');
 
 // ---------- Álbum (regras puras: recebem e mudam o objeto guardado no banco) ----------
 
-export const novoAlbum = (hoje, vitorias = 0) => ({pk: REGRAS.inicio, sem: 0, abertos: 0, f: {}, dia: hoje, marcados: 1, feitas: {}, votou: {}, pag: {}, djv: vitorias});
+export const novoAlbum = (hoje, vitorias = 0, rodada = 0) => ({rod: rodada, sd: randomInt(2 ** 31), pk: REGRAS.inicio, sem: 0, abertos: 0, f: {}, dia: hoje, marcados: 1, feitas: {}, votou: {}, pag: {}, djv: vitorias});
 
 /** Primeira visita do dia: um pacote. A cada sete dias, mais três. Devolve quantos entraram. */
 export function entrar(a, hoje) {
@@ -30,22 +35,82 @@ export function entrar(a, hoje) {
   return n;
 }
 
-/** Sorteia cinco figurinhas diferentes. `cat` = {atual: ids da rodada da vez, outras: ids das anteriores, vencedora}. */
+/** Entrou rodada nova: cada álbum ganha pacotes para ela. */
+export function rodadaNova(a, r) {
+  a.rod ??= r;
+  if (a.rod >= r) return 0;
+  a.rod = r; a.pk += REGRAS.rodada;
+  return REGRAS.rodada;
+}
+
+/**
+ * Nível de cada figurinha: {id: 0, 1 ou 2}. Nas rodadas vale para todo mundo: `paginas` traz os lances do mais falado para
+ * o menos falado, e os mais falados são os mais raros. Nos clubes sai do número do álbum, para nenhum ser raro para todos.
+ */
+export function niveis(a, paginas = {}) {
+  const ordem = id => createHash('sha256').update(a.sd + ':' + id).digest('hex'), out = {};
+  for (const [p, l] of Object.entries(paginas)) {
+    const L = p === 'c' ? l.map(id => [ordem(id), id]).sort((x, y) => x[0] < y[0] ? -1 : 1).map(x => x[1]) : l;
+    const n2 = Math.round(L.length * NIVEIS[2].parte), n1 = Math.round(L.length * NIVEIS[1].parte);
+    L.forEach((id, i) => { out[id] = i < n2 ? 2 : i < n2 + n1 ? 1 : 0; });
+  }
+  return out;
+}
+
+// De onde sai cada figurinha do pacote: os lances das rodadas abertas, ou os clubes. Uma rodada fica aberta até a próxima
+// entrar e por `fica` dias no mínimo: com jogo no meio da semana, duas ficam abertas juntas e dividem o espaço por igual.
+const clubesTodos = CLUBES.map(c => 'c-' + c);
+const chanceSemana = i => i === REGRAS.porPacote - 1 ? 1 : REGRAS.semana / 100;
+
+/** Sorteia as figurinhas de um pacote, todas diferentes. `cat` = {abertas: [{ids, vencedora}], paginas}. */
 export function sortear(a, cat) {
-  const base = [...CLUBES.map(c => 'c-' + c), ...cat.outras], ultima = REGRAS.porPacote - 1, L = [];
+  const ultima = REGRAS.porPacote - 1, L = [], nv = niveis(a, cat.paginas);
+  const um = l => {
+    const por = NIVEIS.map((_, n) => l.filter(id => (nv[id] || 0) === n)), vale = n => por[n].length ? NIVEIS[n].chance : 0;
+    let x = randomInt(vale(0) + vale(1) + vale(2));
+    const g = por.find((_, n) => (x -= vale(n)) < 0);
+    return g[randomInt(g.length)];
+  };
   for (let i = 0; i <= ultima; i++) {
     let x = randomInt(1000), k = 'c';
     for (const z of VERSOES) if ((x -= CHANCES[z]) < 0) { k = z; break; }
-    L.push({id: '', k, lance: i === ultima || randomInt(100) < REGRAS.semana});
+    L.push({id: '', k, lance: randomInt(100) < chanceSemana(i) * 100});
   }
   if (a.sem >= REGRAS.garante - 1 && !L.some(q => q.k === 'l')) L[ultima].k = 'l';
   // As lendárias escolhem primeiro: a vencedora da votação não pode já ter saído como comum no mesmo pacote.
   for (const q of [...L].sort((x, y) => (y.k === 'l') - (x.k === 'l'))) {
-    const livre = l => l.filter(id => !L.some(z => z.id === id)), semana = livre(cat.atual), lance = q.lance && semana.length > 0;
-    q.id = lance && q.k === 'l' && semana.includes(cat.vencedora) && randomInt(100) < REGRAS.favor ? cat.vencedora : um(lance ? semana : livre(base));
+    const livre = l => l.filter(id => !L.some(z => z.id === id)), abertas = q.lance ? cat.abertas.filter(r => livre(r.ids).length) : [];
+    const r = abertas.length ? abertas[randomInt(abertas.length)] : null, l = livre(r ? r.ids : clubesTodos);
+    q.id = r && q.k === 'l' && l.includes(r.vencedora) && randomInt(100) < REGRAS.favor ? r.vencedora : um(l);
   }
   return L.map(({id, k}) => ({id, k}));
 }
+
+/**
+ * Chance de cada figurinha vir num pacote, em qualquer versão: {id: de 0 a 1}. É a conta exata do sorteio acima, já
+ * contando que todas são diferentes. Só fica de fora o empurrão da vencedora da votação, que vale nas lendárias.
+ */
+export function chances(a, cat) {
+  const nv = niveis(a, cat.paginas), M = [...cat.abertas.map(r => r.ids), clubesTodos], C = M.length - 1, qtd = M.map(l => NIVEIS.map((_, n) => l.filter(id => (nv[id] || 0) === n).length));
+  const vem = qtd.map(l => l.map(() => 0));                  // quantas de cada nível saem por pacote, em média
+  (function passo(i, p, tem) {
+    if (i === REGRAS.porPacote) return;
+    const vivas = tem.filter((l, m) => m < C && l.some(Boolean)).length, s = vivas ? chanceSemana(i) : 0;
+    tem.forEach((l, m) => {
+      const pm = m === C ? 1 - s : l.some(Boolean) ? s / vivas : 0, total = NIVEIS.reduce((t, z, n) => t + (tem[m][n] ? z.chance : 0), 0);
+      if (pm && total) NIVEIS.forEach((z, n) => {
+        if (!tem[m][n]) return;
+        const q = p * pm * z.chance / total;
+        vem[m][n] += q;
+        passo(i + 1, q, tem.map((l, j) => l.map((v, k) => v - (j === m && k === n))));
+      });
+    });
+  })(0, 1, qtd);
+  return Object.fromEntries(M.flatMap((l, m) => l.map(id => [id, vem[m][nv[id] || 0] / qtd[m][nv[id] || 0]])));
+}
+
+/** Põe uma figurinha no álbum, ainda sem colar. */
+const guardar = (a, id, k) => ++(a.f[id] ||= {v: zero(), s: '', g: (randomInt(51) - 25) / 10}).v[k];
 
 export function abrir(a, cat) {
   if (a.pk < 1) return null;
@@ -57,8 +122,7 @@ export function abrir(a, cat) {
     q.nova = !f;
     q.versao = !!f && !f.v[q.k];
     q.subiu = !!f && VERSOES.indexOf(q.k) > VERSOES.indexOf(melhor(f.v));
-    const g = a.f[q.id] ||= {v: zero(), s: '', g: (randomInt(51) - 25) / 10};
-    q.n = ++g.v[q.k];
+    q.n = guardar(a, q.id, q.k);
   }
   // as mais raras ficam para o fim; empatadas, os lances depois dos clubes
   const peso = q => VERSOES.indexOf(q.k) * 2 + (doClube(q.id) ? 0 : 1);
@@ -75,12 +139,35 @@ export function colar(a, ids, paginas) {
   return cheias;
 }
 
-/** Cinco repetidas viram um pacote, das mais comuns para as mais raras. Nunca gasta a única de uma versão. */
-export function trocar(a) {
-  const reps = VERSOES.flatMap(k => Object.values(a.f).flatMap(f => Array(Math.max(0, f.v[k] - 1)).fill([f, k])));
+/** Vinte repetidas viram um pacote, das mais comuns para as mais raras e, na mesma versão, das que mais saem para as que
+ *  não saem mais, que valem no mercado. Nunca gasta a única de uma versão. `vem` = resultado de chances(). */
+export function trocar(a, vem = {}) {
+  const L = Object.entries(a.f).sort((x, y) => (vem[y[0]] || 0) - (vem[x[0]] || 0)).map(x => x[1]);
+  const reps = VERSOES.flatMap(k => L.flatMap(f => Array(Math.max(0, f.v[k] - 1)).fill([f, k])));
   if (reps.length < REGRAS.troca) return false;
   for (const [f, k] of reps.slice(0, REGRAS.troca)) f.v[k]--;
   a.pk++;
+  return true;
+}
+
+// ---------- Mercado: troca entre torcedores, uma por uma e sempre na mesma versão ----------
+// Quem anuncia entrega uma repetida e diz o que aceita. Quem tem uma repetida que serve fecha na hora, sem conversa.
+
+/** O que o dono do anúncio ainda aceita: só o que não tem naquela versão. */
+export const aceita = (a, {versao, quer}, id) => !a.f[id]?.v[versao] && (!quer.length || quer.includes(id));
+
+/** Tira uma repetida do álbum. Falso se não tiver: a única de uma versão nunca sai. */
+export function tirarRepetida(a, id, k) {
+  if (!VERSOES.includes(k) || !Object.hasOwn(a.f, id) || !(a.f[id].v[k] > 1)) return false;
+  a.f[id].v[k]--;
+  return true;
+}
+
+/** Fecha a troca nos dois álbuns: `de` anunciou, `para` aceitou e entrega `id`. Falso se alguma parte não vale mais. */
+export function fechar(de, para, anuncio, id) {
+  if (!aceita(de, anuncio, id) || !tirarRepetida(para, id, anuncio.versao)) return false;
+  guardar(de, id, anuncio.versao); guardar(para, anuncio.carta, anuncio.versao);
+  de.rec = [...(de.rec || []), {deu: anuncio.carta, veio: id, k: anuncio.versao}].slice(-20);
   return true;
 }
 
@@ -135,48 +222,49 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
   const ehDono = u => !!dono && u.email_verificado === true && u.email === dono;
 
   // ----- Catálogo: o que já foi aprovado. Muda pouco, então fica 30 segundos na memória. -----
-  let guardado = null;
-  const esquecer = () => { guardado = null; };
+  let guardado = null, feira = null;
+  const esquecer = () => { guardado = null; feira = null; };
   async function lerCatalogo() {
     const [rs, cs, vs] = [await linhas('SELECT r, publicado_em, versao FROM fig_rodadas WHERE publicado_em IS NOT NULL ORDER BY r'),
       await linhas('SELECT r, dados FROM fig_cartas ORDER BY r, n'), await linhas('SELECT r, carta, count(*) AS n FROM fig_votos GROUP BY r, carta')];
     const ultima = rs.at(-1)?.r;
     return rs.map(q => {
-      const cartas = cs.filter(c => c.r === q.r).map(c => c.dados), fim = new Date(q.publicado_em).getTime() + REGRAS.diasVoto * DIA;
-      const final = [...cartas].sort((a, b) => b.peso - a.peso || a.n - b.n).slice(0, 4).map(c => c.id);
+      const cartas = cs.filter(c => c.r === q.r).map(c => c.dados), entrou = new Date(q.publicado_em).getTime(), fim = entrou + REGRAS.diasVoto * DIA, fica = entrou + REGRAS.fica * DIA;
+      const final = porPeso(cartas).slice(0, 4).map(c => c.id);
       const votos = Object.fromEntries(vs.filter(v => v.r === q.r && final.includes(v.carta)).map(v => [v.carta, Number(v.n)]));
       const maior = [...final].sort((a, b) => (votos[b] || 0) - (votos[a] || 0))[0];
-      return {r: q.r, versao: q.versao, atual: q.r === ultima, fim, cartas, final, votos, maior: votos[maior] ? maior : null};
+      return {r: q.r, versao: q.versao, atual: q.r === ultima, fim, fica, cartas, final, votos, maior: votos[maior] ? maior : null};
     });
   }
-  async function catalogo() {
-    if (!guardado || agora() - guardado.em > 30_000) {
+  async function catalogo(fresco) {
+    if (fresco || !guardado || agora() - guardado.em > 30_000) {
       const novo = guardado = {em: agora(), dados: lerCatalogo()};
       novo.dados.catch(() => { if (guardado === novo) guardado = null; });
     }
     // aberta ou não depende da hora, então é decidido a cada pedido
-    return (await guardado.dados).map(({fim, maior, ...q}) => {
+    return (await guardado.dados).map(({fim, fica, maior, ...q}) => {
       const votando = q.atual && agora() < fim;
-      return {...q, votando, encerra: new Date(fim).toISOString(), vencedora: votando ? null : maior};
+      return {...q, votando, aberta: q.atual || agora() < fica, fica: new Date(fica).toISOString(), encerra: new Date(fim).toISOString(), vencedora: votando ? null : maior};
     });
   }
-  const paraSorteio = cat => { const at = cat.find(q => q.atual); return {atual: at ? at.cartas.map(c => c.id) : [], outras: cat.filter(q => !q.atual).flatMap(q => q.cartas.map(c => c.id)), vencedora: at?.vencedora || null}; };
-  const paginas = cat => ({...Object.fromEntries(cat.map(q => [q.r, q.cartas.map(c => c.id)])), c: CLUBES.map(c => 'c-' + c)});
+  const paginas = cat => ({...Object.fromEntries(cat.map(q => [q.r, porPeso(q.cartas).map(c => c.id)])), c: CLUBES.map(c => 'c-' + c)});
+  const paraSorteio = cat => ({abertas: cat.filter(q => q.aberta).map(q => ({ids: q.cartas.map(c => c.id), vencedora: q.vencedora})), paginas: paginas(cat)});
 
   // ----- Álbum guardado. Dois pedidos juntos: só um grava, e o outro refaz a conta em cima do resultado. -----
   async function mudar(u, fazer) {
-    const hoje = diaBR(agora());
+    const hoje = diaBR(agora()), daVez = (await catalogo()).find(q => q.atual)?.r || 0;
     for (let i = 0; i < 6; i++) {
       let [l] = await linhas('SELECT a.dados, a.versao, u.dj_vitorias, u.cs_ultimo FROM usuarios u LEFT JOIN fig_album a ON a.usuario_id = u.id WHERE u.id = $1', [u.id]);
       if (!l) throw new Erro(401, 'Entre na sua conta.');
       if (!l.dados) {
-        await db.query('INSERT INTO fig_album (usuario_id, dados) VALUES ($1, $2) ON CONFLICT DO NOTHING', [u.id, JSON.stringify(novoAlbum(hoje, l.dj_vitorias))]);
+        await db.query('INSERT INTO fig_album (usuario_id, dados) VALUES ($1, $2) ON CONFLICT DO NOTHING', [u.id, JSON.stringify(novoAlbum(hoje, l.dj_vitorias, daVez))]);
         continue;
       }
-      const a = l.dados, antes = JSON.stringify(a), ganhou = entrar(a, hoje), out = await fazer(a, {hoje, vitorias: l.dj_vitorias, craque: l.cs_ultimo});
-      if (JSON.stringify(a) === antes) return {a, ganhou, out};
+      const a = l.dados, antes = JSON.stringify(a); a.sd ??= randomInt(2 ** 31);   // álbum de antes dos níveis
+      const ganhou = entrar(a, hoje), daRodada = rodadaNova(a, daVez), out = await fazer(a, {hoje, vitorias: l.dj_vitorias, craque: l.cs_ultimo});
+      if (JSON.stringify(a) === antes) return {a, ganhou, daRodada, out};
       const ok = await linhas('UPDATE fig_album SET dados = $2, versao = versao + 1, mudou_em = now() WHERE usuario_id = $1 AND versao = $3 RETURNING versao', [u.id, JSON.stringify(a), l.versao]);
-      if (ok.length) return {a, ganhou, out};
+      if (ok.length) return {a, ganhou, daRodada, out};
     }
     throw new Erro(503, 'O álbum está ocupado. Tente de novo.');
   }
@@ -186,15 +274,92 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
     lim.contar('fig:' + u.id, 5 * 60_000);
     return u;
   }
-  const mostra = async (u, {a, ganhou}, extra = {}) => {
+  const mostra = async (u, {a, ganhou, daRodada}, extra = {}) => {
     const hoje = diaBR(agora()), votos = await linhas('SELECT r, carta FROM fig_votos WHERE usuario_id = $1', [u.id]);
-    const [l] = await linhas('SELECT dj_vitorias, cs_ultimo FROM usuarios WHERE id = $1', [u.id]);
-    return {album: {pk: a.pk, f: a.f, marcados: a.marcados, abertos: a.abertos, pag: a.pag,
+    const [l] = await linhas('SELECT dj_vitorias, cs_ultimo FROM usuarios WHERE id = $1', [u.id]), cat = paraSorteio(await catalogo());
+    return {album: {pk: a.pk, f: a.f, marcados: a.marcados, abertos: a.abertos, pag: a.pag, niveis: niveis(a, cat.paginas), chances: Object.fromEntries(Object.entries(chances(a, cat)).map(([id, p]) => [id, Number(p.toFixed(4))])),
       missoes: {chute: a.feitas.chute === hoje ? 'feita' : l?.cs_ultimo === hoje ? 'pronta' : '', diretor: a.feitas.diretor === hoje ? 'feita' : l?.dj_vitorias > a.djv ? 'pronta' : ''}},
-      votos: Object.fromEntries(votos.map(v => [v.r, v.carta])), ganhou, dono: ehDono(u), ...extra};
+      votos: Object.fromEntries(votos.map(v => [v.r, v.carta])), ganhou, daRodada, dono: ehDono(u), ...extra};
   };
 
+  // ----- Mercado -----
+  // Trava os álbuns pedidos, sempre na mesma ordem, muda e grava. Quem estiver abrindo pacote ao mesmo tempo refaz a conta.
+  const comAlbuns = async (ids, fazer) => { try { return await transacao(async t => {
+    const A = {};
+    for (const id of [...ids].sort((x, y) => x - y)) A[id] = (await t.query('SELECT dados FROM fig_album WHERE usuario_id = $1 FOR UPDATE', [id])).rows[0]?.dados;
+    const out = await fazer(t, A);
+    for (const id of ids) await t.query('UPDATE fig_album SET dados = $2, versao = versao + 1, mudou_em = now() WHERE usuario_id = $1', [id, JSON.stringify(A[id])]);
+    return out;
+  }); } finally { feira = null; } };
+  const confirmado = u => { if (u.email_verificado !== true) throw new Erro(403, 'Confirme o seu e-mail para trocar com outros torcedores.'); };
+  // Os anúncios mudam pouco: ficam 10 segundos na memória. Na hora de fechar, tudo é conferido de novo no banco.
+  async function anuncios() {
+    if (!feira || agora() - feira.em > 10_000 || agora() < feira.em) {
+      const nova = feira = {em: agora(), dados: (async () => {
+        const L = await linhas('SELECT n.id, n.usuario_id, n.carta, n.versao, n.quer, u.nome FROM fig_anuncios n JOIN usuarios u ON u.id = n.usuario_id ORDER BY n.criado_em DESC, n.id LIMIT 1500');
+        const A = await linhas('SELECT usuario_id, dados FROM fig_album WHERE usuario_id = ANY($1)', [[...new Set(L.map(n => n.usuario_id))]]);
+        return {L, A: new Map(A.map(a => [a.usuario_id, a.dados]))};
+      })()};
+      nova.dados.catch(() => { if (feira === nova) feira = null; });
+    }
+    return feira.dados;
+  }
+  /** Os anúncios que este torcedor vê: primeiro os que ele não tem e pode fechar agora. `so` = só desta figurinha. */
+  async function mercado(u, a, so) {
+    const {L, A} = await anuncios(), ids = Object.values(paginas(await catalogo())).flat(), vale = new Set(ids);
+    const meus = L.filter(n => n.usuario_id === u.id && vale.has(n.carta)).map(({id, carta, versao, quer}) => ({id, carta, versao, quer}));
+    const outros = L.filter(n => n.usuario_id !== u.id && vale.has(n.carta) && (!so || n.carta === so)).map(n => {
+      const de = A.get(n.usuario_id), quer = ids.filter(id => aceita(de, n, id)), dar = quer.filter(id => a.f[id]?.v[n.versao] > 1);
+      return {id: n.id, nome: n.nome, carta: n.carta, versao: n.versao, qualquer: !n.quer.length, quer: quer.slice(0, REGRAS.querAte), dar, falta: !a.f[n.carta], versaoNova: !a.f[n.carta]?.v[n.versao], n: quer.length};
+    }).filter(n => n.n);
+    const peso = n => (n.falta ? 4 : n.versaoNova ? 2 : 0) + (n.dar.length ? 1 : 0);
+    return {meus, total: outros.length, outros: outros.sort((x, y) => peso(y) - peso(x)).slice(0, 60)};
+  }
+
   const acoes = {
+    async anunciar(u, {carta, versao, quer = []}) {
+      confirmado(u);
+      const vale = new Set(Object.values(paginas(await catalogo())).flat());
+      if (typeof carta !== 'string' || !vale.has(carta) || !VERSOES.includes(versao)) throw new Erro(400, 'Figurinha inválida.');
+      if (!Array.isArray(quer) || quer.length > REGRAS.querAte || !quer.every(id => typeof id === 'string' && vale.has(id) && id !== carta)) throw new Erro(400, `Escolha até ${REGRAS.querAte} figurinhas para receber.`);
+      const m = await mudar(u, () => {});
+      m.a = await comAlbuns([u.id], async (t, A) => {
+        if (Number((await t.query('SELECT count(*) AS n FROM fig_anuncios WHERE usuario_id = $1', [u.id])).rows[0].n) >= REGRAS.anuncios) throw new Erro(409, `Você já tem ${REGRAS.anuncios} anúncios abertos. Tire um para anunciar outro.`);
+        if (!tirarRepetida(A[u.id], carta, versao)) throw new Erro(409, 'Você só pode anunciar uma figurinha repetida.');
+        await t.query('INSERT INTO fig_anuncios (id, usuario_id, carta, versao, quer) VALUES ($1, $2, $3, $4, $5)', [randomBytes(9).toString('base64url'), u.id, carta, versao, JSON.stringify([...new Set(quer)])]);
+        return A[u.id];
+      });
+      return mostra(u, m);
+    },
+    async desistir(u, {id}) {
+      const m = await mudar(u, () => {});
+      m.a = await comAlbuns([u.id], async (t, A) => {
+        const [n] = (await t.query('DELETE FROM fig_anuncios WHERE id = $1 AND usuario_id = $2 RETURNING carta, versao', [String(id), u.id])).rows;
+        if (!n) throw new Erro(409, 'Esse anúncio não está mais aberto. Talvez alguém tenha acabado de trocar.');
+        guardar(A[u.id], n.carta, n.versao);
+        return A[u.id];
+      });
+      return mostra(u, m);
+    },
+    async aceitar(u, {id, carta}) {
+      confirmado(u);
+      const tarde = () => new Erro(409, 'Essa troca não está mais disponível. Veja as outras do mercado.');
+      if (typeof carta !== 'string' || !Object.values(paginas(await catalogo())).flat().includes(carta)) throw new Erro(400, 'Figurinha inválida.');
+      const [o] = await linhas('SELECT usuario_id FROM fig_anuncios WHERE id = $1', [String(id)]);
+      if (!o) throw tarde();
+      if (o.usuario_id === u.id) throw new Erro(400, 'Esse anúncio é seu.');
+      const m = await mudar(u, () => {});
+      let veio;
+      m.a = await comAlbuns([u.id, o.usuario_id], async (t, A) => {
+        const [n] = (await t.query('DELETE FROM fig_anuncios WHERE id = $1 RETURNING carta, versao, quer', [String(id)])).rows;
+        if (!n || !A[o.usuario_id]) throw tarde();
+        if (!(A[u.id].f[carta]?.v[n.versao] > 1)) throw new Erro(409, 'Você precisa de uma repetida dessa figurinha, na mesma versão.');
+        veio = {id: n.carta, k: n.versao, nova: !A[u.id].f[n.carta]};
+        if (!fechar(A[o.usuario_id], A[u.id], n, carta)) throw tarde();
+        return A[u.id];
+      });
+      return mostra(u, m, {veio});
+    },
     async abrir(u) {
       const cat = paraSorteio(await catalogo());
       const m = await mudar(u, a => abrir(a, cat));
@@ -207,7 +372,7 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
       return mostra(u, m, {paginas: m.out});
     },
     async trocar(u) {
-      const m = await mudar(u, a => trocar(a));
+      const cat = paraSorteio(await catalogo()), m = await mudar(u, a => trocar(a, chances(a, cat)));
       if (!m.out) throw new Erro(409, `Você precisa de ${REGRAS.troca} repetidas para trocar por um pacote.`);
       return mostra(u, m);
     },
@@ -270,7 +435,7 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
   }
 
   const rotas = {
-    'GET /catalogo': async () => ({rodadas: await catalogo(), regras: {...REGRAS, chances: CHANCES}}),
+    'GET /catalogo': async () => ({rodadas: await catalogo(), regras: {...REGRAS, chances: CHANCES, niveis: NIVEIS}}),
 
     // Os contornos dos jogadores são a parte pesada: vão separados, por rodada, e o endereço muda quando algo muda.
     // Só fica guardado no navegador se a versão pedida é a de agora: um pedido no meio de uma correção
@@ -283,7 +448,9 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
       return String(l[0].versao) === url.searchParams.get('v') ? corpo : (res, responder, cab) => responder(res, 200, corpo, cab);
     },
 
-    'GET /figurinhas': async ({req}) => { const u = await quem(req); return mostra(u, await mudar(u, () => {})); },
+    'GET /figurinhas': async ({req}) => { const u = await quem(req); const m = await mudar(u, a => { const r = a.rec || []; delete a.rec; return r; }); return mostra(u, m, {trocas: m.out}); },
+
+    'GET /mercado': async ({req, url}) => { const u = await quem(req); return mercado(u, (await mudar(u, () => {})).a, url.searchParams.get('carta')); },
 
     'POST /figurinhas': async ({req, corpo, partes}) => {
       const u = await quem(req), f = Object.hasOwn(acoes, partes[1] || '') ? acoes[partes[1]] : null;
@@ -309,6 +476,9 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
       if (cartas.some(c => !dec[c.lance.id]?.d)) throw new Erro(409, 'Ainda falta decidir alguma figurinha.');
       const boas = cartas.filter(c => dec[c.lance.id].d === 'ok');
       if (!boas.length) throw new Erro(409, 'Aprove pelo menos uma figurinha para a rodada entrar no álbum.');
+      // Rodada fechada não sai mais nos pacotes: dá para corrigir o que já está nela, mas o que entrasse agora ninguém conseguiria.
+      const esta = (await catalogo(true)).find(q => q.r === r);
+      if (esta && !esta.aberta && !boas.every(c => esta.cartas.some(x => x.id === c.lance.id))) throw new Erro(409, 'Esta rodada já saiu dos pacotes. Dá para corrigir ou tirar figurinhas, mas não acrescentar.');
       await transacao(async t => {
         await t.query('DELETE FROM fig_cartas WHERE r = $1', [r]);
         for (const {lance, op} of boas) {

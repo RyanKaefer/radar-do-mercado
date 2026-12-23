@@ -22,7 +22,8 @@ const FIGURINHAS = [
   ['fig_rodadas', 'SELECT r, decisoes, recebido_em, avisado_em, publicado_em, versao FROM fig_rodadas ORDER BY r'],
   ['fig_cartas', 'SELECT * FROM fig_cartas ORDER BY id'],
   ['fig_album', 'SELECT * FROM fig_album ORDER BY usuario_id'],
-  ['fig_votos', 'SELECT * FROM fig_votos ORDER BY usuario_id, r']
+  ['fig_votos', 'SELECT * FROM fig_votos ORDER BY usuario_id, r'],
+  ['fig_anuncios', 'SELECT * FROM fig_anuncios ORDER BY id']
 ];
 export const chavePublica = () => readFileSync(new URL('./copia-chave-publica.pem', import.meta.url), 'utf8');
 

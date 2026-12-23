@@ -89,6 +89,16 @@ CREATE TABLE IF NOT EXISTS fig_votos (
   PRIMARY KEY (usuario_id, r)
 );
 CREATE INDEX IF NOT EXISTS fig_votos_r ON fig_votos (r, carta);
+-- Anúncios abertos do mercado. A repetida anunciada sai do álbum e fica guardada aqui até a troca ou a desistência.
+CREATE TABLE IF NOT EXISTS fig_anuncios (
+  id         TEXT PRIMARY KEY,
+  usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+  carta      TEXT NOT NULL,
+  versao     TEXT NOT NULL,
+  quer       JSONB NOT NULL DEFAULT '[]',          -- figurinhas aceitas; vazio = qualquer uma que falte a quem anunciou
+  criado_em  TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS fig_anuncios_de ON fig_anuncios (usuario_id);
 `;
 
 export async function abrirBanco({url, pasta} = {}) {
