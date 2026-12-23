@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import {createHash} from 'node:crypto';
 import {lerFeed, linkSeguro} from './radar/rss.mjs';
 import {lerSite} from './radar/site.mjs';
-import {comTrava} from './csp.mjs';
+import {PAGINAS, comTrava} from './csp.mjs';
 
 const mau = 'https://ge.globo.com/m?" onmouseover="alert(1)';
 // 1. O coletor limpa o link que vem no feed.
@@ -24,10 +24,11 @@ assert.equal(d.PH.zzz[2], '#');
 const auto = JSON.parse(fs.readFileSync(new URL('../dados/radar-auto.json', import.meta.url), 'utf8')), real = lerSite(auto);
 assert.ok(real.R.length > 20 && real.R.every(x => !/[<"]/.test(x.p)));
 // 4. A trava libera exatamente os scripts da página, e o script principal é válido.
-for (const f of ['index.html', 'privacidade.html']) {
-  const html = comTrava(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'));
+for (const f of PAGINAS) {
+  const html = comTrava(fs.readFileSync(new URL('../' + f.replace('figurinhas/', 'prototipo-figurinhas/'), import.meta.url), 'utf8'), f);
   const regra = html.match(/Content-Security-Policy" content="([^"]+)"/)[1];
   assert.ok(!/script-src[^;]*unsafe/.test(regra));
+  assert.equal(regra.includes('i.ytimg.com'), f.startsWith('figurinhas/'), f + ': só as figurinhas usam imagens do YouTube');
   for (const m of html.matchAll(/<script(?![^>]*\ssrc=)[^>]*>([\s\S]*?)<\/script>/gi)) {
     new vm.Script(m[1]);
     assert.ok(regra.includes(createHash('sha256').update(m[1]).digest('base64')));

@@ -9,7 +9,11 @@ import {createHash} from 'node:crypto';
 
 const API = process.env.API_SITE || 'https://api.radardobrasileirao.com.br';
 
-export function comTrava(html) {
+// As figurinhas usam quadros que o próprio YouTube serve.
+const IMAGENS = {'figurinhas/index.html': ['https://i.ytimg.com'], 'figurinhas/aprovar.html': ['https://i.ytimg.com']};
+export const PAGINAS = ['index.html', 'privacidade.html', ...Object.keys(IMAGENS)];
+
+export function comTrava(html, pagina = '') {
   if (/http-equiv=["']?Content-Security-Policy/i.test(html)) throw new Error('a página já tem a trava');
   // o navegador lê o arquivo com quebras de linha normalizadas; o hash precisa ser do mesmo texto
   html = html.replace(/\r\n?/g, '\n');
@@ -20,7 +24,7 @@ export function comTrava(html) {
     `script-src 'self' https://accounts.google.com/gsi/client ${hashes.join(' ')}`.trim(),
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style",
     'font-src https://fonts.gstatic.com',
-    "img-src 'self' data:",
+    ["img-src 'self' data:", ...(IMAGENS[pagina] || [])].join(' '),
     `connect-src 'self' ${API} https://accounts.google.com/gsi/`,
     'frame-src https://accounts.google.com/gsi/',
     "manifest-src 'self'",
@@ -35,8 +39,8 @@ export function comTrava(html) {
 }
 
 const pasta = process.argv[2];
-if (pasta) for (const f of ['index.html', 'privacidade.html']) {
+if (pasta) for (const f of PAGINAS) {
   const arq = path.join(pasta, f);
-  fs.writeFileSync(arq, comTrava(fs.readFileSync(arq, 'utf8')));
+  fs.writeFileSync(arq, comTrava(fs.readFileSync(arq, 'utf8'), f));
   console.log('trava aplicada em', f);
 }
