@@ -1,12 +1,15 @@
-Rodada de 23/12/2026, 04:05:17
+Rodada de 23/12/2026, 05:05:18
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 46 de 61 feeds responderam, 1408 itens.
+Coleta: 61 de 61 feeds responderam, 2321 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 700 antigas, 693 já vistas, 2 de fonte não confiável, 8 sem relação com negociação.
-+ ATUALIZA  Gui Negão → Novorizontino [negociação] Jogada10: "Novorizontino avança por Gui Negão, mas Corinthians “segura” negócio"
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 701 antigas, 1605 já vistas, 8 de fonte não confiável, 2 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): esportenewsmundo.com.br (1), noataque.com.br (1)
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (assunto de técnico, dirigente ou fora de campo) UOL: "Casas Bahia apresenta plano para renegociar R$ 17,3 bilhões em dívidas"
+   (assunto de técnico, dirigente ou fora de campo) Estadão: "Unificação das eleições é proposta perigosa em tempos de disputa política radicalizada"
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Fontes fora da lista de confiáveis (ignoradas): jornalopiniao.net (1), paponacolina.com.br (1), deolhonacidade.net (1), onefootball.com (1), ncnews.com.br (1), tufutbolero.com (1), tvsimbrasil.com.br (1), agorarn.com.br (1)
+
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
