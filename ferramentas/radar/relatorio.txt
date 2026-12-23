@@ -1,14 +1,17 @@
-Rodada de 23/12/2026, 07:05:21
+Rodada de 23/12/2026, 08:05:20
 
-Coleta: 61 de 61 feeds responderam, 2316 itens.
+Coleta: 61 de 61 feeds responderam, 2313 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1604 já vistas, 3 de fonte não confiável, 5 sem relação com negociação.
+Filtro: 8 manchetes de mercado em fonte confiável. Fora: 696 antigas, 1579 já vistas, 15 de fonte não confiável, 11 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) O Globo: "Globo Esporte RS. Central do Mercado: Grêmio quer reforçar o meio-campo e libera zagueiro para o Bahia"
+   (assunto de técnico, dirigente ou fora de campo) ge: "Aos 17 anos, jogador do North avança da base para o elenco profissional"
    (não identifiquei o jogador) Terra: "Cuca dá declaração sincera sobre zagueiro que interessa ao Santos"
+   (não identifiquei o jogador) Correio Braziliense: "Gigante brasileiro negocia redução de salário para contratar Ganso"
 
-Fontes fora da lista de confiáveis (ignoradas): esmeraldino.com (1), folhape.com.br (1), esportegoiano.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): msn.com (4), noticiasaominuto.com.br (2), galaticosonline.com (1), tribuna.com (1), juruaemtempo.com.br (1), esportenewsmundo.com.br (1), remador.com.br (1), webtvparacatu.com.br (1), tvprefeito.com (1), saopaulo.blog (1), explosaotricolor.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
