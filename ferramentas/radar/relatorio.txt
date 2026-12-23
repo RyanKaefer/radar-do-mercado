@@ -1,25 +1,32 @@
-Rodada de 23/12/2026, 12:05:36
+Rodada de 23/12/2026, 13:05:20
 
-Coleta: 61 de 61 feeds responderam, 2319 itens.
+Coleta: 61 de 61 feeds responderam, 2294 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 16 manchetes de mercado em fonte confiável. Fora: 697 antigas, 1545 já vistas, 40 de fonte não confiável, 14 sem relação com negociação.
+Filtro: 26 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1523 já vistas, 30 de fonte não confiável, 15 sem relação com negociação.
++ ATUALIZA  Yuri Alberto → Flamengo [sondagem] R7: "Não ao Flamengo. Obcecado, Yuri Alberto quer Europa. Para o presidente do Corinthians, que o chamou de ‘cachorro de mudança’, silêncio de página virada"
++ ATUALIZA  Spinelli → Mirassol [acerto] Bolavip: "Vasco acerta saída de Spinelli para o Mirassol"
 … AGUARDA  troca de Luiz Araújo por Pedro Gabriel: só GZH noticiou; espero uma segunda fonte.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Fabrício Bruno: Cruzeiro → Vasco: só br.bolavip.com noticiou; espero uma segunda fonte.
+  foto de Fabrício Bruno: foto em campo, legenda cita o jogador, https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor
+★ NOVA      Fabrício Bruno: Cruzeiro → Vasco [negociação] 2 fontes: "Vasco volta à carga por Fabrício Bruno e prepara oferta de até R$ 48,5 milhões ao Cruzeiro"
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 
-10 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) R7: "Empresário revela que Santos e Atlético-MG querem Yuri Alberto"
+14 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Cria do Vasco, Riquelme mira retomada na carreira no CRB para voltar a jogar depois de dois anos"
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Botafogo anuncia Paulo Pezzolano como técnico para temporada de 2027"
+   (não identifiquei o jogador) Gazeta Esportiva: "Mansão de Cole Palmer é alvo de furto durante partida do Chelsea"
+   (não identifiquei o jogador) Correio Braziliense: "Cícero Souza conhece! São Paulo quer zagueiro bicampeão brasileiro pelo Palmeiras"
+   (não identifiquei o jogador) Bem Paraná: "Rochet, goleiro do Inter, é alvo do Athletico e do Racing"
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Sport anuncia Fábio Matias como técnico para a temporada de 2027"
+   (sem clube de destino) Bolavip: "Bobadilla recebe proposta concreta e pode deixar o São Paulo"
    (não identifiquei o jogador) Terra: "Grêmio avança pela contratação de dois nomes do Flamengo"
-   (não identifiquei o jogador) O Dia: "Daniel Fuzato deixa o Vasco e acerta com a Portuguesa"
-   (não identifiquei o jogador) A Tarde: "Volante do Vitória entra na mira do time de Jair Ventura para 2027"
-   (não identifiquei o jogador) Banda B: "Athletico mira campeão olímpico e negocia contratação de meia do Palmeiras"
-   (não identifiquei o jogador) Terra: "Volante do Santos entra na mira de clube da Série B"
-   (sem clube de destino) Jogada10: "Corinthians recebe sondagem de clube turco por Gui Negão"
-   (não identifiquei o jogador) Bolavip: "Vasco coloca Ricardo Pereira no radar para 2027"
-   (não identifiquei o jogador) SouGremio: "Grêmio negocia atacante que pode render R$ 9 milhões ao clube"
-   (sem clube de destino) Bolavip: "Atlético-MG recebe oferta milionária e dois jogadores por Alexsander"
+   (sem clube de destino) Meu Timão: "Corinthians recebe proposta por Gui Negão | Timão tenta evitar novas rescisões | Planejamento 2027"
+   (não identifiquei o jogador) Jogada10: "Santos prioriza renovações e tenta resolver pendências até o fim do ano"
+   (sem clube de destino) Mais Goiás: "Vila Nova compra Breno Bora em definitivo e assina contrato até 2028"
+   (sem clube de destino) Terra: "Corinthians recebe proposta de clube turco por Gui Negão"
+   (renovação com o próprio clube citado) Placar: "Santos negocia renovações de Arthur, Coutinho e Gabigol"
+   (não identifiquei o jogador) Correio Braziliense: "Quase R$ 20 milhões! Corinthians recebe proposta da Europa por atacante"
 
-Fontes fora da lista de confiáveis (ignoradas): diarioceleste.com.br (4), jornalopiniao.net (2), brasileirao.com.br (2), gcmais.com.br (2), correiodamanha.com.br (1), lnfoficial.com.br (1), diariodotransporte.com.br (1), supervasco.com (1), tribuna.com (1), glorioso1904.pt (1), msn.com (1), somosfanaticos.fans (1), futebolinterior.com.br (1), zeiro.com.br (1), gremionews.com.br (1), 365scores.com (1), independente.com.br (1), soufortaleza.com (1), dnoticias.pt (1), nn1.com.br (1), realnews.com.br (1), regiaonoroeste.com (1), futebolnews.com.br (1), t.co (1), lerunica.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ecbahia.com (2), fatopaulista.com.br (1), supervasco.com (1), cidadeverde.com (1), msn.com (1), oseringal.com.br (1), brasileirao.com.br (1), independente.com.br (1), portaldogremista.com.br (1), gcmais.com.br (1), folha.qconcursos.com (1), contextonoticias.com.br (1), iguanambi.com.br (1), bradojornal.com (1), saopaulo.blog (1), netfla.com.br (1), cartacapital.com.br (1), soufortaleza.com (1), diariodoestadogo.com.br (1), futebolinterior.com.br (1), diarioceleste.com.br (1), nahoradanoticia.com.br (1), instagram.com (1), tribunadosertao.com.br (1), galaticosonline.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 1 negociações novas, 2 atualizações, 0 retiradas, 3 aguardando.

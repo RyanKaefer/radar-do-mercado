@@ -1,5 +1,5 @@
 {
- "now": 1798038336477,
+ "now": 1798041920583,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1454,6 +1454,13 @@
      "st": 1,
      "t": "Flamengo negocia a contratação de Yuri Alberto, do Corinthians.",
      "u": "https://www.gazetaesportiva.com/times/corinthians/flamengo-sondagem-yuri-alberto-corinthians/"
+    },
+    {
+     "h": "r7.com",
+     "d": 1798011600000,
+     "st": 0,
+     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians.",
+     "u": "https://esportes.r7.com/prisma/cosme-rimoli/nada-de-flamengo-ou-futebol-brasileiro-obcecado-yuri-alberto-quer-europa-para-o-presidente-do-corinthians-que-o-chamou-de-cachorro-de-mudanca-silencio-23122026/"
     }
    ]
   },
@@ -1876,13 +1883,6 @@
    },
    "src": [
     {
-     "h": "ge.globo.com",
-     "d": 1797528249000,
-     "st": 1,
-     "t": "Mirassol fez proposta por Spinelli, do Vasco. O negócio é por empréstimo.",
-     "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/17/mirassol-faz-proposta-de-emprestimo-por-spinelli-do-vasco.ghtml"
-    },
-    {
      "h": "espn.com.br",
      "d": 1797778800000,
      "st": 1,
@@ -1944,6 +1944,13 @@
      "st": 2,
      "t": "Mirassol encaminha o acerto com Spinelli, do Vasco. O negócio é por empréstimo.",
      "u": "https://jogada10.com.br/vasco-encaminha-o-emprestimo-de-spinelli-para-o-mirassol/"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798040272000,
+     "st": 2,
+     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRG52OERScUh0d2tmWDQwank5V3R3LUpneDM4Q3JSUHhVRVNjUDk1ZUpYelRxeHRrUHVqT1NlQ0gwREVzc1ZjYXRncVVEMFdDX0VqSjdkd0NBV2VBRGUyUG1BRkZmckRPZU80Mk9TTGdZbDF6UlJjYzJ5OENZTW9xMC1VbE5Md09kQWJsZVNtS3NXNkplZG1fWUhOUmpHNjNhVnBnUlc0ZVpfY2kzR25KVEhhLTM?oc=5"
     }
    ]
   },
@@ -4347,6 +4354,34 @@
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/bragantino-define-futuro-de-tiago-volpi-apos-interesse-do-vasco,0e48ae5a21a91ab08fa20be06519c3d5no4bhqx7.html"
     }
    ]
+  },
+  {
+   "id": "fbr>vas",
+   "k": "fbr",
+   "to": "vas",
+   "novo": {
+    "p": "Fabrício Bruno",
+    "pos": "Defensor",
+    "fr": "cru",
+    "to": "vas",
+    "v": "R$ 48,5 mi"
+   },
+   "src": [
+    {
+     "h": "tupi.fm",
+     "d": 1798001400000,
+     "st": 0,
+     "t": "Vasco tem interesse em Fabrício Bruno, do Cruzeiro. Valor citado: R$ 48,5 mi.",
+     "u": "https://www.tupi.fm/esportes/vasco-volta-a-carga-por-fabricio-bruno-e-prepara-oferta-de-ate-r-485-milhoes-ao-cruzeiro/"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798007040000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Fabrício Bruno, do Cruzeiro.",
+     "u": "https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor"
+    }
+   ]
   }
  ],
  "fora": {
@@ -4772,6 +4807,11 @@
    "Reprodução",
    "UOL",
    "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/18/tiago-volpi-esfria-papo-com-vasco-e-indica-renovacao-no-bragantino.ghtm"
+  ],
+  "fbr": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor"
   ]
  }
 }
