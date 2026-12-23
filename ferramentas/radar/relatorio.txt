@@ -1,32 +1,25 @@
-Rodada de 23/12/2026, 13:05:20
+Rodada de 23/12/2026, 14:00:39
 
 Coleta: 61 de 61 feeds responderam, 2294 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 26 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1523 já vistas, 30 de fonte não confiável, 15 sem relação com negociação.
-+ ATUALIZA  Yuri Alberto → Flamengo [sondagem] R7: "Não ao Flamengo. Obcecado, Yuri Alberto quer Europa. Para o presidente do Corinthians, que o chamou de ‘cachorro de mudança’, silêncio de página virada"
-+ ATUALIZA  Spinelli → Mirassol [acerto] Bolavip: "Vasco acerta saída de Spinelli para o Mirassol"
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 698 antigas, 1531 já vistas, 27 de fonte não confiável, 13 sem relação com negociação.
++ ATUALIZA  Barletta → São Paulo [sondagem] Gazeta Esportiva: "Executivo do Sport admite sondagem do São Paulo por Barletta, mas diz: “Não evoluiu”"
 … AGUARDA  troca de Luiz Araújo por Pedro Gabriel: só GZH noticiou; espero uma segunda fonte.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-  foto de Fabrício Bruno: foto em campo, legenda cita o jogador, https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor
-★ NOVA      Fabrício Bruno: Cruzeiro → Vasco [negociação] 2 fontes: "Vasco volta à carga por Fabrício Bruno e prepara oferta de até R$ 48,5 milhões ao Cruzeiro"
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-14 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Cria do Vasco, Riquelme mira retomada na carreira no CRB para voltar a jogar depois de dois anos"
-   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Botafogo anuncia Paulo Pezzolano como técnico para temporada de 2027"
-   (não identifiquei o jogador) Gazeta Esportiva: "Mansão de Cole Palmer é alvo de furto durante partida do Chelsea"
-   (não identifiquei o jogador) Correio Braziliense: "Cícero Souza conhece! São Paulo quer zagueiro bicampeão brasileiro pelo Palmeiras"
-   (não identifiquei o jogador) Bem Paraná: "Rochet, goleiro do Inter, é alvo do Athletico e do Racing"
-   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Sport anuncia Fábio Matias como técnico para a temporada de 2027"
-   (sem clube de destino) Bolavip: "Bobadilla recebe proposta concreta e pode deixar o São Paulo"
-   (não identifiquei o jogador) Terra: "Grêmio avança pela contratação de dois nomes do Flamengo"
-   (sem clube de destino) Meu Timão: "Corinthians recebe proposta por Gui Negão | Timão tenta evitar novas rescisões | Planejamento 2027"
-   (não identifiquei o jogador) Jogada10: "Santos prioriza renovações e tenta resolver pendências até o fim do ano"
-   (sem clube de destino) Mais Goiás: "Vila Nova compra Breno Bora em definitivo e assina contrato até 2028"
-   (sem clube de destino) Terra: "Corinthians recebe proposta de clube turco por Gui Negão"
-   (renovação com o próprio clube citado) Placar: "Santos negocia renovações de Arthur, Coutinho e Gabigol"
-   (não identifiquei o jogador) Correio Braziliense: "Quase R$ 20 milhões! Corinthians recebe proposta da Europa por atacante"
+9 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Kaio Jorge, Jonathan Jesus, Arroyo… Dono do Cruzeiro revela se atletas têm proposta"
+   (sem clube de destino) Gazeta Esportiva: "Corinthians recebe proposta de clube turco por Gui Negão"
+   (não identifiquei o jogador) Gazeta Esportiva: "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante"
+   (não identifiquei o jogador) Jogada10: "Fluminense e clube paraguaio se acertam por futuro de meia"
+   (não identifiquei o jogador) Banda B: "Ex-Coritiba, Alef Manga é anunciado por novo clube após saída conturbada do Remo"
+   (não identifiquei o jogador) ge: "Roberto Fonseca comenta chegada de ex-Santos e avalia pré-temporada do Mixto"
+   (não identifiquei o jogador) Placar: "Novorizontino anuncia meia ex-Botafogo, Mirassol e Cruzeiro"
+   (sem clube de destino) NSC Total: "Inter encaminha atacante com mais cartões que gols na carreira como reforço para Série B"
+   (sem clube de destino) ESPN: "Com aval de Seedorf, Corinthians negocia empréstimo de Gui Negão a clube turco por até R$ 22 milhões"
 
-Fontes fora da lista de confiáveis (ignoradas): ecbahia.com (2), fatopaulista.com.br (1), supervasco.com (1), cidadeverde.com (1), msn.com (1), oseringal.com.br (1), brasileirao.com.br (1), independente.com.br (1), portaldogremista.com.br (1), gcmais.com.br (1), folha.qconcursos.com (1), contextonoticias.com.br (1), iguanambi.com.br (1), bradojornal.com (1), saopaulo.blog (1), netfla.com.br (1), cartacapital.com.br (1), soufortaleza.com (1), diariodoestadogo.com.br (1), futebolinterior.com.br (1), diarioceleste.com.br (1), nahoradanoticia.com.br (1), instagram.com (1), tribunadosertao.com.br (1), galaticosonline.com (1)
+Fontes fora da lista de confiáveis (ignoradas): supervasco.com (2), vavel.com (2), jornalopiniao.net (2), abcdjornal.com.br (2), 365scores.com (2), meionews.com (1), diariodorio.com (1), fatopaulista.com.br (1), folhadoleste.com.br (1), portaldogremista.com.br (1), independente.com.br (1), ecbahia.com (1), pm.ce.gov.br (1), portaldopalestra.com.br (1), tribunadosertao.com.br (1), gazetaweb.com (1), identidadecorinthiana.com (1), mktesportivo.com (1), maisqueumjogo.com.br (1), atribunarj.com.br (1), galaticosonline.com (1), netfla.com.br (1)
 
-Resultado: 1 negociações novas, 2 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
