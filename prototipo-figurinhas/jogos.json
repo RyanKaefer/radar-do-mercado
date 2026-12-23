@@ -1,0 +1,3054 @@
+[
+ {
+  "id": "401841291",
+  "data": "2026-10-28T22:30Z",
+  "h": "rbb",
+  "a": "cha",
+  "gh": 3,
+  "ga": 0,
+  "est": "Estádio Municipal Cicero de Souza Marques",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "43'",
+    "jog": "Wallace Yan",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "51'",
+    "jog": "Wallace Yan",
+    "as": "Lucas Barbosa",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "90'",
+    "jog": "Henry Mosquera",
+    "as": "José Herrera",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Volley"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal - Volley",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841293",
+  "data": "2026-10-28T22:30Z",
+  "h": "san",
+  "a": "pal",
+  "gh": 0,
+  "ga": 0,
+  "est": "Estádio Vila Belmiro (Urbano Caldeira)",
+  "pub": 0,
+  "sem": null,
+  "gols": [],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841296",
+  "data": "2026-10-29T00:30Z",
+  "h": "bah",
+  "a": "sao",
+  "gh": 3,
+  "ga": 2,
+  "est": "Arena Fonte Nova",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "6'",
+    "jog": "Rodrigo Nestor",
+    "as": "Jean Lucas",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "10'",
+    "jog": "Erick Pulga",
+    "as": "Marcos Victor",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "43'",
+    "jog": "Lucas Moura",
+    "as": "Jonathan Calleri",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "45'+5'",
+    "jog": "Damián Bobadilla",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "81'",
+    "jog": "Marcos Victor",
+    "as": "Erick",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal - Header",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Yellow Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841297",
+  "data": "2026-10-29T00:30Z",
+  "h": "rem",
+  "a": "bot",
+  "gh": 2,
+  "ga": 1,
+  "est": "Mangueirão",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "8'",
+    "jog": "Jajá",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "54'",
+    "jog": "Leonel Picco",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "83'",
+    "jog": "Edenilson",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Yellow Card",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841288",
+  "data": "2026-10-29T22:30Z",
+  "h": "cam",
+  "a": "cru",
+  "gh": 0,
+  "ga": 1,
+  "est": "Arena MRV",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "4'",
+    "jog": "Kaio Jorge",
+    "as": "Keny Arroyo",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Volley"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal - Volley",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841292",
+  "data": "2026-10-29T23:00Z",
+  "h": "vas",
+  "a": "fla",
+  "gh": 1,
+  "ga": 4,
+  "est": "Joao Havelange Stadium",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "10'",
+    "jog": "Pedro",
+    "as": "Guillermo Varela",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "15'",
+    "jog": "Alan Lescano",
+    "as": "Brenner",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "41'",
+    "jog": "Pedro",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "53'",
+    "jog": "Samuel Lino",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "85'",
+    "jog": "Samuel Lino",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal - Header",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841290",
+  "data": "2026-10-30T00:30Z",
+  "h": "gre",
+  "a": "cap",
+  "gh": 2,
+  "ga": 0,
+  "est": "Arena do Grêmio",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "39'",
+    "jog": "Marlon",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Free-kick"
+   },
+   {
+    "t": "h",
+    "min": "52'",
+    "jog": "Fabián Balbuena",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "Yellow Card",
+   "End Delay",
+   "Goal - Free-kick",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841295",
+  "data": "2026-10-30T23:00Z",
+  "h": "cor",
+  "a": "mir",
+  "gh": 2,
+  "ga": 0,
+  "est": "Neo Química Arena",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "58'",
+    "jog": "Matheus Bidu",
+    "as": "Mateuzinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "80'",
+    "jog": "Kaio",
+    "as": "Rodrigo Garro",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [
+   {
+    "t": "a",
+    "min": "24'",
+    "jog": "Bruno Santos"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Red Card",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841294",
+  "data": "2026-10-31T19:00Z",
+  "h": "cfc",
+  "a": "vit",
+  "gh": 2,
+  "ga": 0,
+  "est": "Couto Pereira",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "58'",
+    "jog": "Pedro Rocha",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "69'",
+    "jog": "Tinga",
+    "as": "Tiago",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841299",
+  "data": "2026-11-02T23:00Z",
+  "h": "rbb",
+  "a": "san",
+  "gh": 2,
+  "ga": 1,
+  "est": "Estádio Municipal Cicero de Souza Marques",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "4'",
+    "jog": "Rodinei",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   },
+   {
+    "t": "a",
+    "min": "37'",
+    "jog": "Philippe Coutinho",
+    "as": "Gabriel Barbosa",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "41'",
+    "jog": "Wallace Yan",
+    "as": "Henry Mosquera",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Own Goal",
+   "Yellow Card",
+   "Goal",
+   "Goal - Header",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841304",
+  "data": "2026-11-03T22:30Z",
+  "h": "cha",
+  "a": "mir",
+  "gh": 1,
+  "ga": 2,
+  "est": "Arena Condá",
+  "pub": 5706,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "12'",
+    "jog": "Kauan",
+    "as": "Giovanni Augusto",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "45'+4'",
+    "jog": "Reinaldo",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   },
+   {
+    "t": "a",
+    "min": "57'",
+    "jog": "Anderson Paixão",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal - Header",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Penalty - Missed",
+   "Penalty - Scored",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Own Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841301",
+  "data": "2026-11-04T00:30Z",
+  "h": "int",
+  "a": "cfc",
+  "gh": 1,
+  "ga": 0,
+  "est": "Estadio Beira-Rio",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "90'+5'",
+    "jog": "Alerrando",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   }
+  ],
+  "verm": [
+   {
+    "t": "h",
+    "min": "90'+6'",
+    "jog": "Guillermo Maripán"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Penalty - Scored",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841306",
+  "data": "2026-11-04T22:30Z",
+  "h": "cap",
+  "a": "vas",
+  "gh": 1,
+  "ga": 3,
+  "est": "Arena da Baixada",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "22'",
+    "jog": "Stiven Mendoza",
+    "as": "Luiz Gustavo",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "61'",
+    "jog": "Juan Felipe Aguirre",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   },
+   {
+    "t": "a",
+    "min": "63'",
+    "jog": "Bruno Duarte",
+    "as": "José Luis Rodríguez",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "67'",
+    "jog": "Gabriel Pereira",
+    "as": "Facundo Colidio",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [
+   {
+    "t": "h",
+    "min": "77'",
+    "jog": "Kevin Viveros"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Own Goal",
+   "Goal - Header",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841307",
+  "data": "2026-11-04T22:30Z",
+  "h": "fla",
+  "a": "gre",
+  "gh": 3,
+  "ga": 1,
+  "est": "Estadio do Maracana",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "20'",
+    "jog": "Samuel Lino",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "28'",
+    "jog": "Pedro",
+    "as": "Jorge Carrascal",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "45'+2'",
+    "jog": "Pedro",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "69'",
+    "jog": "Francis Amuzu",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Free-kick"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Start Delay",
+   "Kickoff",
+   "Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Yellow Card",
+   "Goal - Free-kick",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841305",
+  "data": "2026-11-05T00:30Z",
+  "h": "bot",
+  "a": "cam",
+  "gh": 1,
+  "ga": 0,
+  "est": "Joao Havelange Stadium",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "19'",
+    "jog": "Edenilson",
+    "as": "Vitinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Goal",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841298",
+  "data": "2026-11-05T00:30Z",
+  "h": "sao",
+  "a": "cor",
+  "gh": 0,
+  "ga": 0,
+  "est": "Estádio Vila Belmiro (Urbano Caldeira)",
+  "pub": 0,
+  "sem": null,
+  "gols": [],
+  "verm": [
+   {
+    "t": "a",
+    "min": "31'",
+    "jog": "Matheus Pereira"
+   },
+   {
+    "t": "a",
+    "min": "82'",
+    "jog": "Yuri Alberto"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Red Card",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Halftime",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841300",
+  "data": "2026-11-05T22:30Z",
+  "h": "pal",
+  "a": "rem",
+  "gh": 6,
+  "ga": 1,
+  "est": "Allianz Parque",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "4'",
+    "jog": "Jhon Arias",
+    "as": "Vitor Roque",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "14'",
+    "jog": "Jhon Arias",
+    "as": "Khellven",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "21'",
+    "jog": "Maurício",
+    "as": "Marlon Freitas",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "36'",
+    "jog": "Marcelinho",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   },
+   {
+    "t": "a",
+    "min": "45'+2'",
+    "jog": "José Welison",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "55'",
+    "jog": "José Manuel López",
+    "as": "Khellven",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "80'",
+    "jog": "Felipe Anderson",
+    "as": "José Manuel López",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Own Goal",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Yellow Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841303",
+  "data": "2026-11-06T00:30Z",
+  "h": "cru",
+  "a": "bah",
+  "gh": 3,
+  "ga": 2,
+  "est": "Estadio Mineirão",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "32'",
+    "jog": "Cristian Olivera",
+    "as": "Rodrigo Nestor",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "45'+2'",
+    "jog": "Kaio Jorge",
+    "as": "Keny Arroyo",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "69'",
+    "jog": "Bruno Rodrigues",
+    "as": "Keny Arroyo",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "86'",
+    "jog": "Kaio Jorge",
+    "as": "Lucas Romero",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "90'+5'",
+    "jog": "Alejo Veliz",
+    "as": "Luciano Juba",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Yellow Card",
+   "Goal",
+   "Halftime",
+   "Start 2nd Half",
+   "Penalty - Missed",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841302",
+  "data": "2026-11-06T23:00Z",
+  "h": "vit",
+  "a": "flu",
+  "gh": 0,
+  "ga": 3,
+  "est": "Estadio Manoel Barradas",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "15'",
+    "jog": "Jefferson Savarino",
+    "as": "Agustín Canobbio",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "42'",
+    "jog": "Agustín Canobbio",
+    "as": "Nonato",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "90'",
+    "jog": "Rodrigo Castillo",
+    "as": "Nonato",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841311",
+  "data": "2026-11-14T21:30Z",
+  "h": "mir",
+  "a": "cam",
+  "gh": 0,
+  "ga": 0,
+  "est": "Estadio Municipal José Maria de Campos Maia",
+  "pub": 0,
+  "sem": null,
+  "gols": [],
+  "verm": [
+   {
+    "t": "h",
+    "min": "90'+6'",
+    "jog": "Edson Carioca"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841175",
+  "data": "2026-11-14T23:30Z",
+  "h": "cha",
+  "a": "vas",
+  "gh": 0,
+  "ga": 2,
+  "est": "Arena Condá",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "36'",
+    "jog": "Bruno Duarte",
+    "as": "Andrés Gómez",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "81'",
+    "jog": "Bruno Duarte",
+    "as": "Loide",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Goal - Header",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841315",
+  "data": "2026-11-18T22:30Z",
+  "h": "cfc",
+  "a": "san",
+  "gh": 0,
+  "ga": 1,
+  "est": "Couto Pereira",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "90'+2'",
+    "jog": "Gabriel Barbosa",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841310",
+  "data": "2026-11-18T23:00Z",
+  "h": "rem",
+  "a": "cha",
+  "gh": 2,
+  "ga": 0,
+  "est": "Mangueirão",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "3'",
+    "jog": "Jajá",
+    "as": "Patrick",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "20'",
+    "jog": "Patrick",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Penalty - Scored",
+   "Substitution",
+   "Yellow Card",
+   "Halftime",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841314",
+  "data": "2026-11-18T23:30Z",
+  "h": "cru",
+  "a": "pal",
+  "gh": 2,
+  "ga": 1,
+  "est": "Estadio Mineirão",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "46'",
+    "jog": "Ramón Sosa",
+    "as": "Lucas Evangelista",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "74'",
+    "jog": "Matheus Pereira",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Free-kick"
+   },
+   {
+    "t": "h",
+    "min": "77'",
+    "jog": "Khellven",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal",
+   "Substitution",
+   "Goal - Free-kick",
+   "Own Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841313",
+  "data": "2026-11-18T23:30Z",
+  "h": "fla",
+  "a": "cap",
+  "gh": 2,
+  "ga": 1,
+  "est": "Estadio do Maracana",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "11'",
+    "jog": "Kerwin Vargas",
+    "as": "Bruno Zapelli",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "17'",
+    "jog": "Jorge Carrascal",
+    "as": "Guillermo Varela",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "27'",
+    "jog": "Jorginho",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Penalty - Scored",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841316",
+  "data": "2026-11-19T00:30Z",
+  "h": "cor",
+  "a": "bot",
+  "gh": 4,
+  "ga": 0,
+  "est": "Neo Química Arena",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "28'",
+    "jog": "Kaio",
+    "as": "Vitinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "34'",
+    "jog": "Memphis Depay",
+    "as": "Kaio",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "60'",
+    "jog": "Kaio",
+    "as": "Memphis Depay",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "67'",
+    "jog": "Kaio",
+    "as": "Vitinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841312",
+  "data": "2026-11-19T00:30Z",
+  "h": "gre",
+  "a": "bah",
+  "gh": 0,
+  "ga": 0,
+  "est": "Arena do Grêmio",
+  "pub": 0,
+  "sem": null,
+  "gols": [],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Substitution",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841308",
+  "data": "2026-11-19T22:30Z",
+  "h": "vas",
+  "a": "int",
+  "gh": 2,
+  "ga": 1,
+  "est": "Estádio São Januário",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "26'",
+    "jog": "Thiago Mendes",
+    "as": "Facundo Colidio",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "51'",
+    "jog": "Juninho",
+    "as": "Bruno Gomes",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "63'",
+    "jog": "Facundo Colidio",
+    "as": "Andrés Gómez",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841317",
+  "data": "2026-11-19T22:30Z",
+  "h": "vit",
+  "a": "rbb",
+  "gh": 2,
+  "ga": 1,
+  "est": "Estadio Manoel Barradas",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "4'",
+    "jog": "Emanuel Britez",
+    "as": "Erick",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "24'",
+    "jog": "Renê",
+    "as": "Matheusinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "73'",
+    "jog": "Henry Mosquera",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Goal - Header",
+   "Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841309",
+  "data": "2026-11-20T00:30Z",
+  "h": "sao",
+  "a": "flu",
+  "gh": 0,
+  "ga": 1,
+  "est": "Estádio Cícero Pompeu de Toledo",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "32'",
+    "jog": "Hércules",
+    "as": "Hulk",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Substitution",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Yellow Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841322",
+  "data": "2026-11-21T19:30Z",
+  "h": "pal",
+  "a": "fla",
+  "gh": 1,
+  "ga": 1,
+  "est": "Allianz Parque",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "12'",
+    "jog": "Jhon Arias",
+    "as": "Agustín Giay",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "76'",
+    "jog": "Samuel Lino",
+    "as": "Bruno Henrique",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal - Header",
+   "Yellow Card",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841327",
+  "data": "2026-11-21T20:30Z",
+  "h": "bah",
+  "a": "cfc",
+  "gh": 0,
+  "ga": 1,
+  "est": "Arena Fonte Nova",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "74'",
+    "jog": "Breno",
+    "as": "Tinga",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [
+   {
+    "t": "h",
+    "min": "82'",
+    "jog": "Nicolás Acevedo"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal",
+   "Yellow Card",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841325",
+  "data": "2026-11-22T00:00Z",
+  "h": "cha",
+  "a": "cru",
+  "gh": 1,
+  "ga": 2,
+  "est": "Arena Condá",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "49'",
+    "jog": "Matheus Pereira",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "74'",
+    "jog": "Kauan",
+    "as": "Max",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "88'",
+    "jog": "Wesley Ribeiro",
+    "as": "Lucas Silva",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841318",
+  "data": "2026-11-22T19:00Z",
+  "h": "cap",
+  "a": "rem",
+  "gh": 4,
+  "ga": 2,
+  "est": "Arena da Baixada",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "9'",
+    "jog": "Stiven Mendoza",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "32'",
+    "jog": "Kerwin Vargas",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "62'",
+    "jog": "David Francisco",
+    "as": "Antonio Galeano",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "68'",
+    "jog": "Leozinho",
+    "as": "João Cruz",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "84'",
+    "jog": "Jorge Rivaldo",
+    "as": "João Cruz",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "90'",
+    "jog": "Antonio Galeano",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Substitution",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841324",
+  "data": "2026-11-22T21:30Z",
+  "h": "flu",
+  "a": "mir",
+  "gh": 1,
+  "ga": 0,
+  "est": "Estadio do Maracana",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "90'+1'",
+    "jog": "Riquelme",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841321",
+  "data": "2026-11-22T22:30Z",
+  "h": "rbb",
+  "a": "vas",
+  "gh": 1,
+  "ga": 0,
+  "est": "Estádio Municipal Cicero de Souza Marques",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "66'",
+    "jog": "Eduardo Sasha",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [
+   {
+    "t": "a",
+    "min": "89'",
+    "jog": "Robert"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Halftime",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Goal - Header",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841323",
+  "data": "2026-11-23T22:30Z",
+  "h": "int",
+  "a": "vit",
+  "gh": 2,
+  "ga": 5,
+  "est": "Estadio Beira-Rio",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "1'",
+    "jog": "Renê",
+    "as": "Diego Tarzia",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "19'",
+    "jog": "Diego Tarzia",
+    "as": "Renê",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "41'",
+    "jog": "Vitinho",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "57'",
+    "jog": "Ramon",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "70'",
+    "jog": "Alerrando",
+    "as": "Vitinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "87'",
+    "jog": "Gabriel Baralhas",
+    "as": "Renato Kayzer",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "90'+2'",
+    "jog": "Renato Kayzer",
+    "as": "Marinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Substitution",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841326",
+  "data": "2026-11-23T23:00Z",
+  "h": "bot",
+  "a": "sao",
+  "gh": 1,
+  "ga": 1,
+  "est": "Joao Havelange Stadium",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "28'",
+    "jog": "Pedro Lima",
+    "as": "Luciano",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "81'",
+    "jog": "Tiquinho Soares",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [
+   {
+    "t": "h",
+    "min": "90'+2'",
+    "jog": "Fernando Marçal"
+   },
+   {
+    "t": "a",
+    "min": "90'+7'",
+    "jog": "Wendell"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841320",
+  "data": "2026-11-24T00:00Z",
+  "h": "san",
+  "a": "gre",
+  "gh": 0,
+  "ga": 2,
+  "est": "Estádio Cícero Pompeu de Toledo",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "14'",
+    "jog": "Francis Amuzu",
+    "as": "Carlos Vinícius",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "77'",
+    "jog": "Martin Braithwaite",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "Penalty - Scored",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841335",
+  "data": "2026-11-24T21:00Z",
+  "h": "cha",
+  "a": "pal",
+  "gh": 3,
+  "ga": 0,
+  "est": "Arena Condá",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "5'",
+    "jog": "Camilo",
+    "as": "Giovanni Augusto",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "32'",
+    "jog": "Max",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "90'",
+    "jog": "Miguel Carvalho",
+    "as": "Rubens Tadeu Hartmann Ricoldi",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841319",
+  "data": "2026-11-25T23:00Z",
+  "h": "cam",
+  "a": "cor",
+  "gh": 1,
+  "ga": 1,
+  "est": "Arena MRV",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "70'",
+    "jog": "Kaio",
+    "as": "Fabrizio Angileri",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "90'+2'",
+    "jog": "Tomás Cuello",
+    "as": "Alexsander",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [
+   {
+    "t": "h",
+    "min": "66'",
+    "jog": "Thiago Borbas"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "Red Card",
+   "End Delay",
+   "Goal - Header",
+   "Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841329",
+  "data": "2026-11-26T23:00Z",
+  "h": "sao",
+  "a": "rem",
+  "gh": 3,
+  "ga": 1,
+  "est": "Estádio Cícero Pompeu de Toledo",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "39'",
+    "jog": "Jonathan Calleri",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "55'",
+    "jog": "Gabriel Poveda",
+    "as": "Yago Pikachu",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "87'",
+    "jog": "Ryan Francisco",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "90'+5'",
+    "jog": "Jonathan Calleri",
+    "as": "Damián Bobadilla",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Volley"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal - Header",
+   "Goal - Volley",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841337",
+  "data": "2026-11-27T23:00Z",
+  "h": "flu",
+  "a": "cru",
+  "gh": 0,
+  "ga": 1,
+  "est": "Estadio do Maracana",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "3'",
+    "jog": "Kaio Jorge",
+    "as": "Bruno Rodrigues",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [
+   {
+    "t": "a",
+    "min": "72'",
+    "jog": "Jonathan Jesus"
+   },
+   {
+    "t": "h",
+    "min": "90'",
+    "jog": "Samuel Xavier"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841336",
+  "data": "2026-11-29T00:00Z",
+  "h": "bot",
+  "a": "bah",
+  "gh": 1,
+  "ga": 2,
+  "est": "Joao Havelange Stadium",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "7'",
+    "jog": "Rodrigo Nestor",
+    "as": "Alejo Veliz",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "62'",
+    "jog": "Alex Telles",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   },
+   {
+    "t": "a",
+    "min": "85'",
+    "jog": "Michel Araújo",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Halftime",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Penalty - Scored",
+   "Yellow Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841333",
+  "data": "2026-11-29T19:00Z",
+  "h": "cfc",
+  "a": "fla",
+  "gh": 2,
+  "ga": 2,
+  "est": "Couto Pereira",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "19'",
+    "jog": "Josué Pesqueira",
+    "as": "Bruno Melo",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "45'+3'",
+    "jog": "Pedro",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   },
+   {
+    "t": "a",
+    "min": "63'",
+    "jog": "Samuel Lino",
+    "as": "Jorginho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "65'",
+    "jog": "Tinga",
+    "as": "Josué Pesqueira",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Penalty - Scored",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841332",
+  "data": "2026-11-29T19:00Z",
+  "h": "vit",
+  "a": "san",
+  "gh": 2,
+  "ga": 3,
+  "est": "Estadio Manoel Barradas",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "25'",
+    "jog": "Willian Arão",
+    "as": "Neymar",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "42'",
+    "jog": "Gabriel Baralhas",
+    "as": "Renê",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "62'",
+    "jog": "Neymar",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Free-kick"
+   },
+   {
+    "t": "a",
+    "min": "83'",
+    "jog": "Neymar",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   },
+   {
+    "t": "h",
+    "min": "90'+4'",
+    "jog": "Renê",
+    "as": "Renato Kayzer",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Goal - Header",
+   "Yellow Card",
+   "Goal",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal - Free-kick",
+   "Penalty - Scored",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841334",
+  "data": "2026-11-29T21:30Z",
+  "h": "cor",
+  "a": "gre",
+  "gh": 3,
+  "ga": 1,
+  "est": "Neo Química Arena",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "9'",
+    "jog": "Yuri Alberto",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "14'",
+    "jog": "Kaio",
+    "as": "Fabrizio Angileri",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "17'",
+    "jog": "Fabián Balbuena",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   },
+   {
+    "t": "a",
+    "min": "45'+2'",
+    "jog": "Francis Amuzu",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [
+   {
+    "t": "a",
+    "min": "53'",
+    "jog": "Wallace"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Goal",
+   "Own Goal",
+   "Substitution",
+   "Halftime",
+   "Start 2nd Half",
+   "Red Card",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841331",
+  "data": "2026-11-29T21:30Z",
+  "h": "int",
+  "a": "rbb",
+  "gh": 1,
+  "ga": 0,
+  "est": "Estadio Beira-Rio",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "9'",
+    "jog": "Matheus Bahia",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Volley"
+   }
+  ],
+  "verm": [
+   {
+    "t": "a",
+    "min": "90'+8'",
+    "jog": "Vanderlan"
+   }
+  ],
+  "outros": [
+   "Kickoff",
+   "Goal - Volley",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Red Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841330",
+  "data": "2026-11-29T21:30Z",
+  "h": "mir",
+  "a": "cap",
+  "gh": 3,
+  "ga": 0,
+  "est": "Estadio Municipal José Maria de Campos Maia",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "15'",
+    "jog": "Carlos Eduardo",
+    "as": "Zé Roberto",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "23'",
+    "jog": "Edson Carioca",
+    "as": "Igor Marques",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "63'",
+    "jog": "Luiz Gustavo",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Own Goal",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841328",
+  "data": "2026-11-29T22:30Z",
+  "h": "cam",
+  "a": "vas",
+  "gh": 0,
+  "ga": 2,
+  "est": "Arena MRV",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "28'",
+    "jog": "Bruno Duarte",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "80'",
+    "jog": "Alan Lescano",
+    "as": "Loide",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841338",
+  "data": "2026-12-03T00:30Z",
+  "h": "cap",
+  "a": "sao",
+  "gh": 1,
+  "ga": 1,
+  "est": "Arena da Baixada",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "22'",
+    "jog": "Kerwin Vargas",
+    "as": "Leozinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "36'",
+    "jog": "Gastón Benavídez",
+    "as": "",
+    "pen": false,
+    "contra": true,
+    "tx": "Own Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Goal",
+   "Own Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Start Delay",
+   "End Delay",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841339",
+  "data": "2026-12-03T00:30Z",
+  "h": "bah",
+  "a": "cam",
+  "gh": 2,
+  "ga": 1,
+  "est": "Arena Fonte Nova",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "2'",
+    "jog": "Mateo Sanabria",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "34'",
+    "jog": "Renan Lodi",
+    "as": "Renan Lodi",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "74'",
+    "jog": "Kanu",
+    "as": "Éverton Ribeiro",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Goal - Header",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841340",
+  "data": "2026-12-03T00:30Z",
+  "h": "cru",
+  "a": "int",
+  "gh": 3,
+  "ga": 2,
+  "est": "Estadio Mineirão",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "24'",
+    "jog": "Alerrando",
+    "as": "Ronaldo",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "60'",
+    "jog": "Gabriel Rojas",
+    "as": "Kaio Jorge",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "68'",
+    "jog": "Kaio Jorge",
+    "as": "Bruno Rodrigues",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "77'",
+    "jog": "Johan Carbonero",
+    "as": "Alan Patrick",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "90'+2'",
+    "jog": "Wesley Ribeiro",
+    "as": "Matheus Henrique",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Goal",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841341",
+  "data": "2026-12-03T00:30Z",
+  "h": "fla",
+  "a": "cha",
+  "gh": 0,
+  "ga": 0,
+  "est": "Estadio do Maracana",
+  "pub": 0,
+  "sem": null,
+  "gols": [],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Start 2nd Half",
+   "Yellow Card",
+   "Substitution",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841347",
+  "data": "2026-12-03T00:30Z",
+  "h": "gre",
+  "a": "mir",
+  "gh": 1,
+  "ga": 0,
+  "est": "Arena do Grêmio",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "68'",
+    "jog": "Gustavo Martins",
+    "as": "Marlon",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Substitution",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal - Header",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841343",
+  "data": "2026-12-03T00:30Z",
+  "h": "pal",
+  "a": "cfc",
+  "gh": 1,
+  "ga": 1,
+  "est": "Allianz Parque",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "83'",
+    "jog": "Breno",
+    "as": "Josué Pesqueira",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "90'+5'",
+    "jog": "Andreas Pereira",
+    "as": "",
+    "pen": true,
+    "contra": false,
+    "tx": "Penalty - Scored"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Start Delay",
+   "End Delay",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "Goal",
+   "Penalty - Scored",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841344",
+  "data": "2026-12-03T00:30Z",
+  "h": "rbb",
+  "a": "flu",
+  "gh": 2,
+  "ga": 1,
+  "est": "Estádio Municipal Cicero de Souza Marques",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "56'",
+    "jog": "Juninho Capixaba",
+    "as": "Wallace Yan",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "67'",
+    "jog": "Lucas Barbosa",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "90'+5'",
+    "jog": "Hércules",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Volley"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Halftime",
+   "Start 2nd Half",
+   "Goal",
+   "Substitution",
+   "Yellow Card",
+   "Goal - Volley",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841345",
+  "data": "2026-12-03T00:30Z",
+  "h": "rem",
+  "a": "cor",
+  "gh": 0,
+  "ga": 3,
+  "est": "Mangueirão",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "a",
+    "min": "68'",
+    "jog": "Matheus Bidu",
+    "as": "Yuri Alberto",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "a",
+    "min": "73'",
+    "jog": "Yuri Alberto",
+    "as": "Rodrigo Garro",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "a",
+    "min": "90'+1'",
+    "jog": "Kaio",
+    "as": "Vitinho",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Halftime",
+   "Start 2nd Half",
+   "Substitution",
+   "Start Delay",
+   "End Delay",
+   "Goal - Header",
+   "Goal",
+   "Yellow Card",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841346",
+  "data": "2026-12-03T00:30Z",
+  "h": "san",
+  "a": "bot",
+  "gh": 4,
+  "ga": 0,
+  "est": "Estádio Vila Belmiro (Urbano Caldeira)",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "4'",
+    "jog": "Everton",
+    "as": "Gabriel Barbosa",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal - Header"
+   },
+   {
+    "t": "h",
+    "min": "17'",
+    "jog": "Everton",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "27'",
+    "jog": "Everton",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "90'+1'",
+    "jog": "Benjamín Rollheiser",
+    "as": "Álvaro Barreal",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal - Header",
+   "Goal",
+   "Yellow Card",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ },
+ {
+  "id": "401841342",
+  "data": "2026-12-03T00:30Z",
+  "h": "vas",
+  "a": "vit",
+  "gh": 3,
+  "ga": 0,
+  "est": "Estádio São Januário",
+  "pub": 0,
+  "sem": null,
+  "gols": [
+   {
+    "t": "h",
+    "min": "9'",
+    "jog": "Alan Lescano",
+    "as": "José Luis Rodríguez",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "43'",
+    "jog": "Thiago Mendes",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   },
+   {
+    "t": "h",
+    "min": "53'",
+    "jog": "Santiago Sosa",
+    "as": "",
+    "pen": false,
+    "contra": false,
+    "tx": "Goal"
+   }
+  ],
+  "verm": [],
+  "outros": [
+   "Kickoff",
+   "Goal",
+   "Yellow Card",
+   "Start Delay",
+   "End Delay",
+   "Halftime",
+   "Substitution",
+   "Start 2nd Half",
+   "End Regular Time"
+  ]
+ }
+]
