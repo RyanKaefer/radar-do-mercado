@@ -1,24 +1,29 @@
-Rodada de 23/12/2026, 15:05:15
+Rodada de 23/12/2026, 16:05:17
 
-Coleta: 61 de 61 feeds responderam, 2299 itens.
+Coleta: 61 de 61 feeds responderam, 2296 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 701 antigas, 1525 já vistas, 43 de fonte não confiável, 13 sem relação com negociação.
-· a manchete fala em troca por Luiz Araújo, mas não achei o outro jogador em fonte confiável (pista: Pedro Gabriel).
+Filtro: 20 manchetes de mercado em fonte confiável. Fora: 699 antigas, 1533 já vistas, 25 de fonte não confiável, 12 sem relação com negociação.
++ ATUALIZA  Júnior Santos → Botafogo [negociação] Terra: "Botafogo hoje: chegada de Pezzolano, proposta de R$ 120 milhões por Danilo, autorização para venda de 23 jogadores, planos de Rodrigo Caetano para Alex Telles, rescisão de Medina e saída de Júnior Santos"
+… AGUARDA  troca de Luiz Araújo por Pedro Gabriel: só GZH noticiou; espero uma segunda fonte.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-9 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Bolavip: "Vasco monitora Ricardo Pereira, lateral português ex-Leicester"
-   (sem clube de destino) Bolavip: "Inter mira Maílton e Filipe Machado para 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "Filho de Fernandão, ídolo do Internacional, é anunciado como reforço de clube da Série B"
-   (o destino aparece só como ex-clube) Bem Paraná: "Matheus Bianqui deixa o Coritiba e acerta com o campeão da Série B"
-   (não identifiquei o jogador) NSC Total: "Após Pezzolano, Botafogo avança para fechar com ex-Seleção Brasileira"
-   (renovação com o próprio clube citado) O Globo: "Novorizontino contrata Eduardo e renova com Bianqui; Mirassol negocia com Spinelli"
-   (assunto de técnico, dirigente ou fora de campo) Lance!: "Executivo confirma sondagem do São Paulo por ex-Corinthians"
-   (assunto de técnico, dirigente ou fora de campo) Jogada10: "Dono da SAF do Cruzeiro abre o jogo sobre propostas pelos jogadores"
-   (sem clube de destino) ge: "Tottenham e clube italiano entram na disputa por Arthur Dias; Al Hilal tem proposta recusada"
+14 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Três clubes procuram Pedro Lima, mas lateral quer seguir no São Paulo"
+   (não identifiquei o jogador) Banda B: "Athletico encaminha saída de atacante e envolve dois jogadores em negociação"
+   (não identifiquei o jogador) Rádio Itatiaia: "América anuncia contratação de meia-atacante e chega a nove reforços para 2027"
+   (não identifiquei o jogador) Placar: "Ex-alvo do Flamengo admite retorno ao Brasil"
+   (não identifiquei o jogador) UmDois Esportes: "Athletico faz investida por vilão do Palmeiras no Mundial de Clubes"
+   (não identifiquei o jogador) Terra: "Após negociação frustrada com o Corinthians, Internacional pode fechar com o Atlético-MG"
+   (assunto de técnico, dirigente ou fora de campo) Rádio Itatiaia: "Dirigente do Sport confirma interesse do São Paulo em atacante"
+   (sem clube de destino) Jogada10: "Clube russo entra na disputa para contratar Martinelli, do Fluminense"
+   (assunto de técnico, dirigente ou fora de campo) Terra: "Vasco negocia com a Nike mudança importante em seu uniforme"
+   (sem clube de origem) NetVasco: "Sport e Santa Cruz tentaram a contratação de Lyncon; Vasco quer observá-lo no Carioca"
+   (não identifiquei o jogador) ge: "América-MG anuncia contratação de meia-atacante do Vitória por empréstimo até o fim da Série C de 2027"
+   (assunto de técnico, dirigente ou fora de campo) O Dia: "Filho de investidor destrava negociação por SAF do Fluminense"
+   (sem clube de destino) UmDois Esportes: "Tottenham disputa Arthur Dias com o Newcastle após Athletico recusar oferta do Al-Hilal"
+   (assunto de técnico, dirigente ou fora de campo) Trivela: "Arsenal mira artilheiro de base do Brasil após ter proposta de 10 milhões de euros recusada por zagueiro"
 
-Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (4), paponacolina.com.br (2), bnews.com.br (2), netflu.com.br (2), gremionews.com.br (2), brasileirao.com.br (2), cidadeverde.com (1), diarioceleste.com.br (1), noticiasaominuto.com.br (1), brasilemfolhas.com.br (1), esporte.ig.com.br (1), msn.com (1), zeiro.com.br (1), ofutebolero.com.br (1), soumaispop.com.br (1), instagram.com (1), juruaemtempo.com.br (1), independente.com.br (1), 365scores.com (1), futebolinterior.com.br (1), jornalopiniao.net (1), maringapost.com.br (1), jornaldacidadeonline.com.br (1), maisregiao.com.br (1), revistaoeste.com (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (4), brasileirao.com.br (3), noataque.com.br (1), tribunadejundiai.com.br (1), relatabahia.com.br (1), dm.com.br (1), ofutebolero.com.br (1), portalvoce.com (1), opopular.com.br (1), sapo.pt (1), diariodegoias.com.br (1), radiominuano.com.br (1), esportenewsmundo.com.br (1), cbngoiania.com.br (1), netfla.com.br (1), reporterceara.com.br (1), melhoresdestinos.com.br (1), campograndenews.com.br (1), futebolinterior.com.br (1), arede.info (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
