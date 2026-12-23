@@ -1,22 +1,13 @@
-Rodada de 23/12/2026, 18:55:16
+Rodada de 23/12/2026, 19:05:16
 
-Coleta: 61 de 61 feeds responderam, 2272 itens.
+Coleta: 61 de 61 feeds responderam, 2278 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 702 antigas, 1526 já vistas, 22 de fonte não confiável, 8 sem relação com negociação.
-+ ATUALIZA  Jacy → Santos [negociação] Boa Informação: "Santos aumenta proposta e Coritiba tenta renovar contrato com Jacy"
-· a manchete fala em troca por Jacy, mas não achei o outro jogador em fonte confiável.
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 699 antigas, 1563 já vistas, 8 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) UOL: "Mercado: Corinthians avalia Cássio, reunião por Lucas e saída no Palmeiras"
-   (sem clube de origem) NetVasco: "Atlético-GO acerta com o meia Ray Breno, cria do Vasco"
-   (não identifiquei o jogador) Terra: "Ex-Vasco, Evander quebra o silêncio sobre interesse do Flamengo"
-   (assunto de técnico, dirigente ou fora de campo) O Povo: "Fortaleza encaminha contratação de Luciano Paciello, ex-Palmeiras, para cargo de CEO"
-   (não identifiquei o jogador) Terra: "Grêmio negocia transferência de Ronald para o Fortaleza"
+Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (2), somosfanaticos.fans (1), supervasco.com (1), vascaino.net (1), santistas.net (1), tmc.com.br (1), tvfoco.uai.com.br (1)
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), abcdoabc.com.br (1), tribunadejundiai.com.br (1), brasileirao.com.br (1), supervasco.com (1), msn.com (1), portalterradaluz.com.br (1), fatopaulista.com.br (1), tnsul.com (1), ofutebolero.com.br (1), netflu.com.br (1), ecbahia.com (1), tufutbolero.com (1), noveen.com.br (1), radiogrenal.com.br (1), saopaulo.blog (1), galaticosonline.com (1), papao.com.br (1), portaldopalestra.com.br (1), soufortaleza.com (1), explosaotricolor.com.br (1)
-
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
