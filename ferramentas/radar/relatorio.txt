@@ -1,22 +1,17 @@
-Rodada de 23/12/2026, 21:05:23
+Rodada de 23/12/2026, 22:05:18
 
-Coleta: 61 de 61 feeds responderam, 2269 itens.
+Coleta: 61 de 61 feeds responderam, 2258 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 13 manchetes de mercado em fonte confiável. Fora: 697 antigas, 1523 já vistas, 21 de fonte não confiável, 13 sem relação com negociação.
-+ ATUALIZA  Jacy → Santos [assinado] Bolavip: "Coritiba avalia oferta oficial do Santos pelo zagueiro Jacy"
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 707 antigas, 1510 já vistas, 26 de fonte não confiável, 7 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) UOL: "Santa Cruz anuncia contratação do atacante Renan Henrique, ex-Brusque"
-   (não identifiquei o jogador) Mais Goiás: "Atlético tenta contratação de meia ex-Remo, que estava no Ceará"
-   (sem clube de origem) Portal Salvador FM: "Internacional mira Caíque Gonçalves, volante do Vitória"
-   (assunto de técnico, dirigente ou fora de campo) Jogada10: "Dono da SAF do Cruzeiro abre o jogo sobre propostas pelos jogadores"
-   (assunto de técnico, dirigente ou fora de campo) É o Time do Povo: "BYD seria a montadora que negocia os naming rights da Arena do Corinthians - É o Time do Povo"
+2 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) O Tempo: "Atlético demonstra interesse na contratação de dois destaques do Juventude para 2027"
+   (não identifiquei o jogador) Mais Goiás: "Goiás muda panorama de negociação e avança pela permanência de volante para a temporada 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (3), supervasco.com (3), tufutbolero.com (2), brasileirao.com.br (1), abcdjornal.com.br (1), boca.com.br (1), cartacapital.com.br (1), eshoje.com.br (1), tribunadejundiai.com.br (1), abcdoabc.com.br (1), fatopaulista.com.br (1), spfc.net (1), jornalopiniao.net (1), paranahoje.com.br (1), opopular.com.br (1), explosaotricolor.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): netfla.com.br (3), tribunadejundiai.com.br (2), galaticosonline.com (2), brasileirao.com.br (2), meiahora.ig.com.br (1), identidadecorinthiana.com (1), msn.com (1), supervasco.com (1), rede98.com.br (1), jornaldotocantins.com.br (1), cn7.com.br (1), spfc.net (1), ogol.com.br (1), netlusa.com.br (1), ecbahia.com (1), portaldoholanda.com.br (1), nossoflu.com.br (1), tmc.com.br (1), portaldopalestra.com.br (1), diariodegoias.com.br (1), vozdabahia.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
