@@ -1,25 +1,22 @@
-Rodada de 23/12/2026, 20:05:21
+Rodada de 23/12/2026, 21:05:23
 
-Coleta: 61 de 61 feeds responderam, 2275 itens.
+Coleta: 61 de 61 feeds responderam, 2269 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 19 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1507 já vistas, 22 de fonte não confiável, 19 sem relação com negociação.
-+ ATUALIZA  Jacy → Santos [acerto] Bem Paraná: "Coritiba recebe proposta oficial do Santos pelo zagueiro Jacy"
-· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
+Filtro: 13 manchetes de mercado em fonte confiável. Fora: 697 antigas, 1523 já vistas, 21 de fonte não confiável, 13 sem relação com negociação.
++ ATUALIZA  Jacy → Santos [assinado] Bolavip: "Coritiba avalia oferta oficial do Santos pelo zagueiro Jacy"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) O Povo: "Evandro anuncia plano de revitalização da Praia do Futuro para 2027"
-   (assunto de técnico, dirigente ou fora de campo) Arena Rubro-Negra: "América-MG anuncia contratação de meia-atacante do Vitória - Arena Rubro-Negra"
-   (não identifiquei o jogador) Rádio Itatiaia: "Clube da Série B anuncia contratação de jogador que disputou a Libertadores 2026"
-   (não identifiquei o jogador) Jogada10: "Palmeiras acerta com joia ex-Cruzeiro e tenta atacante do Grêmio"
-   (assunto de técnico, dirigente ou fora de campo) Bolavip: "ANRESF dá dez dias úteis ao Santos para quitar dívida por Joaquim ou fazer acordo"
-   (sem clube de destino) UOL: "Gabriel Sá: Racing abre conversas por Enzo Díaz, do São Paulo, que pode rescindir"
-   (sem clube de destino) Goal: "Corinthians libera Gui Negão, e clube turco negocia empréstimo com opção de compra milionária"
-   (não identifiquei o jogador) Mais Goiás: "Atlético-GO envia proposta para meia ex-Remo, que atuou pelo Ceará neste ano de 2026"
+6 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) UOL: "Santa Cruz anuncia contratação do atacante Renan Henrique, ex-Brusque"
+   (não identifiquei o jogador) Mais Goiás: "Atlético tenta contratação de meia ex-Remo, que estava no Ceará"
+   (sem clube de origem) Portal Salvador FM: "Internacional mira Caíque Gonçalves, volante do Vitória"
+   (assunto de técnico, dirigente ou fora de campo) Jogada10: "Dono da SAF do Cruzeiro abre o jogo sobre propostas pelos jogadores"
+   (assunto de técnico, dirigente ou fora de campo) É o Time do Povo: "BYD seria a montadora que negocia os naming rights da Arena do Corinthians - É o Time do Povo"
+   (não identifiquei o jogador) O Tempo: "Atlético demonstra interesse na contratação de dois destaques do Juventude para 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): noataque.com.br (2), brasileirao.com.br (2), tufutbolero.com (2), tribunadejundiai.com.br (1), esporte.ig.com.br (1), abcdoabc.com.br (1), tmc.com.br (1), fatopaulista.com.br (1), msn.com (1), portaldopalestra.com.br (1), meionews.com (1), virgula.me (1), ogol.com.br (1), vascaino.net (1), nossoflu.com.br (1), abcdjornal.com.br (1), instagram.com (1), ofutebolero.com.br (1), 40graus.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (3), supervasco.com (3), tufutbolero.com (2), brasileirao.com.br (1), abcdjornal.com.br (1), boca.com.br (1), cartacapital.com.br (1), eshoje.com.br (1), tribunadejundiai.com.br (1), abcdoabc.com.br (1), fatopaulista.com.br (1), spfc.net (1), jornalopiniao.net (1), paranahoje.com.br (1), opopular.com.br (1), explosaotricolor.com.br (1)
 
 Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
