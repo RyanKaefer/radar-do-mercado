@@ -1,24 +1,24 @@
-Rodada de 24/12/2026, 09:05:19
+Rodada de 24/12/2026, 10:05:19
 
-Coleta: 61 de 61 feeds responderam, 2292 itens.
+Coleta: 61 de 61 feeds responderam, 2299 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 13 manchetes de mercado em fonte confiável. Fora: 704 antigas, 1532 já vistas, 18 de fonte não confiável, 15 sem relação com negociação.
-+ ATUALIZA  Samuel Xavier → Vitória [negociação] Futebol Baiano: "Vitória está perto de contratar o lateral Samuel Xavier, do Fluminense"
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Igor Cariús fecha com o Goiás e vai defender o terceiro grande clube goiano na carreira"
-+ ATUALIZA  Igor Cariús → Goiás [acerto] Mais Goiás: "Igor Cariús fecha com o Goiás e vai defender o terceiro grande clube goiano na carreira"
-+ ATUALIZA  Kanu → São Paulo [acerto] Lance!: "São Paulo encaminha contratação de Kanu, zagueiro do Bahia"
-· a manchete fala em troca por Barletta, mas não achei o outro jogador em fonte confiável.
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 697 antigas, 1541 já vistas, 30 de fonte não confiável, 8 sem relação com negociação.
++ ATUALIZA  Kanu → São Paulo [acerto] Gazeta Esportiva: "São Paulo encaminha contratação do zagueiro Kanu, do Bahia"
++ ATUALIZA  Kanu → São Paulo [acerto] O Tempo: "São Paulo encaminha contratação de Kanu, zagueiro do Bahia"
++ ATUALIZA  Claudinho → Santos [acerto] Terra: "Claudinho aceita proposta do Santos para 2027"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Nosso Palestra: "Gustavo Gómez revela que Julio Enciso esteve muito perto de jogar no Palmeiras: 'Faltou muito pouco'"
+7 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) O Globo: "Trabzonspor, time de Salah na Turquia, anuncia contratação de Richarlison"
+   (sem clube de destino) ge: "Portuguesa anuncia a contratação do atacante Echaporã"
    (sem clube de destino) Correio Braziliense: "Samuel Xavier recebe proposta de time da Série A e pode sair do Fluminense"
    (sem clube de origem) Rádio Itatiaia: "América acerta contratação de atacante campeão brasileiro por Cruzeiro e Corinthians"
-   (não identifiquei o jogador) Correio Braziliense: "Vai chegar na Barra Funda! São Paulo avança por zagueiro de Rogério Ceni"
+   (não identifiquei o jogador) Lance!: "Palmeiras encaminha destaque da Copinha e mira joia do Grêmio"
+   (assunto de técnico, dirigente ou fora de campo) Terra: "Grêmio negocia saida de volante cria da base"
+   (não identifiquei o jogador) Placar: "Grêmio negocia transferência definitiva de Ronald para o Fortaleza"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), diarioceleste.com.br (1), abcdjornal.com.br (1), jornalopiniao.net (1), esportenewsmundo.com.br (1), noataque.com.br (1), leouve.com.br (1), bnews.com.br (1), supervasco.com (1), nacaotricolor.com (1), tvsimbrasil.com.br (1), rcwtv.com.br (1), netflu.com.br (1), t.co (1), glp4.com (1), boca.com.br (1), ecbahia.com (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), cartacapital.com.br (2), maisregiao.com.br (1), jmonline.com.br (1), identidadecorinthiana.com (1), noataque.com.br (1), diariogaucho.clicrbs.com.br (1), dnoticias.pt (1), noticiasaominuto.com.br (1), 96fmbauru.com.br (1), atlaspublico.com.br (1), acaopopular.net (1), portalhortolandia.com.br (1), ofluminense.com.br (1), diarioceleste.com.br (1), netflu.com.br (1), hojecidades.com.br (1), instagram.com (1), galaticosonline.com (1), brasileirao.com.br (1), santistas.net (1), nacaotricolor.com (1), povonarua.com.br (1), rcwtv.com.br (1), palmeirasonline.com (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
