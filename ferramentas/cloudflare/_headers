@@ -1,0 +1,7 @@
+/*
+  X-Content-Type-Options: nosniff
+  Access-Control-Allow-Origin: *
+
+# o endereço de teste não entra nos buscadores
+https://:projeto.:conta.workers.dev/*
+  X-Robots-Tag: noindex

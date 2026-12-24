@@ -1,0 +1,9 @@
+// Publicação do site no Cloudflare (Workers, só arquivos parados). Ligado ao repositório no painel do Cloudflare:
+//   montar:   bash ferramentas/montar-site.sh
+//   publicar: npx wrangler@4.177.0 deploy --config ferramentas/cloudflare/wrangler.jsonc
+{
+  "name": "radar-do-brasileirao",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {"directory": "../../_site"}
+}

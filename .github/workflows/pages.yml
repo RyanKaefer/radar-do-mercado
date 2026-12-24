@@ -1,5 +1,6 @@
 # Publica o site no GitHub Pages: a cada alteração no repositório e depois de cada rodada do Radar.
 # Só vão ao ar os arquivos do site; a pasta ferramentas não é publicada.
+# O Cloudflare publica os mesmos arquivos por conta própria a cada envio (ferramentas/cloudflare/).
 name: Publicar site
 
 on:
@@ -30,17 +31,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Separar os arquivos do site
-        run: |
-          mkdir _site
-          cp -r index.html privacidade.html dados fotos escudos marca marca-brasileirao _site/
-          mkdir _site/projecao && cp projecao/dados.js _site/projecao/
-          mkdir _site/boas-vindas && cp boas-vindas/*.js boas-vindas/*.mp4 boas-vindas/*.mp3 _site/boas-vindas/
-          mkdir _site/figurinhas && cd prototipo-figurinhas
-          cp index.html aprovar.html estilo.css aprovar.css clubes.js escudos.js conta.js arte.js som.js app.js aprovar.js ../_site/figurinhas/ && cd ..
-          touch _site/.nojekyll
-      - name: Ligar a trava de segurança das páginas
-        run: node ferramentas/teste-seguranca.mjs && node ferramentas/csp.mjs _site
+      - name: Separar os arquivos do site e ligar a trava de segurança
+        run: bash ferramentas/montar-site.sh && rm _site/_headers && touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
