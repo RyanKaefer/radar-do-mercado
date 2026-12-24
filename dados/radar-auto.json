@@ -1,5 +1,5 @@
 {
- "now": 1798128317174,
+ "now": 1798131921459,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -603,6 +603,15 @@
    "net": "Portal",
    "url": "https://opovo.com.br/",
    "c": "#c2410c"
+  },
+  "arenarubronegra.com": {
+   "h": "arenarubronegra.com",
+   "n": "Arena Rubro-Negra",
+   "w": 20,
+   "role": "Site de notícias do Vitória",
+   "net": "Portal",
+   "url": "https://arenarubronegra.com/",
+   "c": "#0891b2"
   }
  },
  "neg": [
@@ -4567,6 +4576,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzExUWlsdkJaY0dOSk9KR2d3dy1qT1ZGTHJuM0JGVFFuS0RsdkxNM1VPelllVllVRElLN3RRWWMxczdabExJTGNQNWJnOGxzWkUzaEVsVlpDT2tOZUhmM1J6Y2MzQnhGVFh4amFHSkVUa0hmVGlFQ3dpZWdhOHpsOWgtR2ZwZGlQQVBGaVVpRFFvUm1ncDA5RGVsbThFZw?oc=5"
+    },
+    {
+     "h": "r7.com",
+     "d": 1798099980000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
+     "u": "https://esportes.r7.com/lance/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia-24122026/"
     }
    ]
   },
@@ -4608,6 +4624,13 @@
      "st": 1,
      "t": "Vitória negocia a contratação de Samuel Xavier, do Fluminense.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vitoria-abre-negociacao-para-contratar-samuel-xavier-do-fluminense,ac2dfab674c91133b3ef8f06c0b54105dwzelvk3.html"
+    },
+    {
+     "h": "arenarubronegra.com",
+     "d": 1798121448000,
+     "st": 1,
+     "t": "Vitória negocia a contratação de Samuel Xavier, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0lBOU9pMnFqU2ZVcFJYWEtRRzBNSzhKZ3o2cTFVWmRZSjFuQktaRk94MDlFd2JUclJwbkowc2ZKUEZJN21oNWhsUm85WlMxQjNLVFg0blVucG92YTdGTms3MjJRMzkwTTljU2pSckJTNTY5eGhma1FJOC02WjlLa1A2cC1IaXZHeXk0?oc=5"
     }
    ]
   },
@@ -4628,6 +4651,53 @@
      "st": 2,
      "t": "Grêmio encaminha o acerto com Jajá, do Remo.",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbU1TNDEwdE5DZFEzMW1PbHdkWDFXZGRVa0lzMG1PUmVWb3dFeEdZeHVmSFFFbnRWd2V2clJSQVhMT3FfUFJEM1hnVW0wR1FqV1NHWFpEV2xJX1M0MmJMN08xVkNJNHRYZDYwbmJOSTZreDU3ZTFrXzFGQWtwd3lwN0tidnliVS1IMkR2R3V3Szlab3A3YjloOXItS0Rfd2tIN053cTBBOGU1Vk9wdWE3Nk9TVVJuQdIBxAFBVV95cUxPblplMVYxTDUtMGhZZm81M05hcUYxY2szelNhRzdOajR4NjdVR3l1OU5XU0E2RXlCNnpDRkRSMTJBeHhVek5UOVpXaWp0VHM0WFpKbGFaU0ZIN3pSbllQQkZfblVVUU1kMjNUUGpFbkJWWllvcUdGbXllUVFFem5yblAxc0g2ZVdUcjhGUTJKdlpxYUNrWDNnbkVCdnlhbERQbU9OakI2RUdla1M4c3hBclh3RkY1MGlWa2RFZ1JzTVNOdk0y?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "xav>Botafogo (Série B)",
+   "k": "xav",
+   "to": "Botafogo (Série B)",
+   "novo": {
+    "p": "Samuel Xavier",
+    "pos": "Defensor",
+    "fr": "flu",
+    "to": "Botafogo (Série B)"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798129536000,
+     "st": 0,
+     "t": "Botafogo tem interesse em Samuel Xavier, do Fluminense.",
+     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/botafogo-tem-interesse-na-contratacao-de-samuel-xavier-do-fluminense.ghtml"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798131389000,
+     "st": 0,
+     "t": "Botafogo tem interesse em Samuel Xavier, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQy1vd1dDcVI5SlJ1REctbjZodTN2QjNEZHpBOFE4dEw5RTkxbmt2YnRVMWY5X2lUak5GbEs4N1lNTHZMcjR3UWxBdzI3QlZFOWR3d3Z0aHBKckxnaHJTYmJPbmNSWFdPRWw5MGZRRDJaWXpLNzBVVVhDS2NxV1hZcEdpN3F2Y21zMzA3VFptYThHUEVxNnFF?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "mai>vno",
+   "k": "mai",
+   "to": "vno",
+   "novo": {
+    "p": "Mailton",
+    "pos": "Lateral-direito",
+    "fr": "sao",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798129865000,
+     "st": 1,
+     "t": "Vila Nova negocia a contratação de Mailton, do São Paulo.",
+     "u": "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml"
     }
    ]
   }
@@ -5085,6 +5155,11 @@
    "Reprodução",
    "O Liberal",
    "https://www.oliberal.com/esportes/remo/mercado-em-stand-by-dificulta-saida-de-jaja-do-remo-entenda-a-situacao-1.1205756"
+  ],
+  "mai": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml"
   ]
  }
 }
