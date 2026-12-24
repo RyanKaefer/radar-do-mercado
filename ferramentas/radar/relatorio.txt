@@ -1,17 +1,17 @@
-Rodada de 24/12/2026, 07:05:25
+Rodada de 24/12/2026, 08:05:15
 
-Coleta: 61 de 61 feeds responderam, 2276 itens.
+Coleta: 61 de 61 feeds responderam, 2288 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1543 já vistas, 16 de fonte não confiável, 7 sem relação com negociação.
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 696 antigas, 1560 já vistas, 21 de fonte não confiável, 4 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Rossi: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Jogada10: "United tenta contratar Militão, mas recebe negativa do Real Madrid"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Terra: "Palmeiras define valor para negociar Emiliano Martínez com o Getafe"
+   (não identifiquei o jogador) Meu Timão: "Últimas do Corinthians: proposta por jovem, morte de ex-diretor e ameaça do Zenit"
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (2), msn.com (2), rbtv.com.br (1), tribunadejundiai.com.br (1), tmc.com.br (1), tufutbolero.com (1), onefootball.com (1), opopular.com.br (1), centraldatoca.com.br (1), leouve.com.br (1), revistaoeste.com (1), ocafezinho.com (1), canalflunews.com.br (1), trendsce.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): bnews.com.br (2), abcdoabc.com.br (2), tribunadosertao.com.br (2), onefootball.com (1), msn.com (1), bnewssaopaulo.com.br (1), mthoje.com.br (1), instagram.com (1), spacemoney.com.br (1), cartacapital.com.br (1), tribunadejundiai.com.br (1), abcdjornal.com.br (1), portalhortolandia.com.br (1), tufutbolero.com (1), tvprefeito.com (1), galaticosonline.com (1), tmc.com.br (1), podergoias.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
