@@ -1,10 +1,8 @@
-Rodada de 24/12/2026, 03:05:18
+Rodada de 24/12/2026, 04:05:20
 
-Coleta: 61 de 61 feeds responderam, 2283 itens.
+Coleta: 61 de 61 feeds responderam, 2248 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 9 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1569 já vistas, 4 de fonte não confiável, 1 sem relação com negociação.
-  foto de Samuel Xavier: foto em campo, legenda cita o jogador, https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/vitoria-abre-conversas-para-contratar-samuel-xavier-do-fluminense.ghtml
-★ NOVA      Samuel Xavier: Fluminense → Vitória [negociação] 1 fonte: "Vitória abre conversas para contratar Samuel Xavier, do Fluminense"
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 701 antigas, 1529 já vistas, 7 de fonte não confiável, 5 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Rossi: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
@@ -12,8 +10,8 @@ Filtro: 9 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1569 já 
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
 1 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Brenner recebe sondagens de clubes da MLS, e Vasco avalia futuro do atacante"
+   (assunto de técnico, dirigente ou fora de campo) Placar: "Botafogo anuncia Paulo Pezzolano como treinador para 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): arqtricolor.com (1), integritymagazine.co.mz (1), galaticosonline.com (1), cbngoiania.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (2), noataque.com.br (1), jornalopiniao.net (1), netflu.com.br (1), atlaspublico.com.br (1), revistaoeste.com (1)
 
-Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
