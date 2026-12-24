@@ -1,26 +1,29 @@
-Rodada de 24/12/2026, 16:05:24
+Rodada de 24/12/2026, 17:05:19
 
-Coleta: 61 de 61 feeds responderam, 2311 itens.
+Coleta: 61 de 61 feeds responderam, 2315 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 18 manchetes de mercado em fonte confiável. Fora: 699 antigas, 1513 já vistas, 53 de fonte não confiável, 21 sem relação com negociação.
-+ ATUALIZA  Canobbio → River Plate [negociação] Mixvale: "River Plate faz contato por Canobbio; Flu pede R$ 50 milhões"
-+ ATUALIZA  Gabigol → Santos [negociação] O Tempo: "Com trio renovado, Santos avança por Coutinho e negocia por Gabigol"
-+ ATUALIZA  João Klauss → Grêmio [acerto] Bolavip: "Grêmio encaminha acordo por dois anos com João Klauss e prepara anúncio"
-· a manchete fala em troca por Jajá, mas não achei o outro jogador em fonte confiável.
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 695 antigas, 1547 já vistas, 35 de fonte não confiável, 17 sem relação com negociação.
++ ATUALIZA  Samuel Xavier → Vitória [negociação] Boa Informação: "Vitória negocia lateral-direito Samuel Xavier com Fluminense"
+⇄ TROCA     Atlético-MG pede Emiliano Martínez para liberar Alexsander. (Terra, Bolavip)
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
+  foto de Emiliano Martínez: foto em campo, legenda cita o jogador, https://br.bolavip.com/palmeiras/emiliano-martinez-palmeiras-getafe
+★ NOVA      Emiliano Martínez: Palmeiras → Atlético-MG [negociação] 2 fontes: "Palmeiras oferece dinheiro e dois jogadores ao Atlético-MG por Alexsander"
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Jogada10: "Dono do Cruzeiro: “Não tem dinheiro e como contratar”"
+11 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Atlético-MG anuncia gestor de performance que passou pelo futebol espanhol; conheça"
+   (não identifiquei o jogador) Terra: "Santos segue em negociações com destaques do elenco, apesar de transfer ban"
+   (assunto de técnico, dirigente ou fora de campo) Arena Rubro-Negra: "Vitória negocia chegada de atacante do Bragantino para o Campeonato Baiano - Arena Rubro-Negra"
+   (sem clube de origem) O Dia: "Clube turco anuncia contratação de Richarlison, antigo alvo do Vasco"
    (não identifiquei o jogador) Banda B: "Coritiba encaminha venda milionária de lateral após dois empréstimos"
-   (assunto de técnico, dirigente ou fora de campo) O Globo: "Botafogo anuncia contratação de técnico Paulo Pezzolano"
-   (não identifiquei o jogador) Bem Paraná: "Cidade do Litoral do Paraná quer trocar iluminação pública e instalar câmeras em todo o município"
-   (não identifiquei o jogador) Lance!: "Torcida do Vasco manda recado a Richarlison após acerto com novo clube"
-   (não identifiquei o jogador) Futebol Baiano: "Vitória encaminha contratação de atacante do Red Bull Bragantino"
-   (sem clube de origem) ge: "Atlético-MG anuncia Cadu Santoro como diretor de futebol"
-   (não identifiquei o jogador) Rádio Itatiaia: "Ex-Cruzeiro entra em polêmica no Grêmio, pede desculpas à torcida e brinca"
+   (não identifiquei o jogador) Terra: "River Plate mira contratação de dois titulares do Flamengo"
+   (assunto de técnico, dirigente ou fora de campo) Rádio Itatiaia: "Atlético anuncia contratação de gestor executivo de Saúde e Performance"
+   (não identifiquei o jogador) Lance!: "Botafogo tem interesse em jogador do Fluminense"
+   (sem clube de origem) GZH: "Jovem tenta acordo com Ceará para acertar com o Grêmio"
+   (não identifiquei o jogador) Bolavip: "Grêmio avança pela contratação de destaque do Ceará em 2026"
+   (não identifiquei o jogador) Terra: "Bragantino afasta Andrés Hurtado e prepara negociação do lateral"
 
-Fontes fora da lista de confiáveis (ignoradas): onefootball.com (3), ecbahia.com (3), tufutbolero.com (3), ofluminense.com.br (2), tmc.com.br (2), bra1.com.br (2), prensamercosur.org (2), ogol.com.br (1), cartacapital.com.br (1), esbrasil.com.br (1), tvfoco.uai.com.br (1), faroldabahia.com.br (1), zeiro.com.br (1), portaldogremista.com.br (1), fatopaulista.com.br (1), ptd.verdao.net (1), jornalopiniao.net (1), tribuna.com (1), noticiasaominuto.com.br (1), engeplus.com.br (1), guaranifc.com.br (1), vamosadiante.com.br (1), vascaino.net (1), meubotafogo.com.br (1), saopaulo.blog (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (3), diario.dopovo.com.br (2), brasileirao.com.br (2), noataque.com.br (1), ajn1.com.br (1), dragaogoiano.com (1), jornaldaorla.com.br (1), dm.com.br (1), imirante.com (1), pernambuconoticias.com.br (1), blogdoalbertoalves.com (1), bahianapolitica.com.br (1), ecbahia.com (1), galaticosonline.com (1), spfc.net (1), 365scores.com (1), opopular.com.br (1), saopaulo.blog (1), fatopaulista.com.br (1), ofluminense.com.br (1), bra1.com.br (1), gremioavalanche.net (1), avantemeutricolor.com.br (1), jornalmetropolitan.com.br (1), vascaino.net (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 1 negociações novas, 2 atualizações, 0 retiradas, 3 aguardando.

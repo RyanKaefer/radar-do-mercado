@@ -1,5 +1,5 @@
 {
- "now": 1798139124766,
+ "now": 1798142719648,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4359,10 +4359,11 @@
    "src": [
     {
      "h": "terra.com.br",
-     "d": 1797930480000,
+     "d": 1797959319000,
      "st": 1,
-     "t": "Palmeiras fez proposta por Alexsander, do Atlético-MG.",
-     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html"
+     "t": "Atlético-MG pede Emiliano Martínez para liberar Alexsander.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html",
+     "troca": "Emiliano Martínez"
     }
    ]
   },
@@ -4666,6 +4667,13 @@
      "st": 1,
      "t": "Vitória negocia a contratação de Samuel Xavier, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0lBOU9pMnFqU2ZVcFJYWEtRRzBNSzhKZ3o2cTFVWmRZSjFuQktaRk94MDlFd2JUclJwbkowc2ZKUEZJN21oNWhsUm85WlMxQjNLVFg0blVucG92YTdGTms3MjJRMzkwTTljU2pSckJTNTY5eGhma1FJOC02WjlLa1A2cC1IaXZHeXk0?oc=5"
+    },
+    {
+     "h": "boainformacao.com.br",
+     "d": 1798101300000,
+     "st": 1,
+     "t": "Vitória negocia a contratação de Samuel Xavier, do Fluminense.",
+     "u": "https://boainformacao.com.br/2026/12/vitoria-negocia-lateral-direito-samuel-xavier-com-fluminense/"
     }
    ]
   },
@@ -4733,6 +4741,35 @@
      "st": 1,
      "t": "Vila Nova negocia a contratação de Mailton, do São Paulo.",
      "u": "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "emi>cam",
+   "k": "emi",
+   "to": "cam",
+   "novo": {
+    "p": "Emiliano Martínez",
+    "pos": "Meio-campista",
+    "fr": "pal",
+    "to": "cam",
+    "v": "Troca por Alexsander"
+   },
+   "troca": "ale>pal",
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1797959319000,
+     "st": 1,
+     "t": "Atlético-MG pede Emiliano Martínez, do Palmeiras, em troca de Alexsander.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/palmeiras-oferece-dinheiro-e-dois-jogadores-ao-atletico-mg-por-alexsander,c4c9e8a85fcca65229df2536373ad83astvis7oy.html"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798041457000,
+     "st": 1,
+     "t": "Atlético-MG pede Emiliano Martínez, do Palmeiras, em troca de Alexsander.",
+     "u": "https://br.bolavip.com/palmeiras/emiliano-martinez-palmeiras-getafe"
     }
    ]
   }
@@ -5195,6 +5232,11 @@
    "Reprodução",
    "ge",
    "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml"
+  ],
+  "emi": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/palmeiras/emiliano-martinez-palmeiras-getafe"
   ]
  }
 }
