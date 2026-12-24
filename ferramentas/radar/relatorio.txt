@@ -1,20 +1,16 @@
-Rodada de 23/12/2026, 23:05:15
+Rodada de 24/12/2026, 00:05:20
 
-Coleta: 61 de 61 feeds responderam, 2274 itens.
+Coleta: 61 de 61 feeds responderam, 2227 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 704 antigas, 1529 já vistas, 20 de fonte não confiável, 8 sem relação com negociação.
-+ ATUALIZA  Canobbio → River Plate [negociação] Jogada10: "River Plate monitora Canobbio, e Fluminense pede R$ 50 milhões"
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1511 já vistas, 9 de fonte não confiável, 7 sem relação com negociação.
++ ATUALIZA  Kanu → São Paulo [negociação] Futebol Baiano: "São Paulo negocia contratação do zagueiro Kanu, do Bahia"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
-  foto de Kanu: foto em campo, legenda cita o jogador, https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/23/sao-paulo-abre-negociacao-por-kanu-zagueiro-do-bahia.htm
-★ NOVA      Kanu: Bahia → São Paulo [negociação] 1 fonte: "São Paulo abre negociação por Kanu, zagueiro do Bahia"
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Rádio Itatiaia: "Corinthians: clubes turcos sinalizam propostas por Gui Negão"
-   (não identifiquei o jogador) UOL: "São Paulo abre negociação pela contratação de zagueiro do Bahia"
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Jogada10: "Ex-Palmeiras e alvo do São Paulo, zagueiro deve permanecer na MLS"
 
-Fontes fora da lista de confiáveis (ignoradas): netflu.com.br (3), perrenguematogrosso.com (1), esporte.ig.com.br (1), torcidaflamengo.com.br (1), futebolinterior.com.br (1), vascaino.net (1), portaln10.com.br (1), sampi.net.br (1), conectapiaui.com.br (1), rtiesporte.com.br (1), tufutbolero.com (1), noataque.com.br (1), portaldopalestra.com.br (1), galaticosonline.com (1), paranahoje.com.br (1), bnews.com.br (1), arqtricolor.com (1), fortaleza1918.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): supervasco.com (2), jornaldotocantins.com.br (2), esporte.ig.com.br (1), flamengorj.com.br (1), netflu.com.br (1), saopaulodigital.com.br (1), maisregiao.com.br (1)
 
-Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
