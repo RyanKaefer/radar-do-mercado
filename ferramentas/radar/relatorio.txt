@@ -1,23 +1,22 @@
-Rodada de 24/12/2026, 18:05:38
+Rodada de 24/12/2026, 19:05:19
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 53 de 61 feeds responderam, 1820 itens.
+Coleta: 61 de 61 feeds responderam, 2325 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 697 antigas, 1082 já vistas, 15 de fonte não confiável, 9 sem relação com negociação.
-+ ATUALIZA  Mailton → Vila Nova [acerto] UOL: "São Paulo encaminha empréstimo do lateral-direito Mailton ao Vila Nova"
-+ ATUALIZA  Luiz Araújo → Grêmio [negociação] Terra: "Grêmio tenta reduzir salário para contratar Luiz Araújo, do Flamengo"
-⇄ TROCA     Cruzeiro pede Paulo Henrique para liberar Fabrício Bruno. (Terra)
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1551 já vistas, 41 de fonte não confiável, 15 sem relação com negociação.
++ ATUALIZA  João Klauss → Grêmio [acerto] ge: "Grêmio acerta a contratação de centroavante João Klauss"
++ ATUALIZA  Emerson Palmieri → Santos [acerto] Boa Informação: "Santos negocia pré-contrato com Emerson Palmieri e busca liberação do Olympique"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
-  foto de Paulo Henrique: foto em campo, legenda cita o jogador, https://ge.globo.com/futebol/times/vasco/noticia/2026/12/02/paulo-henrique-do-vasco-entra-no-top-10-mundial-dos-laterais-mais-rapidos-em-estudo.ghtml
-★ NOVA      Paulo Henrique: Vasco → Cruzeiro [negociação] 1 fonte: "Vasco aumenta proposta por Fabrício Bruno e esbarra no Cruzeiro"
 
-4 manchetes de mercado ficaram de fora por falta de dado:
+6 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "São Paulo encaminha contratação de segundo reforço para 2027"
+   (sem clube de destino) ge: "Paulista anuncia a contratação do goleiro Gustavo para a Série A3"
+   (não identifiquei o jogador) A Tarde: "Vitória acerta retorno de lateral e encaminha atacante para o Baianão"
+   (sem clube de destino) O Tempo: "Atlético oficializa a contratação de Cadu Santoro como diretor de futebol"
    (não identifiquei o jogador) Lance!: "Atlético-MG anuncia contratação de profissional de Saúde e Performance"
-   (não identifiquei o jogador) Terra: "Bragantino afasta Andrés Hurtado e prepara negociação do lateral"
    (não identifiquei o jogador) Terra: "São Paulo fica próximo de contratar zagueiro de clube da Série A, diz jornalista"
-   (sem clube de origem) A Tarde: "Cadu Santoro é anunciado no Atlético-MG após deixar o Bahia"
 
-Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (2), soutigrao.com (1), brasileirao.com.br (1), bahiaeconomica.com.br (1), juruacomunicacao.com.br (1), fatopaulista.com.br (1), esporte.ig.com.br (1), gazetadigital.com.br (1), spacemoney.com.br (1), futebolinterior.com.br (1), portaldozacarias.com.br (1), dol.com.br (1), tribunadejundiai.com.br (1), tvfoco.uai.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): itamarajunoticias.com.br (6), tribunadosertao.com.br (2), supervasco.com (2), msn.com (1), tvfoco.uai.com.br (1), brasilemfolhas.com.br (1), soutigrao.com (1), brasileirao.com.br (1), futebolinterior.com.br (1), diariodorn.com.br (1), esportenewsmundo.com.br (1), cj.estrategia.com (1), revistaoeste.com (1), caririesporte.com.br (1), tvsimbrasil.com.br (1), portalceara.jor.br (1), opopular.com.br (1), radiogrenal.com.br (1), portaldogremista.com.br (1), jornalmassa.com.br (1), capitalpolitica.com.br (1), pernambuconoticias.com.br (1), 365scores.com (1), nossopalmeiras.com.br (1), portalhortolandia.com.br (1)
 
-Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 3 aguardando.
