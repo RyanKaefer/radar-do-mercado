@@ -1,18 +1,19 @@
-Rodada de 24/12/2026, 01:05:23
+Rodada de 24/12/2026, 02:05:19
 
-Coleta: 61 de 61 feeds responderam, 2274 itens.
+Coleta: 61 de 61 feeds responderam, 2279 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1559 já vistas, 11 de fonte não confiável, 2 sem relação com negociação.
-+ ATUALIZA  Kanu → São Paulo [negociação] Jogada10: "São Paulo abre negociação pelo zagueiro Kanu, do Bahia"
+Filtro: 10 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1562 já vistas, 7 de fonte não confiável, 4 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Rossi: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Banda B: "Athletico mira campeão olímpico e negocia contratação de meia do Palmeiras"
-   (não identifiquei o jogador) ESPN: "São Paulo muda de alvo na defesa e se aproxima de acerto com zagueiro do Bahia para 2027"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Terra: "Botafogo hoje: chegada de Pezzolano, proposta de R$ 120 milhões por Danilo, autorização para venda de 23 jogadores, planos de Rodrigo Caetano para Alex Telles, rescisão de ..."
+   (não identifiquei o jogador) UOL: "Alvo do São Paulo, zagueiro fica perto de acerto com o Orlando City"
+   (assunto de técnico, dirigente ou fora de campo) O Povo: "Fortaleza encaminha contratação de Luciano Paciello, ex-Palmeiras, para cargo de CEO"
 
-Fontes fora da lista de confiáveis (ignoradas): abcdoabc.com.br (1), zonamista.com.br (1), bahianoticias.com.br (1), onefootball.com (1), esporte.ig.com.br (1), spfc.net (1), arqtricolor.com (1), saopaulo.blog (1), saopaulodigital.com.br (1), causaoperaria.org.br (1), tufutbolero.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (1), thefootball.com.br (1), netflu.com.br (1), galaticosonline.com (1), rtiesporte.com.br (1), bahianoticias.com.br (1), jbfilhoreporter.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
