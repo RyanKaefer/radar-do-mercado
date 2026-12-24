@@ -100,7 +100,9 @@ export function legendaConfirma(legendas, nome) {
  * proprias = matérias da própria notícia [{link, fonte, img}], que entram na frente das buscadas.
  * evitar = outro jogador da mesma notícia (troca): matéria que cita os dois costuma trazer a foto dele.
  * Passa primeiro só as fotos cuja legenda cita o jogador; depois, as sem legenda nenhuma.
- * Devolve {pronto: Buffer JPEG, fonte, link, como} ou null.
+ * Foto fechada só no rosto não é escolhida enquanto houver outra; se só houver dela, vem com fechada: true,
+ * e quem chama tenta os retratos antes de usá-la.
+ * Devolve {pronto: Buffer JPEG, fonte, link, como, fechada} ou null.
  */
 export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias = [], evitar = '') {
   const { enquadrar } = await import('./rosto.mjs');
@@ -117,14 +119,19 @@ export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias =
     if (!vistas.has(url)) vistas.set(url, (async () => { try { const r = await fetch(url, { headers: { 'user-agent': rss.UA } }); return r.ok ? await enquadrar(Buffer.from(await r.arrayBuffer())) : null; } catch { return null; } })());
     return vistas.get(url);
   };
+  let reserva = null;
   for (const [confirmada, como] of [[true, 'foto em campo, legenda cita o jogador'], [false, 'foto em campo, matéria sobre o jogador (sem legenda)']]) {
     for (const p of paginas) {
       if (confirmada ? !legendaConfirma(p.legendas, nome) : p.legendas.length > 0) continue;   // legenda que cita outra pessoa: não uso
-      const pronto = await quadro(p.img);
-      if (pronto) return { pronto, fonte: p.fonte, link: p.link, como };
+      const f = await quadro(p.img);
+      if (!f) continue;
+      const achada = { pronto: f.pronto, fonte: p.fonte, link: p.link, como, fechada: f.fechada };
+      if (!f.fechada) return achada;
+      reserva ||= { ...achada, como: como + ', fechada no rosto' };
     }
+    if (reserva) break;   // melhor close que com certeza é dele do que foto aberta sem legenda, que pode ser de outro
   }
-  return null;
+  return reserva;
 }
 
 const GRUPO = [[/goalkeeper|goleiro/, 'G'], [/back|defender|zagueiro|lateral|defensor/, 'D'], [/midfield|meia|volante|meio/, 'M'], [/forward|wing|striker|atacante|centroavante|ponta/, 'A']];

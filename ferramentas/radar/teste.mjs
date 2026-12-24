@@ -96,11 +96,12 @@ ok('foto em campo: só fonte confiável sobre o jogador, a mais nova primeiro', 
 const HTML = '<meta property="og:image" content="https://cdn.x/fotos/arce-gol.jpg?w=1200"><figure><img src="https://cdn.x/fotos/arce-gol.jpg" alt="Alex Arce comemora"><figcaption>Arce comemora gol pela LDU. <b>Foto: Fulano/LDU</b></figcaption></figure>';
 ok('foto em campo: lê imagem e legenda da matéria', () => { const f = fotoDaPagina(HTML); assert.equal(f.img, 'https://cdn.x/fotos/arce-gol.jpg?w=1200'); assert.ok(f.legendas.some(l => /Arce comemora gol pela LDU/.test(l))); assert.ok(f.legendas.includes('Alex Arce comemora')); });
 ok('foto em campo: legenda confirma pelo nome ou sobrenome longo', () => { assert.ok(legendaConfirma(['Segovia em ação pelo Inter Miami'], 'Telasco Segovia')); assert.ok(legendaConfirma(['Tiago Volpi no treino'], 'Tiago Volpi')); assert.ok(!legendaConfirma(['Leila Pereira, presidente do Palmeiras'], 'David Neres')); assert.ok(!legendaConfirma(['Vera Cruz inaugura estádio'], 'Fausto Vera')); assert.ok(!legendaConfirma([], 'Alex Arce')); });
-const { janela } = await import('./rosto.mjs');
+const { janela, fechada } = await import('./rosto.mjs');
 const R1 = [{ x: 0.70, y: 0.10, w: 0.08, h: 0.20 }];
 ok('enquadramento: foto deitada mantém a altura inteira e segue o jogador', () => { const j = janela(1600, 900, R1); assert.deepEqual([j.top, j.height, j.width], [0, 900, 720]); assert.ok(j.left <= 0.70 * 1600 && j.left + j.width >= 0.78 * 1600); assert.ok(j.left + j.width <= 1600); });
 ok('enquadramento: foto em pé mantém a largura inteira', () => { const j = janela(800, 1600, [{ x: 0.4, y: 0.5, w: 0.2, h: 0.1 }]); assert.deepEqual([j.left, j.width, j.height], [0, 800, 1000]); assert.ok(j.top >= 0 && j.top + j.height <= 1600); });
 ok('enquadramento: sem rosto, rosto minúsculo ou duas pessoas em destaque não servem', () => { assert.equal(janela(1600, 900, []), null); assert.equal(janela(1600, 900, [{ x: 0.5, y: 0.5, w: 0.01, h: 0.02 }]), null); assert.equal(janela(1600, 900, [R1[0], { x: 0.2, y: 0.1, w: 0.07, h: 0.18 }]), null); assert.ok(janela(1600, 900, [R1[0], { x: 0.2, y: 0.1, w: 0.03, h: 0.07 }])); });
+ok('enquadramento: close só do rosto é foto fechada; peito para cima não é', () => { const K = [{ x: 0.35, y: 0.12, w: 0.29, h: 0.74 }], A = [{ x: 0.49, y: 0.14, w: 0.10, h: 0.28 }]; assert.ok(fechada(300, K, janela(615, 300, K))); assert.ok(!fechada(630, A, janela(1200, 630, A))); const P = [{ x: 0.2, y: 0.1, w: 0.6, h: 0.35 }]; assert.ok(fechada(1600, P, janela(800, 1600, P))); });
 const umaPalavra = await fotoDaWikipedia('Lescano');
 ok('foto: nome de uma palavra só não é buscado', () => assert.equal(umaPalavra, null));
 

@@ -370,14 +370,17 @@ for (const [ch, g] of novas) {
     //  2. retrato dele no cadastro, quando o cadastro o coloca no clube da notícia;
     //  3. retrato da Wikipédia;
     //  4. retrato do cadastro mesmo com outro clube (último clube conhecido);
-    //  5. só em último caso, a miniatura da tira do elenco: ela tem 96 px e ampliada fica borrada.
+    //  5. foto de matéria fechada só no rosto, quando não há nenhuma mais aberta;
+    //  6. só em último caso, a miniatura da tira do elenco: ela tem 96 px e ampliada fica borrada.
     const tentar = async o => { if (!o || !(o.img || o.pronto) || !k) return false; try { await salvarFoto(o.img, k, o); credito = o; return true; } catch { return false; } };
     const proprias = g.troca ? [] : g.itens.filter(c => !/^https:\/\/(x\.com|news\.google\.com)\//.test(c.it.link)).map(c => ({ link: c.it.link, fonte: c.fonte.n, img: c.it.imagem }));
-    let ok = !!k && await tentar(await fotoEmCampo(g.nome, [nomeClube(g.fr), nomeClube(g.to)], fonteDe, hostDe, { baixar, lerFeed, UA }, proprias, g.troca?.por).catch(() => null));
+    const campo = k ? await fotoEmCampo(g.nome, [nomeClube(g.fr), nomeClube(g.to)], fonteDe, hostDe, { baixar, lerFeed, UA }, proprias, g.troca?.por).catch(() => null) : null;
+    let ok = !!campo && !campo.fechada && await tentar(campo);
     const cad = !ok && k ? await fotoDoClube(g.nome, [nomeClube(g.fr), nomeClube(g.to)], g.pos) : null;
     if (!ok && cad && cad.clubeBate) ok = await tentar({ ...cad, como: `retrato do cadastro, clube atual (${cad.clube})` });
     if (!ok && k) { const w = await fotoDaWikipedia(g.nome); ok = await tentar(w && { ...w, como: 'retrato da Wikipédia' }); }
     if (!ok && cad) ok = await tentar({ ...cad, como: `retrato do cadastro, último clube conhecido (${cad.clube})` });
+    if (!ok && campo) ok = await tentar(campo);
     if (!ok && g.elenco && await fotoDoElenco(g.elenco, g.nome, k)) { ok = true; credito = { rotulo: 'Foto oficial', fonte: nomeClube(g.elenco), link: site.EF[g.elenco].u, como: 'miniatura do elenco (baixa resolução, trocar)' }; }
     if (!ok) { nEspera++; diz(`… AGUARDA  ${rot}: não achei foto do jogador em nenhuma fonte.`); continue; }
     if (credito.como) diz(`  foto de ${g.nome}: ${credito.como}, ${credito.link}`);

@@ -54,14 +54,17 @@ export function janela(larg, alt, R, proporcao = 4 / 5) {
   return { left: 0, top: Math.round(Math.min(Math.max(cy - h / 3, 0), alt - h)), width: larg, height: h };
 }
 
-/** Enquadra a foto em campo no formato do site. Devolve o JPEG 480x600, ou null se a imagem não mostra um jogador. */
+/** O rosto toma metade ou mais da altura do quadro: é close, não mostra camisa nem cena. Serve só em último caso. */
+export const fechada = (alt, R, j) => R[0].h * alt / j.height >= 0.5;
+
+/** Enquadra a foto em campo no formato do site. Devolve {pronto: JPEG 480x600, fechada}, ou null se a imagem não mostra um jogador. */
 export async function enquadrar(buf) {
   const sharp = (await import('sharp')).default;
   const base = sharp(buf).rotate();
   const m = await base.metadata();
   const [larg, alt] = (m.orientation || 1) >= 5 ? [m.height, m.width] : [m.width, m.height];
   if (!larg || !alt || alt < 300) return null;
-  const j = janela(larg, alt, await rostos(buf));
+  const R = await rostos(buf), j = janela(larg, alt, R);
   if (!j) return null;
-  return base.extract(j).resize(480, 600, { fit: 'cover' }).jpeg({ quality: 86 }).toBuffer();
+  return { pronto: await base.extract(j).resize(480, 600, { fit: 'cover' }).jpeg({ quality: 86 }).toBuffer(), fechada: fechada(alt, R, j) };
 }
