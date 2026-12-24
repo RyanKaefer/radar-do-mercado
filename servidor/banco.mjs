@@ -99,6 +99,45 @@ CREATE TABLE IF NOT EXISTS fig_anuncios (
   criado_em  TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS fig_anuncios_de ON fig_anuncios (usuario_id);
+
+-- Sócio do Radar (ver socios.mjs). Excluir a conta libera a cadeira; o registro do pagamento fica, sem a conta.
+CREATE TABLE IF NOT EXISTS socios (
+  usuario_id INTEGER PRIMARY KEY REFERENCES usuarios(id) ON DELETE CASCADE,
+  numero     INTEGER NOT NULL UNIQUE,
+  setor      INTEGER NOT NULL,
+  cadeira    INTEGER NOT NULL,                     -- 0 a 299: fila * 30 + coluna
+  nome       TEXT NOT NULL,                        -- o que vai nas costas da camisa
+  clube      TEXT NOT NULL,
+  corpo      TEXT NOT NULL,
+  tom        INTEGER NOT NULL,
+  vale_ate   TIMESTAMPTZ NOT NULL,
+  desde      TIMESTAMPTZ NOT NULL,
+  UNIQUE (setor, cadeira)
+);
+CREATE TABLE IF NOT EXISTS socio_reservas (        -- cadeira separada enquanto a pessoa paga
+  setor      INTEGER NOT NULL,
+  cadeira    INTEGER NOT NULL,
+  usuario_id INTEGER NOT NULL UNIQUE REFERENCES usuarios(id) ON DELETE CASCADE,
+  ate        TIMESTAMPTZ NOT NULL,
+  PRIMARY KEY (setor, cadeira)
+);
+CREATE TABLE IF NOT EXISTS socio_pagamentos (
+  id         TEXT PRIMARY KEY,                     -- o código que vai para o Mercado Pago
+  usuario_id INTEGER REFERENCES usuarios(id) ON DELETE SET NULL,
+  situacao   TEXT NOT NULL DEFAULT 'aberto',       -- aberto, analise, pago, devolvido, recusado, vencido
+  plano      TEXT NOT NULL,
+  centavos   INTEGER NOT NULL,
+  ate        TEXT,                                 -- temporada: o último dia
+  dias       INTEGER,                              -- mês: quantos dias
+  setor      INTEGER NOT NULL,
+  cadeira    INTEGER NOT NULL,
+  torcedor   JSONB NOT NULL,
+  forma      TEXT NOT NULL,                        -- pix ou cartao
+  mp_id      TEXT UNIQUE,                          -- o número do pedido no Mercado Pago
+  criado_em  TIMESTAMPTZ NOT NULL,
+  pago_em    TIMESTAMPTZ
+);
+CREATE INDEX IF NOT EXISTS socio_pagamentos_de ON socio_pagamentos (usuario_id);
 `;
 
 export async function abrirBanco({url, pasta} = {}) {

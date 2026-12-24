@@ -11,6 +11,7 @@ import {criarSenhas, FilaCheia} from './senhas.mjs';
 import {conexao} from './conexao.mjs';
 import {escreverCopia} from './copia.mjs';
 import {criarFigurinhas} from './figurinhas.mjs';
+import {criarSocios} from './socios.mjs';
 import {jogar, negociosOk, novaPartida, resultado} from './diretor.mjs';
 
 // ---------- Regras ----------
@@ -149,6 +150,7 @@ const ehDuplicado = e => e && e.code === '23505';
  * @param {(tok: string) => Promise<boolean>} [o.verificarCopia]  confere quem pede a cópia de segurança (vazio = sem cópia)
  * @param {string} [o.donoEmail]            conta que aprova as figurinhas (vazio = ninguém aprova)
  * @param {(arq: string) => Promise<object>} [o.buscarRascunho]  lê os rascunhos de figurinhas montados na nuvem
+ * @param {{mp: object, aberto: boolean, vendedor: string}} [o.socio]  venda do Sócio do Radar (ver socios.mjs)
  * @param {boolean} [o.soCloudflare]         recusa quem chega sem passar pelo Cloudflare
  * @param {(m: {para: string, assunto: string, html: string, texto: string}) => Promise<void>} [o.enviarEmail]
  */
@@ -226,6 +228,7 @@ export function criarApp(o) {
 
   const fig = criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail: o.donoEmail, enviarEmail, buscarRascunho: o.buscarRascunho, agora: o.agoraFigurinhas,
     pagina: siteUrl + (o.pastaFigurinhas ?? 'figurinhas/') + 'aprovar.html'});
+  const soc = criarSocios({db, autenticar, Erro, lim, diaBR, donoEmail: o.donoEmail, enviarEmail, producao, agora: o.agoraSocios, ...o.socio, pagina: siteUrl + (o.pastaSocio ?? 'socio/')});
 
   // O ranking é igual para todo mundo: uma consulta a cada 30 segundos atende qualquer quantidade de visitas.
   let ranking = null;
@@ -552,7 +555,7 @@ export function criarApp(o) {
         throw new Erro(400, 'Digite o seu nome exatamente como aparece para confirmar.');
       }
       await db.query('DELETE FROM usuarios WHERE id = $1', [u.id]);
-      ranking = null;
+      ranking = null; soc.esquecer();
       return {ok: true};
     },
 
@@ -587,10 +590,10 @@ export function criarApp(o) {
   };
   const nota1 = n => Math.round(Number(n) * 10) / 10; // REAL pode voltar como 7.300000190734863
   const media = r => r.cs_vitorias ? Math.round(r.cs_chutes / r.cs_vitorias * 10) / 10 : null;
-  Object.assign(rotas, fig.rotas);
+  Object.assign(rotas, fig.rotas, soc.rotas);
   // Iguais para todo mundo: segundos que o navegador pode guardar
   const PUBLICAS = new Map([['GET /ranking', 30], ['GET /torcedor', 30], ['GET /catalogo', 30], ['GET /mascaras', 604800]]);
-  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao']);
+  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao', 'POST /socio']);
 
   function cors(req) {
     const origem = req.headers.origin;
@@ -605,7 +608,7 @@ export function criarApp(o) {
     } : {vary: 'Origin'};
   }
 
-  return Object.assign(lidar, {figurinhas: fig});
+  return Object.assign(lidar, {figurinhas: fig, socios: soc});
   async function lidar(req, res) {
     const cab = cors(req);
     try {

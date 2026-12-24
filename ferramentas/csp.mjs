@@ -13,7 +13,7 @@ const API = process.env.API_SITE || 'https://api.radardobrasileirao.com.br';
 const IMAGENS = {'figurinhas/index.html': ['https://i.ytimg.com'], 'figurinhas/aprovar.html': ['https://i.ytimg.com']};
 // O vídeo das boas-vindas (boas-vindas/) é baixado pelo site e tocado da memória.
 const VIDEOS = {'index.html': 'blob:'};
-export const PAGINAS = ['index.html', 'privacidade.html', ...Object.keys(IMAGENS)];
+export const PAGINAS = ['index.html', 'privacidade.html', 'socio/index.html', ...Object.keys(IMAGENS)];
 
 export function comTrava(html, pagina = '') {
   if (/http-equiv=["']?Content-Security-Policy/i.test(html)) throw new Error('a página já tem a trava');

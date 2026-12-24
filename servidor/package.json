@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node servidor.mjs",
     "dev": "node servidor.mjs",
-    "test": "node --test teste.mjs teste-figurinhas.mjs"
+    "test": "node --test teste.mjs teste-figurinhas.mjs teste-socios.mjs"
   },
   "dependencies": {
     "bcryptjs": "^3.0.3",

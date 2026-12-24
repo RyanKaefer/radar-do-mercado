@@ -25,7 +25,7 @@ const auto = JSON.parse(fs.readFileSync(new URL('../dados/radar-auto.json', impo
 assert.ok(real.R.length > 20 && real.R.every(x => !/[<"]/.test(x.p)));
 // 4. A trava libera exatamente os scripts da página, e o script principal é válido.
 for (const f of PAGINAS) {
-  const html = comTrava(fs.readFileSync(new URL('../' + f.replace('figurinhas/', 'prototipo-figurinhas/'), import.meta.url), 'utf8'), f);
+  const html = comTrava(fs.readFileSync(new URL('../' + f.replace(/^(figurinhas|socio)\//, 'prototipo-$1/'), import.meta.url), 'utf8'), f);
   const regra = html.match(/Content-Security-Policy" content="([^"]+)"/)[1];
   assert.ok(!/script-src[^;]*unsafe/.test(regra));
   assert.equal(regra.includes('i.ytimg.com'), f.startsWith('figurinhas/'), f + ': só as figurinhas usam imagens do YouTube');

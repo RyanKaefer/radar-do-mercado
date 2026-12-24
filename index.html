@@ -37,11 +37,12 @@ button{font:inherit;color:inherit}
 .nav{display:flex;align-self:stretch}
 .nav a{display:flex;align-items:center;padding:0 11px;border-bottom:3px solid transparent;color:var(--ink);font:700 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;text-decoration:none}
 .nav a:hover{color:var(--rink)}
+[data-socio][hidden]{display:none!important}
 .nav a[aria-current]{border-color:var(--red)}
-.srch{position:relative;margin-inline-start:auto}
+.srch{position:relative;min-width:0;margin-inline-start:auto}
 .srch svg{position:absolute;left:11px;top:11px;color:var(--mut)}
-.srch input{width:230px;height:40px;padding:0 12px 0 36px;border:1px solid var(--line);border-radius:999px;background:var(--surf);color:var(--ink);font:16px "Sofia Sans",sans-serif}
-.mybtn{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;white-space:nowrap}
+.srch input{width:230px;max-width:100%;height:40px;padding:0 12px 0 36px;border:1px solid var(--line);border-radius:999px;background:var(--surf);color:var(--ink);font:16px "Sofia Sans",sans-serif}
+.mybtn{display:flex;flex:none;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border:1px solid var(--line);border-radius:999px;background:var(--bg);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em;cursor:pointer;white-space:nowrap}
 .mybtn.pick{padding:0 16px;border-color:var(--red);background:var(--red);color:var(--on);border-radius:8px}
 .strip{display:grid;grid-template-columns:1fr 1fr;color:#fff;font:700 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em}
 .strip div{display:flex;align-items:center;gap:10px;padding:9px max(4vw,16px);white-space:nowrap;overflow:hidden}
@@ -1243,7 +1244,7 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="Radar do Brasileirão, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644.65 126.24" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M14.05 26.24L33.05 26.24L19 126.24L0 126.24ZM32.45 26.24L46.65 26.24L43.98 45.24L29.78 45.24ZM26.69 67.24L40.89 67.24L38.22 86.24L24.02 86.24ZM46.05 26.24C62.62 26.24 74.17 39.67 71.84 56.24C69.51 72.81 54.19 86.24 37.62 86.24L40.29 67.24C46.37 67.24 51.98 62.32 52.84 56.24C53.69 50.17 49.46 45.24 43.38 45.24ZM28.51 76.74L49.41 76.74L62 126.24L41.48 126.24ZM79.98 55.24C82.23 39.23 97.04 26.24 113.05 26.24C129.07 26.24 140.23 39.23 137.98 55.24L118.98 55.24C119.75 49.72 115.91 45.24 110.38 45.24C104.86 45.24 99.75 49.72 98.98 55.24ZM80.06 54.64L99.06 54.64L89 126.24L70 126.24ZM119.06 54.64L138.06 54.64L128 126.24L109 126.24ZM94.44 83.24L115.64 83.24L113.45 98.82L92.25 98.82ZM150.05 26.24L169.05 26.24L155 126.24L136 126.24ZM168.45 26.24L180.65 26.24L177.98 45.24L165.78 45.24ZM157.07 107.24L169.27 107.24L166.6 126.24L154.4 126.24ZM180.05 26.24C196.62 26.24 208.17 39.67 205.84 56.24L186.84 56.24C187.69 50.17 183.46 45.24 177.38 45.24ZM186.92 55.64L205.92 55.64L200.13 96.84L181.13 96.84ZM200.22 96.24C197.89 112.81 182.57 126.24 166 126.24L168.67 107.24C174.75 107.24 180.36 102.32 181.22 96.24ZM213.98 55.24C216.23 39.23 231.04 26.24 247.05 26.24C263.07 26.24 274.23 39.23 271.98 55.24L252.98 55.24C253.75 49.72 249.91 45.24 244.38 45.24C238.86 45.24 233.75 49.72 232.98 55.24ZM214.06 54.64L233.06 54.64L223 126.24L204 126.24ZM253.06 54.64L272.06 54.64L262 126.24L243 126.24ZM228.44 83.24L249.64 83.24L247.45 98.82L226.25 98.82ZM284.05 26.24L303.05 26.24L289 126.24L270 126.24ZM302.45 26.24L316.65 26.24L313.98 45.24L299.78 45.24ZM296.69 67.24L310.89 67.24L308.22 86.24L294.02 86.24ZM316.05 26.24C332.62 26.24 344.17 39.67 341.84 56.24C339.51 72.81 324.19 86.24 307.62 86.24L310.29 67.24C316.37 67.24 321.98 62.32 322.84 56.24C323.69 50.17 319.46 45.24 313.38 45.24ZM298.51 76.74L319.41 76.74L332 126.24L311.48 126.24Z"/><path fill="#d4143a" d="M318.04 56.24C317.56 59.67 314.39 62.44 310.97 62.44C307.54 62.44 305.16 59.67 305.64 56.24C306.12 52.82 309.29 50.04 312.71 50.04C316.13 50.04 318.52 52.82 318.04 56.24ZM321.18 11.85C343.09 13.4 358.23 31.01 356.67 53.14L348.1 53.73C349.37 35.83 337.12 21.58 319.4 20.33ZM331.7 0C352.56 4.57 367.26 21 369.58 42.33L362.05 44.15C360.03 25.6 347.25 11.31 329.11 7.34Z"/><path fill="#d4143a" d="M381.85 26.24L644.65 26.24L630.59 126.24L367.79 126.24Z"/><path fill="#ffffff" d="M389.58 35.24L397.5 35.24L392.44 71.24L384.52 71.24ZM396.9 35.24L400.98 35.24L399.87 43.16L395.79 43.16ZM392.95 63.32L397.03 63.32L395.92 71.24L391.84 71.24ZM400.38 35.24C406.35 35.24 410.5 40.08 409.66 46.04L401.74 46.04C401.97 44.45 400.86 43.16 399.27 43.16ZM401.83 45.44L409.75 45.44L407.56 61.04L399.64 61.04ZM407.64 60.44C406.8 66.41 401.29 71.24 395.32 71.24L396.43 63.32C398.03 63.32 399.5 62.03 399.72 60.44ZM414.16 46.04C415 40.08 420.52 35.24 426.48 35.24C432.45 35.24 436.6 40.08 435.76 46.04L427.84 46.04C428.07 44.45 426.96 43.16 425.37 43.16C423.78 43.16 422.31 44.45 422.08 46.04ZM414.25 45.44L422.17 45.44L419.98 61.04L412.06 61.04ZM427.93 45.44L435.85 45.44L433.66 61.04L425.74 61.04ZM433.74 60.44C432.9 66.41 427.39 71.24 421.42 71.24C415.46 71.24 411.3 66.41 412.14 60.44L420.06 60.44C419.84 62.03 420.94 63.32 422.53 63.32C424.13 63.32 425.6 62.03 425.82 60.44Z"/><path fill="#ffffff" d="M383.12 81.24L391.04 81.24L385.98 117.24L378.06 117.24ZM390.44 81.24L394.47 81.24L393.6 87.42L389.57 87.42ZM388.93 91.99L392.96 91.99L392.09 98.16L388.06 98.16ZM393.87 81.24C398.54 81.24 401.79 85.03 401.14 89.7C400.48 94.38 396.16 98.16 391.49 98.16L392.36 91.99C393.62 91.99 394.78 90.96 394.96 89.7C395.14 88.44 394.26 87.42 393 87.42ZM386.25 111.07L387.78 111.07L386.91 117.24L385.38 117.24ZM389.86 91.99C396.83 91.99 401.69 97.64 400.71 104.61C399.73 111.59 393.28 117.24 386.31 117.24L387.18 111.07C390.74 111.07 394.03 108.18 394.53 104.61C395.03 101.05 392.55 98.16 388.99 98.16ZM408.5 81.24L416.42 81.24L411.36 117.24L403.44 117.24ZM415.82 81.24L420.26 81.24L419.14 89.16L414.7 89.16ZM413.99 94.2L418.43 94.2L417.32 102.12L412.88 102.12ZM419.66 81.24C425.42 81.24 429.44 85.92 428.63 91.68C427.82 97.45 422.49 102.12 416.72 102.12L417.83 94.2C419.23 94.2 420.51 93.08 420.71 91.68C420.9 90.29 419.94 89.16 418.54 89.16ZM412.92 98.16L421.63 98.16L425.04 117.24L416.48 117.24ZM433.13 91.68C433.94 85.92 439.27 81.24 445.04 81.24C450.8 81.24 454.82 85.92 454.01 91.68L446.09 91.68C446.28 90.29 445.32 89.16 443.92 89.16C442.53 89.16 441.24 90.29 441.05 91.68ZM433.21 91.08L441.13 91.08L437.46 117.24L429.54 117.24ZM446.17 91.08L454.09 91.08L450.42 117.24L442.5 117.24ZM439.03 101.76L445.27 101.76L444.36 108.26L438.12 108.26ZM467.87 103.2C462.42 103.2 458.36 99.21 458.33 93.81C458.29 88.42 462.3 83.27 467.74 81.7C473.18 80.14 478.41 82.64 480.02 87.58L472.37 90.93C471.92 89.55 470.46 88.86 468.95 89.29C467.43 89.73 466.31 91.16 466.32 92.67C466.33 94.17 467.46 95.28 468.98 95.28ZM468.98 95.28C474.43 95.28 478.5 99.28 478.53 104.67C478.56 110.06 474.55 115.22 469.11 116.78C463.67 118.35 458.45 115.84 456.84 110.9L464.48 107.56C464.93 108.93 466.39 109.63 467.91 109.19C469.42 108.76 470.54 107.32 470.53 105.82C470.52 104.32 469.39 103.2 467.87 103.2ZM486.44 81.24L494.36 81.24L489.3 117.24L481.38 117.24ZM498.86 81.24L506.78 81.24L501.72 117.24L493.8 117.24ZM494.91 109.32L511.47 109.32L510.36 117.24L493.8 117.24ZM519.92 81.24L527.84 81.24L522.78 117.24L514.86 117.24ZM519.92 81.24L537.92 81.24L536.8 89.16L518.8 89.16ZM517.9 95.6L533.38 95.6L532.35 102.89L516.87 102.89ZM515.97 109.32L533.97 109.32L532.86 117.24L514.86 117.24ZM542.42 81.24L550.34 81.24L545.28 117.24L537.36 117.24ZM554.84 81.24L562.76 81.24L557.7 117.24L549.78 117.24ZM562.16 81.24L566.6 81.24L565.48 89.16L561.04 89.16ZM560.33 94.2L564.77 94.2L563.66 102.12L559.22 102.12ZM566 81.24C571.76 81.24 575.78 85.92 574.97 91.68C574.16 97.45 568.83 102.12 563.06 102.12L564.17 94.2C565.57 94.2 566.85 93.08 567.05 91.68C567.24 90.29 566.28 89.16 564.88 89.16ZM559.26 98.16L567.97 98.16L571.38 117.24L562.82 117.24ZM579.47 91.68C580.28 85.92 585.61 81.24 591.38 81.24C597.14 81.24 601.16 85.92 600.35 91.68L592.43 91.68C592.62 90.29 591.66 89.16 590.26 89.16C588.87 89.16 587.58 90.29 587.39 91.68ZM579.55 91.08L587.47 91.08L583.8 117.24L575.88 117.24ZM592.51 91.08L600.43 91.08L596.76 117.24L588.84 117.24ZM585.37 101.76L591.61 101.76L590.7 108.26L584.46 108.26ZM582.16 69.75L583.03 69.21L583.99 68.64L585.06 68.1L586.24 67.63L587.52 67.31L588.86 67.19L590.17 67.31L591.36 67.63L592.41 68.1L593.32 68.64L594.13 69.21L594.84 69.75L595.48 70.23L596.04 70.62L596.5 70.9L596.86 71.06L597.11 71.13L597.28 71.15L597.46 71.13L597.73 71.06L598.14 70.9L598.68 70.62L599.35 70.23L600.12 69.75L603.07 75.09L602.2 75.63L601.24 76.19L600.17 76.73L598.99 77.2L597.71 77.53L596.37 77.64L595.07 77.53L593.87 77.2L592.83 76.73L591.91 76.19L591.11 75.63L590.39 75.09L589.76 74.6L589.2 74.21L588.73 73.93L588.37 73.77L588.12 73.7L587.95 73.68L587.77 73.7L587.5 73.77L587.1 73.93L586.55 74.21L585.89 74.6L585.11 75.09ZM604.8 92.04C605.64 86.08 611.15 81.24 617.12 81.24C623.08 81.24 627.24 86.08 626.4 92.04L618.48 92.04C618.7 90.45 617.59 89.16 616 89.16C614.41 89.16 612.94 90.45 612.72 92.04ZM604.88 91.44L612.8 91.44L610.61 107.04L602.69 107.04ZM618.56 91.44L626.48 91.44L624.29 107.04L616.37 107.04ZM624.37 106.44C623.54 112.41 618.02 117.24 612.06 117.24C606.09 117.24 601.94 112.41 602.77 106.44L610.69 106.44C610.47 108.03 611.58 109.32 613.17 109.32C614.76 109.32 616.23 108.03 616.45 106.44Z"/></svg></a>
     <nav class="nav" aria-label="Principal">
-      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#jogo" data-v="jogo">Jogos</a><a href="figurinhas/">Figurinhas</a>
+      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#jogo" data-v="jogo">Jogos</a><a href="figurinhas/">Figurinhas</a><a href="socio/" data-socio hidden>Sócio</a>
     </nav>
     <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="q" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar" autocomplete="off"></label>
     <button class="mybtn" id="mybtn"></button>
@@ -1256,7 +1257,7 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
 <footer class="foot">
   <div class="wrap">
     <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p></div>
-    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="figurinhas/">Figurinhas</a><a href="privacidade.html">Política de Privacidade</a></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="figurinhas/">Figurinhas</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a></div>
     <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
   </div>
 </footer>
@@ -2484,7 +2485,7 @@ const DJMI=['tor','fin','cap','pres'];
 S.dj={club:null,run:null,n:0,w:0,bd:0,bn:0,rec:[],...(S.dj&&typeof S.dj==='object'?S.dj:{})};if(!Array.isArray(S.dj.rec))S.dj.rec=[];
 if(S.dj.run&&(!CM[S.dj.run.club]||!Array.isArray(S.dj.run.m)||!Array.isArray(S.dj.run.deck)))S.dj.run=null;
 const djClub=()=>CM[S.dj.club]?S.dj.club:(S.fav||'fla');
-const gSwitch=k=>`<nav class="gsw" aria-label="Jogos do Radar"><a href="#jogo"${k==='jogo'?' aria-current="page"':''}>Chute o Craque</a><a href="figurinhas/">Figurinhas</a><a href="#diretor"${k==='diretor'?' aria-current="page"':''}>Diretor de Futebol</a>${API?`<a href="#ranking"${k==='ranking'?' aria-current="page"':''}>Ranking</a>`:''}</nav>`;
+const gSwitch=k=>`<nav class="gsw" aria-label="Jogos do Radar"><a href="#jogo"${k==='jogo'?' aria-current="page"':''}>Chute o Craque</a><a href="figurinhas/">Figurinhas</a><a href="#diretor"${k==='diretor'?' aria-current="page"':''}>Diretor de Futebol</a>${API?`<a href="#ranking"${k==='ranking'?' aria-current="page"':''}>Ranking</a>`:''}${SOCIO?'<a href="socio/">Arquibancada</a>':''}</nav>`;
 let djBusy=false,djFresh=false,djPrev=null;
 function vDiretor(){
   const run=S.dj.run,on=run&&!run.end;
@@ -2790,6 +2791,9 @@ window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
    A API fica em servidor/ (Railway). Sem API configurada, nada disso aparece no site.
    A sessão é um token guardado neste navegador (radar-conta) e mandado no cabeçalho Authorization. */
 var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?`http://${location.hostname}:8787`:'https://api.radardobrasileirao.com.br';
+// Sócio do Radar (socio/): a página já existe, mas o link só aparece no site quando a venda abrir. Para abrir, troque false por true.
+var SOCIO=false;
+if(SOCIO)document.querySelectorAll('[data-socio]').forEach(a=>a.hidden=false);
 var CNT=null; // {t: token, u: usuário, b: data do último progresso da conta que este aparelho viu, p: há mudança local por enviar}
 try{CNT=JSON.parse(localStorage.getItem('radar-conta')||'null');if(CNT&&(!CNT.t||!CNT.u))CNT=null}catch(e){CNT=null}
 var acCfg=null,acT=0,acSync=false,acVisto=0;
@@ -2815,6 +2819,10 @@ async function acApi(met,path,body){
 }
 async function acConf(){if(acCfg)return acCfg;try{acCfg=await acApi('GET','/config')}catch(e){return{}}return acCfg}
 
+// Quem veio da Arquibancada só para entrar na conta volta para lá depois de entrar (a marca vale por 1 hora).
+const acVeio=()=>{try{return Date.now()-Number(sessionStorage.getItem('radar-volta-socio')||0)<36e5}catch(e){return false}};
+function acVolta(){if(!CNT||CNT.c||!acVeio())return false;try{sessionStorage.removeItem('radar-volta-socio')}catch(e){}location.replace('socio/');return true}
+
 // ----- Sincronização -----
 // Cada save() do site marca o progresso como pendente; 1 segundo depois ele vai para a conta.
 function acMarcar(){if(!CNT||!API||CNT.c)return;CNT.p=1;acGuardar();clearTimeout(acT);acT=setTimeout(acEnviar,1000)}
@@ -2829,7 +2837,7 @@ async function acEnviar(forcar){
   }finally{acSync=false}
 }
 // Usa o progresso da conta neste aparelho. Recarrega a página para o site montar tudo do zero com ele.
-function acAdotar(p,em){if(!CNT)return;CNT.b=em;CNT.p=0;acGuardar();try{localStorage.setItem('radar-v4',JSON.stringify(p||{}))}catch(e){}location.reload()}
+function acAdotar(p,em){if(!CNT)return;CNT.b=em;CNT.p=0;acGuardar();try{localStorage.setItem('radar-v4',JSON.stringify(p||{}))}catch(e){}if(!acVolta())location.reload()}
 async function acConferir(){
   if(!CNT||!API)return;acVisto=Date.now();
   try{
@@ -2837,7 +2845,8 @@ async function acConferir(){
     if(d.token)CNT.t=d.token;CNT.u=d.usuario;acGuardar();acHead();
     const sv=d.progressoEm?Date.parse(d.progressoEm):0,b=CNT.b?Date.parse(CNT.b):0;
     if(d.progresso&&sv>b)return acAdotar(d.progresso,d.progressoEm); // outro aparelho salvou depois
-    if(CNT.p||!d.progresso)acEnviar();
+    if(CNT.p||!d.progresso)await acEnviar();
+    acVolta();
   }catch(e){}
 }
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&CNT&&Date.now()-acVisto>60000&&!CNT.p)acConferir()});
@@ -2853,6 +2862,7 @@ async function acEntrou(d,depois){
   acGuardar();acFechar();acHead();
   await acEnviar(true);
   if(d.novo)await bvTocar(d.usuario.nome);
+  if(acVolta())return;
   acAviso(d.novo?`Conta criada. Boas-vindas, ${d.usuario.nome}!`:`Você entrou como ${d.usuario.nome}.`);
   if(depois)location.hash=depois.slice(1);else route();
 }
@@ -2881,7 +2891,7 @@ async function bvTocar(nome){
   }catch(e){}
   fundo.forEach(e=>e.inert=false);raiz.classList.remove('lk');
 }
-function acSair(msg){CNT=null;acPend=null;acGuardar();clearTimeout(acT);acHead();if(/^#(conta)$/.test(location.hash))location.hash='inicio';else route();if(msg)acAviso(msg)}
+function acSair(msg){CNT=null;acPend=null;acGuardar();clearTimeout(acT);acHead();if(/^#(conta)$/.test(location.hash))location.hash='inicio';else route();if(msg)acAviso(msg);if(acVeio())acAbrir('entrar')}
 
 // ----- Cabeçalho -----
 function acHead(){
@@ -2958,7 +2968,7 @@ document.addEventListener('submit',async e=>{
   if(er)er.hidden=true;if(ok)ok.hidden=true;f.querySelectorAll('[aria-invalid]').forEach(i=>i.removeAttribute('aria-invalid'));
   if(v.email!==undefined)acEmail=v.email.trim();
   const falha=(m,c)=>{if(er){er.textContent=m;er.hidden=false}const i=c&&f.querySelector(`[name="${c}"]`);if(i){i.setAttribute('aria-invalid','true');i.focus()}};
-  if(k==='excluir'&&!confirm('Excluir a conta de vez? O progresso salvo nela e o seu lugar no ranking somem. Isso não tem volta.'))return;
+  if(k==='excluir'&&!confirm('Excluir a conta de vez? O progresso salvo nela e o seu lugar no ranking somem. Se você for sócio do Radar, a cadeira também. Isso não tem volta.'))return;
   if(bt){bt.disabled=true;bt.dataset.t=bt.textContent;bt.textContent='Aguarde…'}
   try{
     if(k==='entrar')await acEntrou(await acApi('POST','/entrar',{email:v.email,senha:v.senha}));
@@ -2981,7 +2991,7 @@ document.addEventListener('click',e=>{
   else if(a==='entrar'||a==='criar')acAbrir(a);
   else if(a==='sair')acApi('POST','/sair').catch(()=>{}),acSair('Você saiu da conta. O progresso continua neste aparelho.');
   else if(a==='usar-conta'&&acPend){const{d,depois}=acPend;delete CNT.c;acGuardar();if(depois)history.replaceState(null,'',depois);acAdotar(d.progresso,d.progressoEm)}
-  else if(a==='usar-aparelho'&&acPend){const{d,depois}=acPend;delete CNT.c;acPend=null;acGuardar();acFechar();acHead();acEnviar(true);acAviso(`Você entrou como ${d.usuario.nome}. O progresso deste aparelho foi salvo na conta.`);if(depois)location.hash=depois.slice(1);else route()}
+  else if(a==='usar-aparelho'&&acPend){const{d,depois}=acPend;delete CNT.c;acPend=null;acGuardar();acFechar();acHead();acEnviar(true).then(acVolta);acAviso(`Você entrou como ${d.usuario.nome}. O progresso deste aparelho foi salvo na conta.`);if(depois)location.hash=depois.slice(1);else route()}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lov.hidden&&!(CNT&&CNT.c))acFechar()});
 
@@ -3001,7 +3011,7 @@ function vConta(){
 <div class="acbox"><h3>${u.temSenha?'Trocar a senha':'Criar uma senha'}</h3><p class="note">${u.temSenha?'Ao trocar, os outros aparelhos saem da conta.':'Você entra pelo Google. Com uma senha, dá para entrar também pelo e-mail.'}</p><form class="af" data-af="senha" novalidate><input type="text" name="u" value="${escH(u.email||u.nome)}" autocomplete="username" hidden>${u.temSenha?campo('Senha atual','atual','password','current-password','maxlength="128"'):''}${campo('Senha nova','nova','password','new-password','maxlength="64"')}${pwl('nova')}<p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Salvar senha</button></form></div>
 </div>
 <div class="sbt"><button class="btn ghost" data-ac="sair">Sair da conta</button></div>
-<details class="acdel"><summary>Excluir minha conta</summary><form class="af" data-af="excluir" novalidate><p class="note">Apaga a conta, o progresso salvo nela e o seu lugar no ranking. Neste aparelho o progresso continua. Para confirmar, digite o seu nome: <b>${escH(u.nome)}</b></p><label class="vh" for="acdel">Seu nome</label><input id="acdel" name="confirmacao" autocomplete="off" autocapitalize="off" spellcheck="false" required><p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Excluir conta</button></form></details>
+<details class="acdel"><summary>Excluir minha conta</summary><form class="af" data-af="excluir" novalidate><p class="note">Apaga a conta, o progresso salvo nela e o seu lugar no ranking. Se você for sócio do Radar, perde também a cadeira na Arquibancada e o tempo que falta do passe. Neste aparelho o progresso continua. Para confirmar, digite o seu nome: <b>${escH(u.nome)}</b></p><label class="vh" for="acdel">Seu nome</label><input id="acdel" name="confirmacao" autocomplete="off" autocapitalize="off" spellcheck="false" required><p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Excluir conta</button></form></details>
 </div>`;
 }
 var acRk=null;
@@ -3044,7 +3054,7 @@ function acDepois(h){
   if(h==='ranking')desenharRanking();
   else if(h.startsWith('torcedor-')){let n=h.slice(9);try{n=decodeURIComponent(n)}catch(e){}desenharTorcedor(n)}
 }
-const boot=d=>{if(d&&d.S)Object.assign(S,d.S);route();if(!S.fav&&!S.seen&&!/^#redefinir-/.test(location.hash))openPick();acConferir()};
+const boot=d=>{if(d&&d.S)Object.assign(S,d.S);route();if(!S.fav&&!S.seen&&!/^#redefinir-/.test(location.hash))openPick();if(!CNT&&acVeio()&&location.hash==='#conta')acAbrir('entrar');acConferir()};
 window.claude?.hot?.snapshot?.(()=>({S}));
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
 }

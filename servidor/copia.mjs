@@ -18,12 +18,15 @@ import {createGzip, gunzipSync} from 'node:zlib';
 const MARCA = Buffer.from('RADARCOPIA1\n');
 const RSA = {padding: constants.RSA_PKCS1_OAEP_PADDING, oaepHash: 'sha256'};
 const LOTE = 50; // contas por consulta: com o progresso, cada uma pode ter 200 KB
+// Tudo que não é a conta em si: figurinhas e sócios. Reserva de cadeira não entra, porque vale só uma hora.
 const FIGURINHAS = [
   ['fig_rodadas', 'SELECT r, decisoes, recebido_em, avisado_em, publicado_em, versao FROM fig_rodadas ORDER BY r'],
   ['fig_cartas', 'SELECT * FROM fig_cartas ORDER BY id'],
   ['fig_album', 'SELECT * FROM fig_album ORDER BY usuario_id'],
   ['fig_votos', 'SELECT * FROM fig_votos ORDER BY usuario_id, r'],
-  ['fig_anuncios', 'SELECT * FROM fig_anuncios ORDER BY id']
+  ['fig_anuncios', 'SELECT * FROM fig_anuncios ORDER BY id'],
+  ['socios', 'SELECT * FROM socios ORDER BY usuario_id'],
+  ['socio_pagamentos', 'SELECT * FROM socio_pagamentos ORDER BY id']
 ];
 export const chavePublica = () => readFileSync(new URL('./copia-chave-publica.pem', import.meta.url), 'utf8');
 
@@ -92,7 +95,8 @@ export async function restaurarCopia(db, copia) {
     // conta apagada no meio da cópia: o álbum dela não tem mais dono
     const contas = new Set(copia.usuarios.map(u => u.id));
     for (const [t] of FIGURINHAS) for (const x of copia.figurinhas?.[t] ?? []) {
-      if (x.usuario_id !== undefined && !contas.has(x.usuario_id)) continue;
+      if (t === 'socio_pagamentos') { if (!contas.has(x.usuario_id)) x.usuario_id = null; } // o registro do pagamento fica
+      else if (x.usuario_id !== undefined && !contas.has(x.usuario_id)) continue;
       await db.query(`INSERT INTO ${t} SELECT * FROM jsonb_populate_record(NULL::${t}, $1::jsonb)`, [JSON.stringify(x)]);
     }
     await db.query(`SELECT setval(pg_get_serial_sequence('usuarios', 'id'), GREATEST((SELECT max(id) FROM usuarios), 1))`);

@@ -35,6 +35,14 @@
         "servidor/previa.mjs"
       ],
       "port": 8788
+    },
+    {
+      "name": "radar-socio-previa",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "servidor/previa-socio.mjs"
+      ],
+      "port": 8789
     }
   ]
 }
