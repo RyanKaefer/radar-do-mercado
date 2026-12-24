@@ -1,5 +1,5 @@
 {
- "now": 1798142719648,
+ "now": 1798146338446,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2570,13 +2570,6 @@
    },
    "src": [
     {
-     "h": "correiodopovo.com.br",
-     "d": 1797758580000,
-     "st": 1,
-     "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
-     "u": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/gremio-negocia-contratacao-de-luiz-araujo-do-flamengo-1.1774514"
-    },
-    {
      "h": "globo.com",
      "d": 1797795218000,
      "st": 1,
@@ -2640,6 +2633,13 @@
      "st": 0,
      "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSW1UTG5wUmQwNDhtbkt6RlZVbU5tRXNVY0RpRDRfR18tY1RYSmtJeXZLbE1kT1MzckpWblZ1ZEFKcFhRalJ2X3h1OGhDWE9mNnU5bVdOSFNqQXZnU3NZVlk3bHpWendTOTg2N2diU0FYbll0RzBFRE5TQWtlaTZwcXdYZHJkVHhJcDhYdUFkQjdUd2dVLUw3ZG1LLTRIdUQ3eUo4c2tEbEVKZUlQSUJQRDBEZVo4YnJmWERGdXd6TjVWTjVuRldVMmtKMkJDZ2VBUndjd1k2WkJQR09yaGc?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1798146000000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWVE1b2ZReERpcmNsXzA1cFRiUW1KNkVzU1pWUWFxY0pmSV9oeS04WXFJU21vLWZVZWtldTBQV1N2dWswS1ROTzgxdk04UDlvZXp0aFFWSkRkVjlnNXFMNzg1OWZTaW5DNXRJVC1XSmZIblNqdjZmeXoyV0szcVE5TTZ6WmZ1OENEU3pDVFJyS0hFRER4N1haYXNVdGZOSTY5bDhQbkl0c1VMWGpHaUR0N0R5MWR4RHRGamg4MkZBWnVTZ3o4TTBZcjVScU9oaU14bmt4cjVBYk5rNHRRellkWVFlUDRuVXgxOEVmVHJmVEZjM3NWN05xUmxxd0haVURG?oc=5"
     }
    ]
   },
@@ -4474,6 +4474,14 @@
      "st": 1,
      "t": "Vasco negocia a contratação de Fabrício Bruno, do Cruzeiro.",
      "u": "https://br.bolavip.com/mercado-da-bola/vasco-nao-desiste-de-fabricio-bruno-volta-a-conversar-com-cruzeiro-e-tenta-reduzir-valor"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1798068518000,
+     "st": 1,
+     "t": "Cruzeiro pede Paulo Henrique para liberar Fabrício Bruno.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-aumenta-proposta-por-fabricio-bruno-e-esbarra-no-cruzeiro,96d490f72556628583e531aecc23cd547bm4xqcx.html",
+     "troca": "Paulo Henrique"
     }
    ]
   },
@@ -4741,6 +4749,13 @@
      "st": 1,
      "t": "Vila Nova negocia a contratação de Mailton, do São Paulo.",
      "u": "https://ge.globo.com/go/futebol/noticia/2026/12/24/vila-nova-negocia-contratacao-do-lateral-direito-mailton-do-sao-paulo.ghtml"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1798117080000,
+     "st": 2,
+     "t": "Vila Nova encaminha o acerto com Mailton, do São Paulo. O negócio é por empréstimo.",
+     "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/24/sao-paulo-encaminha-emprestimo-do-lateral-direito-mailton-ao-vila-nova.htm"
     }
    ]
   },
@@ -4770,6 +4785,28 @@
      "st": 1,
      "t": "Atlético-MG pede Emiliano Martínez, do Palmeiras, em troca de Alexsander.",
      "u": "https://br.bolavip.com/palmeiras/emiliano-martinez-palmeiras-getafe"
+    }
+   ]
+  },
+  {
+   "id": "phe>cru",
+   "k": "phe",
+   "to": "cru",
+   "novo": {
+    "p": "Paulo Henrique",
+    "pos": "Defensor",
+    "fr": "vas",
+    "to": "cru",
+    "v": "Troca por Fabrício Bruno"
+   },
+   "troca": "fbr>vas",
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798068518000,
+     "st": 1,
+     "t": "Cruzeiro pede Paulo Henrique, do Vasco, em troca de Fabrício Bruno.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-aumenta-proposta-por-fabricio-bruno-e-esbarra-no-cruzeiro,96d490f72556628583e531aecc23cd547bm4xqcx.html"
     }
    ]
   }
@@ -5237,6 +5274,11 @@
    "Reprodução",
    "Bolavip",
    "https://br.bolavip.com/palmeiras/emiliano-martinez-palmeiras-getafe"
+  ],
+  "phe": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/02/paulo-henrique-do-vasco-entra-no-top-10-mundial-dos-laterais-mais-rapidos-em-estudo.ghtml"
   ]
  }
 }
