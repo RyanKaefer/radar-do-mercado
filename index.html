@@ -2792,7 +2792,7 @@ window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0)});
    A sessão é um token guardado neste navegador (radar-conta) e mandado no cabeçalho Authorization. */
 var API=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?`http://${location.hostname}:8787`:'https://api.radardobrasileirao.com.br';
 // Sócio do Radar (socio/): a página já existe, mas o link só aparece no site quando a venda abrir. Para abrir, troque false por true.
-var SOCIO=false;
+var SOCIO=true;
 if(SOCIO)document.querySelectorAll('[data-socio]').forEach(a=>a.hidden=false);
 var CNT=null; // {t: token, u: usuário, b: data do último progresso da conta que este aparelho viu, p: há mudança local por enviar}
 try{CNT=JSON.parse(localStorage.getItem('radar-conta')||'null');if(CNT&&(!CNT.t||!CNT.u))CNT=null}catch(e){CNT=null}
