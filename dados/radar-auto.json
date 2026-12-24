@@ -1,5 +1,5 @@
 {
- "now": 1798074318005,
+ "now": 1798077915856,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4456,6 +4456,33 @@
      "st": 1,
      "t": "River Plate negocia a contratação de Canobbio, do Fluminense. Valor citado: R$ 50 mi.",
      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYVZndWtMZVRBckxpdmtfQkhQakJGX0xTWGw2Si0xMVBKaVhuQzh2dVhRNm5xczhpTHVla2t3TEhwb1VnUHBoWU5Dakl5STJLUi1wUHZNQU1vY1JwTE52bzF0QkdLc2gzaXhTVHJpVE43SnJONG1zdHNZNzJEa0RZRHNBLTdvc3JpSjlpSFJ6YkdKSUFtTks1TDZYVDVsS1RmXzU5RllwWmlOTkM3eUhZNHhhbktJMmdCNHpVZEFSeU1rbWgzbFpGNVFVUHU3MjhvZm5NZEVmbkJKdllFOFRfWTJrdTdpUQ?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1798057470000,
+     "st": 1,
+     "t": "River Plate negocia a contratação de Canobbio, do Fluminense. Valor citado: R$ 50 mi.",
+     "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVlMLWtwVk1uMVZQRUR6UDhBQkVvd2RfY1BrYVZzeEZuVldzWHU0R0dLaW5YSEJuRnNvUEt6WUNvcGFzN2pxcFlWZnpPcldwM0JfWDQ4dXp6dHdiNkJFSEZjU1BfaWlwd2gwY19jcm5JWXVIX2N4dmxrY3d1XzdJcHBHVnF2VFdpTGhCSUpn0gGTAUFVX3lxTFBrNjhyYzZKNzd4Qy02RUxSVURJWVFERDBsWE5iZzFjNkx3dFZGVXB5b0VuQUdkSmI0cDFmeHJGdGFUWG96N1dOSGRfMkt4dVZ4N3d0dEZJLUt5S0dnUXd1TVNtOGRISHpLTGNsa0VpZjRxQ2FYSnFQdjlhcFRNaTlybG1zR3NXd001MnFiSGVseXZ3Zw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "kan>sao",
+   "k": "kan",
+   "to": "sao",
+   "novo": {
+    "p": "Kanu",
+    "pos": "Zagueiro",
+    "fr": "bah",
+    "to": "sao"
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1798035240000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Kanu, do Bahia.",
+     "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/23/sao-paulo-abre-negociacao-por-kanu-zagueiro-do-bahia.htm"
     }
    ]
   }
@@ -4898,6 +4925,11 @@
    "Reprodução",
    "O Dia",
    "https://odia.ig.com.br/esporte/fluminense/2026/12/7334382-river-plate-estuda-oferta-ao-fluminense-por-canobbio.html"
+  ],
+  "kan": [
+   "Reprodução",
+   "UOL",
+   "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/23/sao-paulo-abre-negociacao-por-kanu-zagueiro-do-bahia.htm"
   ]
  }
 }
