@@ -1,5 +1,5 @@
 {
- "now": 1798121115075,
+ "now": 1798124732192,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1526,13 +1526,6 @@
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnF0VURPTkpPaFhBRFFlN3lERGg3QVBJZFQ3elRqYXQ4WEtoZk5RQ1BtYXkyRV83dFlBQ2xUU09ZTS04VjJYS0p0cGtYSl9jZ1RLUlF1MmdRZlE1TS1vclY0TXNYa2luQzVEUnZTX012Zmh6eDJUZURxcm4ydjZBREpFWlhwQzYxT3J2emc4SWVlOUZvdnZNNnZRYkN1UHI0YUE?oc=5"
     },
     {
-     "h": "maisgoias.com.br",
-     "d": 1796915520000,
-     "st": 1,
-     "t": "Vasco fez proposta por Lucas Rodrigues, do Goiás.",
-     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOd05GOFc1S082MlpmVjVTSFdQM2VjZktQd0E2YUxWa3FuRVNWWXRxV1F4ZkFUUzBxSWZ2aFRPbG9rUGF2SC1fS2FHMExuM3NWeGNMUGNoRmtNYWVNWHB0c2lqZlR2MVV3MlJobktRMTR1aXpwTU1FMmQ5TDVUM0l3elJpSE9pUGY1V1d0Q1MtUlhqTDJVU3hFQVpoaXFLWUY0TUNwTm04MmRDWUk4cHZNWEdXclVNdUJfcHFWSFdzeHFJTmhZY3ZoT0YtdTlRQ2Jxb2tib08ydFY5a1dBeXRKQkxpZEhwckt5bTRtYTVtZDNMV3llS2s5UVdHSkM?oc=5"
-    },
-    {
      "h": "br.bolavip.com",
      "d": 1797007135000,
      "st": 2,
@@ -1573,6 +1566,13 @@
      "st": 2,
      "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
      "u": "https://oglobo.globo.com/blogs/diogo-dantas/coluna/2026/12/vasco-fecha-contratacao-de-lucas-rodrigues-depois-de-irritar-goias-e-quase-perder-reforco.ghtml"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1798069740000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Lucas Rodrigues, do Goiás.",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2V2dFNkREQyOVhGYW5uRm53d19pTTdqeGhWZngya2x2ZVNzNDBFZ0hqOU9mSzlONjEySUZHMldkOGt6TnlFQ0tXal8tdjZoOHRBUFBmV0V2VTJ2akpHenhzdjZxT2p5Y1VmUHU2MUFsNnJPdmhuRlBSWG5SMEV1UFRaTFBjVGc2MVhjZ1Z0MEpjZHk3UWJ6V1RXcmdXWkQ2eHZ2bElhS1NPQmR0enRWbWZfS2stZw?oc=5"
     }
    ]
   },
@@ -1608,6 +1608,13 @@
      "st": 0,
      "t": "Santos tem interesse em Gabigol, do Cruzeiro.",
      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY0N0VHg0eFU5V1dIZ21ZT2R3TjJ2TjlLM3kyR05ialI5QTVnMjJLVk91LXZQQ3N5Y1p2RjBIY2VpaVpoVXRyLVRoYVBDSXM0RTh2blN6SllnajlXOEhzN0NuUElkUDQxMENEVXgtVWV6N05jcjRWNW16QUJGMGxudEY3T1psY25vOHd3LXdua1AyTldJSEhueExOc214RnYtd1NDR0t0UGhKdnIzWU96R3R0RldtMEdkNEc0cl9XNWpCTGl1dlpuZVpZQ3d6QmZiYndVajR3ak9lYzRNMUxqODFzZlFkazVnU1hhWnRB?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798123873000,
+     "st": 1,
+     "t": "Santos negocia a contratação de Gabigol, do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdjBZODg5NGdjYnRmZnUyUEJEWUJTSEZOWFkweFJfQzczMi1HRmFhRVNaRGVpdWlxTTVlRXdBTkdTdGVELXc0eDVOeXBwNjI3emNoQ1dEMTdWU3ROdWo5TGQxVE1lakFhSmJDejJhMkN2eFh3aDBqd0ZOalVSSlg5ZmpUMHhQVnRoeC03ak1TNFZDZmpVX3BTTVIxYTAta1BMcGV0MnJ3?oc=5"
     }
    ]
   },
@@ -4539,6 +4546,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbzgwZ2xhS2VxQ2ZnM3piVlNkVHk5VFoyOG9mdE5XUExGN3I3SWJEZm9vQnF0c3VnTl9rWFo3amF2Y1NVZC1lT25nVG9oVXZzNnZJOUcwQ2lkdG1XMlNrYm9BTHU0dndSVHVGVGJqM1Y2WWh3Nnhpdm1scmtyMW1pU213S00tRHRUcnB5alhQbHg1VlhxdEVuakFyVUsyZURmVW1xTEdFOUZPcjFtRjQ1eHV0YVZlTjJFNk1nU0xRdFhlWDFSNUVv?oc=5"
+    },
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1798115280000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Kanu, do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbDJmdkp6MkVoZFNzYy1qdEtkZjFfcU1FLWNEbWwxUzktSHpGdVZMcWpid1ZDR2pXNXRXUEdzRFByUFNOTl9SWUxxSlEyMy1meVpNYjNMZWZWTGt3OFF6dXVOd2dHRkRTTzVRSWZ0el9lU09WVnFOdDh0ME9HVm5lVWhXV2xjUE5IU0ZpQjFEdXlhbFpueDRmVlFQQ2J3ZzE5QVI4Y3M5RFlFRHpDeEFDckJodHRXb0tMajc2cUNn0gHDAUFVX3lxTE1JcUc4cnVpRXNPb292UmlpdFN3Q28tVUN3VFdvRm9jYXRMTGQzMjBEc3QzT3R1akZ2SUl4TEd0b2JPYWVQdE9ybHpjQkFFMElTMW4tb0VEVDZna0NBZ3RVY21CM3lOeEJBRDJ0TDUxT1RrNzFJcHpQbDJUZ2d4RUF5eEQzUXMxU1QzZkJOdGNTQ3UyVVRKSGctck1RVFk0UDVWb3JYMEFibTZyTXNHUldscmhPQ3V4VmhBSFFRTzFYWTMwbw?oc=5"
     }
    ]
   },
