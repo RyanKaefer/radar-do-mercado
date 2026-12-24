@@ -237,8 +237,9 @@ let gente=new Map(),eu=null,sel=-1,aberto=false,lado=1,posta=-1,A=VAZIA,pode=fal
 const lugar=i=>({fila:String.fromCharCode(65+Math.floor(i/COLS)),cadeira:i%COLS+1}),letra=s=>String.fromCharCode(65+s%26);
 const ondeE=i=>{const l=lugar(i);return `Fila ${l.fila}, cadeira ${l.cadeira}`};
 const daqui=()=>eu&&eu.setor===A.setor;
+let passeTeste=null; // vem do servidor só para o dono, enquanto a venda está fechada
 async function carregar(setor=A.setor){
-  try{A=await api('GET','/arquibancada?setor='+setor);erroTorcida=''}catch(e){erroTorcida=e.message}
+  try{A=await api('GET','/arquibancada?setor='+setor);erroTorcida='';if(passeTeste)A.planos={...A.planos,teste:passeTeste}}catch(e){erroTorcida=e.message}
   gente=new Map(A.lugares.map(({i,...g})=>[i,g.nome?g:{guardada:true}]));
   if(daqui())gente.set(eu.i,eu.ativo?eu:{guardada:true,minha:true});
   if(sel>=0&&gente.has(sel))sel=-1;
@@ -336,7 +337,7 @@ async function chegou(d){
   if(dePe)return janela('Passe renovado',`<p>Ele vale até ${new Date(eu.ate).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'})}.</p>`,'',null,'Fechar');
   $('.est').scrollIntoView({block:'start'});arq&&arq.entrar(eu.i,eu)}
 const poeEu=s=>{eu=s&&{...s,i:s.cadeira,eu:true};if(eu){Object.assign(quem,{nome:eu.nome,time:eu.clube,corpo:eu.corpo==='s'?'s':'m',tom:String(eu.tom)});iguala()}};
-async function minhaConta(){if(!conta?.t){poeEu(null);pode=false;return}try{let d=await api('GET','/socio');if(d.aberta)d=await api('POST','/socio/conferir',{});poeEu(d.socio);pode=d.pode;pixDeAntes=d.pix||null;if(eu&&eu.setor!==A.setor)await carregar(eu.setor);else await carregar()}catch(e){if(e.status!==401)erroTorcida=e.message}}
+async function minhaConta(){if(!conta?.t){poeEu(null);pode=false;return}try{let d=await api('GET','/socio');if(d.aberta)d=await api('POST','/socio/conferir',{});poeEu(d.socio);pode=d.pode;passeTeste=d.teste||null;pixDeAntes=d.pix||null;if(eu&&eu.setor!==A.setor)await carregar(eu.setor);else await carregar()}catch(e){if(e.status!==401)erroTorcida=e.message}}
 async function voltou(situacao){
   const calma=ms=>new Promise(r=>setTimeout(r,ms));let d={};
   if(situacao==='falhou'){d=await api('POST','/socio/conferir',{}).catch(()=>({}));if(!['recusado','analise','pago'].includes(d.pagamento))return janela('Você voltou sem pagar',`<p>Nada foi cobrado. ${eu?'':'A cadeira fica separada para você por uma hora.'}</p>`,'Tentar de novo',tentar,'Agora não')}

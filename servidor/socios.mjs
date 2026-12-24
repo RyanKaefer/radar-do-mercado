@@ -12,6 +12,7 @@ import {PIX_MIN, numeroOk} from './mercadopago.mjs';
 
 export const FILAS = 10, COLUNAS = 30, POR_SETOR = FILAS * COLUNAS;
 export const PRECOS = {temporada: 7990, mes: 990};           // centavos
+const TESTE = {nome: 'Teste do dono', centavos: 100, dias: 30}; // só para o dono e só com a venda fechada
 const MIN = 60_000, HORA = 60 * MIN, DIA = 24 * HORA;
 const SEGURA = HORA, ANALISE = 3 * DIA;  // cartão em análise pode levar até dois dias
 const RENOVA = 15 * DIA;                                      // antes disso, renovar não faz sentido
@@ -51,6 +52,7 @@ export function nomeCamisa(n) {
 export function criarSocios({db, autenticar, Erro, lim, diaBR, donoEmail, mp, aberto, vendedor, pagina, producao, enviarEmail, agora = Date.now, diz = console.log}) {
   const linhas = async (sql, p, t = db) => (await t.query(sql, p)).rows;
   const dono = donoEmail ? donoEmail.trim().toLowerCase() : '', ehDono = u => !!dono && u.email_verificado === true && u.email === dono;
+  const podeTestar = u => !!mp && !aberto && ehDono(u);
   const podeComprar = u => !!mp && (!!aberto || ehDono(u)), data = ms => new Date(ms).toISOString();
   const limite = (k, n, ms) => { if (lim.estourou(k, n)) throw new Erro(429, 'Muitas tentativas seguidas. Espere alguns minutos e tente de novo.'); lim.contar(k, ms); };
 
@@ -91,7 +93,7 @@ export function criarSocios({db, autenticar, Erro, lim, diaBR, donoEmail, mp, ab
 
   async function comprar(u, c) {
     if (!podeComprar(u)) throw new Erro(503, 'A venda do Sócio do Radar ainda não abriu.');
-    const P = planos(diaBR(agora())), p = Object.hasOwn(P, c.plano ?? '') ? P[c.plano] : null;
+    const P = {...planos(diaBR(agora())), ...(podeTestar(u) ? {teste: TESTE} : {})}, p = Object.hasOwn(P, c.plano ?? '') ? P[c.plano] : null;
     if (!p) throw new Erro(400, 'Escolha um dos passes.');
     if (!['pix', 'cartao'].includes(c.forma)) throw new Erro(400, 'Escolha Pix ou cartão.');
     if (!u.email) throw new Erro(400, 'A sua conta está sem e-mail. Adicione um nas configurações da conta e volte aqui.');
@@ -219,7 +221,7 @@ export function criarSocios({db, autenticar, Erro, lim, diaBR, donoEmail, mp, ab
     }
     return {pagamento, ...(pix ? {pix} : {})};
   }
-  const situacao = async (u, extra = {}) => ({socio: mostra(await meu(u)) || null, pode: podeComprar(u), dono: ehDono(u),
+  const situacao = async (u, extra = {}) => ({socio: mostra(await meu(u)) || null, pode: podeComprar(u), dono: ehDono(u), ...(podeTestar(u) ? {teste: TESTE} : {}),
     aberta: !!(await linhas(`SELECT 1 FROM socio_pagamentos WHERE usuario_id = $1 AND (situacao = 'analise' OR situacao = 'aberto' AND criado_em > $2)
       AND criado_em > COALESCE((SELECT max(criado_em) FROM socio_pagamentos WHERE usuario_id = $1 AND situacao = 'pago'), '2000-01-01') LIMIT 1`, [u.id, data(agora() - SEGURA)])).length, ...extra});
 

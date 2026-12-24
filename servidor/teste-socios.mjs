@@ -130,6 +130,14 @@ test('venda fechada: só o dono testa; sem chave ninguém compra', async () => {
   const b = await sobe({}, {aberto: false}), u = await conta(), d = await api('POST', '/entrar', {email: 'dono@x.com', senha: 'senha!forte'}); assert.equal((await api('GET', '/arquibancada', null, null, b)).d.aberto, false); assert.equal((await api('POST', '/socio/comprar', quer(140), u.t, b)).status, 503); assert.equal((await api('POST', '/socio/comprar', quer(140), d.d.token, b)).status, 200);
   const s = await sobe({}, {mp: undefined}); assert.equal((await api('POST', '/socio/comprar', quer(141), d.d.token, s)).status, 503); assert.equal((await api('POST', '/mercadopago?data.id=1&type=order', {}, null, s)).status, 404); assert.equal((await api('GET', '/arquibancada', null, null, s)).d.aberto, false);
 });
+
+test('passe de teste de R$ 1: só o dono e só com a venda fechada', async () => {
+  const b = await sobe({}, {aberto: false}), u = await conta(), d = (await api('POST', '/entrar', {email: 'dono@x.com', senha: 'senha!forte'})).d.token, q = quer(145, {plano: 'teste'});
+  assert.equal((await api('GET', '/socio', null, d, b)).d.teste.centavos, 100); assert.equal((await api('GET', '/socio', null, u.t, b)).d.teste, undefined); assert.equal((await api('GET', '/arquibancada', null, null, b)).d.planos.teste, undefined);
+  assert.equal((await api('POST', '/socio/comprar', q, u.t, b)).status, 503); assert.equal((await api('POST', '/socio/comprar', q, d)).status, 400); assert.equal((await api('POST', '/socio/comprar', q, u.t)).status, 400); assert.equal((await api('GET', '/socio', null, d)).d.teste, undefined);
+  const r = await api('POST', '/socio/comprar', q, d, b); assert.equal(r.status, 200); assert.equal(r.d.pix.centavos, 100); assert.equal(pedidos.at(-1).total_amount, '1.00');
+  await avisa(paga(pedidos.at(-1).external_reference)); const s = (await api('GET', '/socio', null, d, b)).d.socio; assert.equal(s.cadeira, 145); assert.equal(Math.round((Date.parse(s.ate) - relogio) / 864e5), 30);
+});
 test('excluir a conta libera a cadeira e guarda o registro do pagamento', async () => {
   const u = await socio(150), {rows: [q]} = await db.query('SELECT nome FROM usuarios WHERE id = $1', [u.id]); assert.equal((await api('DELETE', '/conta', {confirmacao: q.nome}, u.t)).status, 200); assert.ok(!(await arq()).lugares.some(l => l.i === 150)); const {rows: [p]} = await db.query('SELECT usuario_id, situacao FROM socio_pagamentos WHERE id = $1', [u.ref]); assert.equal(p.usuario_id, null); assert.equal(p.situacao, 'pago');
   const v = await conta(), {ref} = await comprar(v, quer(151)); const {rows: [w]} = await db.query('SELECT nome FROM usuarios WHERE id = $1', [v.id]); await api('DELETE', '/conta', {confirmacao: w.nome}, v.t); await avisa(paga(ref)); assert.match(emails.at(-1).texto, /conta foi excluída/);
