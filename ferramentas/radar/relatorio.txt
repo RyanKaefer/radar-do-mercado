@@ -1,28 +1,31 @@
-Rodada de 24/12/2026, 12:05:32
+Rodada de 24/12/2026, 13:05:17
 
-Coleta: 61 de 61 feeds responderam, 2313 itens.
+Coleta: 61 de 61 feeds responderam, 2309 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 19 manchetes de mercado em fonte confiável. Fora: 700 antigas, 1508 já vistas, 48 de fonte não confiável, 24 sem relação com negociação.
-+ ATUALIZA  Lucas Rodrigues → Vasco [negociação] NetVasco: "Vasco se irrita com demora do Goiás em concluir negociação por Lucas Rodrigues"
-+ ATUALIZA  Kanu → São Paulo [negociação] Correio Braziliense: "São Paulo abre negociação pelo zagueiro Kanu, do Bahia"
-+ ATUALIZA  Gabigol → Santos [negociação] Lance!: "Com trio renovado, Santos avança por Coutinho e negocia por Gabigol"
+Filtro: 21 manchetes de mercado em fonte confiável. Fora: 694 antigas, 1528 já vistas, 45 de fonte não confiável, 12 sem relação com negociação.
++ ATUALIZA  Samuel Xavier → Vitória [negociação] Terra: "Vitória abre negociação para contratar Samuel Xavier, do Fluminense"
++ ATUALIZA  Kanu → São Paulo [negociação] Bolavip: "São Paulo avança pela contratação de Kanu, do Bahia"
++ ATUALIZA  Kanu → São Paulo [acerto] Band: "São Paulo encaminha contratação de Kanu, zagueiro do Bahia"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Zé Vitor: Vitória → Internacional: só futebolbaiano.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
+  foto de Jajá: foto em campo, legenda cita o jogador, https://www.oliberal.com/esportes/remo/mercado-em-stand-by-dificulta-saida-de-jaja-do-remo-entenda-a-situacao-1.1205756
+★ NOVA      Jajá: Remo → Grêmio [acerto] 1 fonte: "Grêmio acerta contratação de atacante Jajá, do Remo"
 
-11 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Fluminense pretende usar Savarino como meia após saída de Ganso"
-   (assunto de técnico, dirigente ou fora de campo) Lance!: "Joias do Corinthians: quatro nomes da base para ficar de olho em 2027"
-   (não identifiquei o jogador) Correio Braziliense: "R$ 50 milhões! Fluminense recebe consulta de gigante da América por atacante"
+12 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Alvo do Vasco, Richarlison acerta com o Trabzonspor, da Turquia"
+   (não identifiquei o jogador) ge: "Ex-Inter, São Paulo e Vasco, Valdívia assina com novo clube da Coreia do Sul"
+   (não identifiquei o jogador) Gazeta Esportiva: "Gómez relembra negociação de Enciso com Palmeiras e revela: “Faltou muito pouco”"
    (não identifiquei o jogador) UOL: "Trabzonspor anuncia a contratação do atacante brasileiro Richarlison"
-   (não identifiquei o jogador) bahia.ba: "Vitória negocia com lateral campeão da Libertadores"
-   (sem clube de origem) Correio Braziliense: "River Plate sonda Plata e Flamengo toma decisão sobre futuro do atacante"
-   (não identifiquei o jogador) NSC Total: "Ex-Seleção Brasileira e alvo do Vasco, Richarlison é anunciado em novo clube"
-   (não identifiquei o jogador) Rádio Itatiaia: "Grêmio encaminha contratação de atacante do Remo"
-   (não identifiquei o jogador) Terra: "Internacional mira a contratação de mais dois reforços"
-   (sem clube de destino) Vasco Notícias: "Vasco avalia futuro de Brenner após sondagens da MLS"
-   (sem clube de origem) O Liberal: "Grêmio encaminha contratação por empréstimo de Jajá, atacante do Remo"
+   (sem clube de destino) Placar: "Trabzonspor, da Turquia, anuncia a contratação de Richarlison"
+   (sem clube de origem) NetVasco: "Vasco tem interesse no zagueiro Joaquim, mas ainda não fez proposta oficial"
+   (sem clube de origem) ge: "Noroeste anuncia o atacante Emerson Urso, ex-Vila Nova, para o Paulistão"
+   (não identifiquei o jogador) Correio Braziliense: "R$ 50 milhões! Fluminense recebe consulta de gigante da América por atacante"
+   (não identifiquei o jogador) Bolavip: "Mirassol negocia com Santos e fica otimista por Moisés em 2027"
+   (sem clube de destino) Band: "Corinthians recebe proposta de clube turco por Gui Negão"
+   (sem clube de origem) NSC Total: "Ex-Corinthians e Inter, atacante Lucca é anunciado em novo clube brasileiro"
+   (não identifiquei o jogador) ESPN: "Palmeiras fecha detalhes para vender promessa ao Bragantino e anunciar novo atacante até segunda-feira"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (4), msn.com (2), brasileirao.com.br (2), futebolinterior.com.br (2), tufutbolero.com (2), noticias.lide.com.br (1), vgnoticias.com.br (1), zonamista.com.br (1), tribunadejundiai.com.br (1), veja.abril.com.br (1), bnews.com.br (1), portaldozacarias.com.br (1), jornalopiniao.net (1), n1n.com.br (1), sounews.com.br (1), avozdacidade.com (1), jbfilhoreporter.com.br (1), cbnvale.com.br (1), esportenewsmundo.com.br (1), revistaoeste.com (1), torcidaflamengo.com.br (1), avantemeutricolor.com.br (1), spfc.net (1), saopaulo.blog (1), supervasco.com (1)
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), tufutbolero.com (3), futebolinterior.com.br (3), supervasco.com (2), msn.com (2), netfla.com.br (2), abcdoabc.com.br (1), diariodepernambuco.com.br (1), fogaonet.com (1), diariodegoias.com.br (1), ofutebolero.com.br (1), prensamercosur.org (1), somosfanaticos.fans (1), dnoticias.pt (1), onefootball.com (1), meusport.com (1), portalhortolandia.com.br (1), leiasemprebrasil.com.br (1), noataque.com.br (1), jornalnoroeste.com.br (1), sopacultural.com (1), veja.abril.com.br (1), folhavitoria.com.br (1), bnews.com.br (1), cidadesnanet.com (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
