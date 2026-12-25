@@ -245,7 +245,7 @@ let gente=new Map(),eu=null,sel=-1,aberto=false,lado=1,posta=-1,A=VAZIA,pode=fal
 const lugar=i=>({fila:String.fromCharCode(65+Math.floor(i/COLS)),cadeira:i%COLS+1}),letra=s=>String.fromCharCode(65+s%26);
 const ondeE=i=>{const l=lugar(i);return `Fila ${l.fila}, cadeira ${l.cadeira}`};
 const daqui=()=>eu&&eu.setor===A.setor;
-let passeTeste=null; // vem do servidor só para o dono, enquanto a venda está fechada
+let passeTeste=null; // vem do servidor só para a conta do dono: R$ 1, para testar o pagamento
 async function carregar(setor=A.setor){
   try{A=await api('GET','/arquibancada?setor='+setor);erroTorcida='';if(passeTeste)A.planos={...A.planos,teste:passeTeste}}catch(e){erroTorcida=e.message}
   gente=new Map(A.lugares.map(({i,...g})=>[i,g.nome?g:{guardada:true}]));
@@ -269,7 +269,7 @@ function painel(){
   if(eu&&!eu.ativo){$('#et').textContent=`${eu.nome}, a cadeira é sua`;$('#es').textContent=`O passe venceu. ${ondeE(eu.i)} está guardada`;a.textContent='Renovar';b.textContent='Ver meu lugar';b.hidden=false}
   else if(eu){$('#et').textContent=`${eu.nome}, sócio nº\u00a0${eu.num}`;$('#es').textContent=`Setor ${letra(eu.setor)}, ${ondeE(eu.i)}`;a.textContent='Baixar carteirinha';b.textContent='Ver meu lugar';b.hidden=false}
   else{$('#et').textContent='Escolha a sua cadeira';$('#es').textContent='Abra o mapa ou toque em uma vazia';a.textContent='Abrir o mapa';b.hidden=true}
-  const ate=eu&&new Date(eu.ate).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),tem=eu&&eu.ativo&&(A.planos?.[plano]?.ate?Date.parse(eu.ate)>=Date.parse(A.planos[plano].ate):!eu.renova);
+  const ate=eu&&new Date(eu.ate).toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'}),tem=eu&&eu.ativo&&plano!=='teste'&&(A.planos?.[plano]?.ate?Date.parse(eu.ate)>=Date.parse(A.planos[plano].ate):!eu.renova);
   $('#qual').textContent=eu?(eu.ativo?`O seu passe vale até ${ate}.`:`O seu passe venceu em ${ate}.`):sel>=0?`Cadeira escolhida: ${ondeE(sel)}`:'Primeiro você escolhe a cadeira.';
   $('#pagar').textContent=tem?'Você já é sócio':eu?'Renovar':'Virar sócio';$('#pagar').disabled=!!tem;if(aberto)mapa();desenha()}
 const numero=()=>eu?eu.num:A.proximo;

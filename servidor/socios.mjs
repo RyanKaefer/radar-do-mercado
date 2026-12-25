@@ -13,7 +13,7 @@ import {ofensivo} from './nomes.mjs';
 
 export const FILAS = 10, COLUNAS = 30, POR_SETOR = FILAS * COLUNAS;
 export const PRECOS = {temporada: 7990, mes: 990};           // centavos
-const TESTE = {nome: 'Teste do dono', centavos: 100, dias: 30}; // só para o dono e só com a venda fechada
+const TESTE = {nome: 'Teste do dono', centavos: 100, dias: 30}; // só a conta do dono vê e compra, para testar o pagamento de verdade
 const MIN = 60_000, HORA = 60 * MIN, DIA = 24 * HORA;
 const SEGURA = HORA, ANALISE = 3 * DIA;  // cartão em análise pode levar até dois dias
 const RENOVA = 15 * DIA;                                      // antes disso, renovar não faz sentido
@@ -49,7 +49,7 @@ export function nomeCamisa(n) {
 export function criarSocios({db, autenticar, Erro, lim, diaBR, donoEmail, mp, aberto, vendedor, pagina, producao, enviarEmail, agora = Date.now, diz = console.log}) {
   const linhas = async (sql, p, t = db) => (await t.query(sql, p)).rows;
   const dono = donoEmail ? donoEmail.trim().toLowerCase() : '', ehDono = u => !!dono && u.email_verificado === true && u.email === dono;
-  const podeTestar = u => !!mp && !aberto && ehDono(u);
+  const podeTestar = u => !!mp && ehDono(u);
   const podeComprar = u => !!mp && (!!aberto || ehDono(u)), data = ms => new Date(ms).toISOString();
   const limite = (k, n, ms) => { if (lim.estourou(k, n)) throw new Erro(429, 'Muitas tentativas seguidas. Espere alguns minutos e tente de novo.'); lim.contar(k, ms); };
 
@@ -102,7 +102,7 @@ export function criarSocios({db, autenticar, Erro, lim, diaBR, donoEmail, mp, ab
       let lugar = {}, quem = {};
       if (s) {
         const ate = +new Date(s.vale_ate);
-        if (p.ate ? ate >= Date.parse(p.ate) : ate - t0 > RENOVA) throw new Erro(409, 'O seu passe já vale para esse período.');
+        if (p !== TESTE && (p.ate ? ate >= Date.parse(p.ate) : ate - t0 > RENOVA)) throw new Erro(409, 'O seu passe já vale para esse período.');
         lugar = {setor: s.setor, cadeira: s.cadeira}; quem = {nome: s.nome, clube: s.clube, corpo: s.corpo, tom: s.tom};
       } else {
         quem = lerTorcedor(c); lugar = {setor: c.setor, cadeira: c.cadeira};
