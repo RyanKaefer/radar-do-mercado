@@ -1,10 +1,12 @@
-Rodada de 25/12/2026, 04:05:14
+Rodada de 25/12/2026, 05:05:17
 
-Coleta: 61 de 61 feeds responderam, 2295 itens.
+Coleta: 61 de 61 feeds responderam, 2299 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 1 manchetes de mercado em fonte confiável. Fora: 716 antigas, 1569 já vistas, 1 de fonte não confiável, 8 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 712 antigas, 1575 já vistas, 7 de fonte não confiável, 2 sem relação com negociação.
++ ATUALIZA  Gabigol → Santos [negociação] Terra: "Presidente do Santos quebra o silêncio sobre negociação com Cruzeiro por Gabigol"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): itamarajunoticias.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): atlaspublico.com.br (1), opopular.com.br (1), andravirtual.com.br (1), sociedadeon.com (1), netflu.com.br (1), tufutbolero.com (1), prensamercosur.org (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
