@@ -1,19 +1,19 @@
-Rodada de 25/12/2026, 14:05:22
+Rodada de 25/12/2026, 15:05:35
 
-Coleta: 61 de 61 feeds responderam, 2253 itens.
+Coleta: 61 de 61 feeds responderam, 2232 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 9 manchetes de mercado em fonte confiável. Fora: 703 antigas, 1499 já vistas, 28 de fonte não confiável, 10 sem relação com negociação.
-+ ATUALIZA  Emerson Palmieri → Santos [negociação] Lance!: "Santos oferece contrato longo a Emerson Palmieri, diz jornal francês"
+Filtro: 12 manchetes de mercado em fonte confiável. Fora: 706 antigas, 1479 já vistas, 22 de fonte não confiável, 11 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
 5 manchetes de mercado ficaram de fora por falta de dado:
-   (sem verbo de mercado sobre esta negociação) Portal Salvador FM: "Wagner Leonardo apaga fotos do Vitória após acerto com o Bahia"
-   (sem clube de destino) Terra: "Clube do maior vexame da história contrata Walter"
-   (não identifiquei o jogador) ge: "Atlético-MG negocia novo empréstimo de dois jogadores para 2027"
-   (não identifiquei o jogador) ge: "Atlético-PI anuncia lateral-direita Gio Oliveira, ex-seleção brasileira, para a temporada de 2027"
-   (não identifiquei o jogador) O Dia: "Ex- jogador do Fluminense é anunciado por equipe da Série C"
+   (não identifiquei o jogador) NSC Total: "Alvo do Barcelona e multa de R$ 124 milhões, ex-Santos que foi mais caro que Neymar é anunciado na Série C"
+   (não identifiquei o jogador) Mais Goiás: "Cogitado no Atlético após deixar o Goiás, lateral deve acertar com clube da Série A"
+   (não identifiquei o jogador) A Tarde: "Vitória negocia com artilheiros de vice-campeão da Copa Argentina"
+   (não identifiquei o jogador) O Povo: "Maracanã anuncia a contratação do atacante do Ciel para a temporada 2027"
+   (não identifiquei o jogador) ESPN: "Grêmio acerta a contratação de centroavante que estava na MLS"
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), futebolinterior.com.br (2), prensamercosur.org (2), portalhortolandia.com.br (2), diariodegoias.com.br (1), ofutebolero.com.br (1), esporte.ig.com.br (1), identidadecorinthiana.com (1), soutimao.com.br (1), centraldatoca.com.br (1), jmonline.com.br (1), regiaonoroeste.com (1), abcdjornal.com.br (1), sports.sbt.com.br (1), instagram.com (1), atleticomg.net (1), nossoflu.com.br (1), tufutbolero.com (1), flamengorj.com.br (1), netflu.com.br (1), cbngoiania.com.br (1), ecbahia.com (1), noataque.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): futebolinterior.com.br (2), zeiro.com.br (2), netfla.com.br (2), futebolnews.com.br (2), gfesporte.com.br (1), soutigrao.com (1), esporte.ig.com.br (1), paranahoje.com.br (1), rtiesporte.com.br (1), saopaulo.blog (1), agenciabrasil.ebc.com.br (1), ofutebolero.com.br (1), agendadopoder.com.br (1), 365scores.com (1), maisregiao.com.br (1), livemarketing.com.br (1), esmeraldino.com (1), scc10.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
