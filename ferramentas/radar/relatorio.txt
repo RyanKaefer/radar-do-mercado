@@ -1,12 +1,12 @@
-Rodada de 25/12/2026, 07:05:20
+Rodada de 25/12/2026, 08:05:19
 
-Coleta: 61 de 61 feeds responderam, 2267 itens.
+Coleta: 61 de 61 feeds responderam, 2259 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 716 antigas, 1541 já vistas, 2 de fonte não confiável, 5 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 722 antigas, 1515 já vistas, 15 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): leouve.com.br (1), m.supervasco.com (1)
+Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (1), obairrista.news (1), spdiario.com.br (1), tufutbolero.com (1), onefootball.com (1), br.paipee.com (1), tribunadosertao.com.br (1), portalhortolandia.com.br (1), netfla.com.br (1), deolhonacidade.net (1), esportenewsmundo.com.br (1), bnews.com.br (1), tvprefeito.com (1), ocafezinho.com (1), santacatarinaempauta.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
