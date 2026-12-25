@@ -1,5 +1,5 @@
 {
- "now": 1798229117271,
+ "now": 1798232714819,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4188,13 +4188,6 @@
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMk82NkY1dVZ3c2IxS2lFLThvSlRHbDBha0s1My1Tc3pxVVdsdE5DZ1FNcmxMZ3JNeTJTUWt5QUpvbEN5VDJORlBPZGkwZm5EWlhBZ3l4Vmw4Zm1GdWpQYVZ6VTFpVmRyZG9LNGgzaGdFNVJhSS1GQUVDZVJDRDJ0OVZTVlZSU0RadGFXV2l3NC1ncFA2NW84THo2X0VrWmMxQk1Ya3NxV0xwdUxR?oc=5"
     },
     {
-     "h": "terra.com.br",
-     "d": 1797907860000,
-     "st": 0,
-     "t": "Bahia tem interesse em Wagner Leonardo, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWUktRFBNY2NJZVZucmJ3ZjhzYlBUcVNISFd3aTU4cXJPX3FoTmcxQkV1d2E5V3hSZ1JxQ1MzR0RIb2ZGRHJxNlc0YzFJTWRtTzQxVG1GN0g5V2FrR3dkUmY2LTdQN0kwZU9NU2c5MDI5X3RYSzM1S2xiekRhR0ZEY2J0S3N5aXUzOW41OFpjMDg0Uk80N3R0dUUwT0o5aU0yaFNlMVZJcW5IME9NQ3p3WTBhRU1pVW9FM3pVUUpWVVl0N2pVSGJKR0ZydnVNUWxsMkJ0dlFfN0RPV1k0cnlBazVXV0FZZmEzUTJtbEtFeU9VSzJvcG5IaGo0cEFHRUhrT3c?oc=5"
-    },
-    {
      "h": "portalsalvadorfm.com.br",
      "d": 1797932957000,
      "st": 2,
@@ -4235,6 +4228,13 @@
      "st": 2,
      "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
      "u": "https://jogada10.com.br/gremio-esta-perto-de-negociar-wagner-leonardo-com-o-bahia/"
+    },
+    {
+     "h": "bahia.ba",
+     "d": 1798199520000,
+     "st": 2,
+     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
+     "u": "https://bahia.ba/esporte/acertado-com-o-bahia-wagner-leonardo-limpa-vitoria-do-instagram/"
     }
    ]
   },
@@ -4752,6 +4752,13 @@
      "st": 2,
      "t": "Vitória encaminha o acerto com Samuel Xavier, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMzBmUmtPN3M0c2hOb09TcTJQUVJwU2Q2bTJ5VGdDb3RhdDdTcTAzM1E3RE5ONEUwZFlXVmp6MVZJYmpvbW5GakpNUWNGOGR2THVnRzJOYTdmR25yVTc5SFhRaWN2clpiUVA1ZjZKQWhTeF9XdTRiZHFwQ1ZXVHRFVjhEVlpjZkp0MmVJb2hWcktENGhudkFyNXJvR1BOd0NtOThrcmsyQVRkVDE5dkRxcExfNk1pU2dFSlBPalAzRFRmX3hoaThIUjhiR1FYdw?oc=5"
+    },
+    {
+     "h": "arenarubronegra.com",
+     "d": 1798223164000,
+     "st": 2,
+     "t": "Vitória encaminha o acerto com Samuel Xavier, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWpZWjNwNzNIWndVdEhhUEh4VjJZQUQ4MGZTbXQxUEI5Yk0tZ0tGeF9zb2JfdjFuLVdjU0dYZHZYVkxEenNkMEZQb0twTkxBV29XNDJ4ejZSM3o1WEtyS25CaENXTVN6QXpYbkJNdXFHWG5RdDhCVnlSa0xQaks1QmdFWS1lUQ?oc=5"
     }
    ]
   },
@@ -4772,6 +4779,13 @@
      "st": 2,
      "t": "Grêmio encaminha o acerto com Jajá, do Remo.",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbU1TNDEwdE5DZFEzMW1PbHdkWDFXZGRVa0lzMG1PUmVWb3dFeEdZeHVmSFFFbnRWd2V2clJSQVhMT3FfUFJEM1hnVW0wR1FqV1NHWFpEV2xJX1M0MmJMN08xVkNJNHRYZDYwbmJOSTZreDU3ZTFrXzFGQWtwd3lwN0tidnliVS1IMkR2R3V3Szlab3A3YjloOXItS0Rfd2tIN053cTBBOGU1Vk9wdWE3Nk9TVVJuQdIBxAFBVV95cUxPblplMVYxTDUtMGhZZm81M05hcUYxY2szelNhRzdOajR4NjdVR3l1OU5XU0E2RXlCNnpDRkRSMTJBeHhVek5UOVpXaWp0VHM0WFpKbGFaU0ZIN3pSbllQQkZfblVVUU1kMjNUUGpFbkJWWllvcUdGbXllUVFFem5yblAxc0g2ZVdUcjhGUTJKdlpxYUNrWDNnbkVCdnlhbERQbU9OakI2RUdla1M4c3hBclh3RkY1MGlWa2RFZ1JzTVNOdk0y?oc=5"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1798145100000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Jajá, do Remo.",
+     "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMVg4UFk1SFM5YnZ0ZFVoUDN2NUZiejFxV3Rna0ZqMVgxWHRuUlZwdTd1bEdmcXYwaWJJNU56UDZzaWJSTWVMc1hIaVRVZV9QU2QwVFc1LUE0TXJBT25oUVlIN3pIejBLdWlIMS1HTVRHQkFRRmZzRHpsMG1SLU9PTEktNVNPUEs0N3hxR3gwLTktT21GRzZHbXVJeGJ4QW9UREI5RzczWHNlM191eElVRWVHbm4tV01TMEk3V0M4Yw?oc=5"
     }
    ]
   },

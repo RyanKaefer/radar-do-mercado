@@ -1,22 +1,21 @@
-Rodada de 25/12/2026, 17:05:17
+Rodada de 25/12/2026, 18:05:14
 
-Coleta: 61 de 61 feeds responderam, 2233 itens.
+Coleta: 61 de 61 feeds responderam, 2228 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 12 manchetes de mercado em fonte confiável. Fora: 718 antigas, 1467 já vistas, 22 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  Danilo → Palmeiras [negociação] Mixvale: "Palmeiras acerta Lucas Barbosa e negocia Danilo com o Botafogo"
-+ ATUALIZA  Luiz Araújo → Grêmio [negociação] Placar: "Vídeo: PLACAR Aberto: Grêmio negocia com Flamengo por Luiz Araújo"
-+ ATUALIZA  Samuel Xavier → Vitória [acerto] CNN Brasil: "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense"
+Filtro: 11 manchetes de mercado em fonte confiável. Fora: 708 antigas, 1467 já vistas, 24 de fonte não confiável, 9 sem relação com negociação.
++ ATUALIZA  Wagner Leonardo → Bahia [acerto] bahia.ba: "Acertado com o Bahia, Wagner Leonardo ‘limpa’ Vitória do Instagram"
++ ATUALIZA  Jajá → Grêmio [acerto] ESPN: "Grêmio encaminha chegada de Jajá e tem situação travada para fechar com Melk, do Ceará"
+  estágio baixou para 2: "contrata" sem confirmação no texto. "Vitória fecha contratação do lateral Samuel Xavier - Arena Rubro-Negra"
++ ATUALIZA  Samuel Xavier → Vitória [acerto] Arena Rubro-Negra: "Vitória fecha contratação do lateral Samuel Xavier - Arena Rubro-Negra"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
 5 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) ge: "Vasco encaminha empréstimo de Lyncon ao Internacional"
+   (não identifiquei o jogador) Correio Braziliense: "R$ 2 milhões por mês! Vasco mira titular do ataque de Renato Portaluppi"
+   (sem clube de destino) Bolavip: "Walter é anunciado por clube da quinta divisão paulista"
    (não identifiquei o jogador) Rádio Itatiaia: "Vitória vence concorrência do Botafogo e encaminha contratação de lateral do Fluminense"
-   (sem clube de destino) Bolavip: "Landim quebra silêncio sobre negociação com Gabigol e expõe arrependimento"
-   (não identifiquei o jogador) A Tarde: "Vitória vence concorrência e contrata destaque do Fluminense"
-   (sem clube de origem) GZH: "Inter negocia empréstimo de zagueiro do Vasco"
-   (sem clube de destino) ESPN: "Internacional encaminha a contratação do zagueiro Lyncon, do Vasco"
+   (sem clube de destino) Lance!: "Botafogo assina contrato com joia uruguaia do Danubio"
 
-Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (2), canalflunews.com.br (2), bolanarede.pt (1), tribunaonline.com.br (1), soufortaleza.com (1), portalvoce.com (1), gazetaweb.com (1), instagram.com (1), deolhonacidade.net (1), diariodopoder.com.br (1), tribunadejundiai.com.br (1), omirante.pt (1), spfc.net (1), jornalopiniao.net (1), esporte.ig.com.br (1), mundoba.com.br (1), spacemoney.com.br (1), opopular.com.br (1), netflu.com.br (1), nossopalmeiras.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (4), spacemoney.com.br (2), galaticosonline.com (1), tvfoco.uai.com.br (1), pensarpiaui.com (1), jornalopiniao.net (1), tufutbolero.com (1), antenadosnofutebol.com.br (1), portalterradaluz.com.br (1), ofutebolero.com.br (1), soumaispop.com.br (1), fatoamazonico.com.br (1), gcmais.com.br (1), flamengorj.com.br (1), tribunadejundiai.com.br (1), aratuon.com.br (1), gp1.com.br (1), abcdjornal.com.br (1), meusport.com (1), maisregiao.com.br (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 1 aguardando.
