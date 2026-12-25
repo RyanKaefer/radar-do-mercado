@@ -1,5 +1,5 @@
 {
- "now": 1798203918923,
+ "now": 1798207536513,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4890,6 +4890,13 @@
      "st": 1,
      "t": "Vitória negocia a contratação de Gustavo Scarpa, do Atlético-MG.",
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN1NXU21ZRUFPTWN2QXdoOExTX3hEamtaclpNTmRUbDdiRDRBMzJ1UTY1M0tFZHdnNl9ZMzUwSTlTWHpHNURZcXIwUHpQYTBZcFkwZURybzZFUVNzUVFDdmh5Y0pNbnNQaThVdjlpSlJMWkhtVGkxZFJ3Q3cyOEI4TGYwSFFudm1hTnJQR1hobm0zZHY4LWtEdE5sRkRtUEFwYWNUekdRVHpUQ0E?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798206401000,
+     "st": 0,
+     "t": "Vitória tem interesse em Gustavo Scarpa, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjZrSFVsdWRUQ3kxdXVTOXo4MFFXTUN0ZG5DLWZqUnh5NS15TWZEWEttS3dfRUltRTZGZGo0NmV1enRrSTdMaVdBc0VBTVQ5UnEzUEhRZS1TUEFpVnhJZndDQlpCWlg4eFZ5aG9yeFR5NV9hX296emVqYnFqY0p4dE9jYkU5Y3ZWejdzTlBwSm1nRXE3Rjg1UG1vWlp5UHI1TUhoQnd6c09TYi0xRTl3Y0lDcmplTWtjZ21YOXVldEJKQQ?oc=5"
     }
    ]
   }
@@ -4930,6 +4937,12 @@
    "h": "ge.globo.com",
    "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/21/longe-de-kaio-cesar-vasco-mira-matheus-goncalves-ex-flamengo-para-refo",
    "p": "Kaio César"
+  },
+  "mpe>for": {
+   "d": 1798163340000,
+   "h": "opovo.com.br",
+   "u": "https://www.opovo.com.br/esportes/futebol/times/fortaleza/2026/12/25/matheus-pereira-volta-de-emprestimo-e-permanece-no-fortaleza-para-2027.html",
+   "p": "Matheus Pereira"
   }
  },
  "fotos": {
