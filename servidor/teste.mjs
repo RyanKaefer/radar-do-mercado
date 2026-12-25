@@ -7,7 +7,7 @@ import http from 'node:http';
 import {SignJWT} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarRadar, espera} from './radar.mjs';
-import {criarApp, criarOnline, diaBR, doProgresso, senhaOk, normNome} from './app.mjs';
+import {criarApp, diaBR, doProgresso, senhaOk, normNome} from './app.mjs';
 import {torcedorOfensivo} from './nomes.mjs';
 import {CARTAS, jogar, nota, novaPartida} from './diretor.mjs';
 import {ARQUIVO, emTexto, lerCartas} from './gerar-cartas.mjs';
@@ -507,23 +507,6 @@ test('nome ofensivo não entra no ranking, e nome normal passa', async () => {
   GOOGLE['tok-feio'] = {sub: 'g-feio', email: 'feio2@gmail.com', email_verified: true, given_name: 'Caralho'};
   const g = await api('POST', '/google', {credencial: 'tok-feio'});
   assert.equal(g.status, 200); assert.match(g.d.usuario.nome, /^Torcedor/);
-});
-
-test('pessoas online: conta cada aba uma vez e esquece quem saiu', async () => {
-  const o = criarOnline({validade: 100, maximo: 3});
-  o.avisar('a', 0); o.avisar('b', 50); o.avisar('a', 60);
-  assert.equal(o.total(60), 2);
-  assert.equal(o.total(155), 1, 'b parou de avisar');
-  assert.equal(o.total(160), 0);
-  for (const x of ['a', 'b', 'c', 'd']) o.avisar(x, 200);
-  assert.equal(o.total(200), 3, 'tem um máximo');
-
-  const id = n => String(n).padStart(16, 'x');
-  assert.equal((await api('POST', '/online', {id: id(1)})).d.n, 1);
-  assert.equal((await api('POST', '/online', {id: id(1)})).d.n, 1);
-  assert.equal((await api('POST', '/online', {id: id(2)})).d.n, 2);
-  assert.equal((await api('POST', '/online', {})).status, 400);
-  assert.equal((await api('POST', '/online', {id: '<b>'})).status, 400);
 });
 
 test('confirmar o e-mail com código', async () => {

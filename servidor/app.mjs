@@ -101,19 +101,6 @@ export function criarLimites() {
 }
 const MIN = 60_000, HORA = 3_600_000, DIA = 86_400_000;
 
-// ---------- Pessoas online ----------
-
-// Só na memória: cada aba aberta avisa de tempos em tempos com um número sorteado. Quem para de avisar sai da conta.
-export function criarOnline({validade = 100_000, maximo = 50_000} = {}) {
-  const m = new Map(); // do aviso mais antigo para o mais novo
-  const limpar = agora => { for (const [id, em] of m) { if (agora - em < validade) break; m.delete(id); } };
-  return {
-    tem: (id, agora = Date.now()) => { limpar(agora); return m.has(id); },
-    avisar(id, agora = Date.now()) { limpar(agora); if (m.delete(id) || m.size < maximo) m.set(id, agora); },
-    total(agora = Date.now()) { limpar(agora); return m.size; }
-  };
-}
-
 // ---------- HTTP ----------
 
 class Erro extends Error {
@@ -178,8 +165,6 @@ export function criarApp(o) {
   const custo = producao ? 10 : 4; // bcrypt mais leve só fora do ar, para os testes andarem rápido
   const HASH_FALSO = bcrypt.hashSync('nada-a-ver!', custo); // iguala o tempo de resposta quando o e-mail não existe
   const senhas = criarSenhas({custo});
-  const online = criarOnline();
-  const limiteOnline = o.limiteOnline ?? 300; // abas novas por conexão, por hora
   const limiteGeral = o.limiteGeral ?? 600; // pedidos por conexão, por minuto (operadora de celular junta muita gente num IP só)
 
   // sid identifica a sessão deste aparelho: continua o mesmo quando o token é renovado, e "Sair" cancela por ele.
@@ -281,16 +266,6 @@ export function criarApp(o) {
         // Se falhar no meio, a conexão cai: quem busca vê o erro em vez de guardar uma cópia pela metade.
         try { await escreverCopia(db, res); } catch (e) { console.error('[copia]', e.message); res.destroy(); }
       };
-    },
-
-    // Quantas pessoas estão com o site aberto agora. Não olha a conta nem grava nada no banco.
-    'POST /online': async ({req, corpo}) => {
-      const id = typeof corpo.id === 'string' && /^[a-z0-9]{16,40}$/.test(corpo.id) ? corpo.id : null;
-      if (!id) throw new Erro(400, 'Pedido inválido.');
-      const k = 'onl:' + ipDe(req);
-      if (online.tem(id)) online.avisar(id);
-      else if (!lim.estourou(k, limiteOnline)) { lim.contar(k, HORA); online.avisar(id); } // uma conexão só não enche a contagem
-      return {n: online.total()};
     },
 
     'GET /config': async () => ({google: googleClientId || null, email: !!enviarEmail}),
