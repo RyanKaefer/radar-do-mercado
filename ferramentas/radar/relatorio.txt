@@ -1,20 +1,17 @@
-Rodada de 25/12/2026, 11:05:36
+Rodada de 25/12/2026, 12:05:19
 
-Coleta: 61 de 61 feeds responderam, 2253 itens.
+Coleta: 61 de 61 feeds responderam, 2212 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 12 manchetes de mercado em fonte confiável. Fora: 708 antigas, 1481 já vistas, 29 de fonte não confiável, 12 sem relação com negociação.
-✗ SAI DO SITE  Matheus Pereira → Fortaleza: desmentido/recuo em O Povo. "Matheus Pereira volta de empréstimo e permanece no Fortaleza para 2027"
-+ ATUALIZA  Gustavo Scarpa → Vitória [sondagem] Bolavip: "Vitória analisa contratação de Scarpa e também negocia com Zapiola"
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 710 antigas, 1453 já vistas, 30 de fonte não confiável, 7 sem relação com negociação.
+… AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Reforço do Grêmio pede desculpas após publicar ensaio de Natal vestindo vermelho"
+4 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Correio Braziliense: "Mercado da Bola: São Paulo avança e está pronto para tirar jogador do Bahia em 2027"
-   (não identifiquei o jogador) Mais Goiás: "Vila Nova supera concorrência de gigantes e acerta com lateral que foi artilheiro do Fortaleza"
-   (assunto de técnico, dirigente ou fora de campo) Placar: "Grêmio acerta a contratação de atacante formado na base"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR consulta Medina por empréstimo; cláusula pode destravar saída"
-   (não identifiquei o jogador) Mais Goiás: "‘Anuncia um goleiro, pelo amor de Deus’, pedem torcedores em post de Natal do Goiás"
+   (não identifiquei o jogador) UmDois Esportes: "Grêmio acerta com artilheiro que esteve no radar de Athletico e Coritiba"
+   (sem clube de origem) Bolavip: "Palmeiras apresenta oferta por Ibrahima Dione, alvo do Barcelona"
+   (não identifiquei o jogador) Trivela: "Palmeiras desafia Barcelona e faz proposta por promessa africana cobiçada no mercado internacional"
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), abcdoabc.com.br (2), esporte.ig.com.br (1), ocafezinho.com (1), jmonline.com.br (1), tvfoco.uai.com.br (1), soutigrao.com (1), d24am.com (1), gp1.com.br (1), bahianoticias.com.br (1), fatopaulista.com.br (1), esportenewsmundo.com.br (1), regiaonoroeste.com (1), onefootball.com (1), horacampinas.com.br (1), br.paipee.com (1), gazetadealagoas.com.br (1), cartacapital.com.br (1), avantemeutricolor.com.br (1), soufortaleza.com (1), nossoflu.com.br (1), revistaoeste.com (1), nacaotricolor.com (1), instagram.com (1), distritodoesporte.com (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), soutimao.com.br (2), portalhortolandia.com.br (2), msn.com (1), timesbrasil.com.br (1), natalemfoco.com.br (1), regiaonoroeste.com (1), m.supervasco.com (1), gremionews.com.br (1), esportenewsmundo.com.br (1), futebolinterior.com.br (1), supervasco.com (1), abcdoabc.com.br (1), boca.com.br (1), bahianoticias.com.br (1), tribunadejundiai.com.br (1), tvfoco.uai.com.br (1), fatopaulista.com.br (1), palmeirasonline.com (1), bnews.com.br (1), osul.com.br (1), portalgoleada.com.br (1), netfla.com.br (1), abcdjornal.com.br (1), deolhonacidade.net (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 1 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
