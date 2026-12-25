@@ -1,10 +1,11 @@
-Rodada de 25/12/2026, 01:05:16
+Rodada de 25/12/2026, 02:05:24
 
-Coleta: 61 de 61 feeds responderam, 2286 itens.
+Coleta: 61 de 61 feeds responderam, 2281 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 699 antigas, 1570 já vistas, 8 de fonte não confiável, 5 sem relação com negociação.
+Filtro: 2 manchetes de mercado em fonte confiável. Fora: 707 antigas, 1561 já vistas, 9 de fonte não confiável, 2 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Nardoni: Grêmio → River Plate: só sougremio.com.br noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): onefootball.com (2), brasileirao.com.br (1), brasilemfolhas.com.br (1), esbrasil.com.br (1), flashscore.com.br (1), noataque.com.br (1), causaoperaria.org.br (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), noataque.com.br (1), onefootball.com (1), abcdoabc.com.br (1), tufutbolero.com (1), itamarajunoticias.com.br (1), m.supervasco.com (1), tvprefeito.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
