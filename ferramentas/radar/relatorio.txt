@@ -1,23 +1,22 @@
-Rodada de 25/12/2026, 16:05:16
+Rodada de 25/12/2026, 17:05:17
 
-Coleta: 61 de 61 feeds responderam, 2230 itens.
+Coleta: 61 de 61 feeds responderam, 2233 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 721 antigas, 1457 já vistas, 20 de fonte não confiável, 14 sem relação com negociação.
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Grêmio contrata João Klauss para reforçar ataque até 2027"
-+ ATUALIZA  João Klauss → Grêmio [acerto] Boa Informação: "Grêmio contrata João Klauss para reforçar ataque até 2027"
+Filtro: 12 manchetes de mercado em fonte confiável. Fora: 718 antigas, 1467 já vistas, 22 de fonte não confiável, 6 sem relação com negociação.
++ ATUALIZA  Danilo → Palmeiras [negociação] Mixvale: "Palmeiras acerta Lucas Barbosa e negocia Danilo com o Botafogo"
++ ATUALIZA  Luiz Araújo → Grêmio [negociação] Placar: "Vídeo: PLACAR Aberto: Grêmio negocia com Flamengo por Luiz Araújo"
++ ATUALIZA  Samuel Xavier → Vitória [acerto] CNN Brasil: "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
-8 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ESPN: "Grêmio acerta a contratação de centroavante que estava na MLS"
-   (sem clube de destino) Correio Braziliense: "Clube da Europa prepara oferta astronômica para levar Kaio Jorge; artilheiro se declara ao Cruzeiro"
-   (assunto de técnico, dirigente ou fora de campo) Arena Rubro-Negra: "Vitória negocia contratação do meia argentino Franco Zapiola para 2027 - Arena Rubro-Negra"
-   (não identifiquei o jogador) Futebol Baiano: "Camisa 10: Vitória negocia contratação de meia argentino do Platense"
-   (não identifiquei o jogador) GZH: "Lateral que despertou interesse do Inter acerta com o Vila Nova"
-   (não identifiquei o jogador) Correio do Povo: "Grêmio encaminha contratação de dois atacantes"
-   (sem clube de origem) Bolavip: "Flamengo negocia com River Plate para manter Sayago em 2027"
-   (não identifiquei o jogador) Jogada10: "Em litígio com o Ceará, Melk fica perto de reforçar o Grêmio em 2027"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Rádio Itatiaia: "Vitória vence concorrência do Botafogo e encaminha contratação de lateral do Fluminense"
+   (sem clube de destino) Bolavip: "Landim quebra silêncio sobre negociação com Gabigol e expõe arrependimento"
+   (não identifiquei o jogador) A Tarde: "Vitória vence concorrência e contrata destaque do Fluminense"
+   (sem clube de origem) GZH: "Inter negocia empréstimo de zagueiro do Vasco"
+   (sem clube de destino) ESPN: "Internacional encaminha a contratação do zagueiro Lyncon, do Vasco"
 
-Fontes fora da lista de confiáveis (ignoradas): 365scores.com (2), jornalmassa.com.br (1), abola.pt (1), esportenewsmundo.com.br (1), ofutebolero.com.br (1), mundoba.com.br (1), msnews.com.br (1), diariodopeixe.com.br (1), thefootball.com.br (1), abcdoabc.com.br (1), portalhortolandia.com.br (1), somosfanaticos.fans (1), portalsaibamais.com.br (1), folhavitoria.com.br (1), instagram.com (1), netflu.com.br (1), netfla.com.br (1), meuvitoria.com.br (1), seucreditodigital.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (2), canalflunews.com.br (2), bolanarede.pt (1), tribunaonline.com.br (1), soufortaleza.com (1), portalvoce.com (1), gazetaweb.com (1), instagram.com (1), deolhonacidade.net (1), diariodopoder.com.br (1), tribunadejundiai.com.br (1), omirante.pt (1), spfc.net (1), jornalopiniao.net (1), esporte.ig.com.br (1), mundoba.com.br (1), spacemoney.com.br (1), opopular.com.br (1), netflu.com.br (1), nossopalmeiras.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
