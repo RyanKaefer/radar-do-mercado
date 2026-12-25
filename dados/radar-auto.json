@@ -1,5 +1,5 @@
 {
- "now": 1798153517699,
+ "now": 1798157137824,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4791,6 +4791,13 @@
      "st": 2,
      "t": "Vila Nova encaminha o acerto com Mailton, do São Paulo. O negócio é por empréstimo.",
      "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/24/sao-paulo-encaminha-emprestimo-do-lateral-direito-mailton-ao-vila-nova.htm"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798156812000,
+     "st": 1,
+     "t": "Vila Nova negocia a contratação de Mailton, do São Paulo. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWpURzZIX3RPRXVoc1ZOSmdlaFE0Q3dsdklHdWpCdERGdTVFLUZSeUZ0WVp3RVZhNUE0UFdaLVFsalBTS3R2UlAxNXM3UU84UGYtLTc2cjdMOU0yU3RISzdDN3BicXlUaHBLOXVwYnp6cW5rTFEtWTV5eldaeXRZbHN3XzNpNHozeXRXZ1FhSWt1ZENGN2trTQ?oc=5"
     }
    ]
   },
@@ -4842,6 +4849,33 @@
      "st": 1,
      "t": "Cruzeiro pede Paulo Henrique, do Vasco, em troca de Fabrício Bruno.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vasco-aumenta-proposta-por-fabricio-bruno-e-esbarra-no-cruzeiro,96d490f72556628583e531aecc23cd547bm4xqcx.html"
+    }
+   ]
+  },
+  {
+   "id": "sca>vit",
+   "k": "sca",
+   "to": "vit",
+   "novo": {
+    "p": "Gustavo Scarpa",
+    "pos": "Meio-campista",
+    "fr": "cam",
+    "to": "vit"
+   },
+   "src": [
+    {
+     "h": "atarde.com.br",
+     "d": 1798144307000,
+     "st": 1,
+     "t": "Vitória negocia a contratação de Gustavo Scarpa, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1JQaFV2U1RkM0h5a0pMUy14V1B6bjRwNHNfNms3dnhyejZ0c1ZEdkhTXzh5LUJjLWNKRlhZTVNTR0NPb01xVmNOdWEwYUIzcmdKRWR1Q2tEYXZKQV9YLWR1NlQ3X3o4R291cWd4MnZaRWVvWkVBd0JoMDIwS0lJLVFnUWFXamQxX1kzZHpLUGgxNl9PUDFHZmlLQThHV3AtVWYzU2JyQVBnREg4anp0c2oyXzgwNE3SAb8BQVVfeXFMTWxNbUdUVXVhMTliUDg5QzIyY3E4cUdFS05YeG5tbXh1Tk5WaDl6bW9HOEcwQjRaRnlfRmJ3OXdfdHBqZjdaa3VVTWRqODRWdGUwNGhBWXdNZVplYm1zei1Dc00zMUhSZHZfR21oTXdpTUQ1T2xZX1dxLURSUUQxQUdzMGJ6TndNbDVYTFZFLXE3ZDM0RHRGUTNsQUNPem9QVFZhZ1FZcUxRd1dEU0g1QUhnRkpTOF9GMUVXYm5feFk?oc=5"
+    },
+    {
+     "h": "futebolbaiano.com.br",
+     "d": 1798153200000,
+     "st": 1,
+     "t": "Vitória negocia a contratação de Gustavo Scarpa, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN1NXU21ZRUFPTWN2QXdoOExTX3hEamtaclpNTmRUbDdiRDRBMzJ1UTY1M0tFZHdnNl9ZMzUwSTlTWHpHNURZcXIwUHpQYTBZcFkwZURybzZFUVNzUVFDdmh5Y0pNbnNQaThVdjlpSlJMWkhtVGkxZFJ3Q3cyOEI4TGYwSFFudm1hTnJQR1hobm0zZHY4LWtEdE5sRkRtUEFwYWNUekdRVHpUQ0E?oc=5"
     }
    ]
   }
@@ -5314,6 +5348,11 @@
    "Reprodução",
    "ge",
    "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/02/paulo-henrique-do-vasco-entra-no-top-10-mundial-dos-laterais-mais-rapidos-em-estudo.ghtml"
+  ],
+  "sca": [
+   "Reprodução",
+   "A Tarde",
+   "https://atarde.com.br/esportes/ecvitoria/vitoria-negocia-com-gustavo-scarpa-eleito-craque-da-serie-a-em-2022-1413780"
   ]
  }
 }
