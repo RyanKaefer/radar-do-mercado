@@ -1,17 +1,22 @@
-Rodada de 25/12/2026, 09:05:13
+Rodada de 25/12/2026, 10:05:18
 
-Coleta: 61 de 61 feeds responderam, 2253 itens.
+Coleta: 61 de 61 feeds responderam, 2260 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 6 manchetes de mercado em fonte confiável. Fora: 711 antigas, 1504 já vistas, 21 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 11 manchetes de mercado em fonte confiável. Fora: 724 antigas, 1487 já vistas, 19 de fonte não confiável, 14 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) NSC Total: "Palmeiras acerta retorno ao Brasil de ex-Cruzeiro e corre para fechar com atacante do Grêmio"
-   (sem clube de origem) Mais Goiás: "Vila Nova acerta empréstimo de Maílton, um dos laterais mais cobiçados do futebol brasileiro"
-   (não identifiquei o jogador) Mais Goiás: "Vila Nova supera concorrência de gigantes e acerta com lateral que foi artilheiro do Fortaleza"
-   (sem clube de destino) Mais Goiás: "Goiás negocia contratação de goleiro do Atlético para repor a saída de Tadeu"
+9 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Trivela: "Vasco mira salto de qualidade em 2027 em novo e ambicioso projeto"
+   (sem clube de destino) Mais Goiás: "Após saída de Tadeu, Goiás tenta contratação de goleiro que está no rival Atlético"
+   (não identifiquei o jogador) Mais Goiás: "Vila Nova acerta contratação de volante titular do Atlético em 2026"
+   (sem clube de destino) Terra: "Corinthians recebe sondagem de clube turco por Gui Negão"
+   (não identifiquei o jogador) Gazeta Esportiva: "Corinthians tenta voltar a vencer diante do Ceará"
+   (sem clube de destino) ge: "Ecus acerta a contratação do zagueiro Maykon Ramos, ex-Paulista, para a Série A4 de 2027"
+   (assunto de técnico, dirigente ou fora de campo) Lance!: "Ex-dirigente do Palmeiras é anunciado em outro clube brasileiro"
+   (sem clube de origem) Correio Braziliense: "Flamengo negocia com River Plate sobre permanência de Juan Sayago até 2027"
+   (assunto de técnico, dirigente ou fora de campo) Placar: "Grêmio acerta a contratação de atacante formado na base"
 
-Fontes fora da lista de confiáveis (ignoradas): bnews.com.br (3), noticiasaominuto.com.br (2), abcdoabc.com.br (2), esporte.ig.com.br (2), bra1.com.br (2), mthoje.com.br (2), costanorte.com.br (1), alojuca.com.br (1), msn.com (1), pensarpiaui.com (1), fatopaulista.com.br (1), agoralitoral.com.br (1), 4oito.com.br (1), abola.pt (1)
+Fontes fora da lista de confiáveis (ignoradas): bnews.com.br (3), msn.com (2), abcdjornal.com.br (2), jornalopiniao.net (2), esporte.ig.com.br (1), brasileirao.com.br (1), fatoamazonico.com.br (1), timesbrasil.com.br (1), centraldatoca.com.br (1), sapo.pt (1), alojuca.com.br (1), tmc.com.br (1), d24am.com (1), abcdoabc.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
