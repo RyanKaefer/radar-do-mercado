@@ -37,7 +37,7 @@ const poe = d => { S = d.album; VOTOS = d.votos; DONO = d.dono; return d; }, meu
   if (d.trocas?.length) { if (d.trocas.some(q => !F[q.veio] || !F[q.deu])) await catalogo(true); const [q] = d.trocas; aviso(d.trocas.length > 1 ? `${Ext(d.trocas.length)} trocas suas foram fechadas. As figurinhas estão esperando no álbum.` : `Trocaram com você: chegou ${nome(F[q.veio])} no lugar da sua repetida.`); } };
 const manda = async (o, corpo) => poe(await api('POST', '/figurinhas/' + o, corpo || {}));
 // Avisa o erro e, se a sessão caiu, volta para a tela de entrada
-const erro = e => { aviso(e.message); if (e.status === 401) { S = null; desenha(); } };
+const erro = e => { aviso(e.message); if (e.confirmar) { const a = document.createElement('a'); a.href = '../#conta'; a.textContent = 'Confirmar agora'; $('#aviso').append(' ', a); clearTimeout(avT); avT = setTimeout(() => $('#aviso').classList.remove('on'), 9000); } if (e.status === 401) { S = null; desenha(); } };
 const ehLance = f => !f.clube && RD[f.r]?.vencedora === f.id, tem = f => S?.f[f.id], nome = f => f.clube ? T[f.clube][0] : f.tt, qt = v => VER.reduce((s, k) => s + v.v[k], 0), mel = v => VER.findLast(k => v.v[k]), nVer = l => l.reduce((s, f) => s + (tem(f) ? VER.filter(k => tem(f).v[k]).length : 0), 0);
 const espera = f => tem(f) && tem(f).s !== mel(tem(f)), pend = (l = TODAS) => l.filter(espera), col = l => l.filter(f => tem(f)?.s).length;
 const reps = () => TODAS.flatMap(f => tem(f) ? VER.filter(k => tem(f).v[k] > 1).map(k => ({ f, k, n: tem(f).v[k] - 1 })) : []), nRep = () => reps().reduce((s, r) => s + r.n, 0);

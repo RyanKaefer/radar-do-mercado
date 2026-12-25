@@ -17,3 +17,4 @@ grep -q '"\.\./figurinhas/clubes\.js"' _site/socio/index.html
 cp ferramentas/cloudflare/_headers _site/ # só o Cloudflare usa
 node ferramentas/teste-seguranca.mjs
 node ferramentas/csp.mjs _site
+node ferramentas/paginas.mjs _site # páginas de negociação e de clube, mapa do site e 404

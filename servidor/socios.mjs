@@ -9,6 +9,7 @@
 import {randomBytes} from 'node:crypto';
 import {CLUBES} from './figurinhas.mjs';
 import {PIX_MIN, numeroOk} from './mercadopago.mjs';
+import {ofensivo} from './nomes.mjs';
 
 export const FILAS = 10, COLUNAS = 30, POR_SETOR = FILAS * COLUNAS;
 export const PRECOS = {temporada: 7990, mes: 990};           // centavos
@@ -30,16 +31,12 @@ export function validade(pagos) {
   return v;
 }
 
-// Palavrões e ofensas mais comuns: `dentro` vale em qualquer parte do nome; `inteiras`, só como palavra sozinha,
-// porque aparecem dentro de nomes normais. O que escapar o dono troca (POST /socio/dono).
-const FEIAS = {dentro: 'caralh buceta bucet porra foder fodas fodid putinh piroca pirok xoxota arrombad merda viado viadinh boiola bixona traveco macaco macaca crioul hitler nazis estupr pedofil punhet boquete cuzao cuzinh vagabund bosta'.split(' '), inteiras: 'cu puta putas puto pau rola gozo gozei bicha nazi'.split(' ')};
+// Palavrões ficam de fora (nomes.mjs). O que escapar o dono troca (POST /socio/dono).
 export function nomeCamisa(n) {
   if (typeof n !== 'string' || n.length > 60) return null;
   n = n.normalize('NFC').trim().replace(/\s+/g, ' ');
   if (!/^[\p{Script=Latin}\d](?:[\p{Script=Latin}\d .'-]{0,12}[\p{Script=Latin}\d.])$/u.test(n) || !/\p{L}/u.test(n)) return null;
-  const s = n.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[013457]/g, d => ({0: 'o', 1: 'i', 3: 'e', 4: 'a', 5: 's', 7: 't'})[d]);
-  const junto = s.replace(/[^a-z]/g, '');
-  return FEIAS.dentro.some(p => junto.includes(p)) || s.split(/[^a-z]+/).some(p => FEIAS.inteiras.includes(p)) || FEIAS.inteiras.includes(junto) ? null : n;
+  return ofensivo(n) ? null : n;
 }
 
 /**

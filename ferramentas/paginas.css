@@ -1,0 +1,61 @@
+/* Páginas de negociação e de clube (ferramentas/paginas.mjs). Mesmas cores e letras do site. */
+:root{color-scheme:dark;--bg:#0d0d0f;--card:#141417;--ink:#f2f2f2;--mut:#a1a1a8;--line:#2a2a2f;--red:#d4143a;--rink:#eb7f94;--tit:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Sofia Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+img{display:block;max-width:100%}
+h1,h2{font-family:var(--tit);font-weight:900;line-height:1;text-transform:uppercase;text-wrap:balance}
+h1{margin:0;font-size:clamp(38px,7vw,60px)}
+h2{margin:44px 0 14px;font-size:30px}
+h2 small{color:var(--mut);font-size:20px}
+main,.topo>div,footer{width:min(100%,960px);margin:0 auto;padding-inline:max(4vw,16px)}
+main{padding-block:30px 56px}
+.topo{border-bottom:1px solid var(--line);background:#050506}
+.topo>div{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
+.logo img{height:30px;width:auto}
+.topo nav{display:flex;gap:18px}
+.topo nav a,.bt{font:800 17px var(--tit);text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.onde{margin:0 0 12px;color:var(--mut);font-size:15px}
+.lede{max-width:62ch;margin:12px 0 26px;color:var(--mut)}
+.ficha{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px;align-items:start}
+.ficha.so{grid-template-columns:minmax(0,1fr)}
+figure{margin:0}
+figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+figcaption{margin-top:8px;color:var(--mut);font-size:13px}
+.rota{display:flex;align-items:center;gap:18px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.rota span{flex:1;display:grid;justify-items:center;gap:4px;text-align:center}
+.rota img{object-fit:contain}
+.rota i{font-size:30px;font-style:normal;color:var(--mut)}
+.rota small{color:var(--mut);font-size:14px}
+.t0{--t:#ff5c7a}.t1{--t:#f2a900}.t2{--t:#6ea0ff}.t3{--t:#3ecf7a}
+.nota{display:flex;align-items:center;gap:14px;margin:20px 0}
+.nota b{font:900 60px/1 var(--tit);color:var(--t)}
+.nota span{font-weight:700;color:var(--t)}
+.nota small{display:block;color:var(--mut);font-weight:400}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin:0 0 22px}
+dt{color:var(--mut)}
+dd{margin:0}
+.bts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.bt{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid var(--ink);border-radius:8px}
+.bt.pri{background:var(--red);border-color:var(--red);color:#fff}
+.tempo,.lista,.clubes{margin:0;padding:0;list-style:none}
+.tempo li{padding:14px 0;border-top:1px solid var(--line)}
+.tempo p{margin:6px 0}
+.tempo a{color:var(--rink)}
+.tempo time{color:var(--mut)}
+.est{padding:2px 8px;border-left:4px solid var(--c);background:var(--card);font-weight:700;font-size:15px}
+.lista a{display:flex;align-items:center;gap:14px;padding:12px 4px;border-top:1px solid var(--line);text-decoration:none}
+.lista a:hover,.clubes a:hover{background:var(--card)}
+.par{display:flex;gap:6px;flex:none}
+.par img,.clubes img,.clube img{object-fit:contain}
+.tx{flex:1}
+.tx small,.nt small{display:block;color:var(--mut);font-size:14px;font-weight:400}
+.nt{flex:none;text-align:right;font:800 22px/1.1 var(--tit);color:var(--t)}
+.nt small{font-family:"Sofia Sans",system-ui,sans-serif}
+.clubes{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.clubes a{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid var(--line);border-radius:10px;text-decoration:none}
+.clube{display:flex;align-items:center;gap:20px}
+footer{padding-block:28px 44px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
+footer a{margin-right:16px}
+@media(max-width:640px){.ficha{grid-template-columns:minmax(0,1fr)}figure img{max-height:420px;object-position:top}.topo nav{gap:14px}.clube{gap:14px}.clube img{width:60px;height:60px}.rota{padding:18px 12px;gap:8px}}

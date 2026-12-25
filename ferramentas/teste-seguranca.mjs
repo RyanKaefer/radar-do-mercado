@@ -6,6 +6,7 @@ import {createHash} from 'node:crypto';
 import {lerFeed, linkSeguro} from './radar/rss.mjs';
 import {lerSite} from './radar/site.mjs';
 import {PAGINAS, comTrava} from './csp.mjs';
+import {paginas} from './paginas.mjs';
 
 const mau = 'https://ge.globo.com/m?" onmouseover="alert(1)';
 // 1. O coletor limpa o link que vem no feed.
@@ -36,4 +37,18 @@ for (const f of PAGINAS) {
   }
   assert.ok(!/<[a-z][^>]*\son[a-z]+=/i.test(html.replace(/<script[\s\S]*?<\/script>/gi, '')), f + ': evento escrito no HTML não roda com a trava');
 }
+// 5. Páginas de negociação e de clube: uma por negociação, com endereço fixo, sem código, e o que vem de fora entra como texto.
+const P = paginas(auto), nomes = Object.keys(P), negs = nomes.filter(f => /^negociacao\/.+\//.test(f));
+assert.equal(negs.length, real.R.length); assert.equal(nomes.filter(f => f.startsWith('clube/')).length, 20);
+for (const f of nomes.filter(f => f.endsWith('.html'))) {
+  assert.ok(!/<script|<[^>]*\son[a-z]+=|javascript:/i.test(P[f]) && !/\b(undefined|NaN)\b/.test(P[f]), f);
+  for (const [, u] of P[f].matchAll(/href="\/((?:negociacao|clube)\/[^"]*)"/g)) assert.ok(P[u + 'index.html'], f + ' aponta para uma página que não existe: ' + u);
+}
+const ruim = paginas({now: agora, fontes: {}, fora: {}, fotos: {zzz: ['"><script>', 'x', 'javascript:alert(1)']}, neg: [{id: 'zzz>vas', k: 'zzz', to: 'vas', novo: alvo, src: [{h: 'ge.globo.com', d: agora, st: 1, t: '<b>oi</b> "x" & y', u: mau}]}]});
+assert.ok(!/<script|<b>oi|<img src=x|"\s+on[a-z]+=/i.test(Object.values(ruim).join('')));
+// o endereço não depende da posição: tirar uma negociação não muda o link das outras
+const menos = lerSite({...auto, neg: auto.neg.slice(1)}).R, ids = new Map(real.R.map(r => [r.k + '>' + r.to, r.id]));
+assert.ok(menos.every(r => ids.get(r.k + '>' + r.to) === r.id)); assert.equal(new Set(ids.values()).size, real.R.length);
+// sem acerto, nenhuma negociação aparece como quente
+assert.ok(real.R.every(r => r.st >= 2 || r.cf < 75));
 console.log('Segurança das páginas: tudo certo.');

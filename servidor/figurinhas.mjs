@@ -291,7 +291,7 @@ export function criarFigurinhas({db, autenticar, Erro, lim, diaBR, donoEmail, pa
     for (const id of ids) await t.query('UPDATE fig_album SET dados = $2, versao = versao + 1, mudou_em = now() WHERE usuario_id = $1', [id, JSON.stringify(A[id])]);
     return out;
   }); } finally { feira = null; } };
-  const confirmado = u => { if (u.email_verificado !== true) throw new Erro(403, 'Confirme o seu e-mail para trocar com outros torcedores.'); };
+  const confirmado = u => { if (u.email_verificado !== true) throw new Erro(403, 'Confirme o seu e-mail na página da conta para trocar com outros torcedores.', {confirmar: true}); };
   // Os anúncios mudam pouco: ficam 10 segundos na memória. Na hora de fechar, tudo é conferido de novo no banco.
   async function anuncios() {
     if (!feira || agora() - feira.em > 10_000 || agora() < feira.em) {

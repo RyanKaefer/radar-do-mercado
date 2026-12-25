@@ -5,5 +5,5 @@
   "name": "radar-do-brasileirao",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
-  "assets": {"directory": "../../_site"}
+  "assets": {"directory": "../../_site", "not_found_handling": "404-page"}
 }

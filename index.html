@@ -3,7 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Radar do Brasileirão</title>
+<title>Radar do Brasileirão: mercado da bola da Série A 2027</title>
+<meta name="description" content="Contratações e saídas dos 20 clubes da Série A 2027, do boato ao anúncio, com as fontes e uma nota de confiança em cada negociação.">
+<link rel="canonical" href="https://radardobrasileirao.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Radar do Brasileirão">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Radar do Brasileirão: mercado da bola da Série A 2027">
+<meta property="og:description" content="Contratações e saídas dos 20 clubes da Série A 2027, do boato ao anúncio, com as fontes e uma nota de confiança em cada negociação.">
+<meta property="og:url" content="https://radardobrasileirao.com.br/">
+<meta property="og:image" content="https://radardobrasileirao.com.br/marca/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="marca/png/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="marca/png/icone-180.png">
@@ -394,6 +406,9 @@ button{font:inherit;color:inherit}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:16px;padding-bottom:48px}
 .empty{grid-column:1/-1;padding:40px 20px;border:2px dashed var(--line);border-radius:14px;color:var(--mut);text-align:center}
 .empty p{margin:0 0 14px}
+.cmp{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:20px}
+.cmpm{color:var(--mut);font-size:15px}
+.cmpm input{width:min(100%,380px);min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);color:var(--ink);font:inherit}
 .dh{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:20px;padding-block:24px 8px}
 .xf{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:28px 18px;border:1px solid var(--line);border-radius:14px;background:radial-gradient(90% 120% at 50% 40%,#1e1e24 0%,#0a0a0c 100%);color:#fff;overflow:hidden}
 .xf .pitch{position:absolute;inset:0;width:100%;height:100%}
@@ -486,6 +501,11 @@ button{font:inherit;color:inherit}
 .foot a{display:block;padding:3px 0;color:#ffffffbf;text-decoration:none}
 .foot a:hover{color:#fff}
 .foot p{margin:10px 0 0;max-width:46ch}
+.onl{position:fixed;left:14px;bottom:14px;z-index:20;display:flex;align-items:center;gap:7px;padding:5px 11px 5px 9px;border:1px solid var(--line);border-radius:999px;background:#141417e6;color:var(--mut);font-size:13px;line-height:1.3;pointer-events:none}
+.onl[hidden]{display:none}
+.onl b{color:var(--ink);font-variant-numeric:tabular-nums}
+.onl i{width:7px;height:7px;border-radius:50%;background:#35c46a}
+@media(max-width:900px){.onl{left:10px;bottom:calc(68px + env(safe-area-inset-bottom));font-size:12px;padding:4px 9px 4px 8px}}
 .ov{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:#000000c0}
 .ov[hidden]{display:none}
 .dlg{width:100%;max-width:760px;max-height:88vh;overflow:auto;padding:26px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink)}
@@ -1257,10 +1277,11 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
 <footer class="foot">
   <div class="wrap">
     <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p></div>
-    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="figurinhas/">Figurinhas</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="figurinhas/">Figurinhas</a><a href="negociacao/">Lista de negociações</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a></div>
     <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
   </div>
 </footer>
+<div class="onl" id="onl" hidden><i aria-hidden="true"></i><span><b></b> online agora</span></div>
 <nav class="tabbar" aria-label="Principal">
   <a href="#inicio" data-v="inicio"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Início</a>
   <a href="#mercado" data-v="mercado"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg>Mercado</a>
@@ -1379,7 +1400,15 @@ return L}
 // Cópia das negociações escritas à mão, antes da junta: a base para refazer a conta quando chegam dados novos
 const RB=R.map(r=>({...r,src:r.src.map(x=>x.slice())}));
 montar(R,limpar(window.RADAR_AUTO),NOW);
-R.forEach((r,i)=>{r.id=i;r.fn=new Set(r.src.map(s=>s.j)).size;r.rel=Math.max(...r.src.map(s=>J[s.j].w));r.bk=r.st===3?null:{f:r.rel,e:[8,18,30][r.st],c:(r.fn-1)*7};r.cf=r.st===3?100:Math.max(5,Math.min(95,r.bk.f+r.bk.e+r.bk.c)-r.fr0);r.tp=r.st===3?3:r.cf>=75?0:r.cf>=50?1:2});
+// Endereço de cada negociação: jogador e destino. Não muda quando outras entram ou saem, então o link compartilhado
+// abre sempre a mesma. Também é o nome da página que vai para o Google e para o WhatsApp (ferramentas/paginas.mjs).
+const slug=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+const idDe=r=>slug(r.p)+'-'+slug(CM[r.to]?CM[r.to].n:r.to);
+// Até onde a nota chega em cada estágio. Dez portais repetindo "negocia" não viram acerto: sem acerto, ninguém é quente.
+const TETO=[60,74,95];
+const hl=r=>{const t=cl(r.to).n;return[`${t} sonda ${r.p}`,`${t} negocia ${r.p}`,`${r.p} encaminha acerto com o ${t}`,`${r.p} assina com o ${t}`][r.st]};
+const IDS=new Set();
+R.forEach(r=>{r.id=idDe(r);if(IDS.has(r.id))r.id+='-'+slug(r.k);IDS.add(r.id);r.fn=new Set(r.src.map(s=>s.j)).size;r.rel=Math.max(...r.src.map(s=>J[s.j].w));r.bk=r.st===3?null:{f:r.rel,e:[8,18,30][r.st],c:(r.fn-1)*7};r.sm=r.bk?r.bk.f+r.bk.e+r.bk.c:100;r.tt=r.bk?Math.max(0,r.sm-TETO[r.st]):0;r.cf=r.st===3?100:Math.max(5,r.sm-r.tt-r.fr0);r.tp=r.st===3?3:r.cf>=75?0:r.cf>=50?1:2});
 const base=C.map(c=>({id:c.id,j:0,v:0,e:0,d:0,gp:0,gc:0}));
 // Tabela básica oficial do Brasileirão 2027 (CBF, 19/12/2026): uma linha por rodada, "datas|mandante-visitante ..."
 const TABELA=`27 ou 28/01|flu-mir vas-cor pal-for sao-bah nov-cfc cam-juv gre-rbb cap-san vit-cru vno-fla
@@ -1465,7 +1494,6 @@ function crestSvg(c,z){
 }
 function ring(r,z){const R2=z/2-6,L=2*Math.PI*R2,w=z>90?9:6;return `<div class="ring t${r.tp}" style="width:${z}px;height:${z}px"><svg viewBox="0 0 ${z} ${z}" aria-hidden="true"><circle cx="${z/2}" cy="${z/2}" r="${R2}" fill="none" stroke="var(--rt)" stroke-width="${w}"/><circle cx="${z/2}" cy="${z/2}" r="${R2}" fill="none" stroke="var(--c)" stroke-width="${w}" stroke-linecap="round" stroke-dasharray="${(L*r.cf/100).toFixed(1)} ${L.toFixed(1)}" transform="rotate(-90 ${z/2} ${z/2})"/></svg><div><b style="font-size:${Math.round(z*.3)}px">${r.cf}%</b>${z>90?`<span>${TN[r.tp]}</span>`:''}</div></div>`}
 const tag=r=>`<span class="tag t${r.tp}">${TN[r.tp]}</span>`;
-const hl=r=>{const t=cl(r.to).n;return[`${t} sonda ${r.p}`,`${t} negocia ${r.p}`,`${r.p} encaminha acerto com o ${t}`,`${r.p} assina com o ${t}`][r.st]};
 const xfer=(r,z)=>`<span class="xfer">${crest(cl(r.fr),z)}${arrow(16)}${crest(cl(r.to),z)}</span>`;
 const trk=r=>`<div class="trk t${r.tp}"><div class="bars">${ST.map((_,i)=>`<i class="${i<=r.st?'on':''}"></i>`).join('')}</div><div class="lb"><span>Estágio: <b>${ST[r.st]}</b></span><span>${plural(r.fn,'fonte','fontes')}</span></div></div>`;
 const m3card=(r,big)=>{const s=r.src[0],fr=cl(r.fr),to=cl(r.to),o=r.fn-1,d=ago(s.m).slice(3),a=s.t.length<=95&&r.src.find(x=>x.t!==s.t),rota=z=>`<div class="mcr"><span>${crest(fr,z)}<i>${fr.n}</i></span><span>${arrow(14)}${crest(to,z)}${to.n}</span></div>`;return `<a class="g3 t${r.tp}${big?' big on':''}" href="#noticia-${r.id}" aria-label="${r.p}: ${fr.n} para ${to.n}, ${ST[r.st].toLowerCase()}, nota ${r.cf}%"><div class="g3f">${PH[r.k]?`<img src="fotos/${r.k}.jpg" alt="" loading="lazy" title="Foto: ${PH[r.k][0]}">`:crest(to,120)}<span class="g3p">${r.cf}%</span></div><div class="g3b"><h3>${r.p}</h3>${rota(22)}<p class="g3s">${r.st===3?'Assinado':`${TN[r.tp]}, em ${ST[r.st].toLowerCase()}`} <span>· ${d}</span></p></div><div class="g3x"><div class="mct">${tag(r)}<span>${d}</span></div><div class="mcn"><h3>${r.p}</h3><b class="pcf">${r.cf}<i>%</i></b></div><p class="mcs">${r.pos}${ageTxt(r)}${r.v?' · '+r.v:''}</p>${rota(24)}<p class="mcq">${s.t}</p>${a?`<p class="g3a"><b>${J[a.j].n}, ${ago(a.m).slice(3)}:</b> ${a.t}</p>`:''}<div class="mcf"><span class="mst">${ST.map((_,i)=>`<i class="${i<=r.st?'on':''}"></i>`).join('')}<b>${ST[r.st]}</b></span><span>${J[s.j].n}${o?` e mais ${plural(o,'fonte','fontes')}`:''}</span></div></div></a>`};
@@ -1640,7 +1668,7 @@ ${tickHtml(tops)}
 <section class="sec"><div class="wrap">${secH('01','Quem chega e quem sai','Os jogadores das negociações de agora, com a nota de confiança de cada uma.',`<a class="btn blk" href="#mercado">Ver mercado ↗</a>`)}<div class="swr"><h3 class="swh"><i class="dir in">${ICIN}</i>Chegando<span class="swc">${inn.length}</span></h3><a href="#mercado">Ver todos →</a></div><div class="pgrid">${inn.slice(0,4).map(pcard).join('')}</div><div class="swr"><h3 class="swh"><i class="dir out">${ICOUT}</i>Saindo da Série A<span class="swc">${out.length}</span></h3><a href="#mercado">Ver todos →</a></div><div class="pgrid">${out.slice(0,4).map(pcard).join('')}</div></div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">${secH('02','Quentes e mornas','As negociações com mais chance de sair, pela nota de confiança.',`<a class="btn blk" href="#mercado">Ver todas ↗</a>`)}<div class="m3 tres">${m3rows(hot.slice(0,3))}</div></div></section>
 ${jgHome()}
-<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('04','Últimas do mercado','Levantamento de 13/11 a 05/12/2026, com posts do X.',`<a class="ul" href="#mercado">Ver todas ↗</a>`)}<div class="lfc" role="group" aria-label="Filtrar pela temperatura"><button type="button" data-lf="" aria-pressed="true">Todas</button><button type="button" data-lf="0" aria-pressed="false"><i class="hk0"></i>Quentes</button><button type="button" data-lf="1" aria-pressed="false"><i class="hk1"></i>Mornas</button><button type="button" data-lf="3" aria-pressed="false"><i class="hk3"></i>Confirmadas</button></div><div class="la" id="ult">${latest.map(row).join('')}</div></div>
+<section class="sec" style="padding-top:0"><div class="wrap two"><div>${secH('04','Últimas do mercado',`Atualizado em ${calcHora()}.`,`<a class="ul" href="#mercado">Ver todas ↗</a>`)}<div class="lfc" role="group" aria-label="Filtrar pela temperatura"><button type="button" data-lf="" aria-pressed="true">Todas</button><button type="button" data-lf="0" aria-pressed="false"><i class="hk0"></i>Quentes</button><button type="button" data-lf="1" aria-pressed="false"><i class="hk1"></i>Mornas</button><button type="button" data-lf="3" aria-pressed="false"><i class="hk3"></i>Confirmadas</button></div><div class="la" id="ult">${latest.map(row).join('')}</div></div>
 <aside class="side">${fav?(()=>{const ni=fr2.filter(r=>r.to===fav.id).length,no=fr2.filter(r=>r.fr===fav.id).length;return `<div class="ca" style="--hc:${fav.hc};--cr:url(${fav.img})"><div class="top">${crest(fav,62)}<div><h3>${fav.n}</h3><small>Seu time · ${orgTxt(fav)}</small></div></div><div class="cst"><div class="in"><b>${ICIN}${ni}</b><small>Podem chegar</small></div><div class="out"><b>${ICOUT}${no}</b><small>Podem sair</small></div></div>${ni+no?`<div class="split"><i style="flex:${ni}"></i><i style="flex:${no}"></i></div>`:''}<div class="ft"><span>${plural(fr2.length,'negociação','negociações')} no radar</span><a class="ul" href="#clube-${fav.id}">Página do ${fav.n} ↗</a></div></div>`})():`<div class="wd"><h3>Seu time do coração</h3><p class="sub" style="margin-bottom:16px">Escolha o seu time para ver as notícias dele em destaque.</p><button class="btn pri" data-pick>Escolher meu time</button></div>`}
 <div class="wd"><div class="wdh"><h3>Mais movimentados</h3><small>negociações</small></div>${mov.map(({c,n},i)=>`<a class="mvr" href="#clube-${c.id}" style="--bc:${barCor(c)}"><span class="ps">${String(i+1).padStart(2,'0')}</span>${crest(c,30)}<span><b>${c.n}</b><small>${orgTxt(c)}</small></span><span class="n">${n}</span><span class="bar"><i style="width:${mx?n/mx*100:0}%"></i></span></a>`).join('')}<a class="ul lnk" href="#clubes">Todos os clubes ↗</a></div></aside></div></section>`;
 }
@@ -1664,15 +1692,16 @@ function vMercado(){
 <div class="mtools"><input class="fld q" id="q2" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar negociações" value="${S.q.replace(/"/g,'&quot;')}" autocomplete="off"><select class="fld" id="fclub" aria-label="Filtrar por clube"><option value="">Todos os clubes</option>${C.map(c=>`<option value="${c.id}"${S.club===c.id?' selected':''}>${c.n}</option>`).join('')}</select><select class="fld" id="fsort" aria-label="Ordenar"><option value="rec"${S.sort==='rec'?' selected':''}>Mais recentes</option><option value="conf"${S.sort==='conf'?' selected':''}>Maior confiança</option></select></div></div></div>
 <div class="wrap"><div class="mact" id="mact" hidden><span id="cnt" role="status"></span><button data-clear>Limpar filtros</button></div><div id="mg"></div></div>`;
 }
+const SITE='https://radardobrasileirao.com.br/',compUrl=r=>`${SITE}negociacao/${r.id}/`,compTxt=r=>`${hl(r)}. Confiança: ${r.cf}% no Radar do Brasileirão.`;
 function vNoticia(id){
-  const r=R[id];if(!r)return vMercado();
+  const r=R.find(x=>x.id===id);if(!r)return `<div class="wrap"><div class="aviso" role="status"><p><b>Essa negociação não está mais no Radar.</b> Ela esfriou ou foi desmentida. Veja abaixo as que estão em andamento.</p></div></div>`+vMercado();
   const fr=cl(r.fr),to=cl(r.to),dest=CM[r.to]?r.to:r.fr;
   const rel=R.filter(x=>x!==r&&(x.to===dest||x.fr===dest)).slice(0,4);
   const best=J[r.src.find(s=>J[s.j].w===r.rel).j];
-  return `<section class="ph"><div class="wrap" style="padding-bottom:30px"><span class="lbl"><a href="#mercado">Mercado</a> / <a href="#clube-${dest}">${CM[dest].n}</a> / ${r.p}</span><h1>${hl(r)}</h1><p class="lede">${r.pos}${ageTxt(r)}. ${plural(r.fn,'fonte noticiou','fontes noticiaram')} a negociação; a mais recente ${ago(r.m)}.</p></div></section>
+  return `<section class="ph"><div class="wrap" style="padding-bottom:30px"><span class="lbl"><a href="#mercado">Mercado</a> / <a href="#clube-${dest}">${CM[dest].n}</a> / ${r.p}</span><h1>${hl(r)}</h1><p class="lede">${r.pos}${ageTxt(r)}. ${plural(r.fn,'fonte noticiou','fontes noticiaram')} a negociação; a mais recente ${ago(r.m)}.</p><div class="cmp"><button class="btn pri" type="button" data-comp="${r.id}">Compartilhar</button><a class="btn" href="https://wa.me/?text=${encodeURIComponent(compTxt(r)+' '+compUrl(r))}" target="_blank" rel="noopener">WhatsApp</a><span class="cmpm" role="status"></span></div></div></section>
 <div class="wrap"><div class="dh"><div class="xf">${pitch}<div class="sd">${crest(fr,140)}<small>Sai de</small><b>${fr.full||fr.n}</b></div><div class="mid"><span class="tag t${r.tp}" style="color:#fff;padding:5px 10px;background:#0000004d;border:1px solid #ffffff2e">${ST[r.st]}</span>${arrow(40,'#fff')}<strong>${r.v||'Valor não divulgado'}</strong></div><div class="sd">${crest(to,140)}<small>Vai para</small><b>${to.full||to.n}</b></div></div>
-<div class="cc2"><div class="top">${ring(r,128)}<div><h3>${r.st===3?'Negócio confirmado':'Nota de confiança'}</h3><p class="sub">${r.st===3?'Assinatura anunciada; a negociação está encerrada.':`${r.cf} de 100 pontos. Acima de 75 a notícia é quente.`}</p></div></div>
-${r.bk?`<div class="stk" role="img" aria-label="Composição da nota">${[['f','var(--red)'],['e','#f2a900'],['c','#2f6fdf']].map(([k,c])=>`<i style="width:${r.fr0?r.bk[k]*r.cf/(r.bk.f+r.bk.e+r.bk.c):r.bk[k]}%;background:${c}"></i>`).join('')}</div><ul class="leg"><li><i style="background:var(--red)"></i><span>Fonte<small>${best.n} (${best.h}): peso de ${best.role.toLowerCase()}</small></span><b>+${r.bk.f}</b></li><li><i style="background:#f2a900"></i><span>Estágio<small>${ST[r.st]} é o estágio mais avançado nos relatos recentes</small></span><b>+${r.bk.e}</b></li><li><i style="background:#2f6fdf"></i><span>Confirmações<small>${r.fn>1?plural(r.fn-1,'outra fonte independente','outras fontes independentes'):'Nenhuma outra fonte ainda'}</small></span><b>+${r.bk.c}</b></li>${r.fr0?`<li><i style="background:#6b7280"></i><span>Esfriando<small>${r.pd} dias sem notícia nova</small></span><b>−${r.fr0}</b></li>`:''}</ul>`:''}
+<div class="cc2"><div class="top">${ring(r,128)}<div><h3>${r.st===3?'Negócio confirmado':'Nota de confiança'}</h3><p class="sub">${r.st===3?'Assinatura anunciada; a negociação está encerrada.':`${r.cf} de 100 pontos. ${r.st<2?`Só fica quente, a partir de 75, quando há acerto.`:'A partir de 75 a notícia é quente.'}`}</p></div></div>
+${r.bk?`<div class="stk" role="img" aria-label="Composição da nota">${[['f','var(--red)'],['e','#f2a900'],['c','#2f6fdf']].map(([k,c])=>`<i style="width:${r.bk[k]*r.cf/r.sm}%;background:${c}"></i>`).join('')}</div><ul class="leg"><li><i style="background:var(--red)"></i><span>Fonte<small>${best.n} (${best.h}): peso de ${best.role.toLowerCase()}</small></span><b>+${r.bk.f}</b></li><li><i style="background:#f2a900"></i><span>Estágio<small>${ST[r.st]} é o estágio mais avançado nos relatos recentes</small></span><b>+${r.bk.e}</b></li><li><i style="background:#2f6fdf"></i><span>Confirmações<small>${r.fn>1?plural(r.fn-1,'outra fonte independente','outras fontes independentes'):'Nenhuma outra fonte ainda'}</small></span><b>+${r.bk.c}</b></li>${r.tt?`<li><i style="background:#6b7280"></i><span>Limite do estágio<small>${ST[r.st]} vai até ${TETO[r.st]} pontos</small></span><b>−${r.tt}</b></li>`:''}${r.fr0?`<li><i style="background:#6b7280"></i><span>Esfriando<small>${r.pd} dias sem notícia nova</small></span><b>−${r.fr0}</b></li>`:''}</ul>`:''}
 ${trk(r)}</div></div>
 <div class="two sec" style="padding-top:30px"><div>${secH('01','Linha do tempo','Todas as publicações encontradas pela busca, da mais recente à primeira.')}<ol class="tl">${r.src.map(s=>{const j=J[s.j];return `<li style="--c:${SC[s.st]}"><div class="when"><b>${ST[s.st]}</b> · ${ago(s.m)}</div><div class="post"><div class="ph2"><span class="av" style="--avc:${j.c}">${ini(j.n)}</span><span><b>${j.n}</b><small>${j.h} · ${j.net}</small></span><span class="rel">peso ${j.w}</span></div><p>${s.t}</p><a class="orig" href="${s.u}" target="_blank" rel="noopener">Abrir matéria original ↗</a></div></li>`}).join('')}</ol></div>
 <aside class="side"><div class="wd">${PH[r.k]?`<figure class="fphoto"><img src="fotos/${r.k}.jpg" alt="${r.p}"><figcaption>${credit(r.k)}</figcaption></figure>`:''}<h3>Ficha</h3><dl class="facts2"><dt>Jogador</dt><dd>${r.p}</dd><dt>Posição</dt><dd>${r.pos}</dd>${r.age?`<dt>Idade</dt><dd>${r.age} anos</dd>`:''}<dt>Clube atual</dt><dd>${fr.full||fr.n}</dd><dt>Destino</dt><dd>${to.full||to.n}</dd><dt>Valor</dt><dd>${r.v||'Não divulgado'}</dd></dl></div>
@@ -2695,9 +2724,13 @@ document.addEventListener('click',e=>{
   const m=e.target.closest('[data-pjm]');if(m){PJ.modo=m.dataset.pjm;const b=$('#pjb');if(b)b.innerHTML=pjCorpo();return}
   const r=e.target.closest('button.pj-row[data-pjid]');if(r){const id=r.dataset.pjid;PJ.aberto.has(id)?PJ.aberto.delete(id):PJ.aberto.add(id);const d=document.getElementById('pjd-'+id);if(d)d.hidden=!PJ.aberto.has(id);r.setAttribute('aria-expanded',PJ.aberto.has(id))}
 });
+// O nome da aba, do favorito e do histórico acompanha a tela aberta
+const TITS={mercado:'Mercado da Série A 2027',clubes:'Os 20 clubes',tabela:'Classificação 2027',simulador:'Simulador 2027',projecao:'Projeção 2027',jogo:'Chute o Craque',diretor:'Diretor de Futebol',conta:'Sua conta',ranking:'Ranking'};
+const titDe=(h,p)=>{const r=p[0]==='noticia'&&R.find(x=>x.id===h.slice(8)),t=r?hl(r):p[0]==='clube'&&CM[p[1]]?CM[p[1]].n+' no mercado':TITS[h];return t?t+' · Radar do Brasileirão':TIT0};
+const TIT0=document.title;
 function route(){
   const h=location.hash.slice(1),p=h.split('-');let v='inicio',html,club='';
-  if(p[0]==='noticia'){v='mercado';html=vNoticia(+p[1])}
+  if(p[0]==='noticia'){v='mercado';html=vNoticia(h.slice(8))}
   else if(p[0]==='clube'&&CM[p[1]]){v='clubes';club=p[1];html=vClube(p[1],p[2])}
   else if(h==='mercado'){v='mercado';html=vMercado()}
   else if(h==='clubes'){v='clubes';html=vClubes()}
@@ -2711,7 +2744,7 @@ function route(){
   else if(p[0]==='torcedor'&&API){v='jogo';let n=p.slice(1).join('-');try{n=decodeURIComponent(n)}catch(e){}html=vTorcedor(n)}
   else if(p[0]==='redefinir'){v='conta';html=vRedefinir(p[1]||'')}
   else html=vHome();
-  $('#view').innerHTML=html;head(v,club);
+  $('#view').innerHTML=html;head(v,club);document.title=titDe(h,p);
   if(v==='simulador')document.querySelectorAll('.tabbar [data-v=tabela]').forEach(a=>a.setAttribute('aria-current','page'));
   mGrid();drawCalc();drawTable();drawGame();drawDir();heroInit();tickInit();acDepois(h);
 }
@@ -2751,6 +2784,12 @@ document.addEventListener('click',e=>{
   else if('share' in d){const txt=gShare(),cp=$('#gcp');const ok=()=>{if(cp)cp.textContent='Resultado copiado. É só colar no grupo!'};const no=()=>{if(cp)cp.innerHTML='<textarea readonly rows="6" style="width:100%;margin-top:8px;background:var(--surf);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px">'+txt+'</textarea>';const ta=cp.querySelector('textarea');if(ta){ta.focus();ta.select()}};try{navigator.clipboard.writeText(txt).then(ok,no)}catch(err){no()}}
   else if('scroll' in d){const hs=$('#hs');if(hs)hs.scrollBy({left:+d.scroll*hs.clientWidth*.8,behavior:'smooth'})}
 });
+// Compartilhar uma negociação: no celular abre a lista de aplicativos; no computador copia o link
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-comp]'),r=b&&R.find(x=>x.id===b.dataset.comp);if(!r)return;
+  const m=b.parentNode.querySelector('.cmpm'),url=compUrl(r),text=compTxt(r);
+  if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title:hl(r),text,url});return}catch(x){if(x.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(text+' '+url);m.textContent='Link copiado. É só colar.'}
+  catch(x){m.innerHTML=`<input readonly aria-label="Link da negociação" value="${url}">`;m.firstChild.select()}});
 document.addEventListener('input',e=>{
   const t=e.target;
   if(t.matches('.fx input')&&!t.readOnly){t.value=t.value.replace(/\D/g,'').slice(0,2);const k=t.dataset.k;S.ss[k]=S.ss[k]||['',''];S.ss[k][+t.dataset.s]=t.value;if(S.ss[k][0]===''&&S.ss[k][1]==='')delete S.ss[k];save();drawTable();updProg()}
@@ -2823,6 +2862,20 @@ async function acConf(){if(acCfg)return acCfg;try{acCfg=await acApi('GET','/conf
 const acVeio=()=>{try{return Date.now()-Number(sessionStorage.getItem('radar-volta-socio')||0)<36e5}catch(e){return false}};
 function acVolta(){if(!CNT||CNT.c||!acVeio())return false;try{sessionStorage.removeItem('radar-volta-socio')}catch(e){}location.replace('socio/');return true}
 
+// ----- Pessoas online -----
+// O número é o de verdade, contado pelo servidor. Com menos de ONL_MIN pessoas, o contador não aparece.
+var ONL_MIN=10,onlId='';
+try{onlId=sessionStorage.getItem('radar-aba')||''}catch(e){}
+if(!/^[a-z0-9]{16,40}$/.test(onlId)){onlId=[...crypto.getRandomValues(new Uint8Array(12))].map(x=>x.toString(16).padStart(2,'0')).join('');try{sessionStorage.setItem('radar-aba',onlId)}catch(e){}}
+var onlEm=0;
+async function onlAvisar(){
+  if(document.hidden||Date.now()-onlEm<20000)return;onlEm=Date.now();
+  let n=0;
+  try{const r=await fetch(API+'/online',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:onlId})});if(r.ok)n=Number((await r.json()).n)||0}catch(e){}
+  const el=$('#onl');el.hidden=n<ONL_MIN;if(n>=ONL_MIN)el.querySelector('b').textContent=n.toLocaleString('pt-BR');
+}
+onlAvisar();setInterval(onlAvisar,45000);document.addEventListener('visibilitychange',onlAvisar);
+
 // ----- Sincronização -----
 // Cada save() do site marca o progresso como pendente; 1 segundo depois ele vai para a conta.
 function acMarcar(){if(!CNT||!API||CNT.c)return;CNT.p=1;acGuardar();clearTimeout(acT);acT=setTimeout(acEnviar,1000)}
@@ -2891,7 +2944,7 @@ async function bvTocar(nome){
   }catch(e){}
   fundo.forEach(e=>e.inert=false);raiz.classList.remove('lk');
 }
-function acSair(msg){CNT=null;acPend=null;acGuardar();clearTimeout(acT);acHead();if(/^#(conta)$/.test(location.hash))location.hash='inicio';else route();if(msg)acAviso(msg);if(acVeio())acAbrir('entrar')}
+function acSair(msg){CNT=null;acCod=false;acPend=null;acGuardar();clearTimeout(acT);acHead();if(/^#(conta)$/.test(location.hash))location.hash='inicio';else route();if(msg)acAviso(msg);if(acVeio())acAbrir('entrar')}
 
 // ----- Cabeçalho -----
 function acHead(){
@@ -2975,6 +3028,8 @@ document.addEventListener('submit',async e=>{
     else if(k==='criar'){bvSom();bvCarregar();await acEntrou(await acApi('POST','/cadastro',{nome:v.nome,email:v.email,senha:v.senha}))}
     else if(k==='esqueci'){await acApi('POST','/esqueci',{email:v.email});f.innerHTML=`<p class="aok" role="status">Se existir uma conta com <b>${escH(v.email.trim())}</b>, o link chega em alguns minutos. Ele vale por 1 hora. Confira também a caixa de spam.</p>`}
     else if(k==='redefinir')await acEntrou(await acApi('POST','/redefinir',{token:f.dataset.tk,senha:v.senha}),'#conta');
+    else if(k==='pedircodigo'){await acApi('POST','/confirmar/enviar');acCod=true;route();const i=$('#confirmar input');if(i)i.focus()}
+    else if(k==='codigo'){const d=await acApi('POST','/confirmar',{codigo:v.codigo});CNT.u=d.usuario;acCod=false;acGuardar();route();acAviso('E-mail confirmado. O mercado de trocas está liberado.')}
     else if(k==='nome'){const d=await acApi('POST','/nome',{nome:v.nome});CNT.u=d.usuario;acGuardar();acHead();route();acAviso('Nome atualizado.')}
     else if(k==='senha'){const d=await acApi('POST','/senha',{atual:v.atual,nova:v.nova});CNT.t=d.token;CNT.u=d.usuario;acGuardar();route();acAviso('Senha salva. Os outros aparelhos saíram da conta.')}
     else if(k==='excluir'){await acApi('DELETE','/conta',{confirmacao:v.confirmacao});acSair('Conta excluída. O progresso continua só neste aparelho.')}
@@ -2989,6 +3044,7 @@ document.addEventListener('click',e=>{
   const a=t.dataset.ac;
   if(a==='fechar')acFechar();
   else if(a==='entrar'||a==='criar')acAbrir(a);
+  else if(a==='outrocodigo'){acCod=false;route()}
   else if(a==='sair')acApi('POST','/sair').catch(()=>{}),acSair('Você saiu da conta. O progresso continua neste aparelho.');
   else if(a==='usar-conta'&&acPend){const{d,depois}=acPend;delete CNT.c;acGuardar();if(depois)history.replaceState(null,'',depois);acAdotar(d.progresso,d.progressoEm)}
   else if(a==='usar-aparelho'&&acPend){const{d,depois}=acPend;delete CNT.c;acPend=null;acGuardar();acFechar();acHead();acEnviar(true).then(acVolta);acAviso(`Você entrou como ${d.usuario.nome}. O progresso deste aparelho foi salvo na conta.`);if(depois)location.hash=depois.slice(1);else route()}
@@ -2998,6 +3054,10 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lov.hidden&&!(CNT&
 function acAviso(m){let el=$('#atoast');if(!el){el=document.createElement('div');el.id='atoast';el.className='atoast';el.setAttribute('role','status');document.body.appendChild(el)}el.textContent=m;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),4500)}
 
 // ----- Páginas: conta, ranking, perfil público e nova senha -----
+// Conta feita com senha nasce sem o e-mail confirmado. O mercado de trocas do álbum pede a confirmação.
+var acCod=false;
+const acConfirmar=u=>`<div class="acbox" id="confirmar"><h3>Confirme o seu e-mail</h3><p class="note">${acCod?`Mandamos um código de 6 números para <b>${escH(u.email)}</b>. Ele vale por 30 minutos. Confira também a caixa de spam.`:`É preciso para trocar figurinhas com outros torcedores. O código vai para <b>${escH(u.email)}</b>.`}</p>
+<form class="af" data-af="${acCod?'codigo':'pedircodigo'}" novalidate>${acCod?campo('Código','codigo','text','one-time-code','inputmode="numeric" maxlength="7"'):''}<p class="aerr" role="alert" hidden></p><button class="btn pri" type="submit">${acCod?'Confirmar':'Enviar código'}</button>${acCod?'<button class="alink" type="button" data-ac="outrocodigo">Pedir outro código</button>':''}</form></div>`;
 function vConta(){
   if(!CNT)return `<section class="ph"><div class="wrap"><span class="lbl">Conta</span><h1>Sua conta</h1><p class="lede">Entre para salvar seu progresso nos jogos, no simulador e nas escalações, e para aparecer no ranking.</p></div></section>
 <div class="wrap sec"><div class="sbt"><button class="btn pri" data-ac="entrar">Entrar</button><button class="btn" data-ac="criar">Criar conta</button></div></div>`;
@@ -3007,7 +3067,7 @@ function vConta(){
 <div class="kp ack"><div><b>${g.w||0}</b><span>Vitórias no Chute o Craque</span></div><div><b>${g.max||0}</b><span>Maior sequência de dias</span></div><div><b>${D.bn?djFmt(D.bn):'–'}</b><span>Melhor nota no Diretor</span></div><div><b>${D.n||0}</b><span>Janelas no Diretor</span></div></div>
 <div class="sbt"><a class="btn pri" href="#ranking">Ver o ranking</a><a class="btn" href="${acLinkT(u.nome)}">Meu perfil público</a></div>
 <div class="acg">
-<div class="acbox"><h3>Nome no ranking</h3><p class="note">Aparece no ranking e no seu perfil público.</p><form class="af" data-af="nome" novalidate><label class="vh" for="acnome">Nome</label><input id="acnome" name="nome" value="${escH(u.nome)}" minlength="3" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" required><small class="ahint">3 a 20 letras ou números, sem espaços. Pode usar _ e .</small><p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Salvar nome</button></form></div>
+${u.email&&!u.emailVerificado?acConfirmar(u):''}<div class="acbox"><h3>Nome no ranking</h3><p class="note">Aparece no ranking e no seu perfil público.</p><form class="af" data-af="nome" novalidate><label class="vh" for="acnome">Nome</label><input id="acnome" name="nome" value="${escH(u.nome)}" minlength="3" maxlength="20" autocomplete="username" autocapitalize="off" spellcheck="false" required><small class="ahint">3 a 20 letras ou números, sem espaços. Pode usar _ e .</small><p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Salvar nome</button></form></div>
 <div class="acbox"><h3>${u.temSenha?'Trocar a senha':'Criar uma senha'}</h3><p class="note">${u.temSenha?'Ao trocar, os outros aparelhos saem da conta.':'Você entra pelo Google. Com uma senha, dá para entrar também pelo e-mail.'}</p><form class="af" data-af="senha" novalidate><input type="text" name="u" value="${escH(u.email||u.nome)}" autocomplete="username" hidden>${u.temSenha?campo('Senha atual','atual','password','current-password','maxlength="128"'):''}${campo('Senha nova','nova','password','new-password','maxlength="64"')}${pwl('nova')}<p class="aerr" role="alert" hidden></p><button class="btn" type="submit">Salvar senha</button></form></div>
 </div>
 <div class="sbt"><button class="btn ghost" data-ac="sair">Sair da conta</button></div>

@@ -10,7 +10,7 @@ window.CONTA = (() => {
     const r = await fetch(API + caminho, { method: metodo, headers: h, body: corpo ? JSON.stringify(corpo) : undefined, signal: AbortSignal.timeout(20000), ...extra }).catch(() => { throw new Error('Sem conexão com o servidor. Tente de novo.'); });
     const d = await r.json().catch(() => ({})); if (r.ok) return d;
     if (r.status === 401) fora = true;   // a sessão venceu; quem apaga a conta guardada é o site
-    throw Object.assign(new Error(d.erro || 'Erro no servidor. Tente de novo em instantes.'), { status: r.status });
+    throw Object.assign(new Error(d.erro || 'Erro no servidor. Tente de novo em instantes.'), { status: r.status, confirmar: !!d.confirmar });
   }
   return { api, PREVIA, token,
     async entraPrevia(como) { const d = await api('POST', '/previa/entrar', { como }); fora = false; localStorage.setItem(CHAVE, JSON.stringify({ t: d.token })); },

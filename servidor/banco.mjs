@@ -46,7 +46,7 @@ ALTER TABLE usuarios ALTER COLUMN cs_ultimo SET DEFAULT '';
 CREATE TABLE IF NOT EXISTS tokens (
   hash       TEXT PRIMARY KEY,                     -- só o SHA-256 do token; o token mesmo vai no e-mail
   usuario_id INTEGER NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
-  tipo       TEXT NOT NULL,                        -- senha
+  tipo       TEXT NOT NULL,                        -- senha ou email
   expira_em  TIMESTAMPTZ NOT NULL,
   criado_em  TIMESTAMPTZ NOT NULL DEFAULT now()
 );

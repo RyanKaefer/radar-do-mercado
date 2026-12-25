@@ -13,7 +13,7 @@ export function lerSite(auto) {
   const a = html.indexOf('const C=[');
   const b = html.indexOf('\nconst S={');
   if (a < 0 || b < 0) throw new Error('Não achei o bloco de dados no index.html');
-  const codigo = html.slice(a, b) + '\n;({C,CM,EXT,J,PH,R,ESC,EF,NOW,FX})';
+  const codigo = html.slice(a, b) + '\n;({C,CM,EXT,J,PH,R,ESC,EF,NOW,FX,ST,TN,SC,TETO,cl,hl,slug})';
   const ctx = vm.createContext({ window: auto ? { RADAR_AUTO: auto } : {}, Date, Math, Set, Object, JSON });
   const d = vm.runInContext(codigo, ctx, { timeout: 5000 });
   return d;

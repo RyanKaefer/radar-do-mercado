@@ -4,7 +4,7 @@
 // manda no cabeçalho "Authorization: Bearer ...". O token leva versao_sessao: trocar ou redefinir
 // a senha aumenta esse número no banco e todos os outros aparelhos saem da conta.
 
-import {createHash, randomBytes} from 'node:crypto';
+import {createHash, randomBytes, randomInt} from 'node:crypto';
 import bcrypt from 'bcryptjs';
 import {SignJWT, jwtVerify} from 'jose';
 import {criarSenhas, FilaCheia} from './senhas.mjs';
@@ -12,6 +12,7 @@ import {conexao} from './conexao.mjs';
 import {escreverCopia} from './copia.mjs';
 import {criarFigurinhas} from './figurinhas.mjs';
 import {criarSocios} from './socios.mjs';
+import {torcedorOfensivo} from './nomes.mjs';
 import {jogar, negociosOk, novaPartida, resultado} from './diretor.mjs';
 
 // ---------- Regras ----------
@@ -46,6 +47,7 @@ const RESERVADOS = new Set(['admin', 'administrador', 'adm', 'radar', 'radardobr
 const MSG = {
   nome: 'O nome precisa ter de 3 a 20 letras ou números, sem espaços (pode usar _ e . no meio).',
   nomeReservado: 'Esse nome é reservado. Escolha outro.',
+  nomeFeio: 'Esse nome não pode aparecer no ranking. Escolha outro.',
   nomeUsado: 'Esse nome já está em uso. Escolha outro.',
   email: 'Confira o e-mail digitado.',
   emailUsado: 'Já existe uma conta com esse e-mail. Entre nela ou use "Esqueci minha senha".',
@@ -98,6 +100,19 @@ export function criarLimites() {
   };
 }
 const MIN = 60_000, HORA = 3_600_000, DIA = 86_400_000;
+
+// ---------- Pessoas online ----------
+
+// Só na memória: cada aba aberta avisa de tempos em tempos com um número sorteado. Quem para de avisar sai da conta.
+export function criarOnline({validade = 100_000, maximo = 50_000} = {}) {
+  const m = new Map(); // do aviso mais antigo para o mais novo
+  const limpar = agora => { for (const [id, em] of m) { if (agora - em < validade) break; m.delete(id); } };
+  return {
+    tem: (id, agora = Date.now()) => { limpar(agora); return m.has(id); },
+    avisar(id, agora = Date.now()) { limpar(agora); if (m.delete(id) || m.size < maximo) m.set(id, agora); },
+    total(agora = Date.now()) { limpar(agora); return m.size; }
+  };
+}
 
 // ---------- HTTP ----------
 
@@ -156,13 +171,15 @@ const ehDuplicado = e => e && e.code === '23505';
  */
 export function criarApp(o) {
   const {db, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, radar} = o;
-  const limiteCadastro = o.limiteCadastro ?? 5; // contas novas por conexão, por hora
+  const limiteCadastro = o.limiteCadastro ?? 200; // contas novas por conexão, por hora (operadora de celular junta muita gente num IP só)
   const chaveJwt = new TextEncoder().encode(o.segredo);
   const lim = criarLimites();
   const DURACAO = 60 * 86400; // o token vale 60 dias e é renovado a cada uso depois de 7 dias
   const custo = producao ? 10 : 4; // bcrypt mais leve só fora do ar, para os testes andarem rápido
   const HASH_FALSO = bcrypt.hashSync('nada-a-ver!', custo); // iguala o tempo de resposta quando o e-mail não existe
   const senhas = criarSenhas({custo});
+  const online = criarOnline();
+  const limiteOnline = o.limiteOnline ?? 300; // abas novas por conexão, por hora
   const limiteGeral = o.limiteGeral ?? 600; // pedidos por conexão, por minuto (operadora de celular junta muita gente num IP só)
 
   // sid identifica a sessão deste aparelho: continua o mesmo quando o token é renovado, e "Sair" cancela por ele.
@@ -217,6 +234,7 @@ export function criarApp(o) {
       const n = i === 0 ? limpo : limpo + (100 + Math.floor(Math.random() * (i < 6 ? 900 : 9900)));
       const k = chaveNome(n);
       if (!normNome(n) || RESERVADOS.has(k)) continue;
+      if (torcedorOfensivo(n)) { limpo = 'Torcedor'; continue; }
       if (!await um('SELECT 1 AS x FROM usuarios WHERE nome_chave = $1', [k])) return n;
     }
     return 'Torcedor' + randomBytes(4).toString('hex');
@@ -265,6 +283,16 @@ export function criarApp(o) {
       };
     },
 
+    // Quantas pessoas estão com o site aberto agora. Não olha a conta nem grava nada no banco.
+    'POST /online': async ({req, corpo}) => {
+      const id = typeof corpo.id === 'string' && /^[a-z0-9]{16,40}$/.test(corpo.id) ? corpo.id : null;
+      if (!id) throw new Erro(400, 'Pedido inválido.');
+      const k = 'onl:' + ipDe(req);
+      if (online.tem(id)) online.avisar(id);
+      else if (!lim.estourou(k, limiteOnline)) { lim.contar(k, HORA); online.avisar(id); } // uma conexão só não enche a contagem
+      return {n: online.total()};
+    },
+
     'GET /config': async () => ({google: googleClientId || null, email: !!enviarEmail}),
 
     'POST /cadastro': async ({req, corpo}) => {
@@ -273,6 +301,7 @@ export function criarApp(o) {
       const nome = normNome(corpo.nome);
       if (!nome) throw new Erro(400, MSG.nome, {campo: 'nome'});
       if (RESERVADOS.has(chaveNome(nome))) throw new Erro(400, MSG.nomeReservado, {campo: 'nome'});
+      if (torcedorOfensivo(nome)) throw new Erro(400, MSG.nomeFeio, {campo: 'nome'});
       const email = normEmail(corpo.email);
       if (!email) throw new Erro(400, MSG.email, {campo: 'email'});
       if (!senhaOk(corpo.senha)) throw new Erro(400, MSG.senha, {campo: 'senha'});
@@ -330,7 +359,7 @@ export function criarApp(o) {
     'POST /google': async ({req, corpo}) => {
       if (!googleClientId || !verificarGoogle) throw new Erro(503, 'O login com Google ainda não está disponível.');
       const kIp = 'goo:' + ipDe(req);
-      if (lim.estourou(kIp, 60)) throw new Erro(429, MSG.muitas);
+      if (lim.estourou(kIp, 200)) throw new Erro(429, MSG.muitas); // operadora de celular junta muita gente num IP só
       lim.contar(kIp, 15 * MIN);
       if (typeof corpo.credencial !== 'string' || corpo.credencial.length > 4096) throw new Erro(400, 'Pedido inválido.');
       let g;
@@ -468,6 +497,7 @@ export function criarApp(o) {
       const k = chaveNome(nome);
       if (k !== u.nome_chave) {
         if (RESERVADOS.has(k)) throw new Erro(400, MSG.nomeReservado);
+        if (torcedorOfensivo(nome)) throw new Erro(400, MSG.nomeFeio);
         if (lim.estourou('nome:' + u.id, 5)) throw new Erro(429, 'Você já trocou de nome várias vezes hoje. Tente de novo amanhã.');
         if (await um('SELECT 1 AS x FROM usuarios WHERE nome_chave = $1', [k])) throw new Erro(409, MSG.nomeUsado);
         lim.contar('nome:' + u.id, DIA);
@@ -480,6 +510,41 @@ export function criarApp(o) {
         if (ehDuplicado(e)) throw new Erro(409, MSG.nomeUsado);
         throw e;
       }
+    },
+
+    // Confirma o e-mail com um código de 6 números, digitado na própria conta. É código, e não link, de propósito: quem
+    // criou a conta com o e-mail de outra pessoa não consegue confirmar só porque o dono do e-mail clicou no aviso.
+    // POST /confirmar/enviar manda o código; POST /confirmar confere.
+    'POST /confirmar': async ({req, corpo, partes}) => {
+      const {u} = await autenticar(req);
+      if (u.email_verificado) return {usuario: publico(u)};
+      if (!u.email) throw new Erro(400, 'A sua conta está sem e-mail.');
+      const doCodigo = c => sha256(`email:${u.id}:${u.email}:${c}`);
+      if (partes[1] === 'enviar') {
+        if (!enviarEmail) throw new Erro(503, 'O envio de e-mail não está disponível agora.');
+        const k = 'cnfe:' + u.id, kIp = 'cnfi:' + ipDe(req);
+        if (lim.estourou(k, 3) || lim.estourou(kIp, 20)) throw new Erro(429, 'Já mandamos alguns códigos. Espere uma hora para pedir outro e confira a caixa de spam.');
+        lim.contar(k, HORA); lim.contar(kIp, HORA);
+        const codigo = String(randomInt(1e6)).padStart(6, '0');
+        await db.query(`DELETE FROM tokens WHERE expira_em < now() OR (usuario_id = $1 AND tipo = 'email')`, [u.id]); // vale só o último
+        await db.query(`INSERT INTO tokens (hash, usuario_id, tipo, expira_em) VALUES ($1, $2, 'email', now() + interval '30 minutes')`, [doCodigo(codigo), u.id]);
+        try { await enviarEmail({para: u.email, ...emailConfirmar(u.nome, codigo)}); }
+        catch (e) {
+          console.error('[confirmar] falha ao enviar e-mail:', e.message);
+          lim.devolver(k);
+          throw new Erro(502, 'O e-mail não saiu. Tente de novo em instantes.');
+        }
+        return {ok: true};
+      }
+      if (partes[1]) throw new Erro(404, 'Endereço não encontrado.');
+      const k = 'cnf:' + u.id; // 6 números: sem limite daria para tentar todos
+      if (lim.estourou(k, 8)) throw new Erro(429, MSG.muitas);
+      lim.contar(k, HORA);
+      const codigo = typeof corpo.codigo === 'string' ? corpo.codigo.replace(/\D/g, '') : '';
+      const t = codigo.length === 6 ? await um(`DELETE FROM tokens WHERE hash = $1 AND usuario_id = $2 AND tipo = 'email' AND expira_em > now() RETURNING usuario_id`, [doCodigo(codigo), u.id]) : null;
+      if (!t) throw new Erro(400, 'Código errado ou vencido. Confira os 6 números ou peça outro.', {campo: 'codigo'});
+      lim.limpar(k);
+      return {usuario: publico(await um('UPDATE usuarios SET email_verificado = true WHERE id = $1 RETURNING *', [u.id]))};
     },
 
     // Troca a senha (ou cria uma, em conta só do Google). Os outros aparelhos saem da conta.
@@ -593,7 +658,7 @@ export function criarApp(o) {
   Object.assign(rotas, fig.rotas, soc.rotas);
   // Iguais para todo mundo: segundos que o navegador pode guardar
   const PUBLICAS = new Map([['GET /ranking', 30], ['GET /torcedor', 30], ['GET /catalogo', 30], ['GET /mascaras', 604800]]);
-  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao', 'POST /socio']);
+  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'POST /confirmar', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao', 'POST /socio']);
 
   function cors(req) {
     const origem = req.headers.origin;
@@ -642,6 +707,19 @@ export function criarApp(o) {
 // ---------- E-mail ----------
 
 const escHtml = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+
+export function emailConfirmar(nome, codigo) {
+  const html = `<!doctype html><html><body style="margin:0;background:#0d0d0f;font-family:Arial,Helvetica,sans-serif;color:#f2f2f2">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="padding:32px 12px"><tr><td align="center">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#17171a;border:1px solid #2a2a2f;border-radius:16px;padding:28px">
+<tr><td style="font-size:13px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;color:#d4143a;padding-bottom:6px">Radar do Brasileirão</td></tr>
+<tr><td style="font-size:22px;font-weight:bold;padding:8px 0">Confirme o seu e-mail</td></tr>
+<tr><td style="font-size:15px;line-height:1.5;color:#c9c9cf;padding-bottom:18px">Oi, ${escHtml(nome)}. Digite este código na página da sua conta. Ele vale por 30 minutos.</td></tr>
+<tr><td style="font-size:36px;font-weight:bold;letter-spacing:.2em;padding-bottom:18px">${codigo}</td></tr>
+<tr><td style="font-size:13px;line-height:1.5;color:#8a8a92">Não passe este código para ninguém. Se não foi você que pediu, ignore este e-mail.</td></tr>
+</table></td></tr></table></body></html>`;
+  return {assunto: `${codigo} é o seu código do Radar do Brasileirão`, html, texto: `Confirme o seu e-mail\n\nOi, ${nome}. Digite este código na página da sua conta: ${codigo}\n\nEle vale por 30 minutos. Não passe o código para ninguém. Se não foi você que pediu, ignore este e-mail.`};
+}
 
 export function emailRedefinir(nome, link) {
   const t = {nome: escHtml(nome), link: escHtml(link)};

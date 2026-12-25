@@ -5,9 +5,13 @@
 // Site novo que as páginas passem a usar (fonte, imagem, API) precisa entrar na lista abaixo.
 import fs from 'node:fs';
 import path from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {createHash} from 'node:crypto';
 
 const API = process.env.API_SITE || 'https://api.radardobrasileirao.com.br';
+
+// Contador de visitas do Cloudflare. Ele mesmo põe o programa nas páginas; sem isto aqui, a trava barra.
+const VISITAS = 'https://static.cloudflareinsights.com';
 
 // As figurinhas usam quadros que o próprio YouTube serve.
 const IMAGENS = {'figurinhas/index.html': ['https://i.ytimg.com'], 'figurinhas/aprovar.html': ['https://i.ytimg.com']};
@@ -23,11 +27,11 @@ export function comTrava(html, pagina = '') {
     .map(m => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
   const regras = [
     "default-src 'none'",
-    `script-src 'self' https://accounts.google.com/gsi/client ${hashes.join(' ')}`.trim(),
+    `script-src 'self' https://accounts.google.com/gsi/client ${VISITAS} ${hashes.join(' ')}`.trim(),
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style",
     'font-src https://fonts.gstatic.com',
     ["img-src 'self' data:", ...(IMAGENS[pagina] || [])].join(' '),
-    `connect-src 'self' ${API} https://accounts.google.com/gsi/`,
+    `connect-src 'self' ${API} https://accounts.google.com/gsi/ https://cloudflareinsights.com`,
     ...(VIDEOS[pagina] ? [`media-src ${VIDEOS[pagina]}`] : []),
     'frame-src https://accounts.google.com/gsi/',
     "manifest-src 'self'",
@@ -42,7 +46,7 @@ export function comTrava(html, pagina = '') {
 }
 
 const pasta = process.argv[2];
-if (pasta) for (const f of PAGINAS) {
+if (pasta && import.meta.url === pathToFileURL(process.argv[1]).href) for (const f of PAGINAS) {
   const arq = path.join(pasta, f);
   fs.writeFileSync(arq, comTrava(fs.readFileSync(arq, 'utf8'), f));
   console.log('trava aplicada em', f);

@@ -7,7 +7,8 @@ import http from 'node:http';
 import {SignJWT} from 'jose';
 import {abrirBanco} from './banco.mjs';
 import {criarRadar, espera} from './radar.mjs';
-import {criarApp, diaBR, doProgresso, senhaOk, normNome} from './app.mjs';
+import {criarApp, criarOnline, diaBR, doProgresso, senhaOk, normNome} from './app.mjs';
+import {torcedorOfensivo} from './nomes.mjs';
 import {CARTAS, jogar, nota, novaPartida} from './diretor.mjs';
 import {ARQUIVO, emTexto, lerCartas} from './gerar-cartas.mjs';
 import {readFileSync} from 'node:fs';
@@ -337,13 +338,13 @@ test('limite de contas novas por conexão', async () => {
   await new Promise(r => s2.listen(0, r));
   const b2 = `http://127.0.0.1:${s2.address().port}`;
   const st = [];
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 201; i++) {
     const r = await fetch(b2 + '/cadastro', {method: 'POST', headers: {'content-type': 'application/json'},
       body: JSON.stringify({nome: 'Robo' + i, email: `robo${i}@x.com`, senha: 'senha!forte'})});
     st.push(r.status);
   }
   s2.close();
-  assert.deepEqual(st, [200, 200, 200, 200, 200, 429]);
+  assert.deepEqual(st, [...Array(200).fill(200), 429]);
 });
 
 test('radar: chama no minuto 5 de cada hora e tenta de novo se falhar', async () => {
@@ -495,3 +496,60 @@ test('cópia de segurança: só entrega para quem o GitHub confirma', () => comA
   for (let i = 0; i < 10; i++) await pedir('3.3.3.2', 'GET', '/copia', null, 'ruim');
   assert.equal((await pedir('3.3.3.2', 'GET', '/copia', null, 'bom')).status, 429);
 }));
+
+test('nome ofensivo não entra no ranking, e nome normal passa', async () => {
+  for (const n of ['caralho', 'Hitler88', 'viado10', 'PutaQue', 'cu_1903', 'Pau', 'P0rra']) assert.equal(torcedorOfensivo(n), true, n);
+  for (const n of ['Ryan', 'Cuca', 'Paulo', 'RolaABola', 'Curitiba1909', 'Nazareno', 'Computador', 'Reputacao', 'Macae', 'Cuiabano', 'Pau_Grande']) assert.equal(torcedorOfensivo(n), false, n);
+  const r = await cadastrar('PutaQue', 'feio@x.com');
+  assert.equal(r.status, 400); assert.equal(r.d.campo, 'nome');
+  const {d} = await cadastrar('Comportado', 'bom@x.com');
+  assert.equal((await api('POST', '/nome', {nome: 'hitler'}, d.token)).status, 400);
+  GOOGLE['tok-feio'] = {sub: 'g-feio', email: 'feio2@gmail.com', email_verified: true, given_name: 'Caralho'};
+  const g = await api('POST', '/google', {credencial: 'tok-feio'});
+  assert.equal(g.status, 200); assert.match(g.d.usuario.nome, /^Torcedor/);
+});
+
+test('pessoas online: conta cada aba uma vez e esquece quem saiu', async () => {
+  const o = criarOnline({validade: 100, maximo: 3});
+  o.avisar('a', 0); o.avisar('b', 50); o.avisar('a', 60);
+  assert.equal(o.total(60), 2);
+  assert.equal(o.total(155), 1, 'b parou de avisar');
+  assert.equal(o.total(160), 0);
+  for (const x of ['a', 'b', 'c', 'd']) o.avisar(x, 200);
+  assert.equal(o.total(200), 3, 'tem um máximo');
+
+  const id = n => String(n).padStart(16, 'x');
+  assert.equal((await api('POST', '/online', {id: id(1)})).d.n, 1);
+  assert.equal((await api('POST', '/online', {id: id(1)})).d.n, 1);
+  assert.equal((await api('POST', '/online', {id: id(2)})).d.n, 2);
+  assert.equal((await api('POST', '/online', {})).status, 400);
+  assert.equal((await api('POST', '/online', {id: '<b>'})).status, 400);
+});
+
+test('confirmar o e-mail com código', async () => {
+  const a = (await cadastrar('Confirma', 'conf@x.com')).d, b = (await cadastrar('OutraConta', 'outra-conf@x.com')).d;
+  emails.length = 0;
+  assert.equal(a.usuario.emailVerificado, false);
+  assert.equal((await api('POST', '/confirmar/enviar')).status, 401, 'só com a conta aberta');
+  assert.equal((await api('POST', '/confirmar/outra', {}, a.token)).status, 404);
+  assert.equal((await api('POST', '/confirmar/enviar', null, a.token)).status, 200);
+  const velho = /: (\d{6})/.exec(emails[0].texto)[1];
+  assert.equal(emails[0].para, 'conf@x.com');
+  assert.equal((await api('POST', '/confirmar/enviar', null, a.token)).status, 200);
+  const cod = /: (\d{6})/.exec(emails[1].texto)[1];
+  if (velho !== cod) assert.equal((await api('POST', '/confirmar', {codigo: velho}, a.token)).status, 400, 'só o último código vale');
+  assert.equal((await api('POST', '/confirmar', {codigo: cod}, b.token)).status, 400, 'o código de uma conta não serve em outra');
+  assert.equal((await api('POST', '/confirmar', {}, a.token)).status, 400);
+  const r = await api('POST', '/confirmar', {codigo: cod.slice(0, 3) + ' ' + cod.slice(3)}, a.token);
+  assert.equal(r.status, 200, JSON.stringify(r.d)); assert.equal(r.d.usuario.emailVerificado, true);
+  assert.equal((await api('GET', '/eu', null, a.token)).d.usuario.emailVerificado, true);
+  // código vencido, e limite de tentativas e de envios
+  await api('POST', '/confirmar/enviar', null, b.token);
+  const vence = /: (\d{6})/.exec(emails.at(-1).texto)[1];
+  await db.query(`UPDATE tokens SET expira_em = now() - interval '1 minute' WHERE usuario_id = $1`, [b.usuario.id]);
+  assert.equal((await api('POST', '/confirmar', {codigo: vence}, b.token)).status, 400, 'vencido');
+  for (let i = 0; i < 6; i++) await api('POST', '/confirmar', {codigo: '000000'}, b.token);
+  assert.equal((await api('POST', '/confirmar', {codigo: '000000'}, b.token)).status, 429);
+  for (let i = 0; i < 2; i++) assert.equal((await api('POST', '/confirmar/enviar', null, b.token)).status, 200);
+  assert.equal((await api('POST', '/confirmar/enviar', null, b.token)).status, 429);
+});
