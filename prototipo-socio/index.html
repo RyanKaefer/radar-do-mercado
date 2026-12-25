@@ -211,7 +211,7 @@ dialog .peq,.peq{font-size:15px;line-height:1.45;color:var(--mut)}dialog .err{co
   </div>
 </div></section>
 </main>
-<footer><div class="wrap"><a href="../privacidade.html" style="color:inherit">Política de Privacidade</a></div></footer>
+<footer><div class="wrap"><a href="../privacidade.html" style="color:inherit">Política de Privacidade</a> · <a href="../termos.html" style="color:inherit">Termos de Uso</a></div></footer>
 <dialog id="dlg" aria-labelledby="dt"><h2 id="dt"></h2><div id="dc"></div><div class="ac"><button class="btn" id="dok" type="button"></button><button class="btn sec" id="dx" type="button">Voltar</button></div></dialog>
 
 <script src="../prototipo-figurinhas/clubes.js"></script>
@@ -312,7 +312,7 @@ function pagar(){
   if(!pode)return janela('A venda ainda não abriu','<p>Falta pouco. A sua escolha fica guardada neste aparelho.</p>','',null,'Fechar');
   janela(eu?'Renovar o passe':'Garantir a cadeira',`<p>${eu?`${ondeE(eu.i)}, sócio nº ${eu.num}.`:`Setor ${letra(A.setor)}, ${ondeE(sel)}. Ela fica separada para você por uma hora.`}</p><div class="pl" data-planos="d"></div>
     <div class="seg forma" role="radiogroup" aria-label="Forma de pagamento"><label><input type="radio" name="forma" value="pix"${forma==='pix'?' checked':''}><span>Pix</span></label><label><input type="radio" name="forma" value="cartao"${forma==='cartao'?' checked':''}><span>Cartão</span></label></div>
-    <label class="ok"><input type="checkbox" id="maior"><span>Tenho 18 anos ou mais</span></label><p class="peq">Você paga uma vez, pelo Mercado Pago. Nada é renovado sozinho, e em até 7 dias você pode pedir o dinheiro de volta.${A.vendedor?` Vendido por ${esc(A.vendedor)}.`:''}</p><p class="err" id="de" role="alert" hidden></p>`,'Ir para o pagamento',comprar);planos()}
+    <label class="ok"><input type="checkbox" id="maior"><span>Tenho 18 anos ou mais</span></label><p class="peq">Você paga uma vez, pelo Mercado Pago. Nada é renovado sozinho, e em até 7 dias você pode pedir o dinheiro de volta. Ao pagar, você aceita os <a href="../termos.html" target="_blank" rel="noopener">Termos de Uso</a>.${A.vendedor?` Vendido por ${esc(A.vendedor)}.`:''}</p><p class="err" id="de" role="alert" hidden></p>`,'Ir para o pagamento',comprar);planos()}
 async function comprar(){
   const erra=m=>{$('#de').hidden=false;$('#de').textContent=m};if(!$('#maior').checked)return erra('Marque que você tem 18 anos ou mais. Se não tem, peça para um responsável comprar.');
   $('#dok').disabled=true;

@@ -5,7 +5,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf _site
 mkdir _site
-cp -r index.html privacidade.html dados fotos escudos marca marca-brasileirao _site/
+cp -r index.html privacidade.html termos.html dados fotos escudos marca marca-brasileirao _site/
 mkdir _site/projecao && cp projecao/dados.js _site/projecao/
 mkdir _site/boas-vindas && cp boas-vindas/*.js boas-vindas/*.mp4 boas-vindas/*.mp3 _site/boas-vindas/
 mkdir _site/figurinhas

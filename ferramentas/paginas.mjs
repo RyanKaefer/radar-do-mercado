@@ -58,7 +58,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <main>
 ${corpo}
 </main>
-<footer><p>O ${NOME} acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial.</p><p><a href="/">Início</a> <a href="/negociacao/">Todas as negociações</a> <a href="/privacidade">Privacidade</a></p></footer>
+<footer><p>O ${NOME} acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial. Site independente, sem ligação com a CBF nem com os clubes.</p><p><a href="/">Início</a> <a href="/negociacao/">Todas as negociações</a> <a href="/privacidade">Privacidade</a> <a href="/termos">Termos de Uso</a></p></footer>
 </body>
 </html>
 `;
@@ -113,7 +113,7 @@ ${G.map(([tp, t]) => lista(t, R.filter(r => r.tp === tp).sort(ordem))).join('\n'
 <p class="lede">Se era uma negociação, ela esfriou, foi desmentida ou mudou de destino. As que estão em andamento continuam na lista.</p>
 <p class="bts"><a class="bt pri" href="/negociacao/">Ver as negociações</a><a class="bt" href="/">Ir para o início</a></p>`});
 
-  for (const p of ['', 'figurinhas/', 'socio/', 'privacidade']) mapa.unshift([SITE + p, p === '' ? iso(NOW) : '']);
+  for (const p of ['', 'figurinhas/', 'socio/', 'privacidade', 'termos']) mapa.unshift([SITE + p, p === '' ? iso(NOW) : '']);
   saida['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${mapa.map(([u, d]) => `<url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
   saida['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`;
   return saida;

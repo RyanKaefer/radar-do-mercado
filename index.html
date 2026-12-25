@@ -1276,8 +1276,8 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
 <main id="view"></main>
 <footer class="foot">
   <div class="wrap">
-    <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p></div>
-    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="figurinhas/">Figurinhas</a><a href="negociacao/">Lista de negociações</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a></div>
+    <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p><p>Site independente, sem ligação com a CBF nem com os clubes.</p></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="figurinhas/">Figurinhas</a><a href="negociacao/">Lista de negociações</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Uso</a></div>
     <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
   </div>
 </footer>
@@ -2868,13 +2868,20 @@ var ONL_MIN=10,onlId='';
 try{onlId=sessionStorage.getItem('radar-aba')||''}catch(e){}
 if(!/^[a-z0-9]{16,40}$/.test(onlId)){onlId=[...crypto.getRandomValues(new Uint8Array(12))].map(x=>x.toString(16).padStart(2,'0')).join('');try{sessionStorage.setItem('radar-aba',onlId)}catch(e){}}
 var onlEm=0;
+// Só para testar o visual no computador: localhost com ?online=230 simula o número. No site no ar isto não faz nada.
+var onlSim=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?Math.min(99999,parseInt(new URLSearchParams(location.search).get('online'),10)||0):0,onlBase=onlSim;
+function onlSimular(){
+  onlSim=Math.round(Math.max(onlBase*.9,Math.min(onlBase*1.1,onlSim+(Math.random()-.5)*8)));
+  const el=$('#onl');el.hidden=false;el.querySelector('b').textContent=onlSim.toLocaleString('pt-BR');
+}
 async function onlAvisar(){
   if(document.hidden||Date.now()-onlEm<20000)return;onlEm=Date.now();
   let n=0;
   try{const r=await fetch(API+'/online',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:onlId})});if(r.ok)n=Number((await r.json()).n)||0}catch(e){}
   const el=$('#onl');el.hidden=n<ONL_MIN;if(n>=ONL_MIN)el.querySelector('b').textContent=n.toLocaleString('pt-BR');
 }
-onlAvisar();setInterval(onlAvisar,45000);document.addEventListener('visibilitychange',onlAvisar);
+if(onlBase>0){onlSimular();setInterval(onlSimular,5000)}
+else{onlAvisar();setInterval(onlAvisar,45000);document.addEventListener('visibilitychange',onlAvisar)}
 
 // ----- Sincronização -----
 // Cada save() do site marca o progresso como pendente; 1 segundo depois ele vai para a conta.
@@ -2984,7 +2991,8 @@ ${campo('Senha','senha','password',cr?'new-password':'current-password','maxleng
 ${cr?pwl('senha'):''}
 <p class="aerr" role="alert" hidden></p>
 <button class="btn pri" type="submit">${cr?'Criar conta':'Entrar'}</button></form>
-${!cr&&cfg.email?'<p class="aft"><button class="alink" data-av="esqueci">Esqueci minha senha</button></p>':''}`;
+${!cr&&cfg.email?'<p class="aft"><button class="alink" data-av="esqueci">Esqueci minha senha</button></p>':''}
+${cr||cfg.google?'<p class="aft">Ao criar a conta, você aceita os <a href="termos.html" target="_blank" rel="noopener">Termos de Uso</a> e a <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</p>':''}`;
   }
   d.innerHTML=h;
   if(cfg.google&&$('#agb'))acBotaoGoogle();

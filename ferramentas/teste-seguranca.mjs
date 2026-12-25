@@ -51,4 +51,7 @@ const menos = lerSite({...auto, neg: auto.neg.slice(1)}).R, ids = new Map(real.R
 assert.ok(menos.every(r => ids.get(r.k + '>' + r.to) === r.id)); assert.equal(new Set(ids.values()).size, real.R.length);
 // sem acerto, nenhuma negociação aparece como quente
 assert.ok(real.R.every(r => r.st >= 2 || r.cf < 75));
+// 6. Nenhuma página abre dentro de outro site.
+const cab = fs.readFileSync(new URL('./cloudflare/_headers', import.meta.url), 'utf8');
+assert.ok(/frame-ancestors 'none'/.test(cab) && /X-Frame-Options: DENY/.test(cab) && /Strict-Transport-Security/.test(cab));
 console.log('Segurança das páginas: tudo certo.');
