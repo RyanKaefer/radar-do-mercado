@@ -1,22 +1,19 @@
-Rodada de 25/12/2026, 13:05:15
+Rodada de 25/12/2026, 14:05:22
 
-Coleta: 61 de 61 feeds responderam, 2246 itens.
+Coleta: 61 de 61 feeds responderam, 2253 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 715 antigas, 1478 já vistas, 23 de fonte não confiável, 12 sem relação com negociação.
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 703 antigas, 1499 já vistas, 28 de fonte não confiável, 10 sem relação com negociação.
++ ATUALIZA  Emerson Palmieri → Santos [negociação] Lance!: "Santos oferece contrato longo a Emerson Palmieri, diz jornal francês"
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Fernando Cardozo: Olímpia → Bahia: só portalsalvadorfm.com.br noticiou; espero uma segunda fonte.
 
-9 manchetes de mercado ficaram de fora por falta de dado:
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (sem verbo de mercado sobre esta negociação) Portal Salvador FM: "Wagner Leonardo apaga fotos do Vitória após acerto com o Bahia"
+   (sem clube de destino) Terra: "Clube do maior vexame da história contrata Walter"
    (não identifiquei o jogador) ge: "Atlético-MG negocia novo empréstimo de dois jogadores para 2027"
-   (sem clube de origem) Boa Informação: "Grêmio Catanduvense contrata atacante Walter experiente para 2027"
-   (não identifiquei o jogador) Gazeta Esportiva: "De Zerbi minimiza necessidade do Tottenham de contratar um novo centroavante"
-   (sem clube de destino) Bolavip: "Corinthians recebe contato de novo clube europeu interessado por Gui Negão"
-   (não identifiquei o jogador) NSC Total: "Palmeiras acerta retorno ao Brasil de ex-Cruzeiro e corre para fechar com atacante do Grêmio"
-   (não identifiquei o jogador) Terra: "Botafogo pode assinar com ídolo do Corinthians"
-   (sem clube de origem) ge: "Ceará encaminha saída de meia-atacante Melk para o Grêmio"
-   (não identifiquei o jogador) Gazeta Esportiva: "Reforço do Grêmio pede desculpas após publicar ensaio de Natal vestindo vermelho"
-   (sem clube de origem) NSC Total: "Ex-Grêmio e Criciúma, lateral Marcelo Hermes é anunciado em novo clube da Série A"
+   (não identifiquei o jogador) ge: "Atlético-PI anuncia lateral-direita Gio Oliveira, ex-seleção brasileira, para a temporada de 2027"
+   (não identifiquei o jogador) O Dia: "Ex- jogador do Fluminense é anunciado por equipe da Série C"
 
-Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (3), prensamercosur.org (2), bnews.com.br (1), arqtricolor.com (1), brasileirao.com.br (1), soutigrao.com (1), tvsimbrasil.com.br (1), fogaonet.com (1), esporte.ig.com.br (1), mktesportivo.com (1), sociedadeon.com.br (1), diariodopeixe.com.br (1), netflu.com.br (1), soufortaleza.com (1), maisregiao.com.br (1), 180graus.com (1), redeutv.com.br (1), esmeraldino.com (1), santistas.net (1), explosaotricolor.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), futebolinterior.com.br (2), prensamercosur.org (2), portalhortolandia.com.br (2), diariodegoias.com.br (1), ofutebolero.com.br (1), esporte.ig.com.br (1), identidadecorinthiana.com (1), soutimao.com.br (1), centraldatoca.com.br (1), jmonline.com.br (1), regiaonoroeste.com (1), abcdjornal.com.br (1), sports.sbt.com.br (1), instagram.com (1), atleticomg.net (1), nossoflu.com.br (1), tufutbolero.com (1), flamengorj.com.br (1), netflu.com.br (1), cbngoiania.com.br (1), ecbahia.com (1), noataque.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
