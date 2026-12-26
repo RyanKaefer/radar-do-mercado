@@ -1,19 +1,19 @@
-Rodada de 26/12/2026, 15:05:21
+Rodada de 26/12/2026, 16:05:25
 
-Coleta: 61 de 61 feeds responderam, 2212 itens.
+Coleta: 61 de 61 feeds responderam, 2185 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 775 antigas, 1362 já vistas, 32 de fonte não confiável, 22 sem relação com negociação.
-+ ATUALIZA  Samuel Xavier → Botafogo [sondagem] Lance!: "Especulado no Botafogo, Samuel Xavier deve fechar com clube da Série A"
-+ ATUALIZA  Samuel Xavier → Vitória [acerto] O Globo: "Vitória encaminha contratação de Samuel Xavier, do Fluminense"
+Filtro: 8 manchetes de mercado em fonte confiável. Fora: 765 antigas, 1356 já vistas, 36 de fonte não confiável, 13 sem relação com negociação.
++ ATUALIZA  Ademir → Botafogo [acerto] Super Rádio Tupi: "Botafogo encaminha contratação de Ademir, ex-Bahia, para 2027"
++ ATUALIZA  Gabriel Batista → Athletico-PR [acerto] Bolavip: "Botafogo não aceita empréstimo de Gabriel Batista ao Athletico-PR"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
 5 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) O Tempo: "Filho de Lugano, ex-São Paulo, acerta com clube brasileiro"
-   (sem clube de destino) Rádio Itatiaia: "Kaio Jorge, do Cruzeiro, foi oferecido a gigante europeu, diz especialista do mercado da bola"
-   (não identifiquei o jogador) O Dia: "Athletico demonstra interesse em goleiro do Botafogo para 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "Ex-Grêmio, cria do América é anunciado como reforço de clube do Campeonato Mineiro"
-   (não identifiquei o jogador) Bolavip: "São Paulo tenta contratar Jemmes por empréstimo, e Flu faz único pedido"
+   (não identifiquei o jogador) Terra: "Atlético-MG mira ex-Bahia para reforçar o ataque em 2027"
+   (não identifiquei o jogador) O Dia: "Vasco encaminha empréstimo de promessa para clube da Série B"
+   (não identifiquei o jogador) A Tarde: "Lenda do Vitória recebe proposta e assumirá clube de futebol na Ásia"
+   (não identifiquei o jogador) Terra: "Ex-Cruzeiro e Flamengo, Leonardo Jardim teria acertado com seleção, aponta site"
+   (não identifiquei o jogador) TNH1: "ASA anuncia atacante destaque de clube paulista na temporada 2026"
 
-Fontes fora da lista de confiáveis (ignoradas): ofutebolero.com.br (3), brasileirao.com.br (3), bnews.com.br (2), esporte.ig.com.br (2), jornalopiniao.net (2), netfla.com.br (2), revistaoeste.com (1), tribunadejundiai.com.br (1), ecbahia.com (1), tmc.com.br (1), blogdoanthonymedeiros.com.br (1), tribunadosertao.com.br (1), ogol.com.br (1), atleticomg.net (1), bahianoticias.com.br (1), saopaulo.blog (1), agendadopoder.com.br (1), noataque.com.br (1), tvsimbrasil.com.br (1), instagram.com (1), nossopalmeiras.com.br (1), diariocarioca.com (1), abcdjornal.com.br (1), 365scores.com (1)
+Fontes fora da lista de confiáveis (ignoradas): maisminas.com.br (3), galaticosonline.com (2), tribunadejundiai.com.br (2), osaogoncalo.com.br (2), brasileirao.com.br (2), jornalopiniao.net (2), ecbahia.com (1), pensarpiaui.com (1), 365scores.com (1), paranahoje.com.br (1), canoticias.pt (1), sapo.pt (1), cartacapital.com.br (1), ogol.com.br (1), ofutebolero.com.br (1), netfla.com.br (1), bnews.com.br (1), nacaotricolor.com (1), esporte.ig.com.br (1), portalhortolandia.com.br (1), soufortaleza.com (1), esportenewsmundo.com.br (1), deolhonacidade.net (1), palmeirasonline.com (1), portaldogremista.com.br (1)
 
 Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 1 aguardando.
