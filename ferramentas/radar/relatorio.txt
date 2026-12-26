@@ -1,28 +1,25 @@
-Rodada de 26/12/2026, 13:05:17
+Rodada de 26/12/2026, 14:05:19
 
-Coleta: 61 de 61 feeds responderam, 2236 itens.
+Coleta: 61 de 61 feeds responderam, 2224 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 19 manchetes de mercado em fonte confiável. Fora: 766 antigas, 1403 já vistas, 26 de fonte não confiável, 10 sem relação com negociação.
-+ ATUALIZA  Ademir → Botafogo [acerto] O Tempo: "Botafogo acerta contratação de Ademir, do Bahia, para a disputa da Série B"
-+ ATUALIZA  Ademir → Botafogo [acerto] Jogada10: "Botafogo encaminha contratação de Ademir, do Bahia"
-+ ATUALIZA  Kaio Jorge → Manchester United [sondagem] Bolavip: "Kaio Jorge, do Cruzeiro, é oferecido ao Manchester United"
-+ ATUALIZA  Emerson Palmieri → Santos [negociação] O Tempo: "Santos oferece contrato longo a Emerson Palmieri, diz jornal francês"
-+ ATUALIZA  Abner → CRB [assinado] TNH1: "CRB anuncia contratação do zagueiro Abner, ex-Juventude"
-+ ATUALIZA  Ademir → Botafogo [acerto] Terra: "Botafogo encaminha contratação de Ademir, do Bahia"
-+ ATUALIZA  Ademir → Botafogo [acerto] ESPN: "Botafogo encaminha a contratação do atacante Ademir, do Bahia"
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 769 antigas, 1380 já vistas, 33 de fonte não confiável, 16 sem relação com negociação.
++ ATUALIZA  Lucas Barbosa → Palmeiras [acerto] ge: "Belé acerta com o Bragantino, e Palmeiras fica perto de anunciar Lucas Barbosa"
+· a manchete fala em troca por Gabigol, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+  foto de Gabriel Batista: foto em campo, legenda cita o jogador, https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/botafogo/botafogo-recusa-proposta-do-athletico-pr-por-goleiro-gabriel-batista/
+★ NOVA      Gabriel Batista: Botafogo → Athletico-PR [negociação] 1 fonte: "Athletico tenta a contratação do goleiro Gabriel Batista, do Botafogo"
 
 9 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Tadeu se despede do Goiás e fica perto de ser anunciado pelo Inter"
-   (não identifiquei o jogador) Coluna do Fla: "Flamengo retoma interesse em Alex Luna, meia-atacante do Instituto Córdoba"
-   (sem clube de destino) Rádio Itatiaia: "Internacional acerta a contratação de atacante ex-América para a Série B"
-   (não identifiquei o jogador) Correio Braziliense: "Flamengo acerta chegada de goleiro que foi destaque do Fluminense"
-   (não identifiquei o jogador) Terra: "Botafogo não aceita oferta do Athletico por goleiro titular"
-   (não identifiquei o jogador) A Tarde: "Meia do Fluminense é oferecido ao Vitória durante negociação"
-   (sem clube de origem) Vasco Notícias: "Vasco avalia contratação do zagueiro Rodrigão, ex-Estrela Vermelha"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR avalia Everton Ribeiro, mas tem duas dúvidas"
-   (sem clube de destino) Lance!: "Internacional acerta contratação de cinco reforços para 2027"
+   (sem clube de origem) ge: "Flamengo chega a acordo com o River Plate para renovar empréstimo de Juan Sayago"
+   (não identifiquei o jogador) Gazeta Esportiva: "Jack Draper anuncia que não vai disputar o Aberto da Austrália"
+   (sem clube de destino) Bolavip: "Internacional fecha a contratação de Dadá Belmonte, do CRB"
+   (não identifiquei o jogador) Nosso Palestra: "Palmeiras acelera planejamento para 2027 e quer resolver pendências ainda em dezembro"
+   (não identifiquei o jogador) Vasco Notícias: "Torcida do Vasco manda recado a Richarlison após acerto com clube turco"
+   (sem clube de origem) ge: "Coritiba anuncia empréstimo de Guilherme Aquino para clube do Paulistão"
+   (não identifiquei o jogador) Rádio Itatiaia: "Meia do Atlético é anunciado como reforço de clube da Série B"
+   (não identifiquei o jogador) GZH: "Clube campeão da Champions League faz proposta por volante do Grêmio"
+   (não identifiquei o jogador) Lance!: "Rafael Guanaes pede, e São Paulo tenta contratação de zagueiro do Fluminense"
 
-Fontes fora da lista de confiáveis (ignoradas): gazetaweb.com (3), brasileirao.com.br (2), pensarpiaui.com (1), zeiro.com.br (1), ofutebolero.com.br (1), mancheteesportiva.com.br (1), agendadopoder.com.br (1), arqtricolor.com (1), onefootball.com (1), netlusa.com.br (1), jornalopiniao.net (1), abcdoabc.com.br (1), sports.sbt.com.br (1), cidadesnanet.com (1), spfc.net (1), noataque.com.br (1), dnoticias.pt (1), esporte.ig.com.br (1), sopacultural.com (1), relatabahia.com.br (1), diariodoestadogo.com.br (1), opiniaoce.com.br (1), 365scores.com (1)
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (2), ofutebolero.com.br (2), saopaulo.blog (2), ogol.com.br (2), revistaoeste.com (1), sentidohorario.com.br (1), tufutbolero.com (1), santistas.net (1), bra1.com.br (1), tribunadosertao.com.br (1), esporte.ig.com.br (1), 365scores.com (1), imparcial.com.br (1), spfc.net (1), netfla.com.br (1), ohoje.com (1), boca.com.br (1), vozdabahia.com.br (1), portalhortolandia.com.br (1), gazetaweb.com (1), agendadopoder.com.br (1), arqtricolor.com (1), helenolima.com (1), bnews.com.br (1), midiabahia.com.br (1)
 
-Resultado: 0 negociações novas, 7 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
