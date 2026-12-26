@@ -1,4 +1,5 @@
 // Testes do motor de regras. Rodar: node ferramentas/radar/teste.mjs
+import { escolherCotacao } from './cotacao.mjs';
 import assert from 'node:assert/strict';
 import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
 import { estagio, clubesNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, valor, redigir, chave, posicaoDoTitulo } from './motor.mjs';
@@ -202,5 +203,13 @@ ok('troca: recusa, só citação ou dois nomes não viram troca', () => { assert
 ok('troca: nome curto só com a posição', () => { assert.equal(tr(['Luiz Araújo no Grêmio.', 'O Flamengo pediu a inclusão de Marlon Santos.']), null); assert.equal(tr(['Luiz Araújo no Grêmio.', 'O Flamengo pediu a inclusão do lateral Marlon na troca.']).nome, 'Marlon'); });
 ok('troca: texto dos dois cards', () => { const x = redigirTroca({ jogador: 'Luiz Araújo', outro: 'Pedro Gabriel', de: 'Flamengo', para: 'Grêmio', aceita: true, falta: true }); assert.equal(x.principal, 'Flamengo pede Pedro Gabriel para liberar Luiz Araújo, e o Grêmio aceita. Falta a resposta de Luiz Araújo.'); assert.equal(x.outro, 'Flamengo pede Pedro Gabriel, do Grêmio, em troca de Luiz Araújo. O Grêmio aceita. Falta a resposta de Luiz Araújo.'); });
 ok('troca: aceitar a condição não é acerto com o jogador', () => { assert.equal(av('Grêmio aceita condição do Flamengo para contratar Luiz Araújo', 'Luiz Araújo', 'fla', 'gre'), '1'); assert.equal(av('Grêmio aceita liberar Pedro Gabriel ao Flamengo para contratar Luiz Araújo', 'Luiz Araújo', 'fla', 'gre'), '1'); });
+
+// --- cotação ---
+const bc = (d, v, tipoBoletim = 'Fechamento') => ({ dataHoraCotacao: d + ' 13:05:00.1', cotacaoVenda: v, tipoBoletim });
+const tres = (d, e, u, g) => ({ '€': [bc(d, e)], 'US$': [bc(d, u)], '£': [bc(d, g)] });
+const cotA = { d: '2026-12-23', '€': 6.04, 'US$': 5.66, '£': 7.21 };
+ok('cotação: usa o fechamento mais recente', () => assert.deepEqual(escolherCotacao(tres('2026-12-24', 6.0765, 5.6779, 7.2609), cotA), { d: '2026-12-24', '€': 6.08, 'US$': 5.68, '£': 7.26 }));
+ok('cotação: ignora parcial do dia, dia repetido e moeda faltando', () => { assert.equal(escolherCotacao({ ...tres('2026-12-24', 6, 5.6, 7.2), '€': [bc('2026-12-24', 6, 'Intermediário')] }, cotA), null); assert.equal(escolherCotacao(tres('2026-12-23', 6, 5.6, 7.2), cotA), null); assert.equal(escolherCotacao({}, cotA), null); });
+ok('cotação: salto absurdo não entra', () => assert.equal(escolherCotacao(tres('2026-12-24', 60.7, 5.6, 7.2), cotA), null));
 
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);
