@@ -1,5 +1,5 @@
 {
- "now": 1798286717008,
+ "now": 1798290319048,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -616,11 +616,11 @@
   "bandab.com.br": {
    "h": "bandab.com.br",
    "n": "Banda B",
-   "w": 30,
-   "role": "Portal de notícias",
-   "net": "Portal",
-   "url": "https://www.bandab.com.br/",
-   "c": "#475569"
+   "w": 26,
+   "role": "Rádio de Curitiba",
+   "net": "Rádio",
+   "c": "#7c2d12",
+   "url": "https://www.bandab.com.br/esporte/"
   },
   "bahianoticias.com.br": {
    "h": "bahianoticias.com.br",
@@ -1156,6 +1156,13 @@
      "st": 1,
      "t": "Santos fez proposta oficial por Jacy, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzhpZkotMUlFN2YxTl9Ka3FRRklTOTIyaVZCXzk0WnJvNlpKVDFMVWVoQXd2UjJaNWhtbWRtTU1CeDUwc2dlU3kwVThSOS1ENWYweDdpSldBc3pSbmRaSS1ZWjBBSG5MVGYtc09fQWhZSW1PbElzTER0RHlOZE1GUnJEUldaVk9qcWlFMUd0WUhqbmJlYzljUnl2aEk?oc=5"
+    },
+    {
+     "h": "bandab.com.br",
+     "d": 1798286820000,
+     "st": 1,
+     "t": "Santos fez proposta por Jacy, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ285OE11Ty1wVThSX2IzY25vc0gzS3RXbDV1dHJjMHRLcWlWXzBnejF1Vmx4eURLU0lPM0dabGJCbDRyNE1wa281S0xtVkVab0tuczNwaUZFbFYwdTJBemZuclZPdTZaOFNkbkVvclhValk1b2tsZzMyY19NWGZvX1RpTFJRdUdNNWhBRGlFQzhwSXZMOEVDU3RTaV9hbWRaLUlVYno1NklfOEk3bFFRN19QcFBqMW9PY2ZKYdIBwgFBVV95cUxPQ1dsRmRaNktWQ0ZUMDZLVDhkeGlfQ1VBNFZpMXNuTnkzOW5OcFREanF5SU43TmM0OHhFc19ZcF9nWFN5OE1vbThsbE80ME5Xem1MaGRkOGJERnlYTlJXamFQcVE5NkVLcEtyVHBNYzJXbURPZVlkWFoxajVSejFOREdjRlBhcld2dDNJWXdPa0hjd0FwN1lXOWRlVHo1bjhxb0N6d01aNmZIdkd3MlVWNFAxUGdhYmdVVlpqckxIbXlMUQ?oc=5"
     }
    ]
   },
@@ -4782,13 +4789,6 @@
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/vitoria-abre-negociacao-para-contratar-samuel-xavier-do-fluminense,ac2dfab674c91133b3ef8f06c0b54105dwzelvk3.html"
     },
     {
-     "h": "arenarubronegra.com",
-     "d": 1798121448000,
-     "st": 1,
-     "t": "Vitória negocia a contratação de Samuel Xavier, do Fluminense.",
-     "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0lBOU9pMnFqU2ZVcFJYWEtRRzBNSzhKZ3o2cTFVWmRZSjFuQktaRk94MDlFd2JUclJwbkowc2ZKUEZJN21oNWhsUm85WlMxQjNLVFg0blVucG92YTdGTms3MjJRMzkwTTljU2pSckJTNTY5eGhma1FJOC02WjlLa1A2cC1IaXZHeXk0?oc=5"
-    },
-    {
      "h": "boainformacao.com.br",
      "d": 1798101300000,
      "st": 1,
@@ -4822,6 +4822,13 @@
      "st": 2,
      "t": "Vitória encaminha o acerto com Samuel Xavier, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeGJyMHpoX1FDNVU0RVhfbUJkVDItcFBKTHFBVDVlMzBaMHB1bDNsTEZVQlA1eWtfaGNBMXZYN1FUMVB3emd4NE81YzluQm82d0FTaHhHdVFIaDRUcEJWcmVOZ3p3N1BYU3BDcEk0VzZCeEtMaVVOWGlONGJPeU9UdEdkbWhFWGVVcUZzcmxNNjRkUXkyNGx0NmNMSGtIQUJiYnRIeHlEeXJDWDNpeEtCM0NlTVF6Zw?oc=5"
+    },
+    {
+     "h": "boainformacao.com.br",
+     "d": 1798246200000,
+     "st": 2,
+     "t": "Vitória encaminha o acerto com Samuel Xavier, do Fluminense.",
+     "u": "https://boainformacao.com.br/2026/12/vitoria-contrata-lateral-direito-samuel-xavier-do-fluminense/"
     }
    ]
   },

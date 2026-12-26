@@ -1,18 +1,21 @@
-Rodada de 26/12/2026, 09:05:17
+Rodada de 26/12/2026, 10:05:19
 
-Coleta: 61 de 61 feeds responderam, 2256 itens.
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 49 de 61 feeds responderam, 1567 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 741 antigas, 1475 já vistas, 24 de fonte não confiável, 8 sem relação com negociação.
-· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
+Filtro: 10 manchetes de mercado em fonte confiável. Fora: 746 antigas, 780 já vistas, 17 de fonte não confiável, 8 sem relação com negociação.
+  estágio baixou para 2: "contrata" sem confirmação no texto. "Vitória contrata lateral-direito Samuel Xavier do Fluminense"
++ ATUALIZA  Samuel Xavier → Vitória [acerto] Boa Informação: "Vitória contrata lateral-direito Samuel Xavier do Fluminense"
++ ATUALIZA  Jacy → Santos [negociação] Banda B: "Santos faz proposta por Jacy mesmo devendo ao Coritiba por JP Chermont"
+… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará"
-   (não identifiquei o jogador) Mais Goiás: "Ex-Goiás e Atlético, Walter é anunciado como presente de Natal por clube paulista"
-   (não identifiquei o jogador) Bolavip: "Contratação: Palmeiras avança em negócio por joia senegalesa e supera Barcelona"
-   (não identifiquei o jogador) Correio Braziliense: "Inter faz proposta por lateral e recebe resposta no mercado da bola"
-   (não identifiquei o jogador) Correio Braziliense: "Zagueiro do Fluminense é sondado pelo exterior e pode sair em 2027"
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Correio Braziliense: "Leonardo Jardim aceita proposta e fica perto de assumir seleção até 2030"
+   (não identifiquei o jogador) ge: "Conheça cinco promessas do Athletico para ficar de olho no Campeonato Paranaense"
+   (não identifiquei o jogador) Lance!: "Atacante do Corinthians desperta interesse de clubes da Série A"
+   (não identifiquei o jogador) Correio Braziliense: "Corinthians pode perder mais um atacante; dois clubes demonstram interesse em contratação"
 
-Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (2), galaticosonline.com (2), futebolinterior.com.br (2), msn.com (1), agoralitoral.com.br (1), tvprefeito.com (1), ecbahia.com (1), 365scores.com (1), conexao424.com.br (1), mancheteesportiva.com.br (1), revistaforum.com.br (1), diariodecuiaba.com.br (1), tmc.com.br (1), portaldopalestra.com.br (1), ubirataonline.com.br (1), instagram.com (1), bra1.com.br (1), m.dongqiudi.com (1), boca.com.br (1), arqtricolor.com (1), jornalopiniao.net (1)
+Fontes fora da lista de confiáveis (ignoradas): instagram.com (3), n1n.com.br (2), conexao424.com.br (2), brasileirao.com.br (2), noataque.com.br (1), tvfoco.uai.com.br (1), pensarpiaui.com (1), zeiro.com.br (1), antenadosnofutebol.com.br (1), metro1.com.br (1), torcidabahia.com (1), nossofla.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
