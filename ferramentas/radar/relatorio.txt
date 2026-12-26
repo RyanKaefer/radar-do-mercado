@@ -1,14 +1,13 @@
-Rodada de 26/12/2026, 06:05:18
+Rodada de 26/12/2026, 07:05:18
 
-Coleta: 61 de 61 feeds responderam, 2260 itens.
+Coleta: 61 de 61 feeds responderam, 2264 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 736 antigas, 1506 já vistas, 7 de fonte não confiável, 7 sem relação com negociação.
+Filtro: 2 manchetes de mercado em fonte confiável. Fora: 745 antigas, 1493 já vistas, 10 de fonte não confiável, 10 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) NSC Total: "Corinthians inicia reformulação com novo presidente e anuncia saída de três nomes, incluindo ex-Inter"
-   (não identifiquei o jogador) UOL: "Por que Palmeiras ainda não anunciou 1° reforço de 27 como negócio fechado"
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) UmDois Esportes: "Ex-Coritiba e Operário, lateral artilheiro encaminha acerto com clube da Série A"
 
-Fontes fora da lista de confiáveis (ignoradas): jornalcorreiodonorte.com.br (1), cartacapital.com.br (1), maisregiao.com.br (1), bahiaeconomica.com.br (1), cm7brasil.com (1), causaoperaria.org.br (1), t.co (1)
+Fontes fora da lista de confiáveis (ignoradas): fatopaulista.com.br (1), portalgoleada.com.br (1), rtiesporte.com.br (1), ptd.verdao.net (1), netfla.com.br (1), diariodoestadogo.com.br (1), leouve.com.br (1), agendadopoder.com.br (1), dnoticias.pt (1), m.dongqiudi.com (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
