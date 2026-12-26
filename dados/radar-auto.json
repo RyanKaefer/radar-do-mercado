@@ -1,5 +1,5 @@
 {
- "now": 1798311925642,
+ "now": 1798315519106,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -638,6 +638,15 @@
    "role": "Portal de notícias",
    "net": "Portal",
    "url": "https://www.vavel.com/br/",
+   "c": "#475569"
+  },
+  "goal.com": {
+   "h": "goal.com",
+   "n": "Goal",
+   "w": 30,
+   "role": "Portal esportivo",
+   "net": "Portal",
+   "url": "https://goal.com/",
    "c": "#475569"
   }
  },
@@ -3059,6 +3068,13 @@
      "st": 1,
      "t": "Vila Nova negocia a contratação de Fabinho, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWWRUekRsaTNSMjdHbk01c3pnamhVREg5Q2hheWQwcHdDUDhxV3BXSGh2Y2tBTzBSZ1E4eGNpR0xwQ2IzRHo0amhuU3Y4ZDA4TXl4b0lWbzh2WWdWbWxfRS1BRC1sYUwxVF9vNkU4U2ZBMlUxSUpCaFE5UGhIZWJTaExqU053VWt4SDAwR2tsRVU1WG1pekJXV2tIRFNxZnhfYzFwQlgwUW9BZjY4akh6TGpIc0hmUUg4UGhiWtIBywFBVV95cUxPRTlIOEF3MFFjSWtTRkMyTk5xWG5sdWdnYzRyaFJtZE1NTERzRXM3MWRTTGhYYWpGbEhzZ3lZLV9ob3pMZHRaVC1aOXgwc1FEM0x5RS1uNk03ZzlfVUJfRERWYlM5cFJDNnJlNGZEYXl0R24wRDhxYW9Vb0g5V2Z5WjlEa2NzVGVLWWMxUlRWbTNmN0J0QzB5alRMOTlCUDRrcnkzckVLc0xMdXJpSGVHTW5sTTEwajIxSGhYZEpqaG4yRTVPalhIWkRtSQ?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798312952000,
+     "st": 3,
+     "t": "Fabinho é confirmado como reforço do Vila Nova.",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObU5scUFMV2JRZjNJQThuZ1dmTmVWeHFQbk8wcUoxNnVZakFWcGwyZmU2cVdFUVJkSnhtOWZVM0ZEM3ZscDZvSmpDV2dfVkdBcVFzYXpCQy11YWh5XzMxS3czalJjaTl5Q0lyTVRxMHdlWlNfbl9YaWgtaEhIUWZCc1hrTUdwTXJMUVE1V18yN25xRE9QNXJrN2RULWR2WlV2SGdYczhFblJOYTRQUlp1T1dtRjZTUEtXY1VVQjNYekxkbGtLNjQtNHotdzZCbzlqUWNv0gHiAUFVX3lxTE1BUTZyUWQtVHNWWW1WcmhyV24wX0FuUDJNYlg1VEpudnZfeFRaNE9RME1zOFRiZ2E0M0V3V3NmV2I2R2RjVFNKT01jNWN3RS04TGU4YVFBMTF2TU9XTlFlMDZyT0FQOUNuZE00X25meE5NM0JDNFlMclFHazRwb05Lc29DZGV2Z2hTS0lZc2FxcWNSX281b3Q1LXVVc2xScy1pUHpiaUdCY3I3OE4zNGJ4cVNrRVY4STctcXZaOWhYd0k1VzhrSHlvZUQtQ2tGMnBYMUlDRXRmMWdhcFNuNC1qdEE?oc=5"
     }
    ]
   },
@@ -4782,13 +4798,6 @@
    },
    "src": [
     {
-     "h": "ge.globo.com",
-     "d": 1798092000000,
-     "st": 1,
-     "t": "Vitória negocia a contratação de Samuel Xavier, do Fluminense.",
-     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2026/12/24/vitoria-abre-conversas-para-contratar-samuel-xavier-do-fluminense.ghtml"
-    },
-    {
      "h": "futebolbaiano.com.br",
      "d": 1798110000000,
      "st": 1,
@@ -4850,6 +4859,13 @@
      "st": 2,
      "t": "Vitória encaminha o acerto com Samuel Xavier, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVJUSHFtSkY4VXU5S1ZscmF3Yjk5ZE10TjMxMTIxMk1YOE9GcmhaTm1RNVQ5ZGF0bW5URXFmVzA3eWlpWTROLUhNclpjWl9WX0Nia0g1MWgtTUhtUzktNEdKN3ZoZkRfMkZVejBhQktjNkZFUXhkNWU1X242bFRYWFFkVlBHbFZDWFAxUXVPbXB1dG5aaVhpZjVmUzdCN1NoQTRDWVM5eHhpY2xZYTEyMHo4TzA3dXR4VWNlSUZXX2ZRTlozNk40elczN0E1OHlPaUVBeNIB4wFBVV95cUxPek9SeVk3a1ctZXotVmc2ZERBTzh6NnRrWDgzdy0xd2ktT0djXzlqZmw4N21ZTmhocGVYS1hMZWg4MDlLVE9zdjNGOGx1d1ZyZnVxdlo0cXZ6cUthUjRscTY2TWVBU3RxbmtKa1NOWW1vUXA5WnpMOGJQN2Q2bk5lSHRaQmMwSUdvVE1nTl81RkhKZFZpakZJdFo0OVBLVUQ2U2d2a0VSTERTN1draTEtalg0UG0xOEhJUjRZbWJjMlprZFotLTA2eTFUQXdrenoxV1BRc281T2RNWXQydTJuTVNkdw?oc=5"
+    },
+    {
+     "h": "goal.com",
+     "d": 1798315140000,
+     "st": 2,
+     "t": "Vitória encaminha o acerto com Samuel Xavier, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEJYY1puQmg3ZXNUb0hfQmplNmJfZHA5b0xIUXB4MFNWamJOVGVKWUR2UlV4b0tVcWdkVUJFN2pUQmF1MVk3NXlTcTlPZUNfZTFUeVdFLXJrVlNOUXF3THBXRkNUNkVBclVLaVl4WVkxR28ybTVSb3ZjYlFFMXBKdWNNUW95SUZFdTVtM251ZjZCcERRWmxjdWJPQ0NWYXplT3VLSUtBbllqSDFDLXd2VkpLT1ZGM3ZZcHNJaElKdFRXOFlKY1NZ?oc=5"
     }
    ]
   },
@@ -6019,6 +6035,7 @@
   "edm>nov": "2026-12-18",
   "pav>Talleres (ARG)": "2026-12-20",
   "rma>Criciúma": "2026-12-17",
+  "fab>vno": "2026-12-26",
   "kla>gre": "2026-12-24",
   "eme>san": "2026-12-24",
   "ebe>rbb": "2026-12-18",
