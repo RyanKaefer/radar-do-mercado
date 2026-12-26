@@ -1,21 +1,26 @@
-Rodada de 26/12/2026, 10:05:19
+Rodada de 26/12/2026, 11:05:16
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 49 de 61 feeds responderam, 1567 itens.
+Coleta: 61 de 61 feeds responderam, 2255 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 746 antigas, 780 já vistas, 17 de fonte não confiável, 8 sem relação com negociação.
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Vitória contrata lateral-direito Samuel Xavier do Fluminense"
-+ ATUALIZA  Samuel Xavier → Vitória [acerto] Boa Informação: "Vitória contrata lateral-direito Samuel Xavier do Fluminense"
-+ ATUALIZA  Jacy → Santos [negociação] Banda B: "Santos faz proposta por Jacy mesmo devendo ao Coritiba por JP Chermont"
-… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 748 antigas, 1412 já vistas, 50 de fonte não confiável, 19 sem relação com negociação.
++ ATUALIZA  Samuel Xavier → Vitória [acerto] ESPN: "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense"
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Correio Braziliense: "Leonardo Jardim aceita proposta e fica perto de assumir seleção até 2030"
-   (não identifiquei o jogador) ge: "Conheça cinco promessas do Athletico para ficar de olho no Campeonato Paranaense"
-   (não identifiquei o jogador) Lance!: "Atacante do Corinthians desperta interesse de clubes da Série A"
-   (não identifiquei o jogador) Correio Braziliense: "Corinthians pode perder mais um atacante; dois clubes demonstram interesse em contratação"
+12 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Jogada10: "Palmeiras acerta com joia ex-Cruzeiro e tenta atacante do Grêmio"
+   (não identifiquei o jogador) UOL: "Ricardinho ganha aval e inicia reformulação no futebol do Corinthians"
+   (sem clube de origem) Coluna do Fla: "Flamengo acerta contratação de Pedro Taccolini, goleiro revelado pelo Fluminense"
+   (não identifiquei o jogador) R7: "Corinthians e São Paulo de olho em volante do Grêmio"
+   (não identifiquei o jogador) Terra: "Santos segue em negociações com destaques do elenco, apesar de transfer ban"
+   (não identifiquei o jogador) Terra: "Palmeiras ofereceu R$ 109 milhões por jogador que deseja defender o clube"
+   (sem clube de destino) Bolavip: "River Plate mira contratação de Alan Lescano, do Vasco"
+   (não identifiquei o jogador) Lance!: "Filho de Lugano, ex-São Paulo, acerta com clube brasileiro"
+   (não identifiquei o jogador) NSC Total: "Fortaleza anuncia ex-Palmeiras bicampeão brasileiro para liderar retomada à Série A em 2027"
+   (sem clube de destino) Correio Braziliense: "Gigante inglês sonda Kaio Jorge e Cruzeiro define valor para venda do artilheiro"
+   (não identifiquei o jogador) Furacao.com: "Athletico-PR estuda dobrar oferta por goleiro do Botafogo"
+   (sem clube de origem) UmDois Esportes: "Athletico avalia contratação do meia Everton Ribeiro"
 
-Fontes fora da lista de confiáveis (ignoradas): instagram.com (3), n1n.com.br (2), conexao424.com.br (2), brasileirao.com.br (2), noataque.com.br (1), tvfoco.uai.com.br (1), pensarpiaui.com (1), zeiro.com.br (1), antenadosnofutebol.com.br (1), metro1.com.br (1), torcidabahia.com (1), nossofla.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): spfc.net (6), jornalopiniao.net (4), 180graus.com (2), zeiro.com.br (2), brasileirao.com.br (2), tufutbolero.com (2), instagram.com (2), saopaulo.blog (2), fogaonet.com (2), sopacultural.com (1), conectapiaui.com.br (1), ofuxico.com.br (1), soumaispop.com.br (1), piauihoje.com (1), ofutebolero.com.br (1), cidadesnanet.com (1), m.supervasco.com (1), galaticosonline.com (1), abcdoabc.com.br (1), pnba.com.br (1), torcidaflamengo.com.br (1), atribuna.com.br (1), noticiasaominuto.com.br (1), boca.com.br (1), mthoje.com.br (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
