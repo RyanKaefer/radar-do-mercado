@@ -7,7 +7,7 @@ import { baixar, lerFeed, UA } from './rss.mjs';
 import { lerSite, RAIZ } from './site.mjs';
 import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
-import { buscarCotacao } from './cotacao.mjs';
+import { buscarCotacoes, travas } from './cotacao.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
 import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome, recorte } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
@@ -425,10 +425,11 @@ for (const f of Object.values(auto.fontes)) if (!f.c) f.c = CORES[[...f.h].reduc
 for (const [u, d] of Object.entries(estado.vistos)) if (agora - d > 12 * DIA) delete estado.vistos[u];
 // posts do X que ainda não foram resolvidos (aguardando segunda fonte ou foto) ficam guardados para a próxima rodada
 estado.xAguardando = [...new Map(itens.filter(i => i.tipo === 'x' && !estado.vistos[i.link] && agora - i.data <= JANELA).map(i => [i.link, i])).values()];
-// cotação do Banco Central, usada pela calculadora do site
-try { const c = await buscarCotacao(auto.cot, agora, baixar); if (c) { auto.cot = c; diz(`Cotação do Banco Central de ${c.d}: € ${c['€']} · US$ ${c['US$']} · £ ${c['£']}`); } }
-catch (e) { diz(`· cotação do Banco Central fora do ar (${e.message}); fica a de ${auto.cot?.d || 'reserva do site'}.`); }
+// cotação do Banco Central, dia a dia: a calculadora do site usa a do dia em que cada negócio foi acertado
+try { const c = await buscarCotacoes(auto.cots, agora, baixar); auto.cots = { ...auto.cots, ...c }; for (const [d, v] of Object.entries(c)) diz(`Cotação do Banco Central de ${d}: € ${v[0]} · US$ ${v[1]} · £ ${v[2]}`); }
+catch (e) { diz(`· cotação do Banco Central fora do ar (${e.message}); tento de novo na próxima rodada.`); }
 auto.now = agora;
+auto.trava = travas(lerSite(auto).R);   // o dia do acerto fica gravado: não muda quando a notícia antiga sai da lista
 diz(`\nResultado: ${nNova} negociações novas, ${nAtual} atualizações, ${nDesm} retiradas, ${nEspera} aguardando.${SECO ? '  (modo seco: nada foi gravado)' : ''}`);
 if (!SECO) {
   fs.mkdirSync(path.dirname(P.json), { recursive: true });

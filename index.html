@@ -1390,7 +1390,9 @@ A.neg.forEach(n=>{let r=L.find(x=>x.k===n.k&&x.to===n.to);if(!r){if(!n.novo)retu
 Object.assign(PH,A.fotos||{});const F=A.fora||{};for(let i=L.length-1;i>=0;i--)if(F[L[i].k+'>'+L[i].to])L.splice(i,1)}
 // O estágio vale pelo que saiu na semana da última notícia: relato antigo não segura estágio alto.
 // Notícia com imp:1 mostra que o acordo ainda não saiu (falta garantia, vaga, aval): só vale o que veio dela em diante.
-L.forEach(r=>{r.src=r.src.map(([j,m,st,t,u,imp])=>({j,m,st,t,u,imp})).sort((a,b)=>a.m-b.m);r.m=r.src[0].m;const lim=(r.src.find(s=>s.imp)||{m:Infinity}).m;r.st=r.src.some(s=>s.st===3)?3:Math.max(...r.src.filter(s=>s.m<=r.m+7*DIAM&&s.m<=lim).map(s=>s.st));r.pd=Math.floor(r.m/DIAM);r.fr0=r.st===3?0:3*Math.max(0,r.pd-FRIO[r.st][0])});
+L.forEach(r=>{r.src=r.src.map(([j,m,st,t,u,imp])=>({j,m,st,t,u,imp})).sort((a,b)=>a.m-b.m);r.m=r.src[0].m;const lim=(r.src.find(s=>s.imp)||{m:Infinity}).m;r.st=r.src.some(s=>s.st===3)?3:Math.max(...r.src.filter(s=>s.m<=r.m+7*DIAM&&s.m<=lim).map(s=>s.st));r.pd=Math.floor(r.m/DIAM);r.fr0=r.st===3?0:3*Math.max(0,r.pd-FRIO[r.st][0]);
+// dia do acerto (horário de Brasília): o gravado pelo robô ou, em negócio recém-chegado, o da primeira notícia de acerto
+r.ac=r.st<2?null:((A&&A.trava||{})[r.k+'>'+r.to]||new Date(now-Math.max(...r.src.filter(s=>s.st>=2&&(s.m<=lim||s.st===3)).map(s=>s.m))*60000-108e5).toISOString().slice(0,10))});
 if(A)for(let i=L.length-1;i>=0;i--)if(L[i].st<3&&!(L[i].vc&&L[i].st===2)&&L[i].pd>=FRIO[L[i].st][1])L.splice(i,1);
 return L}
 // Cópia das negociações escritas à mão, antes da junta: a base para refazer a conta quando chegam dados novos
@@ -1519,27 +1521,28 @@ const clubRumors=id=>R.filter(r=>r.fr===id||r.to===id);
 // ---------- Calculadora do mercado (no início) ----------
 // Soma o dinheiro das compras e vendas dos clubes da Série A com os valores que a imprensa publicou.
 // Entram os acertos e os contratos assinados. A cada 5 minutos confere se o robô trouxe dados novos e soma na tela.
-// Cotação de fechamento do Banco Central (PTAX, venda). O robô traz a do último dia útil; esta é a reserva, se faltar.
-const COT={'R$':1,'€':6.08,'US$':5.68,'£':7.26,d:'2026-12-24'};
-function cotar(A){const c=A&&A.cot,M=['€','US$','£'];if(c&&/^\d{4}-\d\d-\d\d$/.test(c.d)&&c.d>=COT.d&&M.every(m=>c[m]>0&&c[m]<100)){M.forEach(m=>COT[m]=c[m]);COT.d=c.d}}
+// Cada negócio vale a cotação de fechamento do Banco Central (PTAX, venda) no dia em que foi acertado.
+// O robô guarda as cotações dia a dia em cots. Fim de semana e feriado usam o último dia útil. COT é a reserva, se faltar.
+const COT={'R$':1,'€':6.0765,'US$':5.6779,'£':7.2609};let COTS=[];
+function cotar(A){const c=A&&A.cots||{};COTS=Object.keys(c).filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)&&Array.isArray(c[d])&&[0,1,2].every(i=>c[d][i]>0&&c[d][i]<100)).sort().map(d=>[d,c[d]])}
 cotar(window.RADAR_AUTO);
-const cotTxt=()=>`Moeda estrangeira pela cotação do Banco Central em ${COT.d.split('-').reverse().join('/')}: `+['€','US$','£'].map(m=>`${m} 1 = R$ ${COT[m].toFixed(2).replace('.',',')}`.replace(/ /g,'\u00a0')).join(' · ')+'.';
+function cotDe(dia){let a=null;if(dia)for(const x of COTS){if(x[0]>dia)break;a=x[1]}return a?{'R$':1,'€':a[0],'US$':a[1],'£':a[2]}:COT}
 const VRX=/(R\$|US\$|€|£)\s?(\d+(?:[.,]\d+)?)(?:\s?(?:a|e|-)\s?(?:(?:R\$|US\$|€|£)\s?)?(\d+(?:[.,]\d+)?))?\s?(bilhões|bilhão|bi|milhões|milhão|mi|mil)\b|(\d+(?:[.,]\d+)?)\s?(milhões|milhão) de (euros|dólares|reais|libras)/i;
 const vNum=x=>+x.replace(',','.');
 // Primeiro valor em dinheiro do texto, em milhões de reais. Faixa ("€ 7 a 8 mi") vale pelo meio.
-function vAch(t){const m=t.match(VRX);if(!m)return null;let moe,n,u;
+function vAch(t,cot){const m=t.match(VRX);if(!m)return null;let moe,n,u;
   if(m[1]){moe=m[1].toUpperCase();n=m[3]?(vNum(m[2])+vNum(m[3]))/2:vNum(m[2]);u=m[4]}
   else{moe={euros:'€',dólares:'US$',reais:'R$',libras:'£'}[m[7].toLowerCase()];n=vNum(m[5]);u=m[6]}
-  const mi=/^bi/i.test(u)?n*1000:/^mil$/i.test(u)?n/1000:n;return{r:mi*COT[moe]}}
+  const mi=/^bi/i.test(u)?n*1000:/^mil$/i.test(u)?n/1000:n;return{r:mi*cot[moe]}}
 // Valor de cada negociação. vc:1 = valor conferido em matéria: vale o que está em v e nada mais.
 // Sem conferência, só conta valor citado numa notícia de acerto ou assinatura. Proposta, pedida, multa, salário, luvas,
 // opção de compra, bônus ("até € 5 mi") e empréstimo não são o preço do negócio e ficam fora da soma.
 const NVAL=/salári|por mês|mensa|multa|rescis|luvas|dívida|folha|propost|ofert|ped[ei]|pedida|opção|empréstimo|até (?:R\$|US\$|€|£)|desist|\bnão\b|estudo|avaliad/i;
-function vDe(r){const v=r.v||'';if(r.vc)return{r:(vAch(v)||{r:0}).r};
+function vDe(r){const v=r.v||'',cot=cotDe(r.ac);if(r.vc)return{r:(vAch(v,cot)||{r:0}).r};
   if(/sem custo|empréstimo|\blivre\b|pré-contrato/i.test(v))return{r:0};
-  for(const s of r.src)if(s.st>=2&&!/empréstimo/i.test(s.t))for(const f of s.t.split(/\.\s+/)){if(NVAL.test(f))continue;const a=vAch(f);if(a)return a}
+  for(const s of r.src)if(s.st>=2&&!/empréstimo/i.test(s.t))for(const f of s.t.split(/\.\s+/)){if(NVAL.test(f))continue;const a=vAch(f,cot);if(a)return a}
   // vs = estágio da notícia de onde o robô tirou o valor
-  if(r.vs>=2&&!NVAL.test(v))return vAch(v);
+  if(r.vs>=2&&!NVAL.test(v))return vAch(v,cot);
   return null}
 // Compra sem página própria: o jogador já era do clube, que pagou pela parte dos direitos que faltava
 const LX=[{k:'jvi-20',p:'João Victor',fr:'vit',to:'mir',v:'R$ 1,5 mi pelos últimos 20% dos direitos',vc:1,st:3,m:D(17),src:[]}];
@@ -1565,7 +1568,7 @@ function calcBand(){return `<div class="cinfo"><span class="lv"><i></i>Ao vivo</
 <div class="cdev" role="group" aria-label="Calculadora do mercado"><div class="clcd"><div class="cl1"><small>Total movimentado</small><small id="chora">dados de ${calcHora()}</small></div><div class="cl0"><span class="cop" aria-hidden="true">=</span><b class="odo cbig" id="ctot"></b></div></div>
 <div class="cduo"><div class="ck g"><span class="cop" aria-hidden="true">−</span><small>Gastos em contratações</small><b class="odo" id="cgas"></b></div><div class="ck r"><span class="cop" aria-hidden="true">+</span><small>Recebido em vendas</small><b class="odo" id="crec"></b></div></div>
 <div class="ctp"><small>Últimos lançamentos</small><ol id="ctape"></ol></div></div>
-<p class="cnota">Soma das compras e vendas que os 20 clubes da Série A já acertaram para 2027, com os valores publicados pela imprensa. A cada acerto novo com valor divulgado, a conta soma sozinha. Contam só os acertos e os contratos assinados, pelo valor fixo, sem bônus. Proposta, negociação travada, empréstimo e negócio sem valor divulgado não entram. Negócio entre dois clubes da Série A aparece em gastos e em vendas, mas conta uma vez só no total. <span id="ccot">${cotTxt()}</span></p>`}
+<p class="cnota">Soma das compras e vendas que os 20 clubes da Série A já acertaram para 2027, com os valores publicados pela imprensa. A cada acerto novo com valor divulgado, a conta soma sozinha. Contam só os acertos e os contratos assinados, pelo valor fixo, sem bônus. Proposta, negociação travada, empréstimo e negócio sem valor divulgado não entram. Negócio entre dois clubes da Série A aparece em gastos e em vendas, mas conta uma vez só no total. Negócio em moeda estrangeira vale a cotação do Banco Central no dia do acerto e não muda depois.</p>`}
 // Na primeira vez que o início abre, a conta começa sem os últimos negócios e soma um por um, como numa calculadora
 function drawCalc(){const b=$('#cband');if(!b)return;const T=calcSoma();CALC.T=T;b.innerHTML=calcBand();
   const U=T.V.slice(0,4),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1580,7 +1583,7 @@ async function calcChecar(){try{const j=await fetch('dados/radar-auto.json?t='+D
     if(!j||!(j.now>CALC.now))return;const mv=Math.round((j.now-NOW)/60000);
     const L=montar(RB.map(r=>({...r,src:r.src.map(x=>{const c=x.slice();c[1]+=mv;return c})})),limpar(j),j.now);
     const an=new Set(calcLista(CALC.L).filter(d=>d.v).map(d=>d.k));CALC.L=L;CALC.now=j.now;cotar(j);const T=calcSoma();CALC.T=T;
-    if(!$('#cband'))return;const h=$('#chora');if(h)h.textContent='dados de '+calcHora();const cc=$('#ccot');if(cc)cc.textContent=cotTxt();
+    if(!$('#cband'))return;const h=$('#chora');if(h)h.textContent='dados de '+calcHora();
     T.V.filter(d=>!an.has(d.k)).reverse().forEach(calcLanca);calcNum(T.tot,T.gas,T.rec,1)}catch(e){}}
 setInterval(calcChecar,5*60e3);let calcUlt=Date.now();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-calcUlt>5*60e3){calcUlt=Date.now();calcChecar()}});

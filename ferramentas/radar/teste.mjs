@@ -1,5 +1,5 @@
 // Testes do motor de regras. Rodar: node ferramentas/radar/teste.mjs
-import { escolherCotacao } from './cotacao.mjs';
+import { diasNovos, travas } from './cotacao.mjs';
 import assert from 'node:assert/strict';
 import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
 import { estagio, clubesNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, valor, redigir, chave, posicaoDoTitulo } from './motor.mjs';
@@ -206,10 +206,19 @@ ok('troca: aceitar a condição não é acerto com o jogador', () => { assert.eq
 
 // --- cotação ---
 const bc = (d, v, tipoBoletim = 'Fechamento') => ({ dataHoraCotacao: d + ' 13:05:00.1', cotacaoVenda: v, tipoBoletim });
-const tres = (d, e, u, g) => ({ '€': [bc(d, e)], 'US$': [bc(d, u)], '£': [bc(d, g)] });
-const cotA = { d: '2026-12-23', '€': 6.04, 'US$': 5.66, '£': 7.21 };
-ok('cotação: usa o fechamento mais recente', () => assert.deepEqual(escolherCotacao(tres('2026-12-24', 6.0765, 5.6779, 7.2609), cotA), { d: '2026-12-24', '€': 6.08, 'US$': 5.68, '£': 7.26 }));
-ok('cotação: ignora parcial do dia, dia repetido e moeda faltando', () => { assert.equal(escolherCotacao({ ...tres('2026-12-24', 6, 5.6, 7.2), '€': [bc('2026-12-24', 6, 'Intermediário')] }, cotA), null); assert.equal(escolherCotacao(tres('2026-12-23', 6, 5.6, 7.2), cotA), null); assert.equal(escolherCotacao({}, cotA), null); });
-ok('cotação: salto absurdo não entra', () => assert.equal(escolherCotacao(tres('2026-12-24', 60.7, 5.6, 7.2), cotA), null));
+const tres = (d, e, u, g) => [[bc(d, e)], [bc(d, u)], [bc(d, g)]];
+const cotA = { '2026-12-23': [6.04, 5.66, 7.21] };
+ok('cotação: guarda o fechamento do dia novo', () => assert.deepEqual(diasNovos(tres('2026-12-24', 6.0765, 5.6779, 7.2609), cotA), { '2026-12-24': [6.0765, 5.6779, 7.2609] }));
+ok('cotação: dia já guardado não muda', () => assert.deepEqual(diasNovos(tres('2026-12-23', 6.5, 5.9, 7.5), cotA), {}));
+ok('cotação: parcial do dia e moeda faltando ficam de fora', () => { assert.deepEqual(diasNovos([[bc('2026-12-24', 6, 'Intermediário')], [bc('2026-12-24', 5.6)], [bc('2026-12-24', 7.2)]], cotA), {}); assert.deepEqual(diasNovos([], cotA), {}); });
+ok('cotação: salto absurdo não entra', () => assert.deepEqual(diasNovos(tres('2026-12-24', 60.7, 5.6, 7.2), cotA), {}));
+ok('cotação: só acerto tem dia travado', () => assert.deepEqual(travas([{ k: 'a', to: 'vas', st: 2, ac: '2026-12-10' }, { k: 'b', to: 'vas', st: 1, ac: null }]), { 'a>vas': '2026-12-10' }));
+{
+  const DIA = 86400000, now = Date.UTC(2026, 11, 25, 15), f = (d, st, o = {}) => ({ h: 'ge.globo.com', d: Date.UTC(2026, 11, d, 15), st, t: 'x', u: 'https://ge.globo.com/' + d, ...o });
+  const ler = (src, trava) => lerSite({ now, fontes: {}, fora: {}, fotos: {}, trava, neg: [{ id: 'zzz>vas', k: 'zzz', to: 'vas', novo: { p: 'Fulano Teste', pos: 'Meia', fr: 'fla', to: 'vas' }, src }] }).R.find(r => r.k === 'zzz');
+  ok('dia do acerto: vale o primeiro acerto, não a notícia mais nova', () => assert.equal(ler([f(15, 1), f(20, 2), f(23, 2)]).ac, '2026-12-20'));
+  ok('dia do acerto: a trava gravada manda', () => assert.equal(ler([f(20, 2), f(23, 3)], { 'zzz>vas': '2026-12-18' }).ac, '2026-12-18'));
+  ok('dia do acerto: negócio que travou perde o dia, e o novo acerto traz outro', () => { assert.equal(ler([f(20, 2), f(22, 1, { imp: 1 })]).ac, null); assert.equal(ler([f(20, 2), f(22, 1, { imp: 1 }), f(24, 2)]).ac, '2026-12-24'); });
+}
 
 console.log(process.exitCode ? 'Há falhas.' : `${n} testes passaram.`);
