@@ -1,11 +1,16 @@
-Rodada de 26/12/2026, 01:05:23
+Rodada de 26/12/2026, 02:05:18
 
-Coleta: 61 de 61 feeds responderam, 2204 itens.
+Coleta: 61 de 61 feeds responderam, 2222 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 729 antigas, 1463 já vistas, 3 de fonte não confiável, 7 sem relação com negociação.
-… AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 730 antigas, 1477 já vistas, 7 de fonte não confiável, 4 sem relação com negociação.
+· a manchete fala em troca por Alexsander, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): wh3.com.br (1), brasileirao.com.br (1), boca.com.br (1)
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Correio Braziliense: "Definido! Titular do São Paulo não chega a acordo e vai deixar o Morumbi"
+   (não identifiquei o jogador) Lance!: "Ex-Fluminense, Walter é anunciado por novo clube e chega à 30ª equipe na carreira"
+   (não identifiquei o jogador) UmDois Esportes: "Alvo do Athletico pede quase R$ 2 milhões por mês a rival da Série A"
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Fontes fora da lista de confiáveis (ignoradas): msn.com (1), onefootball.com (1), ncnews.com.br (1), futebolinterior.com.br (1), galaticosonline.com (1), tufutbolero.com (1), noticias.meupreparatorio.com.br (1)
+
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
