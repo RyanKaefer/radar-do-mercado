@@ -1,16 +1,14 @@
-Rodada de 26/12/2026, 02:05:18
+Rodada de 26/12/2026, 03:05:25
 
-Coleta: 61 de 61 feeds responderam, 2222 itens.
+Coleta: 61 de 61 feeds responderam, 2249 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 730 antigas, 1477 já vistas, 7 de fonte não confiável, 4 sem relação com negociação.
-· a manchete fala em troca por Alexsander, mas não achei o outro jogador em fonte confiável.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 737 antigas, 1499 já vistas, 8 de fonte não confiável, 2 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Correio Braziliense: "Definido! Titular do São Paulo não chega a acordo e vai deixar o Morumbi"
-   (não identifiquei o jogador) Lance!: "Ex-Fluminense, Walter é anunciado por novo clube e chega à 30ª equipe na carreira"
-   (não identifiquei o jogador) UmDois Esportes: "Alvo do Athletico pede quase R$ 2 milhões por mês a rival da Série A"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Em litígio com o Ceará, Melk fica perto de reforçar o Grêmio em 2027"
+   (não identifiquei o jogador) Terra: "Vasco e Internacional chegam a acordo por empréstimo de zagueiro"
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (1), onefootball.com (1), ncnews.com.br (1), futebolinterior.com.br (1), galaticosonline.com (1), tufutbolero.com (1), noticias.meupreparatorio.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (1), brasileirao.com.br (1), opopular.com.br (1), saopaulo.blog (1), portalgoleada.com.br (1), gaz.com.br (1), cidadeverde.com (1), conexao424.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
