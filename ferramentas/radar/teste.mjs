@@ -157,6 +157,21 @@ for (const [t, j, fr, to, esp] of [
   ['Corinthians busca acordo com empresário e Napoli para receber ao menos 50% da venda de André', 'André', 'cor', 'Napoli (ITA)', '1'],
   ['Palmeiras interrompe negociação por Danilo e avalia Hércules', 'Hércules', 'flu', 'pal', '0'],
   ['Palmeiras interrompe negociação por Danilo e avalia Hércules', 'Danilo', 'Botafogo (Série B)', 'pal', 'recuo'],
+  // manchete com vários assuntos: o acerto e o valor de um jogador não passam para outro
+  ['Palmeiras hoje: contratação de Lucas Barbosa encaminhada, limite de R$ 93 milhões por Danilo, desistência de Kaio e saída de Micael', 'Danilo', 'Botafogo (Série B)', 'pal', 'ignora'],
+  // proposta oficial é proposta
+  ['Santos faz proposta oficial por Jacy, do Coritiba', 'Jacy', 'cfc', 'san', '1'],
+  ['Palmeiras oficializa oferta por Lucas Barbosa, do Bragantino', 'Lucas Barbosa', 'rbb', 'pal', '1'],
+  ['Santos oficializa a contratação de Jacy, do Coritiba', 'Jacy', 'cfc', 'san', '3'],
+  ['Perto de ser anunciado como reforço, Lucas Barbosa posa com ídolo do Palmeiras', 'Lucas Barbosa', 'rbb', 'pal', '2'],
+  ['Yuri Alberto faz exigência para assinar com o Flamengo', 'Yuri Alberto', 'cor', 'fla', '1'],
+  ['Yuri Alberto aceita proposta e assina com o Flamengo', 'Yuri Alberto', 'cor', 'fla', '3'],
+  ['Santos avança por pré-contrato com Emerson Palmieri', 'Emerson Palmieri', 'Olympique de Marselha (FRA)', 'san', '1'],
+  ['Emerson Palmieri acerta pré-contrato com o Santos', 'Emerson Palmieri', 'Olympique de Marselha (FRA)', 'san', '2'],
+  // quem vende é o clube atual
+  ['Coritiba encaminha venda de Jamerson ao Vitória', 'Jamerson', 'vit', 'cfc', 'ignora'],
+  ['Coritiba encaminha venda de Jamerson ao Vitória', 'Jamerson', 'cfc', 'vit', '2'],
+  ['Coritiba aceita proposta do Vitória e encaminha venda de Jamerson', 'Jamerson', 'vit', 'cfc', 'ignora'],
 ]) ok('leitura: ' + j + ' → ' + to + ': ' + t, () => assert.equal(av(t, j, fr, to), esp));
 ok('leitura: negociação nova não junta partes soltas da manchete', () => { assert.equal(av('Galo se aproxima de Cadu Santoro, e Cruzeiro aguarda proposta por Otávio', 'Otávio', 'cru', 'cam', { estrito: true }), 'ignora'); assert.equal(av('Palmeiras negocia empréstimo de Roger, joia do Grêmio', 'Roger', 'gre', 'pal', { estrito: true }), '1'); });
 ok('leitura: jogador com nome de clube exige a posição', () => { const el = { cap: [['Santos', 'G']] }; assert.equal(jogadorDeElenco('Santos negocia zagueiro com o Athletico-PR', el, ['san', 'cap'], ['san', 'cap']), null); assert.equal(jogadorDeElenco('Goleiro Santos deixa o Athletico-PR', el, ['cap'], ['cap']).nome, 'Santos'); });

@@ -612,6 +612,33 @@
    "net": "Portal",
    "url": "https://arenarubronegra.com/",
    "c": "#0891b2"
+  },
+  "bandab.com.br": {
+   "h": "bandab.com.br",
+   "n": "Banda B",
+   "w": 30,
+   "role": "Portal de notícias",
+   "net": "Portal",
+   "url": "https://www.bandab.com.br/",
+   "c": "#475569"
+  },
+  "bahianoticias.com.br": {
+   "h": "bahianoticias.com.br",
+   "n": "Bahia Notícias",
+   "w": 30,
+   "role": "Portal de notícias",
+   "net": "Portal",
+   "url": "https://www.bahianoticias.com.br/",
+   "c": "#475569"
+  },
+  "vavel.com": {
+   "h": "vavel.com",
+   "n": "VAVEL",
+   "w": 30,
+   "role": "Portal de notícias",
+   "net": "Portal",
+   "url": "https://www.vavel.com/br/",
+   "c": "#475569"
   }
  },
  "neg": [
@@ -1119,15 +1146,15 @@
     {
      "h": "bemparana.com.br",
      "d": 1798064280000,
-     "st": 2,
-     "t": "Santos encaminha o acerto com Jacy, do Coritiba.",
+     "st": 1,
+     "t": "Santos fez proposta oficial por Jacy, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3RkSG9kVENiTWdMTEt5a2pHcXpKaDRyMVR6d3FSdkRLd1FfVVg5Ti1aRVg5QS1rNFpIX3NHX2VPdnNvVHBkMEdaaWNvb1drV3lDaUhGYUp1TmxMRjVoZldEUGZweVJjdGpEUzQzeHB1WmlxVVRySms5bElJSGR2djg2RW85bWRpeE80aElicTBFZGwxOXMwUGozMVpLTG96WE9US1c1TXRobWtmMGfSAbMBQVVfeXFMT21VVmlELVdMVXNtWHNIMXltVlhzRnFuMDhpSS1zU09Vb21EQUJJbEExN3NGbjJkNVhwU2JCX056eWxQc0hmZTZRUm5acjFjeU9kdDR4cFp5VEMwOHB2clg3SDBjclRKNTdMNkRLMjR6NkZJcjdCc25Ec2Y0dkVDbFZRUl9ndzQxRDZpYnlmenlJLXllVVllTkVLSHViVWNkSWo1WDFaVkNMRmFBUVpDNm5COUE?oc=5"
     },
     {
      "h": "br.bolavip.com",
      "d": 1798067051000,
-     "st": 3,
-     "t": "Jacy é confirmado como reforço do Santos.",
+     "st": 1,
+     "t": "Santos fez proposta oficial por Jacy, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYzhpZkotMUlFN2YxTl9Ka3FRRklTOTIyaVZCXzk0WnJvNlpKVDFMVWVoQXd2UjJaNWhtbWRtTU1CeDUwc2dlU3kwVThSOS1ENWYweDdpSldBc3pSbmRaSS1ZWjBBSG5MVGYtc09fQWhZSW1PbElzTER0RHlOZE1GUnJEUldaVk9qcWlFMUd0WUhqbmJlYzljUnl2aEk?oc=5"
     }
    ]
@@ -1272,7 +1299,8 @@
     "pos": "Goleiro",
     "fr": "cfc",
     "to": "Napoli (ITA)",
-    "v": "€ 7 a 8 mi"
+    "v": "€ 8 a 10 mi",
+    "vc": 1
    },
    "src": [
     {
@@ -1316,6 +1344,21 @@
      "st": 1,
      "t": "Napoli negocia a contratação de Pedro Morisco, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYUhheldKY2wyZE96WmV1MjI5LXpjSS0yUzZDVFBuUVRKTWtzWkhncU9hVDk2Vl9yTHFodTJKc1ZxZEpacl9wcGd0clE2bTV5T0x0cU9ocnUybkNaSGZPdHBHd3daY25Rel9FNTM0UF8zWGZFck1zSmpEZEVFa1M3RFpPQWd4OHhJWHBfSjM3bGdVeFJ6MGQ5a3dLclhhanBEUVNNczM1clhqUXZsZkxJQkRraHNJb0hhQlp3VDRWQXZVTkYybzIwcWNSYmhqd9IBzgFBVV95cUxPYUhheldKY2wyZE96WmV1MjI5LXpjSS0yUzZDVFBuUVRKTWtzWkhncU9hVDk2Vl9yTHFodTJKc1ZxZEpacl9wcGd0clE2bTV5T0x0cU9ocnUybkNaSGZPdHBHd3daY25Rel9FNTM0UF8zWGZFck1zSmpEZEVFa1M3RFpPQWd4OHhJWHBfSjM3bGdVeFJ6MGQ5a3dLclhhanBEUVNNczM1clhqUXZsZkxJQkRraHNJb0hhQlp3VDRWQXZVTkYybzIwcWNSYmhqdw?oc=5"
+    },
+    {
+     "h": "esporte.ig.com.br",
+     "d": 1797305400000,
+     "st": 1,
+     "t": "Juventus, Napoli e Atalanta conversam com o estafe de Pedro Morisco. O Coritiba ainda vai avaliar valores e garantias.",
+     "u": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-15/juventus-e-mais-dois--quem-levara-pedro-morisco--veja.html",
+     "imp": 1
+    },
+    {
+     "h": "umdoisesportes.com.br",
+     "d": 1797735600000,
+     "st": 1,
+     "t": "Pedro Morisco, do Coritiba, está próximo de ser negociado com o Napoli.",
+     "u": "https://www.umdoisesportes.com.br/coritiba/morisco-coloca-coritiba-no-top-7-de-elencos-mais-caros-da-sul-americana-vasco-lidera/"
     }
    ]
   },
@@ -1468,21 +1511,14 @@
      "h": "colunadofla.com",
      "d": 1797865415000,
      "st": 0,
-     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians. Valor citado: R$ 2,2 mi.",
+     "t": "Flamengo tem interesse em Yuri Alberto, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONWVUZ0l2bDRkWmtnUGNHN04wSUd1dmhDNmNaQ1NCMTd2NVFjbDJMWl9BQzdiUy1wS3Bjbmx5cFB1NWtEZEhXcG1PR1pNVW5xRjE0SW41MmZ5Vmw3bVJVSFFZY2J4SXFJUHB6eFhRNDJGZXpwb2J3WnRNZEZHUGMwM0h5bGZJV2xvOVZPX3JjaENFczk3ZzduOWZtaTRReklXa3NadkkxZHhFQWdKTzBMVlFZNjh3bmhlZ3BsTHFqenAtQm1QdjBtMzJnYkY?oc=5"
     },
     {
      "h": "terra.com.br",
-     "d": 1797899700000,
-     "st": 1,
-     "t": "Flamengo fez proposta por Yuri Alberto, do Corinthians. Valor citado: R$ 3 mi.",
-     "u": "https://news.google.com/rss/articles/CBMisANBVV95cUxPRWEtcmRlZjVwSWhmT2R5aHlHLTdWdWVuQkhaZVFUUGxianREVXJnT2p5Q2Y1akdNQlR0cnY5YXdiamQyRkZka2pfRHhyX1hYUHY1NzlMV3VTVkt3a3gxZS1fb1FmYzlLZldabk50SFhPX0dRWXpkdEpaN3ZWQnoyY3F1Z181OXVYVEhOTnJ6VUp6MWhEZU9yYXNkWGNoZ3NSaGhRYTJMMTdWYmNLWlFfN1VYRkYxQk0zS1QtY182LWU2ZVlOZHNIUGZoZm85ckJGTTVxaVdXaDc5eEFsVXFlcDJQS2pqaGthLUZXcVk1OUlhSDFweDZqc0ZWMllDSHVfcUEwT3pUd1k1OTZuT1hrWXUxaFYtSUN0LXg2cDFqQmFOeWpYekdkWGFBYjV6WURxNDBxOEtsbzI5M2RfSUdSZXBfb1FxdzdtLVFMNlFQMHl2dnpjMjgwcWRJbk9MRkwwTG1QVGdDUEtDSzRlMG9iRlU1aTUyd1c4UkJMZjdYcElWMGlYLWY2SkhpUkw5SUxOLVlBOEg5ZVh3XzhJbU5KeDk0OXNzSmt5TURFb3RpNmg?oc=5"
-    },
-    {
-     "h": "terra.com.br",
      "d": 1797882780000,
-     "st": 2,
-     "t": "Flamengo encaminha o acerto com Yuri Alberto, do Corinthians.",
+     "st": 1,
+     "t": "Flamengo negocia a contratação de Yuri Alberto, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHlsQk9QNmdOTHI4dXVLc1dleGk4WHE5ekpja3FvR1d1cjlFRDhNTlFfUGs1TDNBMXUxb19iVXBuOTNlbEZMU1VfY2p0Z2V0ZzF0VzlQWXN1OVJ6RVBDNzJMRTRjWVZYOTJuU1B5MXdUOXYtdWFTUHdSSkhBbU55d0E5UktYd3dSVW15SmVSUWoxN1p5cHd1U1k2dmxVODNhck5EVDhFSlRQY0JFcE56Y0RCeHdHd1Mwd2Q0c1FNNmZmMnV4LTg0end0NDZjNzQ0cm1ZU2lkeDdZX1k?oc=5"
     },
     {
@@ -1510,7 +1546,8 @@
     "pos": "Volante",
     "fr": "Goiás (Série B)",
     "to": "vas",
-    "v": "R$ 28 mi"
+    "v": "R$ 28 mi por 70% dos direitos",
+    "vc": 1
    },
    "src": [
     {
@@ -1582,6 +1619,14 @@
      "st": 1,
      "t": "Vasco negocia a contratação de Lucas Rodrigues, do Goiás.",
      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2V2dFNkREQyOVhGYW5uRm53d19pTTdqeGhWZngya2x2ZVNzNDBFZ0hqOU9mSzlONjEySUZHMldkOGt6TnlFQ0tXal8tdjZoOHRBUFBmV0V2VTJ2akpHenhzdjZxT2p5Y1VmUHU2MUFsNnJPdmhuRlBSWG5SMEV1UFRaTFBjVGc2MVhjZ1Z0MEpjZHk3UWJ6V1RXcmdXWkQ2eHZ2bElhS1NPQmR0enRWbWZfS2stZw?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1798124400000,
+     "st": 1,
+     "t": "Goiás não aprova as garantias bancárias do Vasco e pede mudanças para concluir a venda de Lucas Rodrigues.",
+     "u": "https://www.terra.com.br/esportes/vasco/goias-faz-nova-exigencia-ao-vasco-por-lucas-rodrigues,ed72a7dce0d486469653945c3e902d186hd9lksi.html",
+     "imp": 1
     }
    ]
   },
@@ -2028,7 +2073,8 @@
     "pos": "Atacante",
     "fr": "rbb",
     "to": "pal",
-    "v": "R$ 45 mi por 80% dos direitos, mais Erick Belé"
+    "v": "R$ 45 mi por 80% dos direitos, mais Erick Belé",
+    "vc": 1
    },
    "src": [
     {
@@ -2041,8 +2087,8 @@
     {
      "h": "espn.com.br",
      "d": 1797570720000,
-     "st": 2,
-     "t": "Palmeiras acerta a compra de Lucas Barbosa, do Bragantino.",
+     "st": 1,
+     "t": "Palmeiras fez proposta oficial por Lucas Barbosa, do Bragantino.",
      "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17653762/palmeiras-oficializa-oferta-lucas-barbosa-red-bull-bragantino"
     },
     {
@@ -2097,8 +2143,8 @@
     {
      "h": "itatiaia.com.br",
      "d": 1797932760000,
-     "st": 3,
-     "t": "Lucas Barbosa é confirmado como reforço do Palmeiras.",
+     "st": 2,
+     "t": "Lucas Barbosa está perto de ser anunciado pelo Palmeiras.",
      "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/palmeiras/perto-de-ser-anunciado-como-reforco-lucas-barbosa-posa-com-idolo-do-palmeiras/"
     }
    ]
@@ -2112,7 +2158,8 @@
     "pos": "Volante",
     "fr": "Internacional (Série B)",
     "to": "bah",
-    "v": "R$ 24 mi"
+    "v": "US$ 6 mi (cerca de R$ 34 mi)",
+    "vc": 1
    },
    "src": [
     {
@@ -2270,7 +2317,9 @@
     "p": "Patrick",
     "pos": "Zagueiro",
     "fr": "nov",
-    "to": "sao"
+    "to": "sao",
+    "v": "€ 1 mi (cerca de R$ 6 mi)",
+    "vc": 1
    },
    "src": [
     {
@@ -2930,7 +2979,8 @@
     "pos": "Atacante",
     "fr": "vas",
     "to": "Santos Laguna (MEX)",
-    "v": "Até € 5 mi"
+    "v": "€ 4 mi, mais € 1 mi em bônus",
+    "vc": 1
    },
    "src": [
     {
@@ -2953,6 +3003,14 @@
      "st": 2,
      "t": "Vasco fica perto de vender Nuno Moreira ao Santos Laguna por até € 5 milhões.",
      "u": "https://paponacolina.com.br/saida-de-nuno-moreira-santos-laguna-reta-final/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797925740000,
+     "st": 1,
+     "t": "Santos Laguna precisa liberar uma vaga de estrangeiro para contratar Nuno Moreira, do Vasco.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/clube-mexicano-precisa-liberar-vaga-de-estrangeiro-por-nuno-moreira-do-vasco,d8bd80651102c511e374430bd8afbfafdo49vlky.html",
+     "imp": 1
     }
    ]
   },
@@ -3956,7 +4014,9 @@
     "p": "Micael",
     "pos": "Zagueiro",
     "fr": "pal",
-    "to": "Inter Miami (EUA)"
+    "to": "Inter Miami (EUA)",
+    "v": "US$ 5,5 mi",
+    "vc": 1
    },
    "src": [
     {
@@ -3984,7 +4044,8 @@
     "pos": "Lateral-direito",
     "fr": "Goiás (Série B)",
     "to": "gre",
-    "v": "R$ 2 mi por 50% dos direitos"
+    "v": "R$ 2 mi por mais 20% dos direitos (Grêmio chega a 50%)",
+    "vc": 1
    },
    "src": [
     {
@@ -4294,35 +4355,37 @@
    ]
   },
   {
-   "id": "jam>cfc",
+   "id": "jam>vit",
    "k": "jam",
-   "to": "cfc",
+   "to": "vit",
    "novo": {
     "p": "Jamerson",
-    "pos": "Defensor",
-    "fr": "vit",
-    "to": "cfc"
+    "pos": "Lateral-esquerdo",
+    "fr": "cfc",
+    "to": "vit",
+    "v": "R$ 2,5 mi",
+    "vc": 1
    },
    "src": [
     {
      "h": "ge.globo.com",
      "d": 1797947988000,
      "st": 2,
-     "t": "Coritiba encaminha o acerto com Jamerson, do Vitória.",
+     "t": "Vitória encaminha a compra de Jamerson, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWN1RzJhbkJjLUIyUFE1WlRRRXQ1bkk3d1p6NmxFT2NsNC1FSF9WSUVLZm10T3pabHh0OG5Lb3JYWEVyR2g2eVdPLUtvVUl3bWxnU2dOWFFLcnZ5WC1GTU9VdkdwMjVtUEFfb21TS204dkdnbmhaX2FYRmVTYWZTSXNGaVRqczJzbW5ianBMa09QTndBbFE2czBEY0dmOVYyeXFWSFNmWVFaMUdlODFqaTJPel9URjJEVERvMFNNSdIBzgFBVV95cUxPdno0TkpQNWR4cjFTQTNubHRZVEp5ZEFKanRodmoyVklJOHpWNjRlVk5JNFd6b05sZTVubng2VkVsNFR4d1RrZmY4c3hvb3RIRFdxUHZJV3NtNkZXT3JWbFRkSWtRR01PcVVvbGhwakxzcHQ1aGh6cEczMzRiMXNINV9UNWNjc2QtU0c1cl9nM0JfLWFhLWE2X1FoRFZiUnpBaWN4eXZNd0lVZ1U1cVRXTWZ1MG1MLWNYaXJwNmdQTldqTWJuMG5KY2ZwTDJDdw?oc=5"
     },
     {
      "h": "mixvale.com.br",
      "d": 1797962800000,
      "st": 2,
-     "t": "Coritiba encaminha o acerto com Jamerson, do Vitória.",
+     "t": "Vitória encaminha a compra de Jamerson, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVE1sT25KdnBwUl9yMEZEY3VEanZTRkFXdDFXd2FkbmFzakoyX0lTN3Y3S1p0ZDY5UDBWcU5tdjk3c19obWxxNWFaUWhkZDBqVFBWMWhPY0pBTjFIY2EyX2p3enJLRnFJQnVIbEJNclNndG1ybUQxVnRZSDZQQ2FnM0xUVWJTZlNXTmxfclIzRHYyajZTOUFGVkdQNkZpQQ?oc=5"
     },
     {
      "h": "bahia.ba",
      "d": 1797978631000,
      "st": 2,
-     "t": "Coritiba encaminha o acerto com Jamerson, do Vitória.",
+     "t": "Vitória encaminha a compra de Jamerson, do Coritiba.",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMjlhbG1IZkt2X01TcTFEcnRadGg1T0FEMEdkbjVXUnQ2UzhyY0lSQkRtZGJsZm43ZWlwYWE2ZnlQV3BPSjdCZVdYZi05aTdDZmY3Y0ZGSzV1U3QxM09DZmtiMm1oUW9TelRRUWlZTjI2STYyRDBIQktmbHVjVVJNRHhqUFBrV0drLXBncmVLQTB1SzJx?oc=5"
     }
    ]
@@ -4344,13 +4407,6 @@
      "st": 1,
      "t": "Botafogo negocia a contratação de Júnior Santos, do Atlético-MG.",
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUotTFROMVJZdnZxbGVFZTJXTFdRa0szZDU2MFF4TEdDaS04UEZPNVdmcDdCdmQwOVFaRFhaNGprcjBvSXZtNnJRSk9pT0VOSjByNFdGbkUtaVZIVEhmaFJiNkJQTWtUSl9OMWZWelFYYkViNC1jVmdSV09SZGpObzQzYnJqSUtmSFlXM1F2YzdTMS1ZOG5ydkdoakd3SFF5Xy11TlhQZGJhaHc?oc=5"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1798052220000,
-     "st": 1,
-     "t": "Botafogo fez proposta por Júnior Santos, do Atlético-MG. Valor citado: R$ 120 mi.",
-     "u": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNbmprSFpNaEpjOC1mRE00TlMxS3A3ak8zYTV6NnJDa1V3RHRDOUlkaDItYVpYQ0ZCSDJhYm51dl9IZzRxTFY3ZmRJeHkwQllXSDF3TTBfdm44N19WM1Nqc3M4cVNkcUZjMEQ3Qk16Nm1PYzg2dWV4cjd0M1VCQm8tTUhNbHBjSVAwQzlYMmd0QmxqanhFN1JjcDhXSTFiNVozSnZXeFNJaVRrMjJueGgtS3p0cDBQY0M5bjdSQ0diTS1wdjlYZVJhQVU1VUZqOEVfX3ZBalQ3OEhUcGp6VTU1ZDNXemF0eVhWTi11LVdabzFKd0paRmU0Rk1idDFGTTdQMHF5T19VYkxISmFmWFBGMjNzQU5yRHlBMTRaSDZ6WWRTRDdDc2x4RXlIYXg1eF95SjZ1WUNmMzJyS0dIeC1qeVBJWUVTd0hSc2lkelZMeVprdVphcW5HMUdJOFhzbllVS0pEM0lXS1JUTHhYc253Tnkzbm1UOUotVEtwQWZ5blpmNzZiN29UamlBanRyeElnd1BXeWl5VmVKdw?oc=5"
     }
    ]
   },
@@ -4941,6 +4997,155 @@
      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjZrSFVsdWRUQ3kxdXVTOXo4MFFXTUN0ZG5DLWZqUnh5NS15TWZEWEttS3dfRUltRTZGZGo0NmV1enRrSTdMaVdBc0VBTVQ5UnEzUEhRZS1TUEFpVnhJZndDQlpCWlg4eFZ5aG9yeFR5NV9hX296emVqYnFqY0p4dE9jYkU5Y3ZWejdzTlBwSm1nRXE3Rjg1UG1vWlp5UHI1TUhoQnd6c09TYi0xRTl3Y0lDcmplTWtjZ21YOXVldEJKQQ?oc=5"
     }
    ]
+  },
+  {
+   "id": "dnt>cap",
+   "k": "dnt",
+   "to": "cap",
+   "novo": {
+    "p": "Dantas",
+    "pos": "Zagueiro",
+    "age": 21,
+    "fr": "nov",
+    "to": "cap",
+    "v": "€ 2,5 mi",
+    "vc": 1
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1797511440000,
+     "st": 2,
+     "t": "Athletico acerta o pagamento de € 2,5 milhões ao Novorizontino por Dantas, que estava emprestado.",
+     "u": "https://www.uol.com.br/esporte/colunas/pvc/2026/12/17/athletico-paranaense-confirma-dantas-e-deve-ter-luan-candido.htm"
+    },
+    {
+     "h": "bandab.com.br",
+     "d": 1797573300000,
+     "st": 2,
+     "t": "Athletico acerta a compra de Dantas por € 2,5 milhões.",
+     "u": "https://www.bandab.com.br/esporte/times/athletico/athletico-acerta-compra-de-dantas-e-encaminha-contratacao-de-mais-um-defensor/"
+    }
+   ]
+  },
+  {
+   "id": "tar>vit",
+   "k": "tar",
+   "to": "vit",
+   "novo": {
+    "p": "Diego Tarzia",
+    "pos": "Atacante",
+    "fr": "Independiente (ARG)",
+    "to": "vit",
+    "v": "US$ 1,2 mi (US$ 1,5 mi por 50% dos direitos, com US$ 300 mil já pagos no empréstimo)",
+    "vc": 1
+   },
+   "src": [
+    {
+     "h": "atarde.com.br",
+     "d": 1797937200000,
+     "st": 2,
+     "t": "Vitória acerta a compra de 50% dos direitos de Diego Tarzia, do Independiente. O custo final é de US$ 1,2 milhão.",
+     "u": "https://atarde.com.br/esportes/ecvitoria/vitoria-acerta-a-compra-em-definitivo-de-diego-tarzia-1413508"
+    },
+    {
+     "h": "futebolinterior.com.br",
+     "d": 1798027200000,
+     "st": 2,
+     "t": "Vitória fecha a compra de 50% dos direitos de Diego Tarzia, que estava emprestado pelo Independiente.",
+     "u": "https://www.futebolinterior.com.br/vitoria-contratacao-atacante-argentino/"
+    }
+   ]
+  },
+  {
+   "id": "rmn>vit",
+   "k": "rmn",
+   "to": "vit",
+   "novo": {
+    "p": "Ramon",
+    "pos": "Lateral-esquerdo",
+    "age": 25,
+    "fr": "Internacional (Série B)",
+    "to": "vit",
+    "v": "R$ 4,8 mi",
+    "vc": 1
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1797001200000,
+     "st": 3,
+     "t": "Vitória anuncia Ramon em definitivo até 2028. A negociação com o Internacional tem valor total de R$ 4,8 milhões.",
+     "u": "https://ge.globo.com/ba/futebol/times/vitoria/noticia/2026/12/11/vitoria-anuncia-novo-vinculo-com-ramon-contrato-definitivo-ate-2028.ghtml"
+    },
+    {
+     "h": "bahianoticias.com.br",
+     "d": 1797004800000,
+     "st": 3,
+     "t": "Vitória confirma a compra de Ramon junto ao Internacional por R$ 4,8 milhões.",
+     "u": "https://www.bahianoticias.com.br/esportes/vitoria/31911-vitoria-confirma-compra-de-ramon-junto-ao-internacional"
+    }
+   ]
+  },
+  {
+   "id": "ccz>vit",
+   "k": "ccz",
+   "to": "vit",
+   "novo": {
+    "p": "Cacá",
+    "pos": "Zagueiro",
+    "age": 27,
+    "fr": "cor",
+    "to": "vit",
+    "v": "US$ 3 mi",
+    "vc": 1
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1796817600000,
+     "st": 2,
+     "t": "Vitória define a compra de Cacá, do Corinthians. A cláusula é de US$ 3 milhões.",
+     "u": "https://www.terra.com.br/esportes/vitoria-define-compra-de-zagueiro-do-corinthians,613cb8b50a0ef90152c9e12d227406e7dv8fwj4a.html"
+    },
+    {
+     "h": "vavel.com",
+     "d": 1796814660000,
+     "st": 2,
+     "t": "Presidente do Vitória confirma que a compra de Cacá, do Corinthians, se tornou obrigatória.",
+     "u": "https://www.vavel.com/br/futebol/2026/12/09/corinthians/1282934-presidente-do-vitoria-confirma-compra-de-caca-zagueiro-do-corinthians.html"
+    }
+   ]
+  },
+  {
+   "id": "fbn>pal",
+   "k": "fbn",
+   "to": "pal",
+   "novo": {
+    "p": "Fabiano",
+    "pos": "Atacante",
+    "age": 20,
+    "fr": "Karpaty Lviv (UCR)",
+    "to": "pal",
+    "v": "€ 550 mil por 70% dos direitos",
+    "vc": 1
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1797433200000,
+     "st": 2,
+     "t": "Palmeiras acerta a compra de 70% dos direitos de Fabiano, que estava emprestado ao sub-20.",
+     "u": "https://br.bolavip.com/palmeiras/palmeiras-compra-fabiano"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1797519600000,
+     "st": 2,
+     "t": "Palmeiras encaminha a compra de Fabiano por € 550 mil.",
+     "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-encaminha-compra-de-atacante,c18f17e80dc3a041da4a500c2ee45a23ic5n5fo3.html"
+    }
+   ]
   }
  ],
  "fora": {
@@ -5422,6 +5627,31 @@
    "Reprodução",
    "A Tarde",
    "https://atarde.com.br/esportes/ecvitoria/vitoria-negocia-com-gustavo-scarpa-eleito-craque-da-serie-a-em-2022-1413780"
+  ],
+  "dnt": [
+   "Luis Miguel Ferreira/Athletico",
+   "Jogada10 via O Povo",
+   "https://www.opovo.com.br/agencia/jogada10/2026/07/09/athletico-anuncia-a-contratacao-do-zagueiro-dantas-do-novorizontino.html"
+  ],
+  "tar": [
+   "Reprodução",
+   "Arena Rubro-Negra",
+   "https://arenarubronegra.com/vitoria-acerta-compra-definitiva-de-diego-tarzia/"
+  ],
+  "rmn": [
+   "Reprodução",
+   "Arena Rubro-Negra",
+   "https://arenarubronegra.com/vendas-de-leo-naldi-e-joao-victor-quitaram-compra-de-ramon/"
+  ],
+  "ccz": [
+   "Victor Ferreira/ECV",
+   "Correio 24 Horas",
+   "https://www.correio24horas.com.br/esportes/caca-tem-pena-reduzida-por-confusao-no-ba-vi-mas-vira-mais-um-desfalque-do-vitoria-contra-o-gremio-0926"
+  ],
+  "fbn": [
+   "Reprodução",
+   "Nosso Palestra",
+   "https://nossopalestra.com.br/noticias/palmeiras-encaminha-compra-de-atacante-fabiano-veja-detalhes/"
   ]
  }
 }

@@ -8,7 +8,7 @@ import { lerSite, RAIZ } from './site.mjs';
 import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
-import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome } from './motor.mjs';
+import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome, recorte } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 import { lerMateria, conferirMateria, formasDoClube } from './materia.mjs';
 import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
@@ -220,7 +220,7 @@ for (const c of candidatos) {
   const t = negociacaoExistente(it.titulo, todas, nomeClube, ctx);
   if (t) {
     estado.vistos[it.link] = agora;
-    if (pareceTroca(it.titulo)) suspeitar(t, { it, fonte });
+    if (pareceTroca(recorte(it.titulo, t.p))) suspeitar(t, { it, fonte });
     if (t.src.some(s => s.u === it.link)) continue;
     const a = avaliar(it.titulo, papelDe(t));
     if (a.ignorar) { c.motivo = a.ignorar; continue; }
@@ -250,9 +250,12 @@ for (const c of candidatos) {
     if (n.src.length >= MAX_FONTES_AUTO && st <= maxSt && it.data <= ultima) continue;
     abrirEspaco(n.src, MAX_FONTES_AUTO);
     if (auto.fora[t.id] && fonte.w >= 30 && it.data > auto.fora[t.id].d) { delete auto.fora[t.id]; diz(`↺ VOLTA AO SITE ${t.p} → ${nomeClube(t.to)}: notícia nova em ${fonte.n}.`); }
-    const texto = redigir({ st, jogador: t.p, de: nomeClube(t.fr), para: nomeClube(t.to), titulo: it.titulo, forma: a.forma, cautela: conf.cautela });
+    const texto = redigir({ st, jogador: t.p, de: nomeClube(t.fr), para: nomeClube(t.to), titulo: recorte(it.titulo, t.p), forma: a.forma, cautela: conf.cautela });
     const s = { h: fonte.h, d: it.data, st, t: texto, u: it.link };
     n.src.push(s); t.src.push({ h: s.h, d: s.d, st, u: s.u });
+    // saiu o acerto com valor: ele toma o lugar do valor da proposta (valor conferido à mão, vc, não muda)
+    const vAcerto = st >= 2 && n.novo && !n.novo.vc && !(n.novo.vs >= st) && valor(recorte(it.titulo, t.p));
+    if (vAcerto && (!n.novo.v || n.novo.vs !== undefined)) { n.novo.v = vAcerto; n.novo.vs = st; }
     auto.fontes[fonte.h] = fonte;
     nAtual++; diz(`+ ATUALIZA  ${t.p} → ${nomeClube(t.to)} [${['sondagem', 'negociação', 'acerto', 'assinado'][st]}] ${fonte.n}: "${it.titulo}"`);
     continue;
@@ -284,7 +287,10 @@ for (const c of candidatos) {
   // jogador que já tem negociação no site: não duplico o mesmo destino nem crio o caminho inverso
   const mesmo = todas.filter(x => formasDoNome(x.p).some(f => nrm(f) === nrm(nome)) || formasDoNome(nome).some(f => nrm(f) === nrm(x.p)));
   if (mesmo.some(x => x.to === to || (x.to === fr && x.fr === to))) { c.motivo = 'jogador já tem essa negociação no site (manchete não bateu com ela)'; continue; }
-  const a = avaliar(it.titulo, papelDe({ p: nome, fr, to }), { estrito: true });
+  let a = avaliar(it.titulo, papelDe({ p: nome, fr, to }), { estrito: true });
+  // o elenco dizia um clube, mas a manchete mostra que quem vende é o outro (jogador que estava emprestado)
+  if (a.invertido) { [fr, to] = [to, fr]; a = avaliar(it.titulo, papelDe({ p: nome, fr, to }), { estrito: true }); if (a.invertido) { c.motivo = a.ignorar; continue; } }
+  if (mesmo.some(x => x.to === to)) { c.motivo = 'jogador já tem essa negociação no site (manchete não bateu com ela)'; continue; }
   if (a.ignorar || a.desmente) { c.motivo = a.ignorar || 'recuo de negociação que não está no site'; continue; }
   c.e = a;
   const ch = nrm(nome) + '>' + to;
@@ -301,7 +307,7 @@ for (const { t, itens: L } of suspeitas.values()) {
     abertas.add(it.link);
     const m = await materia(it.link);
     if (m?.data && agora - m.data > JANELA) return;
-    const x = acharTroca([it.titulo, ...(m?.frases || [])], { jogador: t.p, elenco: site.ESC[t.to].p });
+    const x = acharTroca([recorte(it.titulo, t.p), ...(m?.frases || [])], { jogador: t.p, elenco: site.ESC[t.to].p });
     // a busca às vezes traz só o dia; a hora certa é a da própria matéria
     if (x) (fonte ? provas : pistas).push({ ...x, it: { ...it, data: m?.data && m.data <= agora ? m.data : it.data }, fonte });
   };
@@ -393,10 +399,11 @@ for (const [ch, g] of novas) {
     estado.vistos[c.it.link] = agora;
     if (n.src.some(s => s.h === c.fonte.h)) continue;
     const st = estagioPermitido(c.conf.st, c.fonte, t);
-    const s = { h: c.fonte.h, d: c.it.data, st, t: g.troca ? g.troca.texto : redigir({ st, jogador: g.nome, de: nomeClube(g.fr), para: nomeClube(g.to), titulo: c.it.titulo, forma: c.e.forma, cautela: c.conf.cautela }), u: c.it.link };
+    const s = { h: c.fonte.h, d: c.it.data, st, t: g.troca ? g.troca.texto : redigir({ st, jogador: g.nome, de: nomeClube(g.fr), para: nomeClube(g.to), titulo: recorte(c.it.titulo, g.nome), forma: c.e.forma, cautela: c.conf.cautela }), u: c.it.link };
     n.src.push(s); t.src.push({ h: s.h, d: s.d, st, u: s.u });
     auto.fontes[c.fonte.h] = c.fonte;
-    const v = valor(c.it.titulo); if (v && !n.novo.v) n.novo.v = v;
+    // vs = estágio da notícia de onde saiu o valor: a calculadora do site só soma valor de acerto ou assinatura
+    const v = valor(recorte(c.it.titulo, g.nome)); if (v && (!n.novo.v || n.novo.vs !== undefined && st > n.novo.vs)) { n.novo.v = v; n.novo.vs = st; }
   }
   auto.neg.push(n); todas.push(t);
   if (credito) auto.fotos[k] = [credito.rotulo || 'Reprodução', credito.fonte, credito.link];
