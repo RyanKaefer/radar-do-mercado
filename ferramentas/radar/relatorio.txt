@@ -1,11 +1,12 @@
-Rodada de 25/12/2026, 21:05:15
+Rodada de 25/12/2026, 22:05:17
 
-Coleta: 61 de 61 feeds responderam, 2210 itens.
+Coleta: 61 de 61 feeds responderam, 2211 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 726 antigas, 1454 já vistas, 20 de fonte não confiável, 8 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 728 antigas, 1461 já vistas, 12 de fonte não confiável, 6 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): diario.dopovo.com.br (2), pensarpiaui.com (1), noataque.com.br (1), msn.com (1), brasilemfolhas.com.br (1), portaldogremista.com.br (1), vozdabahia.com.br (1), torcidabahia.com (1), supervasco.com (1), diarioceleste.com.br (1), leouve.com.br (1), ocafezinho.com (1), surgiu.com.br (1), faroldabahia.com.br (1), zonamista.com.br (1), saopaulo.blog (1), paranahoje.com.br (1), imirante.com (1), ofutebolero.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (2), portalterradaluz.com.br (1), ofutebolero.com.br (1), folhadoestado.com.br (1), jornaldotocantins.com.br (1), wh3.com.br (1), instagram.com (1), jornalspreporter.com.br (1), ncnews.com.br (1), tufutbolero.com (1), cm7brasil.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
