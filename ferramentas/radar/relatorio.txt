@@ -1,27 +1,31 @@
-Rodada de 26/12/2026, 17:05:19
+Rodada de 26/12/2026, 18:05:14
 
-Coleta: 61 de 61 feeds responderam, 2180 itens.
+Coleta: 61 de 61 feeds responderam, 2203 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 18 manchetes de mercado em fonte confiável. Fora: 773 antigas, 1317 já vistas, 39 de fonte não confiável, 13 sem relação com negociação.
-+ ATUALIZA  Fabinho → Vila Nova [assinado] ge: "Vila Nova oficializa contratação do atacante Fabinho, ex-Coritiba"
-+ ATUALIZA  Samuel Xavier → Vitória [acerto] Goal: "Vitória supera Botafogo e encaminha contratação de Samuel Xavier, do Fluminense"
+Filtro: 21 manchetes de mercado em fonte confiável. Fora: 774 antigas, 1348 já vistas, 33 de fonte não confiável, 4 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+  foto de Jair: foto em campo, legenda cita o jogador, https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-encaminha-contratacao-de-jair-do-vasco-e-multicampeao-pelo-atletico-mg/
+★ NOVA      Jair: Vasco → Atlético-MG [acerto] 1 fonte: "Botafogo encaminha contratação de Jair, do Vasco e multicampeão pelo Atlético-MG"
+  foto de Wallace: foto em campo, legenda cita o jogador, https://br.bolavip.com/gremio/benfica-wallace-gremio-20-milhoes
+★ NOVA      Wallace: Grêmio → Benfica [negociação] 1 fonte: "Benfica negocia contratação de Wallace, zagueiro destaque do Grêmio"
+  foto de Arroyo: foto em campo, legenda cita o jogador, https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/jornal-de-portugal-liga-arroyo-do-cruzeiro-a-gigante-europeu-apos-declaracao-sobre-futuro/
+★ NOVA      Arroyo: Cruzeiro → Benfica [sondagem] 1 fonte: "Alvo do Benfica, Arroyo fala sobre futuro no Cruzeiro: “Ainda sou jogador”"
 
 13 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Botafogo fecha a contratação de Jair, do Vasco"
-   (não identifiquei o jogador) Terra: "Palmeiras avança em duas negociações com o Bragantino"
-   (não identifiquei o jogador) O Tempo: "Atlético-MG anuncia contratação de profissional de Saúde e Performance"
-   (sem clube de destino) O Tempo: "Atlético: meia Robert deixa o clube e é anunciado como reforço do CRB"
-   (não identifiquei o jogador) Terra: "Atlético-MG mira ex-Bahia para reforçar o ataque em 2027"
-   (não identifiquei o jogador) Terra: "Palmeiras abre os cofres e oferece dois jogadores por meia do Atlético-MG"
-   (não identifiquei o jogador) Lance!: "Após saída do Vasco, Jair encaminha acordo com outro clube carioca"
-   (não identifiquei o jogador) Rádio Itatiaia: "'Cria' do São Paulo deixa o Coritiba e é anunciado por rival da Série A"
+   (não identifiquei o jogador) ge: "Palmeiras negocia contratação de atacante senegalês de 17 anos e tem concorrência do Barcelona"
    (não identifiquei o jogador) UmDois Esportes: "Atacante deixa o Coritiba e é anunciado por rival da Série A do Brasileirão"
-   (sem clube de origem) Terra: "Palmeiras se acerta com 'Messi da Tanzânia' e tem interesse em atacante senegalês"
-   (sem clube de destino) Correio Braziliense: "Santos decide negociar Moisés, cinco clubes demonstram interesse e futuro do atacante vem à tona"
-   (não identifiquei o jogador) Bolavip: "Jair está apalavrado com o Botafogo e deve assinar contrato de dois anos"
-   (sem clube de destino) ESPN: "Enzo Díaz negocia rescisão amigável com o São Paulo e deve reforçar time argentino"
+   (sem clube de origem) Super Rádio Tupi: "Botafogo fecha com Jair, ex-Vasco, até 2028"
+   (sem clube de origem) O Dia: "Botafogo acerta contratação do volante Jair, ex-Vasco"
+   (sem clube de origem) Rádio Itatiaia: "Botafogo encaminha a contratação de Jair, ex-Vasco e multicampeão pelo Atlético"
+   (sem clube de destino) Terra: "Botafogo acerta a contratação de Jair, do Vasco"
+   (não identifiquei o jogador) Terra: "Palmeiras avança em duas negociações com o Bragantino"
+   (não identifiquei o jogador) ge: "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia"
+   (sem clube de origem) NetVasco: "Botafogo acerta a contratação de Jair, ex-Vasco"
+   (sem clube de destino) ESPN: "Botafogo acerta a contratação do volante Jair, do Vasco"
+   (não identifiquei o jogador) Jogada10: "Benfica prepara oferta para tirar zagueiro do Grêmio"
+   (não identifiquei o jogador) Terra: "Vila Nova anuncia novo atacante para disputa da Série A do Brasileirão"
+   (sem clube de destino) Jogada10: "Botafogo acerta a contratação de Jair, do Vasco"
 
-Fontes fora da lista de confiáveis (ignoradas): tribunadejundiai.com.br (3), abcdoabc.com.br (3), ogol.com.br (2), maisminas.com.br (2), brasileirao.com.br (2), esporte.ig.com.br (2), tribunadosertao.com.br (2), sopacultural.com (1), cn1.com.br (1), fogaonet.com (1), dm.com.br (1), ofutebolero.com.br (1), torcidaflamengo.com.br (1), ncnews.com.br (1), revistaoeste.com (1), deusmedibre.com.br (1), zonamista.com.br (1), 365scores.com (1), cartacapital.com.br (1), diariocarioca.com (1), saopaulo.blog (1), diarioceleste.com.br (1), futebolinterior.com.br (1), nn1.com.br (1), bnews.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): fogaonet.com (3), tribunadosertao.com.br (3), spfc.net (2), boca.com.br (2), ofutebolero.com.br (2), portaldogremista.com.br (2), nn1.com.br (1), msn.com (1), brasileirao.com.br (1), jornalopiniao.net (1), galaticosonline.com (1), itamarajunoticias.com.br (1), instagram.com (1), portalhortolandia.com.br (1), averdade.com (1), amazonas1.com.br (1), tribunadejundiai.com.br (1), spacemoney.com.br (1), abcdoabc.com.br (1), tufutbolero.com (1), abcdjornal.com.br (1), portaldopalestra.com.br (1), nossofla.com.br (1), netfla.com.br (1), esportenewsmundo.com.br (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 3 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.

@@ -1,5 +1,5 @@
 {
- "now": 1798315519106,
+ "now": 1798319114492,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5286,6 +5286,66 @@
      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSi1CcDdPTlpvamp6VmtBWjJ4VEdrbktrQ3ZNdnFZT09IVVI3cjdEdEpTSklFLWJ0bkdhNFVqV19aeVlEb0ZBZXo1dm1NamtCV0dWSmNWVkpRNjN0c2NlTEdnSkFSWmtSR3U5MUEwaG9mWElpZ0l6TnVSUVc2enpqQ1I0LTV2T0wyZjFRY2xR?oc=5"
     }
    ]
+  },
+  {
+   "id": "jir>cam",
+   "k": "jir",
+   "to": "cam",
+   "novo": {
+    "p": "Jair",
+    "pos": "Jogador",
+    "fr": "vas",
+    "to": "cam"
+   },
+   "src": [
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798278660000,
+     "st": 2,
+     "t": "Atlético-MG encaminha o acerto com Jair, do Vasco.",
+     "u": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-encaminha-contratacao-de-jair-do-vasco-e-multicampeao-pelo-atletico-mg/"
+    }
+   ]
+  },
+  {
+   "id": "wwa>Benfica (POR)",
+   "k": "wwa",
+   "to": "Benfica (POR)",
+   "novo": {
+    "p": "Wallace",
+    "pos": "Zagueiro",
+    "fr": "gre",
+    "to": "Benfica (POR)"
+   },
+   "src": [
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798316250000,
+     "st": 1,
+     "t": "Benfica negocia a contratação de Wallace, do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObmdtYXRwOTZyTi1SOEFOeFJId1c1Y3NtRndWRmZpWnI4MVQ1b2FOcmh3VHY4MnpYdUEzN0NxVy1Ib240M21Oa01hU2stMkhkWEUzZ3dNYlpiSDV3bFltaUlYTTkxc2RUWU9NdFBzYS1sMENwcmZCdXNvcnJkRmhSYUxvdjRUaC0zWmhMeFpTSDhXSWJ2VFEwYWVXRzdLa1NTMkVBU2VwQWZ5MWxwVzNkeVhBT0NHLVVoS3R3Yw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "arr>Benfica (POR)",
+   "k": "arr",
+   "to": "Benfica (POR)",
+   "novo": {
+    "p": "Arroyo",
+    "pos": "Atacante",
+    "fr": "cru",
+    "to": "Benfica (POR)"
+   },
+   "src": [
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798316835000,
+     "st": 0,
+     "t": "Benfica tem interesse em Arroyo, do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFgxckpmaDVTam5yMmprdW1HenB6VDVFczdFV1V6T2JMLThCT1FyN3VVX01HbXhpT1NLX2JsVnN2X1E4QXItS040WjBGaUhDUlYycjRKOWtyYVFqZHhMNHB0UV9HOXlaN3Raa0VFSTV2QzRvTXk3dFk2NjVISlJxRHQyY3cyb2VSU0NDTDFNajBsU1RrcTU2dVBNdjRXaW05SU4zMVdpY091LVhGeTJIZVh6N2ZPUEZYczVPQWdwb0ZEbmNn?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -5802,6 +5862,21 @@
    "Reprodução",
    "Rádio Itatiaia",
    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/botafogo/botafogo-recusa-proposta-do-athletico-pr-por-goleiro-gabriel-batista/"
+  ],
+  "jir": [
+   "Reprodução",
+   "CNN Brasil",
+   "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-encaminha-contratacao-de-jair-do-vasco-e-multicampeao-pelo-atletico-mg/"
+  ],
+  "wwa": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/gremio/benfica-wallace-gremio-20-milhoes"
+  ],
+  "arr": [
+   "Reprodução",
+   "Rádio Itatiaia",
+   "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/jornal-de-portugal-liga-arroyo-do-cruzeiro-a-gigante-europeu-apos-declaracao-sobre-futuro/"
   ]
  },
  "cots": {
@@ -6063,6 +6138,7 @@
   "ccz>vit": "2026-12-09",
   "fbn>pal": "2026-12-16",
   "ade>Botafogo (Série B)": "2026-12-26",
-  "bat>cap": "2026-12-26"
+  "bat>cap": "2026-12-26",
+  "jir>cam": "2026-12-26"
  }
 }
