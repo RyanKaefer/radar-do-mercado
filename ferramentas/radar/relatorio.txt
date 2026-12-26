@@ -1,12 +1,19 @@
-Rodada de 25/12/2026, 22:05:17
+Rodada de 25/12/2026, 23:05:16
 
 Coleta: 61 de 61 feeds responderam, 2211 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 728 antigas, 1461 já vistas, 12 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 720 antigas, 1465 já vistas, 11 de fonte não confiável, 5 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Melk: Ceará → Grêmio: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (2), portalterradaluz.com.br (1), ofutebolero.com.br (1), folhadoestado.com.br (1), jornaldotocantins.com.br (1), wh3.com.br (1), instagram.com (1), jornalspreporter.com.br (1), ncnews.com.br (1), tufutbolero.com (1), cm7brasil.com (1)
+6 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Palmeiras encaminha acerto com meia ex Cruzeiro e mira joia do Grêmio"
+   (não identifiquei o jogador) Correio Braziliense: "Pré-contrato, chega para ser titular! Santos fecha acordo com jogador da Europa"
+   (sem clube de origem) Boa Informação: "Grêmio Catanduvense contrata atacante Walter experiente para 2027"
+   (não identifiquei o jogador) Terra: "Em litígio com o Ceará, Melk fica perto de reforçar o Grêmio em 2027"
+   (não identifiquei o jogador) UmDois Esportes: "Campeão pelo Athletico vira alvo na Série A após queda do Inter"
+   (não identifiquei o jogador) Correio Braziliense: "Abel dá aval e Palmeiras faz proposta por joia disputada pelo Barcelona"
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), tufutbolero.com (1), saopaulo.blog (1), santistas.net (1), futebolnews.com.br (1), aloalobahia.com (1), vozdabahia.com.br (1), portalterradaluz.com.br (1), netflu.com.br (1)
+
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
