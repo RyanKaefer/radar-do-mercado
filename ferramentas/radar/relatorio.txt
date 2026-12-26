@@ -1,13 +1,10 @@
-Rodada de 26/12/2026, 04:52:34
+Rodada de 26/12/2026, 05:05:23
 
 Coleta: 61 de 61 feeds responderam, 2258 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 729 antigas, 1517 já vistas, 5 de fonte não confiável, 4 sem relação com negociação.
+Filtro: 1 manchetes de mercado em fonte confiável. Fora: 732 antigas, 1521 já vistas, 1 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) GZH: "Grêmio muda perfil de contratações e tenta adaptar alvos à nova realidade financeira"
-
-Fontes fora da lista de confiáveis (ignoradas): msn.com (1), ofutebolero.com.br (1), netfla.com.br (1), marcoscangussu.com.br (1), boca.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): futebolnews.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
