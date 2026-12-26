@@ -1,5 +1,5 @@
 {
- "now": 1798296748362,
+ "now": 1798297521440,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5153,6 +5153,33 @@
      "u": "https://www.terra.com.br/esportes/palmeiras/palmeiras-encaminha-compra-de-atacante,c18f17e80dc3a041da4a500c2ee45a23ic5n5fo3.html"
     }
    ]
+  },
+  {
+   "id": "ade>Botafogo (Série B)",
+   "k": "ade",
+   "to": "Botafogo (Série B)",
+   "novo": {
+    "p": "Ademir",
+    "pos": "Atacante",
+    "fr": "bah",
+    "to": "Botafogo (Série B)"
+   },
+   "src": [
+    {
+     "h": "lance.com.br",
+     "d": 1798257000000,
+     "st": 2,
+     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
+     "u": "https://www.lance.com.br/botafogo/botafogo-acerta-contratacao-de-ademir-do-bahia-para-a-disputa-da-serie-b.html"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798268340000,
+     "st": 2,
+     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
+     "u": "https://br.bolavip.com/botafogo/botafogo-encaminha-contratacao-de-ademir-atacante-do-bahia"
+    }
+   ]
   }
  ],
  "fora": {
@@ -5659,6 +5686,11 @@
    "Reprodução",
    "Nosso Palestra",
    "https://nossopalestra.com.br/noticias/palmeiras-encaminha-compra-de-atacante-fabiano-veja-detalhes/"
+  ],
+  "ade": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/botafogo/botafogo-encaminha-contratacao-de-ademir-atacante-do-bahia"
   ]
  },
  "cots": {
@@ -5917,6 +5949,7 @@
   "tar>vit": "2026-12-21",
   "rmn>vit": "2026-12-11",
   "ccz>vit": "2026-12-09",
-  "fbn>pal": "2026-12-16"
+  "fbn>pal": "2026-12-16",
+  "ade>Botafogo (Série B)": "2026-12-26"
  }
 }
