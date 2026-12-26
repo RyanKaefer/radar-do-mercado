@@ -1101,7 +1101,12 @@ select.aberto{border-color:var(--ink)}
 .calc{display:grid;grid-template-columns:minmax(0,760px);justify-content:center;gap:16px}
 .cinfo{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 14px}
 .cinfo h2{margin:0;font-size:26px}
-.cnota{margin:0;color:var(--mut);font-size:11px;line-height:1.5;text-align:center;text-wrap:pretty}
+.ccomo{border:1px solid var(--line,#2a2a2e);border-radius:14px;padding:16px;color:var(--mut);font-size:14px;line-height:1.5}
+.ccomo h3{margin:0 0 12px;color:#fff;font:800 20px/1.1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.ccomo ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}
+.ccomo li b{display:block;color:#fff}
+.ccomo p{margin:14px 0 0}
+@media(max-width:600px){.ccomo ul{grid-template-columns:1fr}}
 @property --ca{syntax:'<angle>';inherits:false;initial-value:0deg}
 .cdev{position:relative;display:grid;gap:12px;padding:18px;border-radius:26px;background:linear-gradient(160deg,#25252b,#121215 62%);box-shadow:0 40px 70px -40px #000,inset 0 1px 0 #ffffff17}
 .cdev::before{content:"";position:absolute;inset:0;padding:1.5px;border-radius:inherit;background:conic-gradient(from var(--ca),#ffffff12 0 62%,var(--red) 76%,#4fd88a 88%,#ffffff12 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:cgira 7s linear infinite;pointer-events:none}
@@ -1568,7 +1573,12 @@ function calcBand(){return `<div class="cinfo"><span class="lv"><i></i>Ao vivo</
 <div class="cdev" role="group" aria-label="Calculadora do mercado"><div class="clcd"><div class="cl1"><small>Total movimentado</small><small id="chora">dados de ${calcHora()}</small></div><div class="cl0"><span class="cop" aria-hidden="true">=</span><b class="odo cbig" id="ctot"></b></div></div>
 <div class="cduo"><div class="ck g"><span class="cop" aria-hidden="true">−</span><small>Gastos em contratações</small><b class="odo" id="cgas"></b></div><div class="ck r"><span class="cop" aria-hidden="true">+</span><small>Recebido em vendas</small><b class="odo" id="crec"></b></div></div>
 <div class="ctp"><small>Últimos lançamentos</small><ol id="ctape"></ol></div></div>
-<p class="cnota">Soma das compras e vendas que os 20 clubes da Série A já acertaram para 2027, com os valores publicados pela imprensa. A cada acerto novo com valor divulgado, a conta soma sozinha. Contam só os acertos e os contratos assinados, pelo valor fixo, sem bônus. Proposta, negociação travada, empréstimo e negócio sem valor divulgado não entram. Negócio entre dois clubes da Série A aparece em gastos e em vendas, mas conta uma vez só no total. Negócio em moeda estrangeira vale a cotação do Banco Central no dia do acerto e não muda depois.</p>`}
+ <section class="ccomo" aria-labelledby="ccomo"><h3 id="ccomo">Como os valores funcionam</h3><ul>
+ <li><b>O que entra</b>Compras e vendas que os 20 clubes da Série A já acertaram para 2027, com valor divulgado pela imprensa.</li>
+ <li><b>O que fica de fora</b>Proposta, negociação travada, empréstimo, bônus e negócio sem valor divulgado.</li>
+ <li><b>Euro, dólar e libra</b>Cada negócio vale a cotação do Banco Central no dia do acerto. Se a moeda subir ou cair depois, o valor não muda.</li>
+ <li><b>Gastos, vendas e total</b>Negócio entre dois clubes da Série A aparece em gastos e em vendas, mas conta uma vez só no total.</li>
+ </ul><p>Acerto novo com valor divulgado entra na conta sozinho. Se um acerto travar, ele sai da soma.</p></section>`}
 // Na primeira vez que o início abre, a conta começa sem os últimos negócios e soma um por um, como numa calculadora
 function drawCalc(){const b=$('#cband');if(!b)return;const T=calcSoma();CALC.T=T;b.innerHTML=calcBand();
   const U=T.V.slice(0,4),red=matchMedia('(prefers-reduced-motion: reduce)').matches;
