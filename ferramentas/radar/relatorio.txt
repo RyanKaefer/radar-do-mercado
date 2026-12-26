@@ -1,13 +1,13 @@
-Rodada de 26/12/2026, 07:05:18
+Rodada de 26/12/2026, 08:05:20
 
-Coleta: 61 de 61 feeds responderam, 2264 itens.
+Coleta: 61 de 61 feeds responderam, 2265 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 745 antigas, 1493 já vistas, 10 de fonte não confiável, 10 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 748 antigas, 1492 já vistas, 18 de fonte não confiável, 4 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
 1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) UmDois Esportes: "Ex-Coritiba e Operário, lateral artilheiro encaminha acerto com clube da Série A"
+   (não identifiquei o jogador) Gazeta Esportiva: "Parceiro de cinco clubes, programa de torcedores supera expectativa e mira 5 milhões de adesões em 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): fatopaulista.com.br (1), portalgoleada.com.br (1), rtiesporte.com.br (1), ptd.verdao.net (1), netfla.com.br (1), diariodoestadogo.com.br (1), leouve.com.br (1), agendadopoder.com.br (1), dnoticias.pt (1), m.dongqiudi.com (1)
+Fontes fora da lista de confiáveis (ignoradas): somosfanaticos.fans (2), esportenewsmundo.com.br (1), onefootball.com (1), abcdoabc.com.br (1), jornalopiniao.net (1), brasileirao.com.br (1), ncnews.com.br (1), aracaju.se.gov.br (1), bahianoticias.com.br (1), boca.com.br (1), galaticosonline.com (1), tvprefeito.com (1), chumbogrossomanaus.com.br (1), paranahoje.com.br (1), fatopaulista.com.br (1), folhadecuritiba.com.br (1), portaldopalestra.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
