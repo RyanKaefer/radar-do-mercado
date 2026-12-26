@@ -1,7 +1,7 @@
 // Chapéu: as telas. Só lê a visão do técnico (motor.visao) e manda ações (motor.agir).
 import {criar, agir, andar, visao, premios, entrosamento, tabela, escala, previsao, TATICAS, SETOR, REGRAS, MISSOES, HABS} from './motor.js';
 import {TURMA, ZOAS, criarBots, pensar} from './bots.js';
-import {TEM, abreSala, entraSala, conecta, espelho, acerta, ligaDe} from './online.js';
+import {TEM, abreSala, entraSala, procuraSala, conecta, espelho, acerta, ligaDe} from './online.js';
 import {JOGADORES, CLUBES} from './dados.js';
 import {toca, acorda, alternaSom, somLigado, preparaChute, bateBola} from './som.js';
 
@@ -76,8 +76,8 @@ function inicio() {
       <div class="cpo"><span>Seu escudo</span><div class="escs" role="radiogroup" aria-label="Seu escudo">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" role="radio" aria-checked="${c === conf.esc}" data-a="esc" data-v="${c}" title="${x.n}">${escudo(c, 30)}</button>`).join('')}</div></div>
       ${emLiga || cv ? '' : `<div class="cpo"><span>Na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div></div>`}
       ${botaoT(conf.tat, true)}
-      ${cv ? `<button class="b1" type="submit" data-vai="entra">Entrar na sala</button><p class="erro" id="erro" role="alert"></p><p class="nota"><button type="button" class="lk" data-a="sembots">Prefiro jogar contra bots</button></p>` : `<div class="dois"><button class="b1" type="submit">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Jogar contra bots'}</button>${TEM ? '<button class="b1 b3" type="submit" data-vai="abre">Chamar os amigos</button>' : '<a class="b1 b3" href="https://radardobrasileirao.com.br/chapeu/">Chamar os amigos</a>'}</div><p class="erro" id="erro" role="alert"></p>
-      <p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão. Com amigos, você manda o link, e lugar vazio vira bot.</p>`}
+      ${cv ? `<button class="b1" type="submit" data-vai="entra">Entrar na sala</button><p class="erro" id="erro" role="alert"></p><p class="nota"><button type="button" class="lk" data-a="sembots">Prefiro jogar contra bots</button></p>` : `${TEM ? '<button class="b1" type="submit" data-vai="busca">Procurar partida</button><div class="dois"><button class="b1 b3" type="submit" data-vai="abre">Chamar os amigos</button>' : '<a class="b1 bfull" href="https://radardobrasileirao.com.br/chapeu/">Procurar partida</a><div class="dois"><a class="b1 b3" href="https://radardobrasileirao.com.br/chapeu/">Chamar os amigos</a>'}<button class="b1 b4" type="submit" data-vai="bots">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Jogar contra bots'}</button></div><p class="erro" id="erro" role="alert"></p>
+      <p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão. Procurar partida junta 4 pessoas do site. Com amigos, você manda o link. Lugar vazio vira bot.</p>`}
       <p class="nota"><a class="lk" href="../">Voltar ao Radar</a></p>
     </form>
   </section>
@@ -302,14 +302,15 @@ const cartoes = P => [
   P.chapeu && ['Chapéu da noite', P.chapeu.j, `${quem(P.chapeu.chapeu.por)} tirou de ${quem(P.chapeu.chapeu.de) === 'Você' ? 'você' : quem(P.chapeu.chapeu.de)} por ${dinT(P.chapeu.preco)}.`],
   P.artilheiro && ['Artilheiro', P.artilheiro.j, `${P.artilheiro.gols} gol${P.artilheiro.gols === 1 ? '' : 's'}, time de ${quem(P.artilheiro.t) === 'Você' ? 'você' : quem(P.artilheiro.t)}.`]
 ].filter(Boolean);
+const tituloFim = () => (liga ? `Campeão da noite ${liga.noite}` : 'Campeão da partida');
 function tFim(V) {
   if (telaAtual === 'fim') return ON && poe('fimb', fimB());
   const P = premios(S), C = S.camp, T = V.t[C.campeao]; salvaNoite(P); toca(T.id === 0 ? 'campeao' : 'gol');
-  const g = C.jogos[0], pl = (a, b) => g.a === C.campeao ? `${a} x ${b}` : `${b} x ${a}`, acabou = liga.noite >= NOITES, dono = acabou && liga.tec.slice().sort((a, b) => b.pts - a.pts || b.tit - a.tit)[0];
-  tela('fim', `<section class="fim"><div class="camp1" style="--cl:${CLUBES[T.esc].cor}">${escudo(T.esc, 150, true)}<div><span>Campeão da noite ${liga.noite}</span><h1>${T.id === 0 ? 'Você!' : esc(T.nome)}</h1><p>${pl(g.ga, g.gb)} na final contra ${esc(quem(C.vice) === 'Você' ? 'você' : quem(C.vice))}${S.pen ? `, ${pl(S.pen.na, S.pen.nb)} nos pênaltis` : ''}.</p><div class="fs">${T.time.map(x => `<span>${foto(x.j)}<i>${x.j.o}</i></span>`).join('')}</div></div></div>
+  const g = C.jogos[0], pl = (a, b) => g.a === C.campeao ? `${a} x ${b}` : `${b} x ${a}`, acabou = !!liga && liga.noite >= NOITES, dono = acabou && liga.tec.slice().sort((a, b) => b.pts - a.pts || b.tit - a.tit)[0];
+  tela('fim', `<section class="fim"><div class="camp1" style="--cl:${CLUBES[T.esc].cor}">${escudo(T.esc, 150, true)}<div><span>${tituloFim()}</span><h1>${T.id === 0 ? 'Você!' : esc(T.nome)}</h1><p>${pl(g.ga, g.gb)} na final contra ${esc(quem(C.vice) === 'Você' ? 'você' : quem(C.vice))}${S.pen ? `, ${pl(S.pen.na, S.pen.nb)} nos pênaltis` : ''}.</p><div class="fs">${T.time.map(x => `<span>${foto(x.j)}<i>${x.j.o}</i></span>`).join('')}</div></div></div>
   <div class="prs">${cartoes(P).map(([t, j, d]) => `<article>${foto(j)}<div><span>${t}</span><b>${esc(j.n)}</b><p>${esc(d)}</p></div></article>`).join('')}</div>
   <div class="ln">${ON ? '<span id="fimb"></span>' : `<button class="b1" data-a="outra">${acabou ? 'Começar outra liga' : `Abrir a noite ${liga.noite + 1}`}</button>`}<button class="b2" data-a="imagem">Imagem para o grupo</button></div>
-  <div class="cab"><h2>${acabou ? `${esc(dono === liga.tec[0] ? 'Você' : dono.nome)} ${dono === liga.tec[0] ? 'é o dono' : 'é quem manda n'}${dono === liga.tec[0] ? ' da liga' : 'a liga'}` : `Liga da galera: ${liga.noite} de ${NOITES} noites`}</h2></div>${tabLiga()}</section>`);
+  ${!liga ? '' : `<div class="cab"><h2>${acabou ? `${esc(dono === liga.tec[0] ? 'Você' : dono.nome)} ${dono === liga.tec[0] ? 'é o dono' : 'é quem manda n'}${dono === liga.tec[0] ? ' da liga' : 'a liga'}` : `Liga da galera: ${liga.noite} de ${NOITES} noites`}</h2></div>${tabLiga()}`}</section>`);
   if (ON) poe('fimb', fimB());
 }
 async function imagem() {
@@ -321,7 +322,7 @@ async function imagem() {
   const gr = x.createRadialGradient(820, 260, 40, 820, 260, 720); gr.addColorStop(0, CLUBES[T.esc].cor + '99'); gr.addColorStop(1, '#0d0d0f00'); x.fillStyle = gr; x.fillRect(0, 0, 1080, 900);
   const e = await carrega(imgUrl(`g${CLUBES[T.esc].x}.png`)); if (e) x.drawImage(e, 690, 100, 310, 310);
   F(900, 54); tx('CHAPÉU', 70, 110, '#ff3b5c'); F(700, 34); tx('o leilão do Radar', 232, 110, '#a1a1a8');
-  F(800, 44); tx(`CAMPEÃO DA NOITE ${liga.noite}`, 70, 250, '#ffffffcc'); F(900, 150); tx(T.nome.toUpperCase(), 66, 390, '#fff', 610);
+  F(800, 44); tx(tituloFim().toUpperCase(), 70, 250, '#ffffffcc'); F(900, 150); tx(T.nome.toUpperCase(), 66, 390, '#fff', 610);
   const rosto = async (j, X, Y, z) => { const i = await carrega(imgUrl(`r${CLUBES[j.c].x}.jpg`)); x.save(); x.beginPath(); x.arc(X + z / 2, Y + z / 2, z / 2, 0, 7); x.clip(); x.fillStyle = '#222'; x.fillRect(X, Y, z, z); if (i) x.drawImage(i, j.f[0] * i.height, 0, i.height, i.height, X, Y, z, z); x.restore(); };
   const tm = T.time.slice(0, 11), z = tm.length > 5 ? 84 : 118; for (let i = 0; i < tm.length; i++) await rosto(tm[i].j, 70 + i * (tm.length > 5 ? 87 : 134), 440, z);
   let y = 630; for (const [t, j, d] of cartoes(P)) { x.fillStyle = '#17171a'; x.beginPath(); x.roundRect(70, y, 940, 144, 22); x.fill(); await rosto(j, 92, y + 20, 104); F(800, 30); tx(t.toUpperCase(), 222, y + 46, '#ff5c7a'); F(900, 48); tx(j.n, 222, y + 90, '#fff', 760); F(600, 31); tx(d.replaceAll('Você', S.t[0].nome).replace('de você', 'de ' + S.t[0].nome), 222, y + 126, '#a1a1a8', 760); y += 160; }
@@ -373,7 +374,7 @@ function desenha() {
 }
 setInterval(() => {
   const n = performance.now(), d = Math.min(250, n - ult); ult = n;
-  if (ON) { if (S) { acerta(S, ON); eventos(); desenha(); conta(); } return; }
+  if (ON) { if (S) { acerta(S, ON); eventos(); desenha(); conta(); } else relogioBusca(); return; }
   if (!S || dlg.open || (S.fase === 'fim' && telaAtual === 'fim')) return;
   const v = ritmo();
   for (let k = d * v; k > 0; k -= 50) { rel += Math.min(50, k); andar(S, rel); pensar(S, B); }
@@ -397,7 +398,7 @@ const ACOES = {
   missao: v => faz({tipo: 'missao', id: v}), segue: () => faz({tipo: 'segue'}),
   vel: () => { vel = vel === 1 ? 2 : vel === 2 ? 4 : 1; desenha(); }, outra: comecar, imagem,
   som: () => { alternaSom(); iconeSom(); }, regras, fecha: () => dlg.close(),
-  sair: () => ON ? pergunta('Sair da sala?', S && S.fase !== 'fim' ? 'O seu time segue no automático. Pelo mesmo link, você volta para ele.' : 'Pelo mesmo link, você pode voltar.', 'Sair', () => largaSala(true)) : S?.fase === 'fim' ? inicio() : pergunta('Sair desta noite?', 'O leilão de hoje não conta para a liga.', 'Sair', inicio),
+  sair: () => ON?.c?.geral && (!S || S.fase === 'fim') ? largaSala(true) : ON ? pergunta(ON.c?.geral ? 'Sair da partida?' : 'Sair da sala?', ON.c?.geral ? 'O seu time joga no automático até o fim.' : S && S.fase !== 'fim' ? 'O seu time segue no automático. Pelo mesmo link, você volta para ele.' : 'Pelo mesmo link, você pode voltar.', 'Sair', () => largaSala(true)) : S?.fase === 'fim' ? inicio() : pergunta('Sair desta noite?', 'O leilão de hoje não conta para a liga.', 'Sair', inicio),
   time: v => { const V = visao(S, 0), t = V.t[+v]; abre(`<h2>${escudo(t.esc, 30)} ${esc(t.nome)}</h2><p>${dinT(t.grana)} no caixa · joga no ${t.tatica} · ${t.chapeu ? 'ainda tem o chapéu' : 'já usou o chapéu'}</p>${campinho(V, t, true)}${listaH(t)}`); }
 };
 function leNome() { const i = document.querySelector('[name=nome]'); if (i) conf.nome = i.value.trim().slice(0, 16); }
@@ -405,6 +406,7 @@ function abre(h) { dlg.innerHTML = h + '<button class="b1" data-a="fecha">Fechar
 function pergunta(t, d, sim, f) { dlg.innerHTML = `<h2>${t}</h2><p>${d}</p><div class="ln"><button class="b1" id="dsim">${sim}</button><button class="b2" data-a="fecha">Voltar</button></div>`; $('#dsim').onclick = () => { dlg.close(); f(); }; dlg.showModal(); }
 function regras() {
   abre(`<h2>Como jogar</h2><dl class="rg">
+  <dt>Procurar partida</dt><dd>Junta até 4 pessoas que estão no site, sem convite. O jogo começa em cerca de meio minuto, e lugar vazio vira bot. Quem chega logo no começo do leilão assume o time de um bot.</dd>
   <dt>Com amigos</dt><dd>Abra uma sala e mande o link. Entram até 8 pessoas, cada uma no próprio aparelho, e lugar vazio vira bot. Quem cair joga no automático até voltar pelo mesmo link.</dd>
   <dt>Leilão</dt><dd>Cada técnico tem ${dinT(REGRAS.grana)}. Um jogador por vez, e o maior lance leva. Cada lance garante mais 4 segundos. O que sobrar não vale nada. Vaga vazia no fim escolhe entre as sobras, a preço de tabela.</dd>
   <dt>${chap()} Chapéu</dt><dd>Uma vez por noite, logo depois do martelo, você leva o jogador de quem acabou de comprar. Custa 30% a mais, e esse dinheiro vai para o dono roubado.</dd>
@@ -427,7 +429,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-a]'); if (b) ACOES[b.dataset.a](b.dataset.v);
 });
 document.addEventListener('input', e => { if (e.target.id === 'rval') mudaValor(+e.target.value); });
-document.addEventListener('submit', e => { e.preventDefault(); acorda(); leNome(); guarda('conf', conf); const v = e.submitter?.dataset.vai || (convite() ? 'entra' : ''); v ? vaiSala(v, e.submitter) : comecar(); });
+document.addEventListener('submit', e => { e.preventDefault(); acorda(); leNome(); guarda('conf', conf); const v = e.submitter?.dataset.vai || (convite() ? 'entra' : TEM ? 'busca' : 'bots'); v !== 'bots' ? vaiSala(v, e.submitter) : comecar(); });
 document.addEventListener('keydown', e => {
   if (!S || dlg.open || e.repeat || e.ctrlKey || e.metaKey || e.altKey || !S.lote) return;
   const k = e.key.toLowerCase(), L = S.lote;
@@ -445,7 +447,9 @@ const endereco = c => { const u = new URL(location.href); c ? u.searchParams.set
 const perfilS = () => ({nome: conf.nome, esc: conf.esc, tat: conf.tat});
 async function vaiSala(modo, b) {
   const er = $('#erro'); if (er) er.textContent = ''; if (b) { b.disabled = true; b.dataset.t = b.textContent; b.textContent = 'Um instante...'; }
-  try { ligaSala(modo === 'abre' ? await abreSala({...perfilS(), n: conf.n}) : await entraSala(convite(), perfilS())); }
+  try {
+    if (modo === 'busca') { const r = await procuraSala(perfilS()); ligaSala(r.cod); if (r.troca) ON.troca = r.troca; return; }
+    ligaSala(modo === 'abre' ? await abreSala({...perfilS(), n: conf.n}) : await entraSala(convite(), perfilS())); }
   catch (e) { if (e.semSala) { guarda('sala', null); endereco(null); inicio(); } const x = $('#erro'); if (x) x.textContent = e.message; if (b?.isConnected) { b.disabled = false; b.textContent = b.dataset.t; } }
 }
 function ligaSala(cod) {
@@ -457,9 +461,10 @@ function ligaSala(cod) {
       if (ON.c.gente.length > gente && gente) toca('envelope'); gente = ON.c.gente.length; liga = ligaDe(ON);
       const tinha = S; S = espelho(ON); if (S) { B = {falas: S.falas}; if (!tinha) { evVisto = Math.max(evVisto, ON.evVisto); if (location.hash === '#teste') window.CH = {get S() { return S; }, get campo() { return campo; }, get ON() { return ON; }}; } } else { fimEm = 0; if (tinha && dlg.open) dlg.close(); }
       if (S) eventos(); desenha(); conta();
+      if (S && ON.troca) { this.aviso(`Você assumiu o time de ${ON.troca}.`, 4500); ON.troca = null; }
     },
     rede(ok) { document.body.classList.toggle('semrede', !ok); },
-    aviso(m) { const a = $('#rede'); a.textContent = m; a.classList.add('on'); clearTimeout(ON.tAv); ON.tAv = setTimeout(() => { a.classList.remove('on'); a.textContent = 'Reconectando...'; }, 1800); },
+    aviso(m, ms = 1800) { const a = $('#rede'); a.textContent = m; a.classList.add('on'); clearTimeout(ON.tAv); ON.tAv = setTimeout(() => { a.classList.remove('on'); a.textContent = 'Reconectando...'; }, ms); },
     fim(m) { largaSala(false); const x = $('#erro'); if (x) x.textContent = m; }
   });
 }
@@ -468,25 +473,40 @@ function largaSala(avisa) { if (avisa) ON.manda({tipo: 'sai'}); ON?.sair(); ON =
 function conta() { const c = $('#cont'); if (!c || !ON) return; const s = S?.prazo != null ? Math.max(0, Math.ceil((S.prazo - S.agora) / 1000)) : null, h = s == null ? '' : S.fase === 'missao' ? (S.t[0].missao ? `O leilão abre em até ${s} s.` : `Escolha em até ${s} s.`) : `${S.prontos.length} de ${S.t.filter(t => !t.bot && !t.auto).length} prontos · segue sozinho em ${s} s`; if (c.textContent !== h) c.textContent = h; }
 const segueB = txt => !ON ? `<button class="b1" data-a="segue">${txt}</button>` : `<div class="sgb">${S.prontos.includes(0) ? '<button class="b1" disabled>Esperando os outros</button>' : `<button class="b1" data-a="segue">${txt}</button>`}<p class="nota" id="cont"></p></div>`;
 const souDono = () => ON.c.dono === ON.p.eu, donoS = () => ON.c.gente.find(g => g.id === ON.c.dono)?.nome || 'quem abriu a sala';
-const fimB = () => souDono() ? '<button class="b1" data-a="denovo">Voltar para a sala</button>' : `<span class="esp">Esperando ${esc(donoS())} abrir a próxima noite.</span>`;
+const fimB = () => ON.c.geral ? '<button class="b1" data-a="outrabusca">Procurar outra partida</button>' : souDono() ? '<button class="b1" data-a="denovo">Voltar para a sala</button>' : `<span class="esp">Esperando ${esc(donoS())} abrir a próxima noite.</span>`;
 function zoas() {
   if (!ON) return; const dita = B.falas.findLast(f => f.t === 0 && S.agora - f.em < 2500)?.tx;
   poe('zoas', ZOAS.map((z, i) => `<button class="${z === dita ? 'foi' : ''}" data-r="zoa" data-v="${i}">${z}</button>`).join(''));
   poe('ditos', B.falas.filter(f => S.agora - f.em < 4500).slice(-2).map(f => `<p style="--c:${cor(f.t)}"><b>${esc(quem(f.t))}</b> ${esc(f.tx)}</p>`).join(''));
 }
+const meuPerfil = eu => `<div class="tatb sles"><button type="button" class="lk2" data-a="escs">${escudo(eu.esc, 40)}<span><small>Seu escudo</small><b>${CLUBES[eu.esc].n}</b></span><i>Trocar</i></button></div>${botaoT(eu.tat, true)}`;
+// Partida geral: a mesa enche com quem estiver procurando e abre sozinha
+function tBusca(c, p, eu) {
+  const n = c.gente.length;
+  tela('busca', '<section class="sala"><div class="sl1"><h1 id="bs-t"></h1><p class="sub" id="bs-s"></p><div class="ln"><button class="b2" data-a="sair">Cancelar</button></div><div id="sl-eu"></div></div><div class="ficha sl2"><div id="sl-gente"></div></div></section>');
+  poe('bs-t', c.jogo ? 'Entrando...' : n > 1 ? 'Partida encontrada' : 'Procurando partida');
+  relogioBusca(); poe('sl-eu', meuPerfil(eu));
+  poe('sl-gente', `<h2>Na mesa: ${n} de 4</h2><ul class="gts">${c.gente.map(g => `<li class="${g.id === p.eu ? 'eu' : ''}">${escudo(g.esc, 34)}<span><b>${esc(g.nome)}${g.id === p.eu ? ' (você)' : ''}</b><small>${g.tat}</small></span></li>`).join('')}${Array.from({length: Math.max(0, 4 - n)}, () => '<li class="vz"><i></i><span><b>Procurando...</b><small>vira bot se ninguém aparecer</small></span></li>').join('')}</ul>`);
+  if ($('#passos').innerHTML) $('#passos').innerHTML = '';
+}
+function relogioBusca() {
+  const c = ON?.c; if (!c?.geral || c.jogo || c.comeca == null) return; const s = Math.max(0, Math.ceil((c.comeca - ON.agora()) / 1000));
+  poe('bs-s', s ? `O jogo começa em ${s} s.` : 'Abrindo o leilão...');
+}
 function tSala() {
-  const {c, p} = ON, eu = c.gente.find(g => g.id === p.eu); if (!eu) return; const dono = souDono(), rola = !!c.jogo;
+  const {c, p} = ON, eu = c.gente.find(g => g.id === p.eu); if (!eu) return; if (c.geral) return tBusca(c, p, eu); const dono = souDono(), rola = !!c.jogo;
   tela('sala', `<section class="sala"><div class="sl1"><h1>Mesa ${c.cod}</h1><p class="sub" id="sl-sub"></p><div class="cv"><output id="sl-link">${esc(linkSala(c.cod).replace(/^https?:\/\//, ''))}</output><div class="ln"><button class="b1" data-a="convida">Mandar o link</button><button class="b2" data-a="copia">Copiar</button></div></div><div id="sl-eu"></div></div><div class="ficha sl2"><div id="sl-gente"></div><div id="sl-mesa"></div><div id="sl-vai"></div></div></section><section class="bloco" id="sl-liga"></section>`);
   poe('sl-sub', rola ? 'A partida já está rolando. Você entra na próxima noite.' : c.gente.length > 1 ? 'Mais alguém? O link continua valendo.' : 'Mande o link no grupo. Cada um abre no próprio celular ou computador.');
   poe('sl-gente', `<h2>Na mesa: ${c.gente.length} de ${c.mesa}</h2><ul class="gts">${c.gente.map(g => `<li class="${g.id === p.eu ? 'eu' : ''} ${g.on ? '' : 'off'}">${escudo(g.esc, 34)}<span><b>${esc(g.nome)}${g.id === p.eu ? ' (você)' : ''}</b><small>${g.id === c.dono ? 'dono da sala · ' : ''}${g.on ? g.tat : 'fora do ar'}</small></span>${dono && !rola && g.id !== p.eu ? `<button class="lk" data-a="tira" data-v="${g.id}" aria-label="Tirar ${esc(g.nome)} da sala">Tirar</button>` : ''}</li>`).join('')}${Array.from({length: c.mesa - c.gente.length}, () => '<li class="vz"><i></i><span><b>Lugar vago</b><small>vira bot se ninguém entrar</small></span></li>').join('')}</ul>`);
   poe('sl-mesa', dono && !rola ? `<div class="cpo"><span>Lugares na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="mesa" data-v="${n}" aria-pressed="${n === c.mesa}" ${n < c.gente.length ? 'disabled' : ''}>${n}</button>`).join('')}</div></div>` : '');
   poe('sl-vai', rola ? '<p class="esp">Esperando esta noite terminar.</p>' : dono ? `<button class="b1" data-a="abremesa">${liga?.noite && liga.noite < NOITES ? `Abrir a noite ${liga.noite + 1}` : 'Abrir o leilão'}</button><p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[c.mesa]} de leilão, e depois o campeonato.</p>` : `<p class="esp">Esperando ${esc(donoS())} abrir o leilão.</p>`);
-  poe('sl-eu', `<div class="tatb sles"><button type="button" class="lk2" data-a="escs">${escudo(eu.esc, 40)}<span><small>Seu escudo</small><b>${CLUBES[eu.esc].n}</b></span><i>Trocar</i></button></div>${botaoT(eu.tat, true)}`);
+  poe('sl-eu', meuPerfil(eu));
   poe('sl-liga', liga?.noite ? `<div class="cab"><h2>Liga da galera: ${liga.noite} de ${NOITES} noites</h2></div>${tabLiga()}` : '');
   if ($('#passos').innerHTML) $('#passos').innerHTML = '';
 }
 Object.assign(RAPIDO, {zoa: v => ON?.manda({tipo: 'zoa', v: +v})});
 Object.assign(ACOES, {
+  outrabusca: () => { largaSala(true); vaiSala('busca', document.querySelector('[data-vai=busca]')); },
   sembots: () => { endereco(null); inicio(); }, mesa: v => ON.manda({tipo: 'mesa', v: +v}), abremesa: () => ON.manda({tipo: 'comecar'}), denovo: () => ON.manda({tipo: 'denovo'}),
   tira: v => { const g = ON.c.gente.find(x => x.id === +v); if (g) pergunta(`Tirar ${esc(g.nome)}?`, 'Essa pessoa não consegue voltar para esta sala.', 'Tirar', () => ON?.manda({tipo: 'tira', id: g.id})); },
   escs: () => { const tem = new Set(ON.c.gente.filter(g => g.id !== ON.p.eu).map(g => g.esc)), eu = ON.c.gente.find(g => g.id === ON.p.eu); abre(`<h2>Seu escudo</h2><p>Cada um na mesa usa um diferente.</p><div class="escs gr">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" aria-pressed="${c === eu.esc}" aria-checked="${c === eu.esc}" data-a="esc" data-v="${c}" title="${x.n}" ${tem.has(c) ? 'disabled' : ''}>${escudo(c, 40)}</button>`).join('')}</div>`); },

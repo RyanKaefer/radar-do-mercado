@@ -18,6 +18,8 @@ async function pede(caminho, corpo = {}, op = {}) {
   const d = await r.json().catch(() => ({})); throw Object.assign(new Error(d.erro || 'A sala não respondeu. Tente de novo.'), {status: r.status, ...d, rede: r.status >= 500});
 }
 export const abreSala = perfil => pede('', perfil).then(r => r.cod);
+/** Senta na mesa de quem também está procurando. troca = nome do bot de quem você assumiu o time, se a partida já corria. */
+export const procuraSala = perfil => pede('', {...perfil, geral: true});
 export const entraSala = (cod, perfil) => pede(`/${encodeURIComponent(cod)}/entra`, perfil).then(r => r.cod);
 
 const aplica = (a, m) => { for (const k of m.x || []) delete a[k]; Object.assign(a, m.s); for (const k in m.d || {}) aplica(a[k], m.d[k]); };

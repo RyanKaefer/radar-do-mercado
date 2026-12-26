@@ -91,3 +91,29 @@ test('sala: toque atrasado não vale no lote seguinte', async () => {
   while (g.c.jogo.fase !== 'lance') m.passa(50); assert.equal(await m.acao(1, cod, {tipo: 'lance', v: 40, n: 99}), false);
   assert.equal(await m.acao(1, cod, {tipo: 'zoa', v: 0}), true); assert.equal(await m.acao(1, cod, {tipo: 'zoa', v: 0}), false); m.passa(100); assert.equal(g.c.jogo.falas.at(-1).tx, 'Tá caro!');
 });
+
+const busca = (m, k, o = {}) => m.manda(k, [], {geral: true, nome: 'P' + k, ...o});
+test('busca: junta quem procura, conta o tempo e abre sozinha', async () => {
+  const m = mesa(), a = await busca(m, 1), A = await m.liga(1, a.cod); m.passa(12_000); assert.equal(A.c.geral, true); assert.equal(A.c.comeca, 30_000); assert.ok(Math.abs(A.a - 12_000) < 200 || A.a <= 12_000);
+  const priv = await m.manda(9, [], {n: 8}); m.passa(100); const b = await busca(m, 2); assert.equal(b.cod, a.cod); assert.notEqual(priv.cod, b.cod); const Bt = await m.liga(2, b.cod); m.passa(100);
+  assert.equal((await busca(m, 1)).cod, a.cod, 'procurar de novo volta para a mesma mesa'); assert.equal(m.s.salas.get(a.cod).gente.length, 2);
+  for (const x of ['comecar', 'mesa', 'tira', 'denovo']) assert.equal(await m.acao(1, a.cod, {tipo: x, v: 8, id: 2}), false);
+  m.passa(17_500); assert.equal(A.c.jogo, null); m.passa(1500); assert.equal(A.c.jogo.fase, 'missao'); assert.equal(A.c.jogo.t.filter(t => !t.bot).length, 2); assert.equal(A.c.jogo.t.length, 4); assert.equal(A.c.liga, null); assert.equal(Bt.p.lugar, 1);
+});
+test('busca: mesa cheia abre logo e a próxima pessoa ganha outra mesa', async () => {
+  const m = mesa(), c = []; for (let k = 1; k <= 5; k++) { c.push((await busca(m, k)).cod); await m.liga(k, c.at(-1)); }
+  assert.equal(new Set(c.slice(0, 4)).size, 1); assert.notEqual(c[4], c[0]); m.passa(5200); assert.ok(m.s.salas.get(c[0]).S); assert.ok(m.s.salas.get(c[0]).S.t.every(t => !t.bot)); assert.equal(m.s.salas.get(c[4]).S, null);
+});
+test('busca: quem fecha a página sai da fila', async () => {
+  const m = mesa(), a = await busca(m, 1), A = await m.liga(1, a.cod); await busca(m, 2); const Bt = await m.liga(2, a.cod); m.passa(100); A.cai(); m.passa(8500); assert.equal(Bt.c.gente.length, 1); Bt.cai(); m.passa(8500); assert.equal(m.s.salas.size, 0);
+});
+test('busca: quem chega no começo do leilão assume um bot; depois, não', async () => {
+  const m = mesa(), a = await busca(m, 1), A = await m.liga(1, a.cod); m.passa(30_200); const sala = m.s.salas.get(a.cod), S = sala.S;
+  await m.acao(1, a.cod, {tipo: 'missao', id: A.p.opcoes[0]}); while (S.il < 4) m.passa(500); const nomes = S.t.map(t => t.nome);
+  const b = await busca(m, 2, {esc: S.t[1].esc}); assert.equal(b.cod, a.cod); assert.ok(nomes.includes(b.troca)); const Bt = await m.liga(2, b.cod); m.passa(200);
+  const T = S.t[Bt.p.lugar]; assert.equal(T.bot, null); assert.equal(T.nome, 'P2'); assert.ok(Bt.p.missao); assert.ok(!A.c.jogo.t.some(t => t.nome === b.troca)); assert.equal(new Set(S.t.map(t => t.esc)).size, 4);
+  assert.deepEqual(A.c, JSON.parse(JSON.stringify(sala.pub)));
+  while (S.il < 13) m.passa(500); assert.notEqual((await busca(m, 3)).cod, a.cod); await assert.rejects(m.manda(4, [a.cod, 'entra'], {}), e => e.status === 409);
+  for (let i = 0; S.fase !== 'fim' && i < 9000; i++) m.passa(500); assert.equal(S.fase, 'fim'); assert.ok(S.t.every(t => t.time.length === 11)); m.passa(200); assert.equal(Bt.c.jogo.fase, 'fim'); assert.equal(Bt.c.liga, null);
+  assert.notEqual((await busca(m, 1)).cod, a.cod, 'depois do fim, procura outra');
+});
