@@ -1,5 +1,5 @@
 {
- "now": 1798319114492,
+ "now": 1798322716843,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -3075,6 +3075,13 @@
      "st": 3,
      "t": "Fabinho é confirmado como reforço do Vila Nova.",
      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObU5scUFMV2JRZjNJQThuZ1dmTmVWeHFQbk8wcUoxNnVZakFWcGwyZmU2cVdFUVJkSnhtOWZVM0ZEM3ZscDZvSmpDV2dfVkdBcVFzYXpCQy11YWh5XzMxS3czalJjaTl5Q0lyTVRxMHdlWlNfbl9YaWgtaEhIUWZCc1hrTUdwTXJMUVE1V18yN25xRE9QNXJrN2RULWR2WlV2SGdYczhFblJOYTRQUlp1T1dtRjZTUEtXY1VVQjNYekxkbGtLNjQtNHotdzZCbzlqUWNv0gHiAUFVX3lxTE1BUTZyUWQtVHNWWW1WcmhyV24wX0FuUDJNYlg1VEpudnZfeFRaNE9RME1zOFRiZ2E0M0V3V3NmV2I2R2RjVFNKT01jNWN3RS04TGU4YVFBMTF2TU9XTlFlMDZyT0FQOUNuZE00X25meE5NM0JDNFlMclFHazRwb05Lc29DZGV2Z2hTS0lZc2FxcWNSX281b3Q1LXVVc2xScy1pUHpiaUdCY3I3OE4zNGJ4cVNrRVY4STctcXZaOWhYd0k1VzhrSHlvZUQtQ2tGMnBYMUlDRXRmMWdhcFNuNC1qdEE?oc=5"
+    },
+    {
+     "h": "maisgoias.com.br",
+     "d": 1798281900000,
+     "st": 3,
+     "t": "Fabinho é confirmado como reforço do Vila Nova.",
+     "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/vila-nova-anuncia-mais-um-reforco-para-o-ataque-fabinho-ex-coritiba/"
     }
    ]
   },
@@ -5346,6 +5353,26 @@
      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcFgxckpmaDVTam5yMmprdW1HenB6VDVFczdFV1V6T2JMLThCT1FyN3VVX01HbXhpT1NLX2JsVnN2X1E4QXItS040WjBGaUhDUlYycjRKOWtyYVFqZHhMNHB0UV9HOXlaN3Raa0VFSTV2QzRvTXk3dFk2NjVISlJxRHQyY3cyb2VSU0NDTDFNajBsU1RrcTU2dVBNdjRXaW05SU4zMVdpY091LVhGeTJIZVh6N2ZPUEZYczVPQWdwb0ZEbmNn?oc=5"
     }
    ]
+  },
+  {
+   "id": "arb>san",
+   "k": "arb",
+   "to": "san",
+   "novo": {
+    "p": "Arboleda",
+    "pos": "Zagueiro",
+    "fr": "sao",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798322280000,
+     "st": 0,
+     "t": "Santos tem interesse em Arboleda, do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVHBjMDdfX1h4UU9lSWtYMGk1V2JDN1FVTXNjUmhMcXlpUUFIc0NpbEFJek8zX0pCRW1tb3ZwOTZsSjJSVHYxUW9HRlVaeGRqNDhUQXVqNFdURGRXdzI1LXdsZVNqTUdLVzFuSHctYlc1a2hBUDhIaDY3NzVUSWJGRHl5MDNreXprYkNnU0NQV01STzNTZXRRbHNVVVllZ282dW0zQlFuT2ZNZVQyUDBTaVFHc0FNUTNad3c3eXRmbXE4TUdTaTgyTE84c09BZ2dKbEt3dXk2N25jek1mMWRtcExLOXBUeFZ1VkZBQ3otWXQ0SkpqaVV0OWVSU3VoMndVTFFr?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -5877,6 +5904,11 @@
    "Reprodução",
    "Rádio Itatiaia",
    "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/jornal-de-portugal-liga-arroyo-do-cruzeiro-a-gigante-europeu-apos-declaracao-sobre-futuro/"
+  ],
+  "arb": [
+   "Reprodução",
+   "Terra",
+   "https://www.terra.com.br/esportes/futebol/mercado-da-bola/santos-tem-interesse-na-contratacao-do-zagueiro-arboleda-do-sao-paulo,132295a3d3460a61eca1785a3950c32ai1mp7enl.html"
   ]
  },
  "cots": {

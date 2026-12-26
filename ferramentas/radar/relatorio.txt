@@ -1,31 +1,33 @@
-Rodada de 26/12/2026, 18:05:14
+Rodada de 26/12/2026, 19:05:16
 
-Coleta: 61 de 61 feeds responderam, 2203 itens.
+Coleta: 61 de 61 feeds responderam, 2188 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 21 manchetes de mercado em fonte confiável. Fora: 774 antigas, 1348 já vistas, 33 de fonte não confiável, 4 sem relação com negociação.
+Filtro: 22 manchetes de mercado em fonte confiável. Fora: 773 antigas, 1319 já vistas, 51 de fonte não confiável, 13 sem relação com negociação.
++ ATUALIZA  Fabinho → Vila Nova [assinado] Mais Goiás: "Vila Nova anuncia mais um reforço para o ataque; Fabinho ex-Coritiba"
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
-  foto de Jair: foto em campo, legenda cita o jogador, https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-encaminha-contratacao-de-jair-do-vasco-e-multicampeao-pelo-atletico-mg/
-★ NOVA      Jair: Vasco → Atlético-MG [acerto] 1 fonte: "Botafogo encaminha contratação de Jair, do Vasco e multicampeão pelo Atlético-MG"
-  foto de Wallace: foto em campo, legenda cita o jogador, https://br.bolavip.com/gremio/benfica-wallace-gremio-20-milhoes
-★ NOVA      Wallace: Grêmio → Benfica [negociação] 1 fonte: "Benfica negocia contratação de Wallace, zagueiro destaque do Grêmio"
-  foto de Arroyo: foto em campo, legenda cita o jogador, https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/cruzeiro/jornal-de-portugal-liga-arroyo-do-cruzeiro-a-gigante-europeu-apos-declaracao-sobre-futuro/
-★ NOVA      Arroyo: Cruzeiro → Benfica [sondagem] 1 fonte: "Alvo do Benfica, Arroyo fala sobre futuro no Cruzeiro: “Ainda sou jogador”"
+… AGUARDA  Jemmes: Fluminense → São Paulo: só placar.com.br noticiou; espero uma segunda fonte.
+  foto de Arboleda: foto em campo, legenda cita o jogador, https://www.terra.com.br/esportes/futebol/mercado-da-bola/santos-tem-interesse-na-contratacao-do-zagueiro-arboleda-do-sao-paulo,132295a3d3460a61eca1785a3950c32ai1mp7enl.html
+★ NOVA      Arboleda: São Paulo → Santos [sondagem] 1 fonte: "Santos tem interesse na contratação do zagueiro Arboleda, do São Paulo"
 
-13 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Palmeiras negocia contratação de atacante senegalês de 17 anos e tem concorrência do Barcelona"
-   (não identifiquei o jogador) UmDois Esportes: "Atacante deixa o Coritiba e é anunciado por rival da Série A do Brasileirão"
-   (sem clube de origem) Super Rádio Tupi: "Botafogo fecha com Jair, ex-Vasco, até 2028"
-   (sem clube de origem) O Dia: "Botafogo acerta contratação do volante Jair, ex-Vasco"
-   (sem clube de origem) Rádio Itatiaia: "Botafogo encaminha a contratação de Jair, ex-Vasco e multicampeão pelo Atlético"
-   (sem clube de destino) Terra: "Botafogo acerta a contratação de Jair, do Vasco"
-   (não identifiquei o jogador) Terra: "Palmeiras avança em duas negociações com o Bragantino"
-   (não identifiquei o jogador) ge: "Alvo do Fortaleza, volante do Grêmio tem proposta de clube da Romênia"
-   (sem clube de origem) NetVasco: "Botafogo acerta a contratação de Jair, ex-Vasco"
-   (sem clube de destino) ESPN: "Botafogo acerta a contratação do volante Jair, do Vasco"
-   (não identifiquei o jogador) Jogada10: "Benfica prepara oferta para tirar zagueiro do Grêmio"
+16 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "Sylvinho revela negociação com o Corinthians em 2026 e explica por que não voltou"
+   (sem clube de origem) Boa Informação: "Botafogo contrata Jair do Vasco sem custo por duas temporadas"
    (não identifiquei o jogador) Terra: "Vila Nova anuncia novo atacante para disputa da Série A do Brasileirão"
    (sem clube de destino) Jogada10: "Botafogo acerta a contratação de Jair, do Vasco"
+   (não identifiquei o jogador) Band: "Corinthians planeja 2027 e quer renovar com quatro jogadores do elenco"
+   (sem clube de destino) ge: "Botafogo fecha a contratação de Jair, do Vasco"
+   (sem clube de origem) Estadão: "Palmeiras se acerta com ‘Messi da Tanzânia’ e tem interesse em atacante senegalês"
+   (não identifiquei o jogador) ge: "Palmeiras negocia contratação de atacante senegalês de 17 anos e tem concorrência do Barcelona"
+   (sem clube de origem) Rádio Itatiaia: "Botafogo encaminha a contratação de Jair, ex-Vasco e multicampeão pelo Atlético"
+   (sem clube de origem) O Dia: "Botafogo acerta contratação do volante Jair, ex-Vasco"
+   (sem clube de destino) Terra: "Botafogo acerta a contratação de Jair, do Vasco"
+   (sem clube de destino) O Globo: "Botafogo encaminha contratação de Jair, do Vasco, até 2029"
+   (o destino não está na manchete) NetVasco: "Vasco acerta a venda de Nuno Moreira ao Santos Laguna por US$ 2 milhões"
+   (não identifiquei o jogador) Banda B: "Coritiba encaminha duas saídas e libera jogadores para novos clubes"
+   (não identifiquei o jogador) Band: "Palmeiras acerta com "Messi da Tanzânia" e mira joia de Senegal"
+   (sem clube de origem) Bolavip: "Santos demonstra interesse no zagueiro Arboleda, que negocia saída do São Paulo"
 
-Fontes fora da lista de confiáveis (ignoradas): fogaonet.com (3), tribunadosertao.com.br (3), spfc.net (2), boca.com.br (2), ofutebolero.com.br (2), portaldogremista.com.br (2), nn1.com.br (1), msn.com (1), brasileirao.com.br (1), jornalopiniao.net (1), galaticosonline.com (1), itamarajunoticias.com.br (1), instagram.com (1), portalhortolandia.com.br (1), averdade.com (1), amazonas1.com.br (1), tribunadejundiai.com.br (1), spacemoney.com.br (1), abcdoabc.com.br (1), tufutbolero.com (1), abcdjornal.com.br (1), portaldopalestra.com.br (1), nossofla.com.br (1), netfla.com.br (1), esportenewsmundo.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (4), esportenewsmundo.com.br (3), torcidaflamengo.com.br (3), fogaonet.com (3), osaogoncalo.com.br (2), fatopaulista.com.br (2), cartacapital.com.br (2), abcdoabc.com.br (2), tribunadosertao.com.br (2), msn.com (1), portalvoce.com (1), portaldogremista.com.br (1), diariodopeixe.com.br (1), jmonline.com.br (1), flamengorj.com.br (1), jornalopiniao.net (1), atleticomg.net (1), spfc.net (1), bnews.com.br (1), portaldopalestra.com.br (1), tribunadoagreste.com.br (1), tvfoco.uai.com.br (1), tvsimbrasil.com.br (1), brasileirao.com.br (1), 365scores.com (1)
 
-Resultado: 3 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
