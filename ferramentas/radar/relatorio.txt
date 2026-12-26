@@ -1,25 +1,19 @@
-Rodada de 26/12/2026, 14:05:19
+Rodada de 26/12/2026, 15:05:21
 
-Coleta: 61 de 61 feeds responderam, 2224 itens.
+Coleta: 61 de 61 feeds responderam, 2212 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 15 manchetes de mercado em fonte confiável. Fora: 769 antigas, 1380 já vistas, 33 de fonte não confiável, 16 sem relação com negociação.
-+ ATUALIZA  Lucas Barbosa → Palmeiras [acerto] ge: "Belé acerta com o Bragantino, e Palmeiras fica perto de anunciar Lucas Barbosa"
-· a manchete fala em troca por Gabigol, mas não achei o outro jogador em fonte confiável.
+Filtro: 11 manchetes de mercado em fonte confiável. Fora: 775 antigas, 1362 já vistas, 32 de fonte não confiável, 22 sem relação com negociação.
++ ATUALIZA  Samuel Xavier → Botafogo [sondagem] Lance!: "Especulado no Botafogo, Samuel Xavier deve fechar com clube da Série A"
++ ATUALIZA  Samuel Xavier → Vitória [acerto] O Globo: "Vitória encaminha contratação de Samuel Xavier, do Fluminense"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
-  foto de Gabriel Batista: foto em campo, legenda cita o jogador, https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/botafogo/botafogo-recusa-proposta-do-athletico-pr-por-goleiro-gabriel-batista/
-★ NOVA      Gabriel Batista: Botafogo → Athletico-PR [negociação] 1 fonte: "Athletico tenta a contratação do goleiro Gabriel Batista, do Botafogo"
 
-9 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) ge: "Flamengo chega a acordo com o River Plate para renovar empréstimo de Juan Sayago"
-   (não identifiquei o jogador) Gazeta Esportiva: "Jack Draper anuncia que não vai disputar o Aberto da Austrália"
-   (sem clube de destino) Bolavip: "Internacional fecha a contratação de Dadá Belmonte, do CRB"
-   (não identifiquei o jogador) Nosso Palestra: "Palmeiras acelera planejamento para 2027 e quer resolver pendências ainda em dezembro"
-   (não identifiquei o jogador) Vasco Notícias: "Torcida do Vasco manda recado a Richarlison após acerto com clube turco"
-   (sem clube de origem) ge: "Coritiba anuncia empréstimo de Guilherme Aquino para clube do Paulistão"
-   (não identifiquei o jogador) Rádio Itatiaia: "Meia do Atlético é anunciado como reforço de clube da Série B"
-   (não identifiquei o jogador) GZH: "Clube campeão da Champions League faz proposta por volante do Grêmio"
-   (não identifiquei o jogador) Lance!: "Rafael Guanaes pede, e São Paulo tenta contratação de zagueiro do Fluminense"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) O Tempo: "Filho de Lugano, ex-São Paulo, acerta com clube brasileiro"
+   (sem clube de destino) Rádio Itatiaia: "Kaio Jorge, do Cruzeiro, foi oferecido a gigante europeu, diz especialista do mercado da bola"
+   (não identifiquei o jogador) O Dia: "Athletico demonstra interesse em goleiro do Botafogo para 2027"
+   (não identifiquei o jogador) Rádio Itatiaia: "Ex-Grêmio, cria do América é anunciado como reforço de clube do Campeonato Mineiro"
+   (não identifiquei o jogador) Bolavip: "São Paulo tenta contratar Jemmes por empréstimo, e Flu faz único pedido"
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (2), ofutebolero.com.br (2), saopaulo.blog (2), ogol.com.br (2), revistaoeste.com (1), sentidohorario.com.br (1), tufutbolero.com (1), santistas.net (1), bra1.com.br (1), tribunadosertao.com.br (1), esporte.ig.com.br (1), 365scores.com (1), imparcial.com.br (1), spfc.net (1), netfla.com.br (1), ohoje.com (1), boca.com.br (1), vozdabahia.com.br (1), portalhortolandia.com.br (1), gazetaweb.com (1), agendadopoder.com.br (1), arqtricolor.com (1), helenolima.com (1), bnews.com.br (1), midiabahia.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ofutebolero.com.br (3), brasileirao.com.br (3), bnews.com.br (2), esporte.ig.com.br (2), jornalopiniao.net (2), netfla.com.br (2), revistaoeste.com (1), tribunadejundiai.com.br (1), ecbahia.com (1), tmc.com.br (1), blogdoanthonymedeiros.com.br (1), tribunadosertao.com.br (1), ogol.com.br (1), atleticomg.net (1), bahianoticias.com.br (1), saopaulo.blog (1), agendadopoder.com.br (1), noataque.com.br (1), tvsimbrasil.com.br (1), instagram.com (1), nossopalmeiras.com.br (1), diariocarioca.com (1), abcdjornal.com.br (1), 365scores.com (1)
 
-Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 1 aguardando.
