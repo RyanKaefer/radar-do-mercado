@@ -24,7 +24,7 @@ export const TURMA = [
 const R = (S, a, b) => a + S.r() * (b - a);
 /** Quanto este jogador vale para este técnico, agora. */
 export function vale(S, T, j) {
-  const P = T.bot, L = S.lote;
+  const P = T.bot || T.auto, L = S.lote;
   const cole = T.time.filter(x => x.j.c === j.c).length;
   let v = S.ref(j.o + (cole ? Math.min(3, cole) * 3.2 : 0));
   if (ajuda(S, T, j, L?.lance || 0)) v *= 1.3;
@@ -43,21 +43,29 @@ const fala = (S, T, que, B) => { if (!T.bot || S.agora < (T.mudo || 0)) return; 
 
 export function criarBots() { return {falas: [], lote: null, visto: 0}; }
 
+const jeito = t => t.bot || t.auto;
+/** Zoeiras prontas da sala online: as únicas mensagens que um jogador manda para o outro. */
+export const ZOAS = ['Tá caro!', 'Leva, leva!', 'É meu!', 'Que pechincha!', 'Ladrão!', 'Kkkkk', 'Golaço!', 'Foi roubado!', 'Chora!', 'Bora!'];
+
 /** Chamar logo depois de andar(). B guarda o que os bots estão pensando. */
 export function pensar(S, B) {
-  const bots = S.t.filter(t => t.bot), L = S.lote;
+  // auto: a pessoa caiu da sala online, e alguém da turma joga por ela até a volta
+  const bots = S.t.filter(t => t.bot || t.auto), L = S.lote;
   if (S.fase === 'missao') { for (const t of bots) if (!t.missao) agir(S, t.id, {tipo: 'missao', id: t.opcoes[Math.floor(S.r() * 2)]}); }
 
   if (L && B.lote !== L) { // lote novo: cada um decide até onde vai
     B.lote = L; B.p = {};
+  }
+  if (L) {
     for (const t of bots) {
+      if (B.p[t.id]) continue;
       const v = vale(S, t, L.j) * R(S, .82, 1.2);
-      const zoa = S.r() < t.bot.zoa ? S.ref(L.j.o) * R(S, .5, .85) : 0;
+      const zoa = S.r() < jeito(t).zoa ? S.ref(L.j.o) * R(S, .5, .85) : 0;
       B.p[t.id] = {teto: Math.min(maximo(S, t), Math.max(1, Math.round(Math.max(v, zoa)))), em: 0, chap: 0};
     }
   }
   if (S.fase === 'lance' && L) {
-    const gente = S.t.some(t => !t.bot && !L.passou[t.id]), ritmo = gente ? 1 : .55;
+    const gente = S.t.some(t => !t.bot && !t.auto && !L.passou[t.id]), ritmo = gente ? 1 : .55;
     for (const t of bots) {
       const p = B.p[t.id];
       if (L.passou[t.id]) continue;
@@ -68,9 +76,9 @@ export function pensar(S, B) {
         if (L.lance <= p.alvo) { p.em ||= S.agora + R(S, 120, 900); if (S.agora >= p.em && agir(S, t.id, {tipo: 'pega'})) break; }
       } else if (L.lider !== t.id) {
         if (p.teto <= L.lance) { p.em = 0; if (S.r() < .06) agir(S, t.id, {tipo: 'passar'}); continue; }
-        if (!p.em || p.vi !== L.lance) { p.vi = L.lance; p.em = S.agora + R(S, 500, 2300) * t.bot.calma * ritmo; }
+        if (!p.em || p.vi !== L.lance) { p.vi = L.lance; p.em = S.agora + R(S, 500, 2300) * jeito(t).calma * ritmo; }
         if (S.agora >= p.em) {
-          const folga = p.teto - L.lance, pula = S.r() < t.bot.pulo;
+          const folga = p.teto - L.lance, pula = S.r() < jeito(t).pulo;
           let v = L.lance + (folga > 24 && pula ? 10 : folga > 9 && (pula || L.lance < p.teto * .45) ? 5 : folga > 4 && S.r() < .3 ? 2 : 1);
           if (agir(S, t.id, {tipo: 'lance', v: Math.min(v, p.teto)})) break;
         }
@@ -82,19 +90,19 @@ export function pensar(S, B) {
     const p = B.p[t.id];
     if (!p.chap) { // guardar o chapéu vale algo no começo e nada no fim
       const passado = Math.min(1, S.t.reduce((s, x) => s + x.time.length, 0) / (S.t.length * TAM));
-      const quer = vale(S, t, L.j) * R(S, .8, 1.1) * (1.05 + .55 * passado) * (.6 + .4 * t.bot.chap) * (L.hab ? 1.22 : 1);
+      const quer = vale(S, t, L.j) * R(S, .8, 1.1) * (1.05 + .55 * passado) * (.6 + .4 * jeito(t).chap) * (L.hab ? 1.22 : 1);
       p.chap = quer > L.custo && L.j.o >= 74 ? S.agora + R(S, 1300, 3900) : -1;
     }
     if (p.chap < 0) { if (S.r() < .05) agir(S, t.id, {tipo: 'passar'}); } else if (S.agora >= p.chap && agir(S, t.id, {tipo: 'chapeu'})) break;
   }
-  if (S.fase === 'feira') { const t = S.t[S.feira.vez]; if (t.bot && S.ate - S.agora < 150) agir(S, t.id, {tipo: 'feira', j: podeFeira(S).sort((a, b) => b.o + T3(t, b) - a.o - T3(t, a))[0].i}); }
+  if (S.fase === 'feira') { const t = S.t[S.feira.vez]; if (t.auto) S.ate = Math.min(S.ate, S.agora + 900); if ((t.bot || t.auto) && S.ate - S.agora < 150) agir(S, t.id, {tipo: 'feira', j: podeFeira(S).sort((a, b) => b.o + T3(t, b) - a.o - T3(t, a))[0].i}); }
   if (S.fase === 'jogo') for (const g of S.camp.jogos) for (const [id, dif] of [[g.a, g.ga - g.gb], [g.b, g.gb - g.ga]]) {
-    const t = S.t[id]; if (!t.bot || g.fim) continue;
+    const t = S.t[id]; if (!(t.bot || t.auto) || g.fim) continue;
     const quer = g.m < 55 ? 'normal' : dif < 0 ? 'atacar' : dif > 0 && g.m > 72 ? 'segurar' : 'normal';
     if (t.postura !== quer && S.r() < .02) agir(S, id, {tipo: 'postura', p: quer});
   }
   if (S.fase === 'penalti' && !S.pen.res) for (const [id, k] of [[S.pen.bate, 'canto'], [S.pen.pega, 'pulo']]) {
-    if (!S.t[id].bot || S.pen[k] != null) continue;
+    if (!(S.t[id].bot || S.t[id].auto) || S.pen[k] != null) continue;
     const x = S.r(); if (S.ate - S.agora < 7600) agir(S, id, {tipo: 'penalti', l: x < .42 ? 0 : x < .58 ? 1 : 2});
   }
 

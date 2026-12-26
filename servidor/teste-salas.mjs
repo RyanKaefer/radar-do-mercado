@@ -1,0 +1,93 @@
+// Testes da sala online do Chapéu: node --test servidor/teste-salas.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {existsSync, readFileSync} from 'node:fs';
+import {criarSalas, muda} from './salas.mjs';
+import {criarLimites} from './app.mjs';
+import {ARQS, origem, copia} from './copiar-chapeu.mjs';
+import {podeFeira} from './chapeu/motor.js';
+
+class Erro extends Error { constructor(s, m, e) { super(m); this.status = s; this.extra = e; } }
+export const aplica = (a, m) => { for (const k of m.x || []) delete a[k]; Object.assign(a, structuredClone(m.s || {})); for (const k in m.d || {}) aplica(a[k], m.d[k]); return a; };
+const chave = n => String(n).padStart(32, 'a');
+function mesa(o = {}) {
+  let t = 0; const s = criarSalas({Erro, lim: criarLimites(), ipDe: () => 'x', relogio: () => t, ligado: false, ...o}), rota = s.rotas['POST /sala'];
+  const manda = (k, partes, corpo = {}) => rota({req: {}, partes: ['sala', ...partes], corpo: {k: chave(k), ...corpo}});
+  async function liga(k, cod) { // uma pessoa de mentira, que monta o estado só com o que chega
+    const p = {linhas: 0, bytes: 0, c: null, p: null, ev: [], ouve: {}}, res = {writeHead() {}, write(l) { p.linhas++; p.bytes += l.length; const m = JSON.parse(l); p.a = m.a; if (m.c) p.c = m.c; if (m.d) aplica(p.c, m.d); if (m.e) p.ev.push(...m.e); if (m.p) p.p = m.p; }, end() { p.ouve.close?.(); }, on(e, f) { p.ouve[e] = f; }, writableLength: 0};
+    p.cai = () => p.ouve.close(); (await manda(k, [cod, 'fluxo']))(res, null, {}); return p;
+  }
+  return {s, manda, liga, passa(ms) { for (const fim = t + ms; t < fim;) { t += 50; s.vez(); } }, acao: (k, cod, a) => manda(k, [cod, 'acao'], {a}).then(r => r.ok)};
+}
+
+test('sala: as regras copiadas são as mesmas do jogo', {skip: !existsSync(origem('motor.js'))}, () => {
+  for (const f of ARQS) assert.equal(readFileSync(copia(f), 'utf8'), readFileSync(origem(f), 'utf8').replace(/\r\n/g, '\n'), f + ' mudou: rode node servidor/copiar-chapeu.mjs');
+});
+
+test('sala: a mudança mandada refaz o retrato inteiro', () => {
+  const casos = [[{a: 1, b: {c: [1, 2]}}, {a: 1, b: {c: [1, 2, 3]}, d: null}], [{a: [1, 2, 3]}, {a: [9]}], [{a: {b: 1}}, {a: null}], [{a: null}, {a: {b: {c: 1}}}], [{a: [{x: 1}, {x: 2}]}, {a: [{x: 1}, {x: 3, y: 1}]}], [{a: 1, b: 2}, {b: 2}]];
+  for (const [a, b] of casos) assert.deepEqual(aplica(structuredClone(a), JSON.parse(JSON.stringify(muda(a, b)))), b);
+  assert.equal(muda({a: [1, {b: 2}]}, {a: [1, {b: 2}]}), null);
+});
+
+test('sala: entra, muda a mesa, tira gente e passa o comando', async () => {
+  const m = mesa(), {cod} = await m.manda(1, [], {nome: 'Ana', esc: 'gre', tat: '4-4-2', n: 4});
+  await assert.rejects(m.manda(2, [cod, 'entra'], {nome: 'puta'}), e => e.status === 400);
+  await assert.rejects(m.manda(2, ['ZZZZZ', 'entra'], {}), e => e.status === 404);
+  await assert.rejects(m.manda(2, [cod, 'fluxo']), e => e.status === 403);
+  await m.manda(2, [cod.toLowerCase(), 'entra'], {nome: 'Ana', esc: 'gre', tat: 'xx'});
+  const a = await m.liga(1, cod), b = await m.liga(2, cod); m.passa(200);
+  assert.deepEqual(b.c.gente.map(p => p.nome), ['Ana', 'Ana 2']); assert.notEqual(b.c.gente[1].esc, 'gre'); assert.equal(b.c.gente[1].tat, '4-3-3');
+  assert.ok(!JSON.stringify([a.c, b.c, a.p, b.p]).includes(chave(1)), 'o segredo de um não pode ir para ninguém');
+  assert.equal(await m.acao(2, cod, {tipo: 'comecar'}), false); assert.equal(await m.acao(2, cod, {tipo: 'tira', id: 1}), false);
+  for (let i = 3; i <= 8; i++) await m.manda(i, [cod, 'entra'], {nome: 'P' + i}); m.passa(100);
+  assert.equal(a.c.mesa, 8); await assert.rejects(m.manda(9, [cod, 'entra'], {}), e => e.status === 409);
+  assert.equal(new Set(a.c.gente.map(p => p.esc)).size, 8);
+  assert.equal(await m.acao(1, cod, {tipo: 'tira', id: 3}), true); await assert.rejects(m.manda(3, [cod, 'entra'], {}), e => e.status === 403);
+  a.cai(); m.passa(26_000); assert.equal(b.c.dono, 2, 'dono que caiu passa o comando');
+  b.cai(); m.passa(41 * 60_000); assert.equal(m.s.salas.size, 0, 'sala vazia é apagada');
+});
+
+// Joga a noite inteira com `h` pessoas; cada uma decide só com o que recebeu
+const SEM_LIMITE = {estourou: () => false, contar() {}}; // o relógio do teste anda mais rápido que o do limite de toques
+async function noite(h, n, {cai} = {}) {
+  const m = mesa({lim: SEM_LIMITE}), {cod} = await m.manda(1, [], {nome: 'P1', n}); for (let i = 2; i <= h; i++) await m.manda(i, [cod, 'entra'], {nome: 'P' + i});
+  const G = []; for (let i = 1; i <= h; i++) G.push(await m.liga(i, cod)); m.passa(100);
+  assert.equal(await m.acao(1, cod, {tipo: 'comecar'}), true); m.passa(100);
+  const sala = m.s.salas.get(cod), fases = new Set(), lances = {}; let passos = 0;
+  while (sala.S.fase !== 'fim' && passos++ < 40_000) {
+    m.passa(100); const S = sala.S; fases.add(S.fase);
+    if (cai && passos === 300) G[1].cai();
+    for (let i = 0; i < h; i++) { const g = G[i], J = g.c.jogo, l = g.p.lugar, k = i + 1; if (cai && i === 1 && passos >= 300) continue;
+      if (J.camp) { const v = J.camp.jogos.find(x => x.a === l || x.b === l); if (v?.lance && J.fase === 'jogo') (lances[l] ||= new Set()).add(J.camp.r + '-' + v.lance.n); }
+      if (J.fase === 'missao' && !g.p.missao) assert.ok(await m.acao(k, cod, {tipo: 'missao', id: g.p.opcoes[0]}));
+      else if (J.fase === 'lance' && Math.random() < .12) { const L = J.lote; await m.acao(k, cod, L.tipo === 'cegas' ? {tipo: 'envelope', v: 9, n: L.n} : L.tipo === 'queda' ? {tipo: Math.random() < .1 ? 'pega' : 'x', n: L.n} : L.lance < 14 ? {tipo: 'lance', v: L.lance + 1, n: L.n} : {tipo: 'passar', n: L.n}); }
+      else if (J.fase === 'martelo' && J.lote.podem?.includes(l) && Math.random() < .02) await m.acao(k, cod, {tipo: 'chapeu', n: J.lote.n});
+      else if (['missoes', 'pre', 'pos'].includes(J.fase) && !g.c.prontos.includes(l)) await m.acao(k, cod, {tipo: 'segue'});
+      else if (J.fase === 'feira' && J.feira.vez === l) await m.acao(k, cod, {tipo: 'feira', j: podeFeira(S)[0].i});
+      else if (J.fase === 'penalti' && !J.pen.res && [J.pen.bate, J.pen.pega].includes(l)) await m.acao(k, cod, {tipo: 'penalti', l: 1});
+      // o que não pode vazar
+      if (passos % 40 === 0 && J.t[0].missao === undefined) { const t = JSON.stringify(g.c); assert.ok(!/"opcoes"|"envios"|"reserva"|"sobra"/.test(t)); assert.ok(J.t.every(x => !('res' in x))); }
+    }
+  }
+  assert.equal(sala.S.fase, 'fim'); m.passa(200);
+  return {m, cod, G, sala, fases, lances, min: sala.S.agora / 60000};
+}
+test('sala: noite inteira com 3 pessoas e 1 bot', async () => {
+  const {m, cod, G, sala, lances, min} = await noite(3, 4), S = sala.S;
+  for (const g of G) { assert.equal(g.c.jogo.fase, 'fim'); assert.equal(g.c.jogo.camp.campeao, S.camp.campeao); assert.equal(g.c.liga.noite, 1); assert.deepEqual(g.c, JSON.parse(JSON.stringify(sala.pub)), 'quem só recebeu mudanças tem o mesmo retrato'); }
+  assert.ok(S.t.every(t => t.time.length === 11)); assert.ok([0, 1, 2].every(l => lances[l]?.size > 5), 'cada um vê as jogadas do próprio jogo');
+  console.log(`noite de ${min.toFixed(1)} min, ${Math.round(G[0].bytes / 1024)} KB por pessoa, ${G[0].linhas} linhas`);
+  assert.equal(await m.acao(2, cod, {tipo: 'denovo'}), false); assert.equal(await m.acao(1, cod, {tipo: 'denovo'}), true); m.passa(100); assert.equal(G[1].c.jogo, null);
+  await m.acao(1, cod, {tipo: 'comecar'}); m.passa(200); assert.equal(G[2].c.noite, 2); assert.equal(G[2].c.jogo.fase, 'missao'); assert.deepEqual(new Set(G[0].c.jogo.t.map(t => t.nome)), new Set(S.t.map(t => t.nome)), 'o bot da liga volta');
+});
+test('sala: 8 pessoas até o fim', async () => { const {sala, G} = await noite(8, 4); assert.equal(sala.S.t.length, 8); assert.ok(sala.S.t.every(t => t.time.length === 11 && t.grana >= 0)); console.log(`${Math.round(G[0].bytes / 1024)} KB por pessoa`); });
+test('sala: quem cai joga no automático e volta para o mesmo time', async () => {
+  const {m, cod, sala} = await noite(2, 4, {cai: true}), T = sala.S.t[1];
+  assert.ok(T.auto && T.time.length === 11); const v = await m.liga(2, cod); m.passa(200); assert.equal(v.p.lugar, 1); assert.equal(v.c.jogo.fase, 'fim');
+});
+test('sala: toque atrasado não vale no lote seguinte', async () => {
+  const m = mesa(), {cod} = await m.manda(1, [], {n: 4}), g = await m.liga(1, cod); await m.acao(1, cod, {tipo: 'comecar'}); m.passa(100); await m.acao(1, cod, {tipo: 'missao', id: g.p.opcoes[0]});
+  while (g.c.jogo.fase !== 'lance') m.passa(50); assert.equal(await m.acao(1, cod, {tipo: 'lance', v: 40, n: 99}), false);
+  assert.equal(await m.acao(1, cod, {tipo: 'zoa', v: 0}), true); assert.equal(await m.acao(1, cod, {tipo: 'zoa', v: 0}), false); m.passa(100); assert.equal(g.c.jogo.falas.at(-1).tx, 'Tá caro!');
+});

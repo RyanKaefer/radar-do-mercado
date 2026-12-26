@@ -11,6 +11,7 @@ import {criarSenhas, FilaCheia} from './senhas.mjs';
 import {conexao} from './conexao.mjs';
 import {escreverCopia} from './copia.mjs';
 import {criarFigurinhas} from './figurinhas.mjs';
+import {criarSalas} from './salas.mjs';
 import {criarSocios} from './socios.mjs';
 import {torcedorOfensivo} from './nomes.mjs';
 import {jogar, negociosOk, novaPartida, resultado} from './diretor.mjs';
@@ -630,10 +631,11 @@ export function criarApp(o) {
   };
   const nota1 = n => Math.round(Number(n) * 10) / 10; // REAL pode voltar como 7.300000190734863
   const media = r => r.cs_vitorias ? Math.round(r.cs_chutes / r.cs_vitorias * 10) / 10 : null;
-  Object.assign(rotas, fig.rotas, soc.rotas);
+  const sal = criarSalas({Erro, lim, ipDe, ...o.salas});
+  Object.assign(rotas, fig.rotas, soc.rotas, sal.rotas);
   // Iguais para todo mundo: segundos que o navegador pode guardar
   const PUBLICAS = new Map([['GET /ranking', 30], ['GET /torcedor', 30], ['GET /catalogo', 30], ['GET /mascaras', 604800]]);
-  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'POST /confirmar', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao', 'POST /socio']);
+  const COM_PARTE = new Set(['GET /torcedor', 'POST /diretor', 'POST /confirmar', 'GET /mascaras', 'POST /figurinhas', 'GET /aprovacao', 'POST /aprovacao', 'POST /socio', 'POST /sala']);
 
   function cors(req) {
     const origem = req.headers.origin;
@@ -648,7 +650,7 @@ export function criarApp(o) {
     } : {vary: 'Origin'};
   }
 
-  return Object.assign(lidar, {figurinhas: fig, socios: soc});
+  return Object.assign(lidar, {figurinhas: fig, socios: soc, salas: sal});
   async function lidar(req, res) {
     const cab = cors(req);
     try {

@@ -3,7 +3,7 @@ import fs from 'node:fs'; import path from 'node:path'; import {fileURLToPath} f
 const aqui = path.dirname(fileURLToPath(import.meta.url)), raiz = path.dirname(aqui), out = path.resolve(process.argv[2]);
 fs.mkdirSync(path.join(out, 'marca'), {recursive: true}); fs.copyFileSync(path.join(raiz, 'marca/favicon.svg'), path.join(out, 'marca/favicon.svg'));
 for (const d of ['img', 'modelos', 'sons']) fs.cpSync(path.join(aqui, d), path.join(out, d), {recursive: true});
-for (const f of ['motor.js', 'bots.js', 'dados.js', 'campo3d.js', 'modelos.js', 'som.js', 'estilo.css']) fs.copyFileSync(path.join(aqui, f), path.join(out, f));
+for (const f of ['motor.js', 'bots.js', 'dados.js', 'online.js', 'campo3d.js', 'modelos.js', 'som.js', 'estilo.css']) fs.copyFileSync(path.join(aqui, f), path.join(out, f));
 fs.writeFileSync(path.join(out, 'tela.js'), fs.readFileSync(path.join(aqui, 'tela.js'), 'utf8').replaceAll('href="../"', 'href="https://radardobrasileirao.com.br/"').replaceAll('../', './'));
 fs.writeFileSync(path.join(out, 'index.html'), fs.readFileSync(path.join(aqui, 'index.html'), 'utf8')
   .replace('href="../" aria-label="Voltar ao', 'href="https://radardobrasileirao.com.br/" target="_blank" rel="noopener" aria-label="Abrir o').replaceAll('../', './').replace(', viewport-fit=cover', '')

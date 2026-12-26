@@ -194,7 +194,7 @@ function proximo(S) {
   S.fase = 'abre'; S.ate = S.agora + (tipo === 'normal' ? 1300 : 3000);
   evento(S, 'lote', {j, lote: tipo});
 }
-const precoQueda = (S, L = S.lote) => Math.max(0, L.ini - Math.floor((S.agora - L.comeco) / L.passo));
+export const precoQueda = (S, L = S.lote) => Math.max(0, L.ini - Math.floor((S.agora - L.comeco) / L.passo));
 
 function vende(S, T, preco, como) {
   const L = S.lote;
@@ -275,6 +275,7 @@ export function agir(S, id, a) {
     }
     case 'lance': {
       const v = Math.floor(a.v);
+      if (a.n && L?.n !== a.n) return false; // toque atrasado, de um lote que já passou
       if (S.fase !== 'lance' || L.tipo !== 'normal' || L.lider === id || L.passou[id] || !(v > L.lance) || !podeDar(S, T, v)) return false;
       L.lance = v; L.lider = id; L.hist.push({t: id, v});
       S.ate = Math.max(S.ate, S.agora + REGRAS.minimo);
@@ -284,6 +285,7 @@ export function agir(S, id, a) {
       return true;
     }
     case 'passar':
+      if (a.n && L?.n !== a.n) return false;
       if (S.fase === 'martelo') { if (!L.podem.includes(id)) return false; L.semChapeu[id] = 1; if (L.podem.every(x => L.semChapeu[x])) S.ate = Math.min(S.ate, S.agora + 700); return true; }
       if (S.fase !== 'lance' || L.passou[id] || L.lider === id) return false;
       if (L.tipo === 'cegas') return agir(S, id, {tipo: 'envelope', v: 0});
@@ -292,6 +294,7 @@ export function agir(S, id, a) {
       return true;
     case 'envelope': {
       const v = Math.floor(a.v);
+      if (a.n && L?.n !== a.n) return false;
       if (S.fase !== 'lance' || L.tipo !== 'cegas' || L.passou[id] || L.envios[id] || !(v >= 0) || (v > 0 && !podeDar(S, T, v))) return false;
       L.envios[id] = {v, em: Object.keys(L.envios).length};
       evento(S, 'enviou', {t: id});
@@ -299,6 +302,7 @@ export function agir(S, id, a) {
       return true;
     }
     case 'pega': {
+      if (a.n && L?.n !== a.n) return false;
       if (S.fase !== 'lance' || L.tipo !== 'queda' || L.passou[id]) return false;
       const v = precoQueda(S);
       if (v < 1 || !podeDar(S, T, v)) return false;
@@ -307,6 +311,7 @@ export function agir(S, id, a) {
       return true;
     }
     case 'chapeu': {
+      if (a.n && L?.n !== a.n) return false;
       if (S.fase !== 'martelo' || !L.podem.includes(id) || L.chapeu || !T.chapeu) return false;
       const V = S.t[L.dono], c = L.custo;
       V.time.pop(); V.grana += c; // devolve o que pagou e fica com a multa
@@ -325,7 +330,7 @@ export function agir(S, id, a) {
     }
     case 'segue': // as telas entre uma etapa e outra
       if (S.fase === 'missoes') { comecaCampeonato(S); return true; }
-      if (S.fase === 'pre') { S.fase = 'jogo'; S.ate = S.agora; evento(S, 'apito'); return true; }
+      if (S.fase === 'pre') { S.fase = 'jogo'; S.ate = S.agora; S.camp.jogos.forEach(g => (g.ate = S.agora)); evento(S, 'apito'); return true; }
       if (S.fase === 'pos') { proximaRodada(S); return true; }
       return false;
     case 'postura': {
@@ -388,7 +393,7 @@ function comecaCampeonato(S) {
   S.camp = {rod, r: -1, final: false, art: {}, campeao: null};
   proximaRodada(S);
 }
-export const tabela = S => S.t.slice().sort((a, b) => b.pts - a.pts || (b.gp - b.gc) - (a.gp - a.gc) || b.gp - a.gp || b.v - a.v || b.grana - a.grana);
+export const tabela = S => S.t.slice().sort((a, b) => b.pts - a.pts || (b.gp - b.gc) - (a.gp - a.gc) || b.gp - a.gp || b.v - a.v || b.grana - a.grana || (a.o ?? a.id) - (b.o ?? b.id));
 function proximaRodada(S) {
   const C = S.camp;
   if (C.final) { S.fase = 'fim'; S.ate = Infinity; return; }
@@ -440,7 +445,9 @@ export const TEMPO = {minuto: 230, lance: 3700, festa: 2700, folga: 700, impedid
 const IMP = .5, ANULA = .13, VARGOL = .13;
 const duraLance = l => (l.tipo === 'imp' ? TEMPO.impedido : l.jog === 'bici' ? TEMPO.bici : TEMPO.lance);
 const duraDepois = l => l.var && !l.checando ? TEMPO.var : l.anula ? TEMPO.anulado : l.tipo === 'imp' ? TEMPO.bandeira : l.tipo !== 'gol' ? TEMPO.folga : l.var ? TEMPO.confirmado : TEMPO.festa;
-export const naTela = S => S.camp.jogos.find(g => !S.t[g.a].bot || !S.t[g.b].bot) || S.camp.jogos[0];
+export const naTela = S => noAr(S)[0];
+/** Jogos com alguém assistindo: cada um tem o próprio relógio. Só com bots, vale o primeiro. */
+const noAr = S => { const l = S.camp.jogos.filter(g => !S.t[g.a].bot || !S.t[g.b].bot); return l.length ? l : S.camp.jogos.slice(0, 1); };
 function minuto(S, g) {
   const A = S.t[g.a], B = S.t[g.b];
   g.m++;
@@ -471,18 +478,18 @@ function arma(S, g, T, V, d) {
   const {p, q} = d.p ? d : dupla(S, T);
   g.posse = T.id;
   g.lance = {n: g.nl = (g.nl || 0) + 1, t: T.id, contra: V.id, ...d, p, q, cm: d.cm && Math.round(d.cm)};
-  if (g === naTela(S)) return evento(S, 'ataque', {t: T.id, p});
+  if (noAr(S).includes(g)) return evento(S, 'ataque', {t: T.id, p, g: [g.a, g.b]});
   resolve(S, g);
 }
 function resolve(S, g) {
-  const {t, contra, p, q, tipo, passe, anula, cm} = g.lance, eA = t === g.a, gol = S.t[contra].time.find(x => x.j.s === 'G')?.j, noAr = g === naTela(S);
-  if (g.lance.var && !g.lance.checando && noAr) { // bola na rede, mas o placar só muda depois da checagem
-    g.lance.checando = true; g.ev.push({m: g.m, tipo: 'var', t, p: p.i, tx: `Bola na rede, mas o VAR checa a posição de ${p.n}.`}); return evento(S, 'var', {t, p});
+  const {t, contra, p, q, tipo, passe, anula, cm} = g.lance, eA = t === g.a, gol = S.t[contra].time.find(x => x.j.s === 'G')?.j, ao = noAr(S).includes(g), G = [g.a, g.b];
+  if (g.lance.var && !g.lance.checando && ao) { // bola na rede, mas o placar só muda depois da checagem
+    g.lance.checando = true; g.ev.push({m: g.m, tipo: 'var', t, p: p.i, tx: `Bola na rede, mas o VAR checa a posição de ${p.n}.`}); return evento(S, 'var', {t, p, g: G});
   }
   const l = g.lance; g.lance = null;
   if (anula || tipo === 'imp') {
     g.imp = (g.imp || 0) + 1; g.ev.push({m: g.m, tipo: anula ? 'anulado' : 'imp', t, p: p.i, tx: anula ? `Gol anulado! ${p.n} estava ${cm} cm impedido.` : um(S, NARRA.imp).replace('{p}', p.n).replace('{q}', q.n)});
-    if (noAr) evento(S, anula ? 'anulado' : 'impedido', {t, p, cm});
+    if (ao) evento(S, anula ? 'anulado' : 'impedido', {t, p, cm, g: G});
     g.posse = contra; g.bola = 0; return vira(S, g);
   }
   if (eA) g.xa++; else g.xb++;
@@ -496,8 +503,8 @@ function resolve(S, g) {
     S.camp.art[p.i] = (S.camp.art[p.i] || 0) + 1;
     if (passe && !l.jog) { fr = um(S, NARRA.golA).replace('{q}', q.n); ev.q = q.i; }
     if (l.checando) fr = `Gol confirmado! Por ${cm} cm, ${p.n} estava em posição legal.`;
-    evento(S, 'gol', {t, contra, p, g: [g.a, g.b], cm: l.checando && cm, jog: l.jog});
-  } else if (noAr) evento(S, 'quase', {t, res: tipo, contra, heroi: l.c || (l.pega && gol) || null});
+    evento(S, 'gol', {t, contra, p, g: G, cm: l.checando && cm, jog: l.jog});
+  } else if (ao) evento(S, 'quase', {t, g: G, res: tipo, contra, heroi: l.c || (l.pega && gol) || null});
   ev.tx = fr.replace('{p}', p.n).replace('{q}', q.n).replace('{c}', l.c?.n).replace('{g}', gol ? gol.n : 'o goleiro');
   g.ev.push(ev);
   g.posse = contra; g.bola = 0; // a saída é de quem se defendeu
@@ -508,15 +515,18 @@ function vira(S, g) {
   if (g.m >= 90) { g.fim = true; g.ev.push({m: 90, tipo: 'fim', tx: 'Fim de jogo.'}); }
 }
 function andaJogo(S) {
-  const C = S.camp;
-  while (S.agora >= S.ate && S.fase === 'jogo') {
-    const d = naTela(S);
-    if (d.lance) { S.ate += duraDepois(d.lance); resolve(S, d); if (d.fim) for (const g of C.jogos) while (!g.fim) minuto(S, g); continue; }
-    if (!C.jogos.every(g => g.fim)) {
-      C.jogos.forEach(g => { if (!g.fim) minuto(S, g); });
-      S.ate += d.lance ? duraLance(d.lance) : TEMPO.minuto;
+  const C = S.camp, ar = noAr(S), resto = C.jogos.filter(g => !ar.includes(g));
+  while (S.fase === 'jogo') {
+    const vivos = ar.filter(g => !g.acabou);
+    if (vivos.length) { // anda o jogo que está mais atrasado; os que ninguém vê acompanham o minuto do mais adiantado
+      const d = vivos.reduce((x, g) => (g.ate < x.ate ? g : x));
+      S.ate = d.ate; if (S.agora < d.ate) return;
+      if (d.lance) { d.ate += duraDepois(d.lance); resolve(S, d); if (ar.every(g => g.fim && !g.lance)) for (const g of resto) while (!g.fim) minuto(S, g); }
+      else if (d.fim) d.acabou = true;
+      else { const m = d.m; C.jogos.forEach(g => { if (g === d || (resto.includes(g) && !g.fim && g.m <= m)) minuto(S, g); }); d.ate += d.lance ? duraLance(d.lance) : TEMPO.minuto; }
       continue;
     }
+    for (const g of resto) while (!g.fim) minuto(S, g);
     if (C.final) {
       const g = C.jogos[0];
       if (g.ga === g.gb) return comecaPenaltis(S, g);

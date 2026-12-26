@@ -1,6 +1,7 @@
 // Chapéu: as telas. Só lê a visão do técnico (motor.visao) e manda ações (motor.agir).
 import {criar, agir, andar, visao, premios, entrosamento, tabela, escala, previsao, TATICAS, SETOR, REGRAS, MISSOES, HABS} from './motor.js';
-import {TURMA, criarBots, pensar} from './bots.js';
+import {TURMA, ZOAS, criarBots, pensar} from './bots.js';
+import {TEM, abreSala, entraSala, conecta, espelho, acerta, ligaDe} from './online.js';
 import {JOGADORES, CLUBES} from './dados.js';
 import {toca, acorda, alternaSom, somLigado, preparaChute, bateBola} from './som.js';
 
@@ -11,6 +12,7 @@ const pega = (k, p) => { try { return JSON.parse(localStorage.getItem('chapeu-' 
 const JOG = Object.fromEntries(JOGADORES.map(j => [j.i, j]));
 const NOITES = 5, PONTOS = [5, 3, 2, 1];
 
+let ON = null; // sala com amigos: S vira o espelho do que o servidor manda
 let S = null, B = null, rel = 0, ult = 0, evVisto = 0, tique = 0, valor = 0, valorDe = null, salvo = false, vel = 1, fimEm = 0;
 const conf = Object.assign({nome: '', esc: 'gre', n: 4}, pega('conf', {}));
 if (!TATICAS[conf.tat]) conf.tat = '4-3-3';
@@ -46,7 +48,7 @@ const rodando = x => S?.fase === 'martelo' && S.lote?.j === x.j && S.agora - S.l
 const listaH = (T, vazio) => { const l = T.time.filter(habV); return l.length || vazio ? `<div class="habs"><h3>Habilidades</h3>${l.map(x => `<div>${seloH(x.hab)}<span><b>${esc(curto(x.j.n))}: ${HABS[x.hab].n}</b>${HABS[x.hab].d}</span></div>`).join('') || `<p>Nenhuma ainda. É na sorte: ${Math.round(REGRAS.habil * 100)}% das compras vêm com uma.</p>`}</div>` : ''; };
 function mostraH(j, h) { toca('habil'); momento(`<div class="ch-c hbm">${foto(j, 'g')}<p><b>${esc(j.n)}</b> veio com habilidade!</p><h2>${iconeH(h)}${HABS[h].n}</h2><p>${HABS[h].d}</p></div>`, 1900, 'ch hbx'); }
 const curto = n => { const p = n.split(' '); return n.length <= 12 || p.length === 1 ? n : p.at(-1).length < 3 ? n : p.at(-1); };
-const cor = t => S.t[t].bot?.cor || '#ff3b5c';
+const cor = t => (t && S.t[t].cor) || S.t[t].bot?.cor || '#ff3b5c';
 const doClube = t => CLUBES[S.t[t].esc].cor; // em campo vale a cor do clube, que é a da camisa
 const quem = t => t === 0 ? 'Você' : S.t[t].nome;
 
@@ -58,7 +60,7 @@ function tela(nome, html) { if (telaAtual === nome) return; telaAtual = nome; ca
 
 // ---------- início
 function inicio() {
-  S = null; vel = 1; $('#bsair').hidden = true; telaAtual = ''; cena.innerHTML = '';
+  S = null; vel = 1; $('#bsair').hidden = true; telaAtual = ''; cena.innerHTML = ''; const cv = convite();
   $('#passos').innerHTML = '';
   const emLiga = liga && liga.noite < NOITES;
   if (emLiga) conf.n = liga.n;
@@ -69,21 +71,21 @@ function inicio() {
       <p>Você e os rivais têm ${dinT(REGRAS.grana)} cada para montar um time de 11 no leilão. Uma vez por noite, dá para passar o chapéu e levar o jogador que um rival acabou de comprar.</p>
     </div>
     <form class="ficha" id="fconf">
-      ${emLiga ? `<div class="noite"><b>Noite ${liga.noite + 1} de ${NOITES}</b><span>Liga da galera em andamento</span></div>` : ''}
+      ${cv ? `<div class="noite"><b>Mesa ${cv}</b><span>Você foi chamado para jogar</span></div>` : emLiga ? `<div class="noite"><b>Noite ${liga.noite + 1} de ${NOITES}</b><span>Liga da galera em andamento</span></div>` : ''}
       <label class="cpo"><span>Seu nome de técnico</span><input name="nome" maxlength="16" autocomplete="off" placeholder="Ex.: Professor" value="${esc(conf.nome)}"></label>
       <div class="cpo"><span>Seu escudo</span><div class="escs" role="radiogroup" aria-label="Seu escudo">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" role="radio" aria-checked="${c === conf.esc}" data-a="esc" data-v="${c}" title="${x.n}">${escudo(c, 30)}</button>`).join('')}</div></div>
-      ${emLiga ? '' : `<div class="cpo"><span>Na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div></div>`}
+      ${emLiga || cv ? '' : `<div class="cpo"><span>Na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div></div>`}
       ${botaoT(conf.tat, true)}
-      <button class="b1" type="submit">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Abrir o leilão'}</button>
-      <p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão, contra ${conf.n - 1} bots.</p>
+      ${cv ? `<button class="b1" type="submit" data-vai="entra">Entrar na sala</button><p class="erro" id="erro" role="alert"></p><p class="nota"><button type="button" class="lk" data-a="sembots">Prefiro jogar contra bots</button></p>` : `<div class="dois"><button class="b1" type="submit">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Jogar contra bots'}</button>${TEM ? '<button class="b1 b3" type="submit" data-vai="abre">Chamar os amigos</button>' : '<a class="b1 b3" href="https://radardobrasileirao.com.br/chapeu/">Chamar os amigos</a>'}</div><p class="erro" id="erro" role="alert"></p>
+      <p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão. Com amigos, você manda o link, e lugar vazio vira bot.</p>`}
       <p class="nota"><a class="lk" href="../">Voltar ao Radar</a></p>
     </form>
   </section>
-  ${liga ? `<section class="bloco"><div class="cab"><h2>Liga da galera</h2>${emLiga ? '<button class="lk" data-a="novaliga">Começar outra liga</button>' : ''}</div>${tabLiga()}</section>` : ''}`);
+  ${liga && !cv ? `<section class="bloco"><div class="cab"><h2>Liga da galera</h2>${emLiga ? '<button class="lk" data-a="novaliga">Começar outra liga</button>' : ''}</div>${tabLiga()}</section>` : ''}`);
 }
 function tabLiga() {
   const l = liga.tec.map((t, i) => ({...t, i})).sort((a, b) => b.pts - a.pts || b.tit - a.tit);
-  return `<div class="liga"><table><thead><tr><th></th><th>Técnico</th><th>Títulos</th><th>Pontos</th></tr></thead><tbody>${l.map((t, k) => `<tr class="${t.i === 0 ? 'eu' : ''}"><td>${k + 1}</td><td>${escudo(t.esc, 22)} ${esc(t.i === 0 ? conf.nome || t.nome : t.nome)}</td><td>${t.tit || '–'}</td><td><b>${t.pts}</b></td></tr>`).join('')}</tbody></table>
+  return `<div class="liga"><table><thead><tr><th></th><th>Técnico</th><th>Títulos</th><th>Pontos</th></tr></thead><tbody>${l.map((t, k) => `<tr class="${t.i === 0 ? 'eu' : ''}"><td>${k + 1}</td><td>${escudo(t.esc, 22)} ${esc(t.i === 0 && !ON ? conf.nome || t.nome : t.nome)}</td><td>${t.tit || '–'}</td><td><b>${t.pts}</b></td></tr>`).join('')}</tbody></table>
   <ol class="noites">${liga.hist.map((h, i) => `<li><b>Noite ${i + 1}</b><span>Campeão: ${esc(h.campeao)}</span>${h.pior ? `<span>Pior compra: ${esc(h.pior)}</span>` : ''}</li>`).join('')}</ol></div>`;
 }
 
@@ -125,7 +127,12 @@ const missaoHtml = m => `<div class="mis ${m.ok ? 'ok' : ''}"><span>Missão secr
 
 // ---------- tela da missão
 function tMissao(V) {
-  tela('missao', `<section class="miss"><h1>Escolha sua missão secreta</h1><p class="sub">Ninguém vê a sua até o fim do leilão. Cumprida, ela soma +${REGRAS.missao} na nota do time inteiro.</p>
+  if (V.missao) { // na sala, quem já escolheu espera os outros
+    const l = S.t.filter(t => t.id && !t.bot && !t.pronto).map(t => t.nome);
+    tela('missao2', '<section class="miss"><h1>Missão escolhida</h1><div id="mm2"></div><p class="sub" id="esp2"></p><p class="nota" id="cont"></p></section>');
+    poe('mm2', missaoHtml(V.missao)); return poe('esp2', l.length ? `Esperando ${esc(lista(l))}.` : 'Todos prontos. O leilão vai abrir.');
+  }
+  tela('missao', `<section class="miss"><h1>Escolha sua missão secreta</h1><p class="sub">Ninguém vê a sua até o fim do leilão. Cumprida, ela soma +${REGRAS.missao} na nota do time inteiro.${ON ? ' <span id="cont"></span>' : ''}</p>
   <div class="cartas">${V.opcoes.map(m => `<button class="carta" data-a="missao" data-v="${m.id}"><b>${m.n}</b><span>${m.d}.</span><em>Quero esta</em></button>`).join('')}</div>
   <h2>Clubes no leilão de hoje</h2><p class="sub">Jogadores do mesmo clube rendem mais juntos: +${REGRAS.entrosa} na nota de cada um por colega.</p><div class="hoje">${V.clubes.map(c => `<span>${escudo(c, 34)}${CLUBES[c].n}</span>`).join('')}</div></section>`);
 }
@@ -133,8 +140,8 @@ function tMissao(V) {
 // ---------- tela do leilão
 const TIPO = {normal: '', cegas: 'Às cegas', queda: 'Preço caindo'};
 function tLeilao(V) {
-  tela('leilao', `<div class="lei"><section class="palco" id="palco"></section><section class="acoes" id="acoes"></section><section class="rivais" id="rivais"></section><section class="meu" id="meu"></section></div>`);
-  const L = V.lote, eu = V.t[0];
+  tela('leilao', `<div class="lei"><section class="palco" id="palco"></section><section class="acoes" id="acoes"></section><section class="rivais" id="rivais"></section>${ON ? '<section class="zoas" id="zoas"></section>' : ''}<section class="meu" id="meu"></section></div>`);
+  const L = V.lote, eu = V.t[0]; zoas();
   if (V.fase === 'feira') return tFeira(V);
   const cl = CLUBES[L.j.c];
   // Palco
@@ -191,7 +198,7 @@ function acoes(V, L, eu) {
 function rivais(V, L) {
   poe('rivais', V.t.slice(1).map(t => {
     const f = B.falas.findLast(f => f.t === t.id && S.agora - f.em < 3400), na = L && (L.lider === t.id || (['martelo', 'chapeu'].includes(V.fase) && L.dono === t.id)), saiu = L && V.fase === 'lance' && L.passou[t.id];
-    return `<button class="riv ${na ? 'na' : ''} ${saiu ? 'saiu' : ''}" data-a="time" data-v="${t.id}" style="--c:${cor(t.id)}"><span class="r1">${escudo(t.esc, 26)}<b>${esc(t.nome)}</b><em>${din(t.grana)}</em>${chap(t.chapeu ? '' : 'ja')}</span><span class="r2">${Array.from({length: V.tam}, (_, i) => t.time[i] ? foto(t.time[i].j, habV(t.time[i]) ? 'cha' : '') : '<span class="foto vz"></span>').join('')}</span>${f ? `<span class="fala">${esc(f.tx)}</span>` : ''}</button>`;
+    return `<button class="riv ${na ? 'na' : ''} ${saiu ? 'saiu' : ''}" data-a="time" data-v="${t.id}" style="--c:${cor(t.id)}"><span class="r1">${escudo(t.esc, 26)}<b>${esc(t.nome)}</b>${S.t[t.id].auto ? '<u class="aut" title="Caiu da sala. Joga no automático até voltar">fora</u>' : ''}<em>${din(t.grana)}</em>${chap(t.chapeu ? '' : 'ja')}</span><span class="r2">${Array.from({length: V.tam}, (_, i) => t.time[i] ? foto(t.time[i].j, habV(t.time[i]) ? 'cha' : '') : '<span class="foto vz"></span>').join('')}</span>${f ? `<span class="fala">${esc(f.tx)}</span>` : ''}</button>`;
   }).join(''));
 }
 function tFeira(V) {
@@ -208,7 +215,8 @@ function tMissoes(V) {
   tela('missoes', `<section class="rev"><h1>Times fechados. Missões na mesa.</h1><div class="tms">${l.map((t, i) => `<article class="${t.id === 0 ? 'eu' : ''}" style="--c:${cor(t.id)};--d:${i * .12}s"><header>${escudo(t.esc, 34)}<b>${esc(t.nome)}</b><strong>${n1(t.f.total)}</strong></header>
     <div class="ms ${t.res.ok ? 'ok' : 'no'}"><b>${t.res.n}</b><span>${t.res.d}</span><em>${t.res.ok ? `cumpriu, +${REGRAS.missao}` : `ficou em ${t.res.tem} de ${t.res.q}`}</em></div>
     <div class="fs">${t.time.map(x => `<span title="${esc(x.j.n)}, ${dinT(x.preco)}">${foto(x.j)}<i>${x.j.o}</i>${seloH(x.hab)}</span>`).join('')}</div>
-    <footer>${t.tatica} · nota ${n1(t.f.nota)} · entrosamento +${n1(t.f.ent)} · sobrou ${dinT(t.grana)}</footer></article>`).join('')}</div><button class="b1" data-a="segue">Ir para o campeonato</button></section>`);
+    <footer>${t.tatica} · nota ${n1(t.f.nota)} · entrosamento +${n1(t.f.ent)} · sobrou ${dinT(t.grana)}</footer></article>`).join('')}</div><div id="seg"></div></section>`);
+  poe('seg', segueB('Ir para o campeonato'));
 }
 
 // ---------- campeonato
@@ -245,14 +253,14 @@ const uni = l => campo ? `<i class="uni" style="background:linear-gradient(90deg
 const placar = g => `<b>${g.ga}</b><i>x</i><b>${g.gb}</b>`;
 function tCamp(V) {
   const C = V.camp, g = C.jogos.find(g => g.a === 0 || g.b === 0) || C.jogos[0], tem = g.a === 0 || g.b === 0;
-  tela('camp', `<div class="cmp"><section class="jogo"><div id="pl"></div><div id="gr"></div><div id="post"></div><div id="prev" hidden><p></p><div class="pv" role="img"><i></i><i></i><i></i></div></div><ol id="narra"></ol></section><aside><div id="outros"></div><div id="tab"></div></aside></div>`);
+  tela('camp', `<div class="cmp"><section class="jogo"><div id="pl"></div><div id="gr"></div><div id="post"></div><div id="prev" hidden><p></p><div class="pv" role="img"><i></i><i></i><i></i></div></div>${ON ? '<div id="zoas" class="zoas"></div><div id="ditos"></div>' : ''}<ol id="narra"></ol></section><aside><div id="outros"></div><div id="tab"></div></aside></div>`);
   const A = V.t[g.a], Bt = V.t[g.b], tit = C.final ? 'Final' : `Rodada ${C.r + 1} de ${C.rod.length}`;
   poe('pl', `<div class="pl"><span class="rd">${tit}${V.fase === 'jogo' ? ` · ${g.m}'` : ['pos', 'fim'].includes(V.fase) ? ' · fim' : ''}</span><div><span class="tm">${escudo(A.esc, 64, true)}<b>${esc(A.nome)}</b><small>${uni(0)}${A.f.total.toFixed(1).replace('.', ',')} · ${A.tatica}</small></span><span class="gs">${V.fase === 'pre' ? '<i>x</i>' : placar(g)}</span><span class="tm">${escudo(Bt.esc, 64, true)}<b>${esc(Bt.nome)}</b><small>${uni(1)}${Bt.f.total.toFixed(1).replace('.', ',')} · ${Bt.tatica}</small></span></div></div>`);
   poe('gr', CAMPO); garanteCampo(`${C.r}-${g.a}-${g.b}-${A.tatica}`, A, Bt);
-  const eu = V.t[0];
-  poe('post', V.fase === 'pre' ? `<button class="b1" data-a="segue">Bola rolando</button>${tem ? botaoT(eu.tatica) : ''}` : V.fase === 'pos' ? `<button class="b1" data-a="segue">${C.r + 1 < C.rod.length ? 'Próxima rodada' : 'Ver a final'}</button>`
-    : V.fase === 'fim' ? '<p class="esp">Fim de jogo. Temos um campeão.</p>' : `${tem ? `<div class="seg pst" role="group" aria-label="Postura do time">${[['segurar', 'Segurar'], ['normal', 'Normal'], ['atacar', 'Para cima']].map(([p, n]) => `<button data-r="postura" data-v="${p}" aria-pressed="${eu.postura === p}">${n}</button>`).join('')}</div>` : '<p class="esp">Você está fora desta. Acompanhe daqui.</p>'}<button class="b2" data-a="vel">${vel}x</button>`);
-  const pv = $('#prev'); if (pv) { pv.hidden = V.fase !== 'jogo' || !tem; if (!pv.hidden) { // o que o botão muda, na hora
+  const eu = V.t[0]; zoas();
+  poe('post', V.fase === 'pre' ? `${segueB('Bola rolando')}${tem ? botaoT(eu.tatica) : ''}` : V.fase === 'pos' ? segueB(C.r + 1 < C.rod.length ? 'Próxima rodada' : 'Ver a final')
+    : V.fase === 'fim' ? '<p class="esp">Fim de jogo. Temos um campeão.</p>' : g.fim && !g.lance && ON ? '<p class="esp">Fim do seu jogo. Esperando os outros terminarem.</p>' : `${tem ? `<div class="seg pst" role="group" aria-label="Postura do time">${[['segurar', 'Segurar'], ['normal', 'Normal'], ['atacar', 'Para cima']].map(([p, n]) => `<button data-r="postura" data-v="${p}" aria-pressed="${eu.postura === p}">${n}</button>`).join('')}</div>` : '<p class="esp">Você está fora desta. Acompanhe daqui.</p>'}${ON ? '' : `<button class="b2" data-a="vel">${vel}x</button>`}`);
+  const pv = $('#prev'); if (pv) { pv.hidden = V.fase !== 'jogo' || !tem || (g.fim && !g.lance); if (!pv.hidden) { // o que o botão muda, na hora
     const p = previsao(S, g), l = g.a === 0 ? p : p.slice().reverse(), n = l.map(v => Math.round(v * 100)), k = n.join() + eu.postura;
     if (pv._k !== k) { pv._k = k; pv.firstChild.textContent = {segurar: 'Time recuado: saem menos gols dos dois lados.', normal: 'Time equilibrado.', atacar: 'Time no ataque: mais chances dos dois lados.'}[eu.postura]; const b = pv.lastChild; b.setAttribute('aria-label', `Vitória ${n[0]}%, empate ${n[1]}%, derrota ${n[2]}%`); [...b.children].forEach((e, i) => { e.style.flexGrow = Math.max(.001, l[i]); e.innerHTML = l[i] > .2 ? `<b>${n[i]}%</b> ${['vitória', 'empate', 'derrota'][i]}` : l[i] > .06 ? `<b>${n[i]}%</b>` : ''; }); }
   } }
@@ -280,6 +288,7 @@ function tPen(V) {
 
 // ---------- fim
 function salvaNoite(P) {
+  if (ON) { liga = ligaDe(ON); return; }
   if (salvo) return; salvo = true;
   const C = S.camp, ordem = [C.campeao, C.vice, ...tabela(S).map(t => t.id).filter(i => i !== C.campeao && i !== C.vice)];
   ordem.forEach((id, i) => (liga.tec[id].pts += PONTOS[i] || 0));
@@ -294,13 +303,14 @@ const cartoes = P => [
   P.artilheiro && ['Artilheiro', P.artilheiro.j, `${P.artilheiro.gols} gol${P.artilheiro.gols === 1 ? '' : 's'}, time de ${quem(P.artilheiro.t) === 'Você' ? 'você' : quem(P.artilheiro.t)}.`]
 ].filter(Boolean);
 function tFim(V) {
-  if (telaAtual === 'fim') return;
+  if (telaAtual === 'fim') return ON && poe('fimb', fimB());
   const P = premios(S), C = S.camp, T = V.t[C.campeao]; salvaNoite(P); toca(T.id === 0 ? 'campeao' : 'gol');
   const g = C.jogos[0], pl = (a, b) => g.a === C.campeao ? `${a} x ${b}` : `${b} x ${a}`, acabou = liga.noite >= NOITES, dono = acabou && liga.tec.slice().sort((a, b) => b.pts - a.pts || b.tit - a.tit)[0];
   tela('fim', `<section class="fim"><div class="camp1" style="--cl:${CLUBES[T.esc].cor}">${escudo(T.esc, 150, true)}<div><span>Campeão da noite ${liga.noite}</span><h1>${T.id === 0 ? 'Você!' : esc(T.nome)}</h1><p>${pl(g.ga, g.gb)} na final contra ${esc(quem(C.vice) === 'Você' ? 'você' : quem(C.vice))}${S.pen ? `, ${pl(S.pen.na, S.pen.nb)} nos pênaltis` : ''}.</p><div class="fs">${T.time.map(x => `<span>${foto(x.j)}<i>${x.j.o}</i></span>`).join('')}</div></div></div>
   <div class="prs">${cartoes(P).map(([t, j, d]) => `<article>${foto(j)}<div><span>${t}</span><b>${esc(j.n)}</b><p>${esc(d)}</p></div></article>`).join('')}</div>
-  <div class="ln"><button class="b1" data-a="outra">${acabou ? 'Começar outra liga' : `Abrir a noite ${liga.noite + 1}`}</button><button class="b2" data-a="imagem">Imagem para o grupo</button></div>
+  <div class="ln">${ON ? '<span id="fimb"></span>' : `<button class="b1" data-a="outra">${acabou ? 'Começar outra liga' : `Abrir a noite ${liga.noite + 1}`}</button>`}<button class="b2" data-a="imagem">Imagem para o grupo</button></div>
   <div class="cab"><h2>${acabou ? `${esc(dono === liga.tec[0] ? 'Você' : dono.nome)} ${dono === liga.tec[0] ? 'é o dono' : 'é quem manda n'}${dono === liga.tec[0] ? ' da liga' : 'a liga'}` : `Liga da galera: ${liga.noite} de ${NOITES} noites`}</h2></div>${tabLiga()}</section>`);
+  if (ON) poe('fimb', fimB());
 }
 async function imagem() {
   await Promise.all(['900 100px', '800 40px'].map(f => document.fonts.load(f + ' "Sofia Sans Extra Condensed"')));
@@ -325,11 +335,12 @@ function momento(html, ms, cl = '') { cena.innerHTML = `<div class="mm ${cl}">${
 function aviso(html, ms, depois) { const a = $('#avs'); if (!a) return; a.innerHTML = html; clearTimeout(eventos.t); eventos.t = setTimeout(() => { a.innerHTML = ''; depois?.(); }, ms / ritmo()); }
 function eventos() {
   for (const e of S.ev) {
-    if (e.i < evVisto) continue; evVisto = e.i + 1;
+    if (e.i < evVisto) continue; evVisto = e.i + 1; if (ON) ON.evVisto = evVisto;
+    if (e.g && e.tipo !== 'gol' && !e.g.includes(0) && !S.camp.final) continue; // jogada de outro jogo da sala
     if (e.tipo === 'lote') toca(e.lote === 'normal' ? 'lote' : 'surpresa');
     else if (e.tipo === 'lance') toca(e.t === 0 ? 'meu' : 'lance');
     else if (e.tipo === 'enviou') toca('envelope');
-    else if (e.tipo === 'vendido') { toca(e.t === 0 ? 'ganhei' : 'martelo'); if (e.hab) { const L = S.lote; setTimeout(() => { if (!L || S?.lote !== L || L.chapeu || L.dono !== e.t) return; e.t === 0 ? mostraH(e.j, e.hab) : toca('habil'); }, 950); } }
+    else if (e.tipo === 'vendido') { toca(e.t === 0 ? 'ganhei' : 'martelo'); if (e.hab) { const n = S.lote?.n; setTimeout(() => { const L = S?.lote; if (!L || L.n !== n || L.chapeu || L.dono !== e.t) return; e.t === 0 ? mostraH(e.j, e.hab) : toca('habil'); }, 950); } }
     else if (e.tipo === 'feirou') { if (e.hab && e.t === 0) mostraH(e.j, e.hab); }
     else if (e.tipo === 'encalhou') toca('nada');
     else if (e.tipo === 'chapeu') { toca('chapeu'); momento(`<div class="ch-c" style="--c:${cor(e.t)}"><div class="ch-f">${foto(e.j, 'g')}${chap('voa')}</div><h2>Chapéu!</h2><p><b>${esc(quem(e.t))}</b> tirou ${esc(e.j.n)} de <b>${esc(quem(e.de) === 'Você' ? 'você' : quem(e.de))}</b> por ${dinT(e.preco)}${S.lote?.hab ? `, com ${HABS[S.lote.hab].n.toLowerCase()} e tudo` : ''}</p></div>`, 3300, 'ch'); }
@@ -349,6 +360,7 @@ function eventos() {
 // ---------- laço
 const PASSOS = [['missao', 'Missão'], ['leilao', 'Leilão'], ['missoes', 'Times'], ['camp', 'Campeonato'], ['fim', 'Campeão']];
 function desenha() {
+  if (ON && !S) return tSala();
   const V = visao(S, 0), f = V.fase;
   if (f === 'missao') tMissao(V);
   else if (f === 'missoes') tMissoes(V);
@@ -356,11 +368,12 @@ function desenha() {
   else if (f === 'penalti') tPen(V);
   else if (f === 'fim') { fimEm ||= performance.now(); if (['camp', 'pen'].includes(telaAtual) && performance.now() - fimEm < (S.pen ? 1200 : 2600)) S.pen ? tPen(V) : tCamp(V); else tFim(V); }
   else tLeilao(V);
-  const at = PASSOS.findIndex(p => p[0] === (telaAtual === 'pen' ? 'camp' : telaAtual)), h = PASSOS.map((p, i) => `<span class="${i === at ? 'on' : i < at ? 'ja' : ''}">${p[1]}</span>`).join('');
+  const at = PASSOS.findIndex(p => p[0] === ({pen: 'camp', missao2: 'missao'}[telaAtual] || telaAtual)), h = PASSOS.map((p, i) => `<span class="${i === at ? 'on' : i < at ? 'ja' : ''}">${p[1]}</span>`).join('');
   if ($('#passos').innerHTML !== h) $('#passos').innerHTML = h;
 }
 setInterval(() => {
   const n = performance.now(), d = Math.min(250, n - ult); ult = n;
+  if (ON) { if (S) { acerta(S, ON); eventos(); desenha(); conta(); } return; }
   if (!S || dlg.open || (S.fase === 'fim' && telaAtual === 'fim')) return;
   const v = ritmo();
   for (let k = d * v; k > 0; k -= 50) { rel += Math.min(50, k); andar(S, rel); pensar(S, B); }
@@ -368,7 +381,7 @@ setInterval(() => {
 }, 50);
 
 // ---------- toques
-function faz(a) { if (!S) return; rel = Math.max(rel, S.agora); if (agir(S, 0, a)) { eventos(); desenha(); return true; } }
+function faz(a) { if (!S) return; if (ON) { ON.manda(S.lote ? {...a, n: S.lote.n} : a); return true; } rel = Math.max(rel, S.agora); if (agir(S, 0, a)) { eventos(); desenha(); return true; } }
 const RAPIDO = {
   lance: v => faz({tipo: 'lance', v: S.lote.lance + +v}), passar: () => faz({tipo: 'passar'}), pega: () => faz({tipo: 'pega'}), chapeu: () => faz({tipo: 'chapeu'}),
   envelope: () => faz({tipo: 'envelope', v: valor}), feira: v => faz({tipo: 'feira', j: +v}), postura: p => faz({tipo: 'postura', p}), pen: l => faz({tipo: 'penalti', l: +l}),
@@ -376,15 +389,15 @@ const RAPIDO = {
 };
 function mudaValor(v) { valor = v; $('#rval').value = v; $('#oval').innerHTML = din(v); }
 const ACOES = {
-  esc: v => { conf.esc = v; guarda('conf', conf); document.querySelectorAll('.escs button').forEach(b => b.setAttribute('aria-checked', b.dataset.v === v)); },
+  esc: v => { conf.esc = v; guarda('conf', conf); if (ON) { dlg.close(); return ON.manda({tipo: 'perfil', esc: v}); } document.querySelectorAll('.escs button').forEach(b => b.setAttribute('aria-checked', b.dataset.v === v)); },
   n: v => { leNome(); conf.n = +v; guarda('conf', conf); inicio(); },
   taticas: escolheT,
-  tat: v => { dlg.close(); conf.tat = v; guarda('conf', conf); if (S) return faz({tipo: 'tatica', v}); leNome(); telaAtual = ''; inicio(); },
+  tat: v => { dlg.close(); conf.tat = v; guarda('conf', conf); if (S) return faz({tipo: 'tatica', v}); if (ON) return ON.manda({tipo: 'perfil', tat: v}); leNome(); telaAtual = ''; inicio(); },
   novaliga: () => pergunta('Começar outra liga?', 'Os pontos e títulos desta liga serão apagados.', 'Começar outra', () => { liga = null; guarda('liga', null); inicio(); }),
   missao: v => faz({tipo: 'missao', id: v}), segue: () => faz({tipo: 'segue'}),
   vel: () => { vel = vel === 1 ? 2 : vel === 2 ? 4 : 1; desenha(); }, outra: comecar, imagem,
   som: () => { alternaSom(); iconeSom(); }, regras, fecha: () => dlg.close(),
-  sair: () => S?.fase === 'fim' ? inicio() : pergunta('Sair desta noite?', 'O leilão de hoje não conta para a liga.', 'Sair', inicio),
+  sair: () => ON ? pergunta('Sair da sala?', S && S.fase !== 'fim' ? 'O seu time segue no automático. Pelo mesmo link, você volta para ele.' : 'Pelo mesmo link, você pode voltar.', 'Sair', () => largaSala(true)) : S?.fase === 'fim' ? inicio() : pergunta('Sair desta noite?', 'O leilão de hoje não conta para a liga.', 'Sair', inicio),
   time: v => { const V = visao(S, 0), t = V.t[+v]; abre(`<h2>${escudo(t.esc, 30)} ${esc(t.nome)}</h2><p>${dinT(t.grana)} no caixa · joga no ${t.tatica} · ${t.chapeu ? 'ainda tem o chapéu' : 'já usou o chapéu'}</p>${campinho(V, t, true)}${listaH(t)}`); }
 };
 function leNome() { const i = document.querySelector('[name=nome]'); if (i) conf.nome = i.value.trim().slice(0, 16); }
@@ -392,6 +405,7 @@ function abre(h) { dlg.innerHTML = h + '<button class="b1" data-a="fecha">Fechar
 function pergunta(t, d, sim, f) { dlg.innerHTML = `<h2>${t}</h2><p>${d}</p><div class="ln"><button class="b1" id="dsim">${sim}</button><button class="b2" data-a="fecha">Voltar</button></div>`; $('#dsim').onclick = () => { dlg.close(); f(); }; dlg.showModal(); }
 function regras() {
   abre(`<h2>Como jogar</h2><dl class="rg">
+  <dt>Com amigos</dt><dd>Abra uma sala e mande o link. Entram até 8 pessoas, cada uma no próprio aparelho, e lugar vazio vira bot. Quem cair joga no automático até voltar pelo mesmo link.</dd>
   <dt>Leilão</dt><dd>Cada técnico tem ${dinT(REGRAS.grana)}. Um jogador por vez, e o maior lance leva. Cada lance garante mais 4 segundos. O que sobrar não vale nada. Vaga vazia no fim escolhe entre as sobras, a preço de tabela.</dd>
   <dt>${chap()} Chapéu</dt><dd>Uma vez por noite, logo depois do martelo, você leva o jogador de quem acabou de comprar. Custa 30% a mais, e esse dinheiro vai para o dono roubado.</dd>
   <dt>Tática</dt><dd>Ela decide quantos defensores, meias e atacantes você precisa comprar. São 18. Dá para trocar durante o leilão e antes de cada jogo, enquanto o seu elenco couber na nova. Tática aberta traz mais gols dos dois lados; fechada, menos.</dd>
@@ -406,14 +420,14 @@ const iconeSom = () => { const b = $('#bsom'), l = somLigado(); b.setAttribute('
 // Lance vale no toque (pointerdown): a tela muda rápido e o clique completo poderia se perder
 document.addEventListener('pointerdown', e => { acorda(); const b = e.target.closest('[data-r]'); if (b && !b.disabled && e.button === 0) { e.preventDefault(); RAPIDO[b.dataset.r](b.dataset.v); } });
 // tocar no nome do jogo no meio da noite pergunta antes, para ninguém perder o leilão sem querer
-$('.marca').addEventListener('click', e => { if (!S || S.fase === 'fim') return; e.preventDefault(); $('#bsair').click(); });
+$('.marca').addEventListener('click', e => { if (!ON && (!S || S.fase === 'fim')) return; e.preventDefault(); $('#bsair').click(); });
 document.addEventListener('click', e => {
   if (e.target === dlg) return dlg.close();
   const r = e.target.closest('[data-r]'); if (r) { if (e.detail === 0 && !r.disabled) RAPIDO[r.dataset.r](r.dataset.v); return; }
   const b = e.target.closest('[data-a]'); if (b) ACOES[b.dataset.a](b.dataset.v);
 });
 document.addEventListener('input', e => { if (e.target.id === 'rval') mudaValor(+e.target.value); });
-document.addEventListener('submit', e => { e.preventDefault(); acorda(); leNome(); guarda('conf', conf); comecar(); });
+document.addEventListener('submit', e => { e.preventDefault(); acorda(); leNome(); guarda('conf', conf); const v = e.submitter?.dataset.vai || (convite() ? 'entra' : ''); v ? vaiSala(v, e.submitter) : comecar(); });
 document.addEventListener('keydown', e => {
   if (!S || dlg.open || e.repeat || e.ctrlKey || e.metaKey || e.altKey || !S.lote) return;
   const k = e.key.toLowerCase(), L = S.lote;
@@ -422,5 +436,64 @@ document.addEventListener('keydown', e => {
   else if (S.fase === 'martelo' && k === 'c') RAPIDO.chapeu();
   else if (k === 'p') RAPIDO.passar();
 });
-iconeSom(); inicio();
+
+// ---------- sala com amigos
+const lista = l => l.length > 1 ? l.slice(0, -1).join(', ') + ' e ' + l.at(-1) : l[0] || '';
+const convite = () => { const c = new URLSearchParams(location.search).get('sala'); return TEM && /^[a-z0-9]{5}$/i.test(c || '') ? c.toUpperCase() : null; };
+const linkSala = c => `${location.origin}${location.pathname}?sala=${c}`;
+const endereco = c => { const u = new URL(location.href); c ? u.searchParams.set('sala', c) : u.searchParams.delete('sala'); history.replaceState(null, '', u); };
+const perfilS = () => ({nome: conf.nome, esc: conf.esc, tat: conf.tat});
+async function vaiSala(modo, b) {
+  const er = $('#erro'); if (er) er.textContent = ''; if (b) { b.disabled = true; b.dataset.t = b.textContent; b.textContent = 'Um instante...'; }
+  try { ligaSala(modo === 'abre' ? await abreSala({...perfilS(), n: conf.n}) : await entraSala(convite(), perfilS())); }
+  catch (e) { if (e.semSala) { guarda('sala', null); endereco(null); inicio(); } const x = $('#erro'); if (x) x.textContent = e.message; if (b?.isConnected) { b.disabled = false; b.textContent = b.dataset.t; } }
+}
+function ligaSala(cod) {
+  guarda('sala', cod); endereco(cod); S = B = null; evVisto = 0; valorDe = null; fimEm = 0; vel = 1; telaAtual = ''; $('#bsair').hidden = false; if (!M3) { sem3d = false; carrega3d(); }
+  let gente = 0;
+  ON = conecta(cod, perfilS, {
+    mudou(nova) {
+      if (nova) { evVisto = ON.evVisto; valorDe = null; fimEm = 0; cena.innerHTML = ''; ON.c.jogo?.clubes.forEach(c => adianta(`r${CLUBES[c].x}.jpg`)); }
+      if (ON.c.gente.length > gente && gente) toca('envelope'); gente = ON.c.gente.length; liga = ligaDe(ON);
+      const tinha = S; S = espelho(ON); if (S) { B = {falas: S.falas}; if (!tinha) { evVisto = Math.max(evVisto, ON.evVisto); if (location.hash === '#teste') window.CH = {get S() { return S; }, get campo() { return campo; }, get ON() { return ON; }}; } } else { fimEm = 0; if (tinha && dlg.open) dlg.close(); }
+      if (S) eventos(); desenha(); conta();
+    },
+    rede(ok) { document.body.classList.toggle('semrede', !ok); },
+    aviso(m) { const a = $('#rede'); a.textContent = m; a.classList.add('on'); clearTimeout(ON.tAv); ON.tAv = setTimeout(() => { a.classList.remove('on'); a.textContent = 'Reconectando...'; }, 1800); },
+    fim(m) { largaSala(false); const x = $('#erro'); if (x) x.textContent = m; }
+  });
+}
+function largaSala(avisa) { if (avisa) ON.manda({tipo: 'sai'}); ON?.sair(); ON = null; guarda('sala', null); endereco(null); document.body.classList.remove('semrede'); liga = pega('liga', null); if (dlg.open) dlg.close(); inicio(); }
+// Quanto falta para a tela andar sozinha, sem mexer no botão
+function conta() { const c = $('#cont'); if (!c || !ON) return; const s = S?.prazo != null ? Math.max(0, Math.ceil((S.prazo - S.agora) / 1000)) : null, h = s == null ? '' : S.fase === 'missao' ? (S.t[0].missao ? `O leilão abre em até ${s} s.` : `Escolha em até ${s} s.`) : `${S.prontos.length} de ${S.t.filter(t => !t.bot && !t.auto).length} prontos · segue sozinho em ${s} s`; if (c.textContent !== h) c.textContent = h; }
+const segueB = txt => !ON ? `<button class="b1" data-a="segue">${txt}</button>` : `<div class="sgb">${S.prontos.includes(0) ? '<button class="b1" disabled>Esperando os outros</button>' : `<button class="b1" data-a="segue">${txt}</button>`}<p class="nota" id="cont"></p></div>`;
+const souDono = () => ON.c.dono === ON.p.eu, donoS = () => ON.c.gente.find(g => g.id === ON.c.dono)?.nome || 'quem abriu a sala';
+const fimB = () => souDono() ? '<button class="b1" data-a="denovo">Voltar para a sala</button>' : `<span class="esp">Esperando ${esc(donoS())} abrir a próxima noite.</span>`;
+function zoas() {
+  if (!ON) return; const dita = B.falas.findLast(f => f.t === 0 && S.agora - f.em < 2500)?.tx;
+  poe('zoas', ZOAS.map((z, i) => `<button class="${z === dita ? 'foi' : ''}" data-r="zoa" data-v="${i}">${z}</button>`).join(''));
+  poe('ditos', B.falas.filter(f => S.agora - f.em < 4500).slice(-2).map(f => `<p style="--c:${cor(f.t)}"><b>${esc(quem(f.t))}</b> ${esc(f.tx)}</p>`).join(''));
+}
+function tSala() {
+  const {c, p} = ON, eu = c.gente.find(g => g.id === p.eu); if (!eu) return; const dono = souDono(), rola = !!c.jogo;
+  tela('sala', `<section class="sala"><div class="sl1"><h1>Mesa ${c.cod}</h1><p class="sub" id="sl-sub"></p><div class="cv"><output id="sl-link">${esc(linkSala(c.cod).replace(/^https?:\/\//, ''))}</output><div class="ln"><button class="b1" data-a="convida">Mandar o link</button><button class="b2" data-a="copia">Copiar</button></div></div><div id="sl-eu"></div></div><div class="ficha sl2"><div id="sl-gente"></div><div id="sl-mesa"></div><div id="sl-vai"></div></div></section><section class="bloco" id="sl-liga"></section>`);
+  poe('sl-sub', rola ? 'A partida já está rolando. Você entra na próxima noite.' : c.gente.length > 1 ? 'Mais alguém? O link continua valendo.' : 'Mande o link no grupo. Cada um abre no próprio celular ou computador.');
+  poe('sl-gente', `<h2>Na mesa: ${c.gente.length} de ${c.mesa}</h2><ul class="gts">${c.gente.map(g => `<li class="${g.id === p.eu ? 'eu' : ''} ${g.on ? '' : 'off'}">${escudo(g.esc, 34)}<span><b>${esc(g.nome)}${g.id === p.eu ? ' (você)' : ''}</b><small>${g.id === c.dono ? 'dono da sala · ' : ''}${g.on ? g.tat : 'fora do ar'}</small></span>${dono && !rola && g.id !== p.eu ? `<button class="lk" data-a="tira" data-v="${g.id}" aria-label="Tirar ${esc(g.nome)} da sala">Tirar</button>` : ''}</li>`).join('')}${Array.from({length: c.mesa - c.gente.length}, () => '<li class="vz"><i></i><span><b>Lugar vago</b><small>vira bot se ninguém entrar</small></span></li>').join('')}</ul>`);
+  poe('sl-mesa', dono && !rola ? `<div class="cpo"><span>Lugares na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="mesa" data-v="${n}" aria-pressed="${n === c.mesa}" ${n < c.gente.length ? 'disabled' : ''}>${n}</button>`).join('')}</div></div>` : '');
+  poe('sl-vai', rola ? '<p class="esp">Esperando esta noite terminar.</p>' : dono ? `<button class="b1" data-a="abremesa">${liga?.noite && liga.noite < NOITES ? `Abrir a noite ${liga.noite + 1}` : 'Abrir o leilão'}</button><p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[c.mesa]} de leilão, e depois o campeonato.</p>` : `<p class="esp">Esperando ${esc(donoS())} abrir o leilão.</p>`);
+  poe('sl-eu', `<div class="tatb sles"><button type="button" class="lk2" data-a="escs">${escudo(eu.esc, 40)}<span><small>Seu escudo</small><b>${CLUBES[eu.esc].n}</b></span><i>Trocar</i></button></div>${botaoT(eu.tat, true)}`);
+  poe('sl-liga', liga?.noite ? `<div class="cab"><h2>Liga da galera: ${liga.noite} de ${NOITES} noites</h2></div>${tabLiga()}` : '');
+  if ($('#passos').innerHTML) $('#passos').innerHTML = '';
+}
+Object.assign(RAPIDO, {zoa: v => ON?.manda({tipo: 'zoa', v: +v})});
+Object.assign(ACOES, {
+  sembots: () => { endereco(null); inicio(); }, mesa: v => ON.manda({tipo: 'mesa', v: +v}), abremesa: () => ON.manda({tipo: 'comecar'}), denovo: () => ON.manda({tipo: 'denovo'}),
+  tira: v => { const g = ON.c.gente.find(x => x.id === +v); if (g) pergunta(`Tirar ${esc(g.nome)}?`, 'Essa pessoa não consegue voltar para esta sala.', 'Tirar', () => ON?.manda({tipo: 'tira', id: g.id})); },
+  escs: () => { const tem = new Set(ON.c.gente.filter(g => g.id !== ON.p.eu).map(g => g.esc)), eu = ON.c.gente.find(g => g.id === ON.p.eu); abre(`<h2>Seu escudo</h2><p>Cada um na mesa usa um diferente.</p><div class="escs gr">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" aria-pressed="${c === eu.esc}" aria-checked="${c === eu.esc}" data-a="esc" data-v="${c}" title="${x.n}" ${tem.has(c) ? 'disabled' : ''}>${escudo(c, 40)}</button>`).join('')}</div>`); },
+  copia: async () => { const b = document.querySelector('[data-a=copia]'), l = linkSala(ON.cod); try { await navigator.clipboard.writeText(l); } catch { const r = document.createRange(); r.selectNodeContents($('#sl-link')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); if (!document.execCommand('copy')) return; } if (b) { b.textContent = 'Copiado'; setTimeout(() => (b.textContent = 'Copiar'), 1600); } },
+  convida: async () => { const l = linkSala(ON.cod), txt = 'Bora de Chapéu? Entra na minha mesa: '; if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({title: 'Chapéu, o leilão do Radar', text: txt, url: l}); } catch {} } else open('https://wa.me/?text=' + encodeURIComponent(txt + l), '_blank', 'noopener'); }
+});
+iconeSom();
+// recarregou a página no meio: volta sozinho para o mesmo lugar
+if (convite() && pega('sala', null) === convite()) { inicio(); vaiSala('entra', document.querySelector('[data-vai=entra]')); } else inicio();
 export {MISSOES, JOG};
