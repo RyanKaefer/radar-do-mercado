@@ -1,13 +1,18 @@
-Rodada de 26/12/2026, 08:05:20
+Rodada de 26/12/2026, 09:05:17
 
-Coleta: 61 de 61 feeds responderam, 2265 itens.
+Coleta: 61 de 61 feeds responderam, 2256 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 748 antigas, 1492 já vistas, 18 de fonte não confiável, 4 sem relação com negociação.
+Filtro: 7 manchetes de mercado em fonte confiável. Fora: 741 antigas, 1475 já vistas, 24 de fonte não confiável, 8 sem relação com negociação.
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Parceiro de cinco clubes, programa de torcedores supera expectativa e mira 5 milhões de adesões em 2027"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Noroeste anuncia a contratação do lateral Eric Melo, ex-Cuiabá e Ceará"
+   (não identifiquei o jogador) Mais Goiás: "Ex-Goiás e Atlético, Walter é anunciado como presente de Natal por clube paulista"
+   (não identifiquei o jogador) Bolavip: "Contratação: Palmeiras avança em negócio por joia senegalesa e supera Barcelona"
+   (não identifiquei o jogador) Correio Braziliense: "Inter faz proposta por lateral e recebe resposta no mercado da bola"
+   (não identifiquei o jogador) Correio Braziliense: "Zagueiro do Fluminense é sondado pelo exterior e pode sair em 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): somosfanaticos.fans (2), esportenewsmundo.com.br (1), onefootball.com (1), abcdoabc.com.br (1), jornalopiniao.net (1), brasileirao.com.br (1), ncnews.com.br (1), aracaju.se.gov.br (1), bahianoticias.com.br (1), boca.com.br (1), galaticosonline.com (1), tvprefeito.com (1), chumbogrossomanaus.com.br (1), paranahoje.com.br (1), fatopaulista.com.br (1), folhadecuritiba.com.br (1), portaldopalestra.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (2), galaticosonline.com (2), futebolinterior.com.br (2), msn.com (1), agoralitoral.com.br (1), tvprefeito.com (1), ecbahia.com (1), 365scores.com (1), conexao424.com.br (1), mancheteesportiva.com.br (1), revistaforum.com.br (1), diariodecuiaba.com.br (1), tmc.com.br (1), portaldopalestra.com.br (1), ubirataonline.com.br (1), instagram.com (1), bra1.com.br (1), m.dongqiudi.com (1), boca.com.br (1), arqtricolor.com (1), jornalopiniao.net (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
