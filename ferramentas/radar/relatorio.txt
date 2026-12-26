@@ -1,18 +1,11 @@
-Rodada de 26/12/2026, 00:05:32
+Rodada de 26/12/2026, 01:05:23
 
-Coleta: 61 de 61 feeds responderam, 2199 itens.
+Coleta: 61 de 61 feeds responderam, 2204 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 723 antigas, 1454 já vistas, 11 de fonte não confiável, 3 sem relação com negociação.
+Filtro: 2 manchetes de mercado em fonte confiável. Fora: 729 antigas, 1463 já vistas, 3 de fonte não confiável, 7 sem relação com negociação.
 … AGUARDA  Roger: Grêmio → Palmeiras: só boainformacao.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) A Tarde: "Vitória vence concorrência e contrata destaque do Fluminense"
-   (não identifiquei o jogador) Jogada10: "Vasco e Internacional chegam a acordo por empréstimo de zagueiro"
-   (sem clube de destino) Jogada10: "Ex-alvo do Boca e atual Vasco, Lescano entra no radar do River para 2027"
-   (sem clube de destino) Correio Braziliense: "R$ 56 milhões! Gigante argentino inicia tratativas por Lescano, meia do Vasco"
-   (não identifiquei o jogador) UmDois Esportes: "Clube de Messi na Espanha fecha com artilheiro como primeiro reforço argentino"
-
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), jornalopiniao.net (2), prensamercosur.org (1), galaticosonline.com (1), bahiasemfronteiras.com.br (1), saopaulo.blog (1), ac24horas.com (1), conexao424.com.br (1), jornaldotocantins.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): wh3.com.br (1), brasileirao.com.br (1), boca.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
