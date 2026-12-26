@@ -101,7 +101,7 @@ function comecar() {
   for (const t of liga.tec.slice(1)) { if (usados.has(t.esc)) t.esc = Object.keys(CLUBES).find(c => !usados.has(c) && !liga.tec.some(x => x.esc === c)); usados.add(t.esc); }
   const sem = +new URLSearchParams(location.search).get('sem') || Math.floor(Math.random() * 1e9);
   S = criar({sem, jogadores: JOGADORES, tecnicos: liga.tec.map((t, i) => ({nome: t.nome, esc: t.esc, tatica: i ? null : conf.tat, bot: i ? TURMA.find(b => b.nome === t.nome) : null}))});
-  B = criarBots(); rel = 0; ult = performance.now(); evVisto = 0; salvo = false; valorDe = null; vel = 1; fimEm = 0;
+  B = criarBots(); rel = 0; ult = performance.now(); evVisto = 0; salvo = false; valorDe = null; vel = 1; fimEm = 0; olha = null;
   S.clubes.forEach(c => adianta(`r${CLUBES[c].x}.jpg`));
   if (location.hash === '#teste') Object.assign(window, {CH: {get campo() { return campo; }, S, B, agir, vel: v => (vel = v)}});
   $('#bsair').hidden = false; if (!M3) { sem3d = false; carrega3d(); }
@@ -210,12 +210,13 @@ function tFeira(V) {
 }
 
 // ---------- missões reveladas
-function tMissoes(V) {
-  const l = V.t.slice().sort((a, b) => b.f.total - a.f.total), n1 = v => v.toFixed(1).replace('.', ',');
-  tela('missoes', `<section class="rev"><h1>Times fechados. Missões na mesa.</h1><div class="tms">${l.map((t, i) => `<article class="${t.id === 0 ? 'eu' : ''}" style="--c:${cor(t.id)};--d:${i * .12}s"><header>${escudo(t.esc, 34)}<b>${esc(t.nome)}</b><strong>${n1(t.f.total)}</strong></header>
+const n1 = v => v.toFixed(1).replace('.', ',');
+const timesHtml = V => `<div class="tms">${V.t.slice().sort((a, b) => b.f.total - a.f.total).map((t, i) => `<article class="${t.id === 0 ? 'eu' : ''}" style="--c:${cor(t.id)};--d:${i * .12}s"><header>${escudo(t.esc, 34)}<b>${esc(t.nome)}</b><strong>${n1(t.f.total)}</strong></header>
     <div class="ms ${t.res.ok ? 'ok' : 'no'}"><b>${t.res.n}</b><span>${t.res.d}</span><em>${t.res.ok ? `cumpriu, +${REGRAS.missao}` : `ficou em ${t.res.tem} de ${t.res.q}`}</em></div>
     <div class="fs">${t.time.map(x => `<span title="${esc(x.j.n)}, ${dinT(x.preco)}">${foto(x.j)}<i>${x.j.o}</i>${seloH(x.hab)}</span>`).join('')}</div>
-    <footer>${t.tatica} · nota ${n1(t.f.nota)} · entrosamento +${n1(t.f.ent)} · sobrou ${dinT(t.grana)}</footer></article>`).join('')}</div><div id="seg"></div></section>`);
+    <footer>${t.tatica} · nota ${n1(t.f.nota)} · entrosamento +${n1(t.f.ent)} · sobrou ${dinT(t.grana)}</footer></article>`).join('')}</div>`;
+function tMissoes(V) {
+  tela('missoes', `<section class="rev"><h1>Times fechados. Missões na mesa.</h1>${timesHtml(V)}<div id="seg"></div></section>`);
   poe('seg', segueB('Ir para o campeonato'));
 }
 
@@ -251,6 +252,7 @@ function pinta(n) {
 requestAnimationFrame(pinta);
 const uni = l => campo ? `<i class="uni" style="background:linear-gradient(90deg,${campo.kits[l].b} 60%,${campo.kits[l].c[0]} 0)" title="Cor da camisa"></i>` : '';
 const placar = g => `<b>${g.ga}</b><i>x</i><b>${g.gb}</b>`;
+const classifHtml = () => `<table class="tb"><thead><tr><th></th><th></th><th>P</th><th>V</th><th>SG</th></tr></thead><tbody>${tabela(S).map((t, i) => `<tr class="${t.id === 0 ? 'eu' : ''} ${i < 2 ? 'cl' : ''}"><td>${i + 1}</td><td>${escudo(t.esc, 20)} ${esc(t.nome)}</td><td><b>${t.pts}</b></td><td>${t.v}</td><td>${t.gp - t.gc > 0 ? '+' : ''}${t.gp - t.gc}</td></tr>`).join('')}</tbody></table>`;
 function tCamp(V) {
   const C = V.camp, g = C.jogos.find(g => g.a === 0 || g.b === 0) || C.jogos[0], tem = g.a === 0 || g.b === 0;
   tela('camp', `<div class="cmp"><section class="jogo"><div id="pl"></div><div id="gr"></div><div id="post"></div><div id="prev" hidden><p></p><div class="pv" role="img"><i></i><i></i><i></i></div></div>${ON ? '<div id="zoas" class="zoas"></div><div id="ditos"></div>' : ''}<ol id="narra"></ol></section><aside><div id="outros"></div><div id="tab"></div></aside></div>`);
@@ -267,7 +269,7 @@ function tCamp(V) {
   poe('narra', g.ev.slice(-7).reverse().map(e => `<li class="${e.tipo}" style="--c:${e.t != null ? doClube(e.t) : 'var(--mut)'}"><time>${e.m}'</time>${e.t != null ? escudo(V.t[e.t].esc, 20) : ''}<span>${esc(e.tx)}</span></li>`).join('') || (V.fase === 'pre' ? `<li><span>${C.final ? 'Uma partida vale a noite. Empatou, vai para os pênaltis.' : 'Durante o jogo, mande o time para cima ou segure o resultado.'}</span></li>` : ''));
   const outros = C.jogos.filter(x => x !== g);
   poe('outros', outros.length ? `<h3>Outros jogos</h3>${outros.map(x => `<div class="oj">${escudo(V.t[x.a].esc, 24)}<span>${esc(V.t[x.a].nome)}</span><b>${V.fase === 'pre' ? 'x' : x.ga + ' x ' + x.gb}</b><span>${esc(V.t[x.b].nome)}</span>${escudo(V.t[x.b].esc, 24)}</div>`).join('')}` : '');
-  poe('tab', `<h3>Classificação</h3><table class="tb"><thead><tr><th></th><th></th><th>P</th><th>V</th><th>SG</th></tr></thead><tbody>${tabela(S).map((t, i) => `<tr class="${t.id === 0 ? 'eu' : ''} ${i < 2 ? 'cl' : ''}"><td>${i + 1}</td><td>${escudo(t.esc, 20)} ${esc(t.nome)}</td><td><b>${t.pts}</b></td><td>${t.v}</td><td>${t.gp - t.gc > 0 ? '+' : ''}${t.gp - t.gc}</td></tr>`).join('')}</tbody></table><p class="nota">Os dois primeiros fazem a final.</p>`);
+  poe('tab', `<h3>Classificação</h3>${classifHtml()}<p class="nota">Os dois primeiros fazem a final.</p>`);
 }
 
 // ---------- pênaltis
@@ -303,9 +305,10 @@ const cartoes = P => [
   P.artilheiro && ['Artilheiro', P.artilheiro.j, `${P.artilheiro.gols} gol${P.artilheiro.gols === 1 ? '' : 's'}, time de ${quem(P.artilheiro.t) === 'Você' ? 'você' : quem(P.artilheiro.t)}.`]
 ].filter(Boolean);
 const tituloFim = () => (liga ? `Campeão da noite ${liga.noite}` : 'Campeão da partida');
+let tocouFim = '';
 function tFim(V) {
   if (telaAtual === 'fim') return ON && poe('fimb', fimB());
-  const P = premios(S), C = S.camp, T = V.t[C.campeao]; salvaNoite(P); toca(T.id === 0 ? 'campeao' : 'gol');
+  const P = premios(S), C = S.camp, T = V.t[C.campeao], volta = tocouFim === S.camp.campeao + '-' + fimEm; salvaNoite(P); if (!volta) toca(T.id === 0 ? 'campeao' : 'gol'); tocouFim = S.camp.campeao + '-' + fimEm;
   const g = C.jogos[0], pl = (a, b) => g.a === C.campeao ? `${a} x ${b}` : `${b} x ${a}`, acabou = !!liga && liga.noite >= NOITES, dono = acabou && liga.tec.slice().sort((a, b) => b.pts - a.pts || b.tit - a.tit)[0];
   tela('fim', `<section class="fim"><div class="camp1" style="--cl:${CLUBES[T.esc].cor}">${escudo(T.esc, 150, true)}<div><span>${tituloFim()}</span><h1>${T.id === 0 ? 'Você!' : esc(T.nome)}</h1><p>${pl(g.ga, g.gb)} na final contra ${esc(quem(C.vice) === 'Você' ? 'você' : quem(C.vice))}${S.pen ? `, ${pl(S.pen.na, S.pen.nb)} nos pênaltis` : ''}.</p><div class="fs">${T.time.map(x => `<span>${foto(x.j)}<i>${x.j.o}</i></span>`).join('')}</div></div></div>
   <div class="prs">${cartoes(P).map(([t, j, d]) => `<article>${foto(j)}<div><span>${t}</span><b>${esc(j.n)}</b><p>${esc(d)}</p></div></article>`).join('')}</div>
@@ -360,17 +363,47 @@ function eventos() {
 
 // ---------- laço
 const PASSOS = [['missao', 'Missão'], ['leilao', 'Leilão'], ['missoes', 'Times'], ['camp', 'Campeonato'], ['fim', 'Campeão']];
+const etapa = () => PASSOS.findIndex(p => p[0] === (telaAtual.startsWith('v-') ? 'fim' : {pen: 'camp', missao2: 'missao'}[telaAtual] || telaAtual));
+// Rever a noite: as etapas que já passaram continuam abertas nos botões do topo. No fim elas trocam a tela; com o jogo andando, abrem numa janela.
+let olha = null, placares = {};
+function anota() { // guarda o placar de cada rodada, que o motor não guarda
+  if (S.fase === 'missao') placares = {};
+  const C = S.camp; if (C?.jogos && ['pos', 'penalti', 'fim'].includes(S.fase)) placares[C.final ? 'Final' : `Rodada ${C.r + 1}`] = C.jogos.map(g => ({a: g.a, b: g.b, ga: g.ga, gb: g.gb, pen: C.final && S.fase === 'fim' && S.pen ? `${S.pen.na} x ${S.pen.nb} nos pênaltis` : ''}));
+}
+const REVE = {
+  missao: V => { const fim = V.t[0].res; return `<h1>Missões da noite</h1>${fim ? `<div class="tms">${V.t.map(t => `<article class="${t.id === 0 ? 'eu' : ''}"><header>${escudo(t.esc, 34)}<b>${esc(t.nome)}</b></header><div class="ms ${t.res.ok ? 'ok' : 'no'}"><b>${t.res.n}</b><span>${t.res.d}</span><em>${t.res.ok ? `cumpriu, +${REGRAS.missao}` : `ficou em ${t.res.tem} de ${t.res.q}`}</em></div></article>`).join('')}</div>` : `${V.missao ? missaoHtml(V.missao) : ''}<p class="nota">As missões dos outros aparecem quando o leilão terminar.</p>`}`; },
+  leilao: V => {
+    const l = S.hist.length ? S.hist.filter(h => h.t != null) : V.t.flatMap(t => t.time.map(x => ({j: x.j, t: t.id, preco: x.preco, chapeu: x.como === 'chapeu'}))).sort((a, b) => b.preco - a.preco);
+    return `<h1>Compras da noite</h1><ol class="cps">${l.map(h => `<li class="${h.t === 0 ? 'eu' : ''}">${foto(h.j)}<span><b>${esc(h.j.n)}</b><small>${[h.j.o, CLUBES[h.j.c]?.n, h.tipo === 'feira' ? 'fim de feira' : (TIPO[h.tipo] || '').toLowerCase(), h.chapeu ? (h.chapeu.de != null ? `chapéu em ${quem(h.chapeu.de) === 'Você' ? 'você' : esc(quem(h.chapeu.de))}` : 'no chapéu') : ''].filter(Boolean).join(' · ')}</small></span><i>${escudo(V.t[h.t].esc, 24)}<em>${esc(quem(h.t))}</em></i><strong>${din(h.preco)}</strong></li>`).join('')}</ol>`;
+  },
+  missoes: V => `<h1>Times da noite</h1>${timesHtml(V)}`,
+  camp: V => `<h1>Campeonato</h1><div class="rvc"><div>${Object.entries(placares).reverse().map(([n, l]) => `<h3>${n}</h3>${l.map(x => `<div class="oj">${escudo(V.t[x.a].esc, 24)}<span>${esc(V.t[x.a].nome)}</span><b>${x.ga} x ${x.gb}</b><span>${esc(V.t[x.b].nome)}</span>${escudo(V.t[x.b].esc, 24)}</div>${x.pen ? `<p class="nota">${x.pen}</p>` : ''}`).join('')}`).join('') || '<p class="nota">Nenhuma rodada terminou ainda.</p>'}</div><div><h3>Classificação</h3>${classifHtml()}</div></div>`
+};
+function vaiEtapa(v) {
+  if (!S) return; if (dlg.open) dlg.close();
+  const at = etapa(), i = PASSOS.findIndex(p => p[0] === v), V = visao(S, 0);
+  if (i < 0 || i > at) return;
+  if (PASSOS[at][0] === 'fim') { olha = v === 'fim' ? null : v; return desenha(); }
+  if (i < at) return abre(`<div class="rev">${REVE[v](V)}</div>`, 'larga');
+  if (at > 0 && matchMedia('(max-width:760px)').matches) abre(`<h2>Rever a noite</h2><div class="etp">${PASSOS.slice(0, at).map(p => `<button class="b2" data-a="etapa" data-v="${p[0]}">${p[1]}</button>`).join('')}</div>`);
+}
 function desenha() {
   if (ON && !S) return tSala();
   const V = visao(S, 0), f = V.fase;
-  if (f === 'missao') tMissao(V);
+  if (f !== 'fim') olha = null;
+  if (olha) tela('v-' + olha, `<section class="rev">${REVE[olha](V)}<button class="b1" data-a="etapa" data-v="fim">Voltar ao campeão</button></section>`);
+  else if (f === 'missao') tMissao(V);
   else if (f === 'missoes') tMissoes(V);
   else if (['pre', 'jogo', 'pos'].includes(f)) tCamp(V);
   else if (f === 'penalti') tPen(V);
   else if (f === 'fim') { fimEm ||= performance.now(); if (['camp', 'pen'].includes(telaAtual) && performance.now() - fimEm < (S.pen ? 1200 : 2600)) S.pen ? tPen(V) : tCamp(V); else tFim(V); }
   else tLeilao(V);
-  const at = PASSOS.findIndex(p => p[0] === ({pen: 'camp', missao2: 'missao'}[telaAtual] || telaAtual)), h = PASSOS.map((p, i) => `<span class="${i === at ? 'on' : i < at ? 'ja' : ''}">${p[1]}</span>`).join('');
-  if ($('#passos').innerHTML !== h) $('#passos').innerHTML = h;
+  anota(); topo();
+}
+function topo() {
+  const at = etapa(), on = telaAtual.startsWith('v-') ? PASSOS.findIndex(p => p[0] === olha) : at;
+  const h = PASSOS.map((p, i) => `<button type="button" data-a="etapa" data-v="${p[0]}" class="${i === on ? 'on' : i <= at ? 'ja' : ''}${at > 0 ? ' tem' : ''}" ${i === on ? 'aria-current="step"' : ''} ${i > at ? 'disabled' : ''}>${p[1]}</button>`).join('');
+  const el = $('#passos'); if (el._h !== h || !el.innerHTML) { el.innerHTML = h; el._h = h; }
 }
 setInterval(() => {
   const n = performance.now(), d = Math.min(250, n - ult); ult = n;
@@ -399,11 +432,12 @@ const ACOES = {
   vel: () => { vel = vel === 1 ? 2 : vel === 2 ? 4 : 1; desenha(); }, outra: comecar, imagem,
   som: () => { alternaSom(); iconeSom(); }, regras, fecha: () => dlg.close(),
   sair: () => ON?.c?.geral && (!S || S.fase === 'fim') ? largaSala(true) : ON ? pergunta(ON.c?.geral ? 'Sair da partida?' : 'Sair da sala?', ON.c?.geral ? 'O seu time joga no automático até o fim.' : S && S.fase !== 'fim' ? 'O seu time segue no automático. Pelo mesmo link, você volta para ele.' : 'Pelo mesmo link, você pode voltar.', 'Sair', () => largaSala(true)) : S?.fase === 'fim' ? inicio() : pergunta('Sair desta noite?', 'O leilão de hoje não conta para a liga.', 'Sair', inicio),
+  etapa: vaiEtapa,
   time: v => { const V = visao(S, 0), t = V.t[+v]; abre(`<h2>${escudo(t.esc, 30)} ${esc(t.nome)}</h2><p>${dinT(t.grana)} no caixa · joga no ${t.tatica} · ${t.chapeu ? 'ainda tem o chapéu' : 'já usou o chapéu'}</p>${campinho(V, t, true)}${listaH(t)}`); }
 };
 function leNome() { const i = document.querySelector('[name=nome]'); if (i) conf.nome = i.value.trim().slice(0, 16); }
-function abre(h) { dlg.innerHTML = h + '<button class="b1" data-a="fecha">Fechar</button>'; dlg.showModal(); }
-function pergunta(t, d, sim, f) { dlg.innerHTML = `<h2>${t}</h2><p>${d}</p><div class="ln"><button class="b1" id="dsim">${sim}</button><button class="b2" data-a="fecha">Voltar</button></div>`; $('#dsim').onclick = () => { dlg.close(); f(); }; dlg.showModal(); }
+function abre(h, cl = '') { dlg.className = cl; dlg.innerHTML = h + '<button class="b1" data-a="fecha">Fechar</button>'; dlg.showModal(); dlg.scrollTop = 0; }
+function pergunta(t, d, sim, f) { dlg.className = ''; dlg.innerHTML = `<h2>${t}</h2><p>${d}</p><div class="ln"><button class="b1" id="dsim">${sim}</button><button class="b2" data-a="fecha">Voltar</button></div>`; $('#dsim').onclick = () => { dlg.close(); f(); }; dlg.showModal(); }
 function regras() {
   abre(`<h2>Como jogar</h2><dl class="rg">
   <dt>Procurar partida</dt><dd>Junta até 4 pessoas que estão no site, sem convite. O jogo começa em cerca de meio minuto, e lugar vazio vira bot. Quem chega logo no começo do leilão assume o time de um bot.</dd>

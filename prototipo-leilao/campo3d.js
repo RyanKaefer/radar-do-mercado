@@ -26,14 +26,28 @@ const KIT = {
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), longe = (a, b) => hypot(...rgb(a).map((v, i) => v - rgb(b)[i]));
 // cor média da camisa já pintada no Blender: [camisa toda, costas]
 const MEDIA = {'cap':['#621522','#651320'],'cam':['#8d8a87','#969593'],'bah':['#bfabb8','#b296a7'],'rbb':['#e0ccd1','#e4e4e7'],'cor':['#e3e4e7','#e4e6e9'],'cfc':['#d1dbdb','#e4e6e9'],'cru':['#1c4cc4','#1b4cc4'],'fla':['#711422','#c61329'],'flu':['#5f4c4e','#594b4b'],'for':['#78427b','#9f3e62'],'gre':['#26506a','#2a6283'],'juv':['#84b99d','#6eaf8c'],'mir':['#e7c820','#e8c91f'],'nov':['#645018','#6d5616'],'pal':['#106f42','#0c6e41'],'san':['#e2e4e7','#e4e6e9'],'sao':['#c8c1c5','#e4e6e9'],'vas':['#4b494e','#5e5f63'],'vno':['#d31b2c','#d31a2b'],'vit':['#8a1523','#931424']};
+// camisa reserva de cada clube, também pintada no Blender (u-xxx2): [camisa, detalhe, calção, meia, média, média das costas]
+const RESERVA = {
+  cap: ['#f2f5f8', '#111114', '#f2f5f8', '#f2f5f8', '#dad5d9', '#e4e6e9'], cam: ['#f2f5f8', '#111114', '#f2f5f8', '#f2f5f8', '#e2e4e7', '#e4e6e9'],
+  bah: ['#1f5bb8', '#d3213a', '#1f5bb8', '#1f5bb8', '#854b7a', '#7c5183'], rbb: ['#1b1820', '#a01a2b', '#17141a', '#17141a', '#2a171e', '#28151b'],
+  cor: ['#15151a', '#f2f5f8', '#111114', '#111114', '#2b2a2e', '#2d2d31'], cfc: ['#0f5747', '#f2f5f8', '#f2f5f8', '#0f5747', '#236052', '#256254'],
+  cru: ['#f2f5f8', '#1c4fd0', '#1c4fd0', '#f2f5f8', '#e3e5e9', '#e4e6e9'], fla: ['#f2f5f8', '#d3122a', '#111114', '#f2f5f8', '#bfb1b6', '#e4e6e9'],
+  flu: ['#f2f5f8', '#7d1a34', '#f2f5f8', '#f2f5f8', '#e3e4e7', '#e4e6e9'], for: ['#efe9dd', '#c01f33', '#efe9dd', '#efe9dd', '#dfd8cd', '#e0dbcf'],
+  gre: ['#cfe6f1', '#26a0e2', '#f2f5f8', '#f2f5f8', '#bad4e1', '#c8dbe3'], juv: ['#f2f5f8', '#0d8a43', '#0d8a43', '#f2f5f8', '#d2dedb', '#d3dedb'],
+  mir: ['#f2f5f8', '#0c5c3c', '#f2f5f8', '#f2f5f8', '#e3e5e6', '#e4e6e9'], nov: ['#f2f5f8', '#f6bd16', '#f2f5f8', '#f2f5f8', '#dad9d4', '#e4e6e9'],
+  pal: ['#f2f5f8', '#0b7443', '#0b7443', '#f2f5f8', '#d9dbdc', '#e2e5e8'], san: ['#f2f5f8', '#111114', '#111114', '#111114', '#89898d', '#75767a'],
+  sao: ['#d9182d', '#111114', '#111114', '#111114', '#8d626a', '#82555d'], vas: ['#f2f5f8', '#111114', '#f2f5f8', '#f2f5f8', '#acabaf', '#97989b'],
+  vno: ['#efe9dd', '#d3202f', '#efe9dd', '#efe9dd', '#e0d9cd', '#e0dbcf'], vit: ['#e2d9c0', '#c8202f', '#e2d9c0', '#e2d9c0', '#d3cbb4', '#d4ccb5']
+};
 const media = k => k.media || k.b;
 // brilho e cor contam: listrado de preto e branco contra preto e branco confunde, azul contra vermelho não
 const difere = (A, B) => { const [a, b] = [A, B].map(k => rgb(media(k))), g = c => (c[0] + c[1] + c[2]) / 3; return hypot(...a.map((v, i) => v - b[i])) + .6 * hypot(...a.map((v, i) => v - g(a) - b[i] + g(b))); };
-export function uniformes(a, b) { // quem joga fora troca de camisa quando as duas se parecem
-  const F = i => ({...KIT[i], clube: i, media: MEDIA[i][0], costas: MEDIA[i][1]}), A = F(a), B = F(b), cl = CLUBES[b].cor;
-  if (difere(A, B) > 118) return [A, B];
-  const op = [{b: '#f4f4f4', p: 'gola', c: [longe(cl, '#f4f4f4') < 90 ? '#111114' : cl], s: '#f4f4f4', m: '#f4f4f4'}, {b: '#1b1c22', p: 'gola', c: [cl], s: '#1b1c22', m: '#1b1c22'}, {b: '#ffd23f', p: 'gola', c: ['#1b1c22'], s: '#1b1c22', m: '#ffd23f'}];
-  return [A, op.sort((x, y) => difere(A, y) - difere(A, x))[0]];
+/** Uniformes da partida: [mandante, visitante]. Quando as duas se parecem, um dos dois joga com a reserva de verdade do clube, primeiro o visitante. */
+export function uniformes(a, b) {
+  const F = i => ({...KIT[i], clube: i, media: MEDIA[i][0], costas: MEDIA[i][1]}), R = i => { const [b, c, s, m, media, costas] = RESERVA[i]; return {b, p: 'gola', c: [c], s, m, clube: i + '2', media, costas}; };
+  const A = F(a), B = F(b); if (difere(A, B) > 118) return [A, B];
+  const op = [[A, R(b)], [R(a), B], [R(a), R(b)]], d = op.map(o => difere(...o));
+  return op[d[0] > 170 ? 0 : d.indexOf(max(...d))];
 }
 const tela2d = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
 let R3 = null; // um desenhista só para a página inteira
@@ -112,7 +126,7 @@ export function criaCampo(el, casa, fora) {
   { est.luz.computeBoundingBox(); const y = est.luz.boundingBox.min.y, s = 18.5; for (let i = 3; i < cam_.length - 2; i += 5) { const [x, z, nx, nz] = cam_[i], h = new THREE.Sprite(matHalo); h.position.set(x + nx * s, y, z + nz * s); h.scale.setScalar(9); cena.add(h); } }
 
   // ---------- jogadores
-  const escuros = ['#ffd23f', '#35d07f', '#ff7a1a', '#9a62ff', '#35c4ff'], meds = kits.map(media); let usada = null;
+  const escuros = ['#ff5fa2', '#35d07f', '#ff7a1a', '#9a62ff', '#35c4ff'], meds = kits.map(media); let usada = null;
   const kGol = [0, 1].map(() => { const c = escuros.filter(c => c !== usada).sort((a, b) => min(...meds.map(m => longe(b, m))) - min(...meds.map(m => longe(a, m))))[0]; usada = c; return {b: c, media: c, costas: c, c: ['#1b1c22'], s: '#1b1c22', m: c}; });
   const todos = [];
   [casa, fora].forEach((T, l) => {
