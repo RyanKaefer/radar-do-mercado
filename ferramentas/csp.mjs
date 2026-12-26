@@ -17,7 +17,9 @@ const VISITAS = 'https://static.cloudflareinsights.com';
 const IMAGENS = {'figurinhas/index.html': ['https://i.ytimg.com'], 'figurinhas/aprovar.html': ['https://i.ytimg.com']};
 // O vídeo das boas-vindas (boas-vindas/) é baixado pelo site e tocado da memória.
 const VIDEOS = {'index.html': 'blob:'};
-export const PAGINAS = ['index.html', 'privacidade.html', 'termos.html', 'socio/index.html', ...Object.keys(IMAGENS)];
+// O Chapéu desenha a partida com o three.js (só esta versão, só deste endereço) e mostra a imagem da noite feita na hora.
+const TRES = {'chapeu/index.html': 'https://cdn.jsdelivr.net/npm/three@0.185.0/build/'};
+export const PAGINAS = ['chapeu/index.html', 'index.html', 'privacidade.html', 'termos.html', 'socio/index.html', ...Object.keys(IMAGENS)];
 
 export function comTrava(html, pagina = '') {
   if (/http-equiv=["']?Content-Security-Policy/i.test(html)) throw new Error('a página já tem a trava');
@@ -27,10 +29,10 @@ export function comTrava(html, pagina = '') {
     .map(m => `'sha256-${createHash('sha256').update(m[1]).digest('base64')}'`);
   const regras = [
     "default-src 'none'",
-    `script-src 'self' https://accounts.google.com/gsi/client ${VISITAS} ${hashes.join(' ')}`.trim(),
+    `script-src 'self' https://accounts.google.com/gsi/client ${VISITAS} ${TRES[pagina] || ''} ${hashes.join(' ')}`.replace(/ +/g, ' ').trim(),
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style",
     'font-src https://fonts.gstatic.com',
-    ["img-src 'self' data:", ...(IMAGENS[pagina] || [])].join(' '),
+    ["img-src 'self' data:", ...(IMAGENS[pagina] || []), ...(TRES[pagina] ? ['blob:'] : [])].join(' '),
     `connect-src 'self' ${API} https://accounts.google.com/gsi/ https://cloudflareinsights.com`,
     ...(VIDEOS[pagina] ? [`media-src ${VIDEOS[pagina]}`] : []),
     'frame-src https://accounts.google.com/gsi/',

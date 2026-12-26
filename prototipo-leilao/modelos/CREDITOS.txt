@@ -1,0 +1,4 @@
+Jogador, rostos, corrida e comemorações: Microsoft Rocketbox (licença MIT, em LICENCA-MICROSOFT-ROCKETBOX.md).
+Passes e chutes: The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+Textura do gramado e do concreto: Poly Haven (CC0).
+Uniformes, estádio, torcida e defesas do goleiro: feitos no Blender para o Radar do Brasileirão.
