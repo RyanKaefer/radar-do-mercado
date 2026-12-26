@@ -1,18 +1,28 @@
-Rodada de 26/12/2026, 12:05:21
+Rodada de 26/12/2026, 13:05:17
 
-Coleta: 61 de 61 feeds responderam, 2251 itens.
+Coleta: 61 de 61 feeds responderam, 2236 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 753 antigas, 1456 já vistas, 24 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 19 manchetes de mercado em fonte confiável. Fora: 766 antigas, 1403 já vistas, 26 de fonte não confiável, 10 sem relação com negociação.
++ ATUALIZA  Ademir → Botafogo [acerto] O Tempo: "Botafogo acerta contratação de Ademir, do Bahia, para a disputa da Série B"
++ ATUALIZA  Ademir → Botafogo [acerto] Jogada10: "Botafogo encaminha contratação de Ademir, do Bahia"
++ ATUALIZA  Kaio Jorge → Manchester United [sondagem] Bolavip: "Kaio Jorge, do Cruzeiro, é oferecido ao Manchester United"
++ ATUALIZA  Emerson Palmieri → Santos [negociação] O Tempo: "Santos oferece contrato longo a Emerson Palmieri, diz jornal francês"
++ ATUALIZA  Abner → CRB [assinado] TNH1: "CRB anuncia contratação do zagueiro Abner, ex-Juventude"
++ ATUALIZA  Ademir → Botafogo [acerto] Terra: "Botafogo encaminha contratação de Ademir, do Bahia"
++ ATUALIZA  Ademir → Botafogo [acerto] ESPN: "Botafogo encaminha a contratação do atacante Ademir, do Bahia"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
-  foto de Ademir: foto em campo, legenda cita o jogador, https://br.bolavip.com/botafogo/botafogo-encaminha-contratacao-de-ademir-atacante-do-bahia
-★ NOVA      Ademir: Bahia → Botafogo [acerto] 2 fontes: "Botafogo acerta contratação de Ademir, do Bahia, para a disputa da Série B"
 
-4 manchetes de mercado ficaram de fora por falta de dado:
+9 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "Tadeu se despede do Goiás e fica perto de ser anunciado pelo Inter"
+   (não identifiquei o jogador) Coluna do Fla: "Flamengo retoma interesse em Alex Luna, meia-atacante do Instituto Córdoba"
+   (sem clube de destino) Rádio Itatiaia: "Internacional acerta a contratação de atacante ex-América para a Série B"
+   (não identifiquei o jogador) Correio Braziliense: "Flamengo acerta chegada de goleiro que foi destaque do Fluminense"
+   (não identifiquei o jogador) Terra: "Botafogo não aceita oferta do Athletico por goleiro titular"
    (não identifiquei o jogador) A Tarde: "Meia do Fluminense é oferecido ao Vitória durante negociação"
-   (não identifiquei o jogador) Trivela: "Vasco mira salto de qualidade em 2027 em novo e ambicioso projeto"
-   (sem clube de destino) CNN Brasil: "Dieguinho, promessa do Corinthians, vira alvo de clubes da Série A"
-   (sem clube de origem) Lance!: "Botafogo acerta contratação de atacante do Bahia para a Série B"
+   (sem clube de origem) Vasco Notícias: "Vasco avalia contratação do zagueiro Rodrigão, ex-Estrela Vermelha"
+   (não identifiquei o jogador) Furacao.com: "Athletico-PR avalia Everton Ribeiro, mas tem duas dúvidas"
+   (sem clube de destino) Lance!: "Internacional acerta contratação de cinco reforços para 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (4), spfc.net (2), noticiasaominuto.com.br (1), alojuca.com.br (1), gazetaweb.com (1), fogaonet.com (1), ofutebolero.com.br (1), portaldozacarias.com.br (1), onefootball.com (1), jornalopiniao.net (1), tufutbolero.com (1), flashscore.pt (1), folha.qconcursos.com (1), netfla.com.br (1), zeiro.com.br (1), bnews.com.br (1), brasileirao.com.br (1), noataque.com.br (1), futebolinterior.com.br (1), tvsimbrasil.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): gazetaweb.com (3), brasileirao.com.br (2), pensarpiaui.com (1), zeiro.com.br (1), ofutebolero.com.br (1), mancheteesportiva.com.br (1), agendadopoder.com.br (1), arqtricolor.com (1), onefootball.com (1), netlusa.com.br (1), jornalopiniao.net (1), abcdoabc.com.br (1), sports.sbt.com.br (1), cidadesnanet.com (1), spfc.net (1), noataque.com.br (1), dnoticias.pt (1), esporte.ig.com.br (1), sopacultural.com (1), relatabahia.com.br (1), diariodoestadogo.com.br (1), opiniaoce.com.br (1), 365scores.com (1)
 
-Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 7 atualizações, 0 retiradas, 1 aguardando.
