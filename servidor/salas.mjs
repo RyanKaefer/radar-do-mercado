@@ -15,7 +15,7 @@ import {ofensivo} from './nomes.mjs';
 
 export const NOITES = 5, PONTOS = [5, 3, 2, 1];
 const PRAZO = {missao: 40_000, missoes: 45_000, pre: 15_000, pos: 12_000}; // ninguém fica preso esperando quem saiu para beber água
-// Partida geral: mesa de 4 que abre sozinha. Quem chega logo no começo do leilão assume o time de um bot.
+// Partida geral: mesa de 4, 6 ou 8 que abre sozinha; se os pedidos forem diferentes, vale o maior. Quem chega logo no começo do leilão assume o time de um bot.
 const BUSCA = {espera: 30_000, chegou: 10_000, cheia: 5_000, ateLote: 12};
 const LETRAS = 'BCDFGHJKMNPQRSTVWXZ23456789', MESAS = [4, 6, 8], MAX_GENTE = 8;
 const CORES = ['#ff3b5c', '#4dd0ff', '#ffd23f', '#7ee081', '#c79bff', '#ff9f43', '#ff8fc7', '#9fb4c7'];
@@ -95,13 +95,13 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
     agir(S, T.id, {tipo: 'tatica', v: p.tat}); p.tat = T.tatica; sala.lugar[T.id] = p.id; B.falas.push({t: T.id, tx: 'Cheguei!', em: Math.round(S.agora)}); return antes;
   }
   function procura(corpo, ip) {
-    const t = relogio(), {k} = corpo, l = [...salas.values()].filter(s => s.geral);
+    const t = relogio(), {k} = corpo, n = MESAS.includes(corpo.n) ? corpo.n : 4, igual = s => +(s.mesa === n), l = [...salas.values()].filter(s => s.geral).sort((a, b) => igual(b) - igual(a) || b.gente.length - a.gente.length);
     const minha = l.find(s => s.S?.fase !== 'fim' && s.gente.some(p => p.k === k && !p.saiu)); if (minha) return {cod: minha.cod};
     if (lim.estourou('prc:' + ip, 240)) throw new Erro(429, 'Muitas buscas seguidas. Espere um pouco e tente de novo.'); lim.contar('prc:' + ip, HORA);
-    const vaga = l.filter(s => !s.S && s.gente.length < 4).sort((a, b) => b.gente.length - a.gente.length)[0];
-    if (vaga) { novaPessoa(vaga, corpo); vaga.comecaEm = vaga.gente.length >= 4 ? t + BUSCA.cheia : Math.max(vaga.comecaEm, t + BUSCA.chegou); vaga.mexeu = true; return {cod: vaga.cod}; }
+    const vaga = l.find(s => !s.S && s.gente.length < s.mesa);
+    if (vaga) { vaga.quer = Math.max(vaga.quer, n); novaPessoa(vaga, corpo); vaga.comecaEm = vaga.gente.length >= vaga.mesa ? t + BUSCA.cheia : Math.max(vaga.comecaEm, t + BUSCA.chegou); vaga.mexeu = true; return {cod: vaga.cod}; }
     for (const s of l) if (s.S && s.gente.some(naSala) && !s.gente.some(p => p.k === k)) { // já começou, mas ainda dá tempo
-      if (!s.S.t.some(x => x.bot) || s.S.il >= BUSCA.ateLote) continue;
+      if (s.mesa < n || !s.S.t.some(x => x.bot) || s.S.il >= BUSCA.ateLote) continue;
       const p = novaPessoa(s, corpo), troca = assume(s, p); if (troca) { s.mexeu = true; return {cod: s.cod, troca}; } some(s, p);
     }
     return null;
@@ -212,7 +212,7 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
       if (lim.estourou('sal:' + ip, 60)) throw new Erro(429, 'Muitas salas seguidas. Espere um pouco e tente de novo.');
       if (salas.size >= max) throw new Erro(503, 'As mesas estão todas cheias agora. Tente de novo em alguns minutos.');
       let cod; do cod = Array.from({length: 5}, () => LETRAS[randomInt(LETRAS.length)]).join(''); while (salas.has(cod) || ofensivo(cod));
-      const n = !geral && MESAS.includes(corpo.n) ? corpo.n : 4, sala = {cod, geral, nasc: relogio(), comecaEm: relogio() + BUSCA.espera, quer: n, mesa: n, gente: [], prox: 1, dono: 1, noite: 0, liga: null, S: null, barrados: new Set(), vazia: null, mexeu: true, evVisto: 0};
+      const n = MESAS.includes(corpo.n) ? corpo.n : 4, sala = {cod, geral, nasc: relogio(), comecaEm: relogio() + BUSCA.espera, quer: n, mesa: n, gente: [], prox: 1, dono: 1, noite: 0, liga: null, S: null, barrados: new Set(), vazia: null, mexeu: true, evVisto: 0};
       novaPessoa(sala, corpo); salas.set(cod, sala); lim.contar('sal:' + ip, HORA);
       return {cod};
     }
@@ -223,7 +223,7 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
       if (sala.barrados.has(k)) throw new Erro(403, 'O dono da sala tirou você desta mesa.');
       if (p) { p.saiu = false; p.visto = relogio(); if (!sala.S || !sala.lugar.includes(p.id)) perfil(sala, p, corpo); }
       else if (sala.geral) { // link de uma partida geral: só entra se ainda houver lugar
-        if (sala.S || sala.gente.length >= 4) throw new Erro(409, 'Esta partida já está cheia ou já começou. Procure outra.', {semSala: true});
+        if (sala.S || sala.gente.length >= sala.mesa) throw new Erro(409, 'Esta partida já está cheia ou já começou. Procure outra.', {semSala: true});
         p = novaPessoa(sala, corpo); sala.comecaEm = Math.max(sala.comecaEm, relogio() + BUSCA.chegou);
       } else { if (sala.gente.length >= MAX_GENTE) throw new Erro(409, 'Esta sala já tem 8 pessoas.'); p = novaPessoa(sala, corpo); }
       sala.mexeu = true; return {cod: sala.cod};

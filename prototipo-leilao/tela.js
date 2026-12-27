@@ -63,7 +63,6 @@ function inicio() {
   S = null; vel = 1; $('#bsair').hidden = true; telaAtual = ''; cena.innerHTML = ''; const cv = convite();
   $('#passos').innerHTML = '';
   const emLiga = liga && liga.noite < NOITES;
-  if (emLiga) conf.n = liga.n;
   tela('inicio', `
   <section class="capa">
     <div class="capa-t">
@@ -74,10 +73,10 @@ function inicio() {
       ${cv ? `<div class="noite"><b>Mesa ${cv}</b><span>Você foi chamado para jogar</span></div>` : emLiga ? `<div class="noite"><b>Noite ${liga.noite + 1} de ${NOITES}</b><span>Liga da galera em andamento</span></div>` : ''}
       <label class="cpo"><span>Seu nome de técnico</span><input name="nome" maxlength="16" autocomplete="off" placeholder="Ex.: Professor" value="${esc(conf.nome)}"></label>
       <div class="cpo"><span>Seu escudo</span><div class="escs" role="radiogroup" aria-label="Seu escudo">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" role="radio" aria-checked="${c === conf.esc}" data-a="esc" data-v="${c}" title="${x.n}">${escudo(c, 30)}</button>`).join('')}</div></div>
-      ${emLiga || cv ? '' : `<div class="cpo"><span>Na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div></div>`}
+      ${cv ? '' : `<div class="cpo"><span>Tamanho da mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div><p class="nota">Você contra ${conf.n - 1} rivais. ${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão.</p></div>`}
       ${botaoT(conf.tat, true)}
       ${cv ? `<button class="b1" type="submit" data-vai="entra">Entrar na sala</button><p class="erro" id="erro" role="alert"></p><p class="nota"><button type="button" class="lk" data-a="sembots">Prefiro jogar contra bots</button></p>` : `${TEM ? '<button class="b1" type="submit" data-vai="busca">Procurar partida</button><div class="dois"><button class="b1 b3" type="submit" data-vai="abre">Chamar os amigos</button>' : '<a class="b1 bfull" href="https://radardobrasileirao.com.br/chapeu/">Procurar partida</a><div class="dois"><a class="b1 b3" href="https://radardobrasileirao.com.br/chapeu/">Chamar os amigos</a>'}<button class="b1 b4" type="submit" data-vai="bots">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Jogar contra bots'}</button></div><p class="erro" id="erro" role="alert"></p>
-      <p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão. Procurar partida junta 4 pessoas do site. Com amigos, você manda o link. Lugar vazio vira bot.</p>`}
+      <p class="nota">Procurar partida junta quem está no site. Com amigos, você manda o link. Lugar vazio vira bot.${emLiga && liga.n !== conf.n ? ` A liga da galera continua com os mesmos ${liga.n} técnicos. Para mudar, comece outra liga.` : ''}</p>`}
       <p class="nota"><a class="lk" href="../">Voltar ao Radar</a></p>
     </form>
   </section>
@@ -440,7 +439,7 @@ function abre(h, cl = '') { dlg.className = cl; dlg.innerHTML = h + '<button cla
 function pergunta(t, d, sim, f) { dlg.className = ''; dlg.innerHTML = `<h2>${t}</h2><p>${d}</p><div class="ln"><button class="b1" id="dsim">${sim}</button><button class="b2" data-a="fecha">Voltar</button></div>`; $('#dsim').onclick = () => { dlg.close(); f(); }; dlg.showModal(); }
 function regras() {
   abre(`<h2>Como jogar</h2><dl class="rg">
-  <dt>Procurar partida</dt><dd>Junta até 4 pessoas que estão no site, sem convite. O jogo começa em cerca de meio minuto, e lugar vazio vira bot. Quem chega logo no começo do leilão assume o time de um bot.</dd>
+  <dt>Procurar partida</dt><dd>Junta quem está no site, sem convite, numa mesa do tamanho que você escolheu. Se alguém pediu uma maior, vale a maior. O jogo começa em cerca de meio minuto, e lugar vazio vira bot. Quem chega logo no começo do leilão assume o time de um bot.</dd>
   <dt>Com amigos</dt><dd>Abra uma sala e mande o link. Entram até 8 pessoas, cada uma no próprio aparelho, e lugar vazio vira bot. Quem cair joga no automático até voltar pelo mesmo link.</dd>
   <dt>Leilão</dt><dd>Cada técnico tem ${dinT(REGRAS.grana)}. Um jogador por vez, e o maior lance leva. Cada lance garante mais 4 segundos. O que sobrar não vale nada. Vaga vazia no fim escolhe entre as sobras, a preço de tabela.</dd>
   <dt>${chap()} Chapéu</dt><dd>Uma vez por noite, logo depois do martelo, você leva o jogador de quem acabou de comprar. Custa 30% a mais, e esse dinheiro vai para o dono roubado.</dd>
@@ -482,7 +481,7 @@ const perfilS = () => ({nome: conf.nome, esc: conf.esc, tat: conf.tat});
 async function vaiSala(modo, b) {
   const er = $('#erro'); if (er) er.textContent = ''; if (b) { b.disabled = true; b.dataset.t = b.textContent; b.textContent = 'Um instante...'; }
   try {
-    if (modo === 'busca') { const r = await procuraSala(perfilS()); ligaSala(r.cod); if (r.troca) ON.troca = r.troca; return; }
+    if (modo === 'busca') { const r = await procuraSala({...perfilS(), n: conf.n}); ligaSala(r.cod); if (r.troca) ON.troca = r.troca; return; }
     ligaSala(modo === 'abre' ? await abreSala({...perfilS(), n: conf.n}) : await entraSala(convite(), perfilS())); }
   catch (e) { if (e.semSala) { guarda('sala', null); endereco(null); inicio(); } const x = $('#erro'); if (x) x.textContent = e.message; if (b?.isConnected) { b.disabled = false; b.textContent = b.dataset.t; } }
 }
@@ -520,7 +519,7 @@ function tBusca(c, p, eu) {
   tela('busca', '<section class="sala"><div class="sl1"><h1 id="bs-t"></h1><p class="sub" id="bs-s"></p><div class="ln"><button class="b2" data-a="sair">Cancelar</button></div><div id="sl-eu"></div></div><div class="ficha sl2"><div id="sl-gente"></div></div></section>');
   poe('bs-t', c.jogo ? 'Entrando...' : n > 1 ? 'Partida encontrada' : 'Procurando partida');
   relogioBusca(); poe('sl-eu', meuPerfil(eu));
-  poe('sl-gente', `<h2>Na mesa: ${n} de 4</h2><ul class="gts">${c.gente.map(g => `<li class="${g.id === p.eu ? 'eu' : ''}">${escudo(g.esc, 34)}<span><b>${esc(g.nome)}${g.id === p.eu ? ' (você)' : ''}</b><small>${g.tat}</small></span></li>`).join('')}${Array.from({length: Math.max(0, 4 - n)}, () => '<li class="vz"><i></i><span><b>Procurando...</b><small>vira bot se ninguém aparecer</small></span></li>').join('')}</ul>`);
+  poe('sl-gente', `<h2>Na mesa: ${n} de ${c.mesa}</h2><ul class="gts">${c.gente.map(g => `<li class="${g.id === p.eu ? 'eu' : ''}">${escudo(g.esc, 34)}<span><b>${esc(g.nome)}${g.id === p.eu ? ' (você)' : ''}</b><small>${g.tat}</small></span></li>`).join('')}${Array.from({length: Math.max(0, c.mesa - n)}, () => '<li class="vz"><i></i><span><b>Procurando...</b><small>vira bot se ninguém aparecer</small></span></li>').join('')}</ul>`);
   if ($('#passos').innerHTML) $('#passos').innerHTML = '';
 }
 function relogioBusca() {

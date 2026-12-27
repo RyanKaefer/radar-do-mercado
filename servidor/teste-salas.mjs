@@ -117,3 +117,9 @@ test('busca: quem chega no começo do leilão assume um bot; depois, não', asyn
   for (let i = 0; S.fase !== 'fim' && i < 9000; i++) m.passa(500); assert.equal(S.fase, 'fim'); assert.ok(S.t.every(t => t.time.length === 11)); m.passa(200); assert.equal(Bt.c.jogo.fase, 'fim'); assert.equal(Bt.c.liga, null);
   assert.notEqual((await busca(m, 1)).cod, a.cod, 'depois do fim, procura outra');
 });
+test('busca: a mesa sai do tamanho pedido, e o maior pedido vale', async () => {
+  for (const n of [4, 6, 8]) { const m = mesa(), a = await busca(m, 1, {n}), A = await m.liga(1, a.cod); assert.equal(A.c.mesa, n); m.passa(30_500); assert.equal(A.c.jogo.t.length, n); assert.equal(new Set(A.c.jogo.t.map(t => t.esc)).size, n); }
+  const m = mesa(), a = await busca(m, 1, {n: 4}), A = await m.liga(1, a.cod), b = await busca(m, 2, {n: 8}); assert.equal(b.cod, a.cod); m.passa(100); assert.equal(A.c.mesa, 8); assert.equal((await busca(m, 3, {n: 4})).cod, a.cod);
+  for (let k = 4; k <= 8; k++) assert.equal((await busca(m, k, {n: 8})).cod, a.cod); assert.notEqual((await busca(m, 9, {n: 8})).cod, a.cod);
+  const o = mesa(), c = await busca(o, 1, {n: 4}); await o.liga(1, c.cod); o.passa(30_500); assert.ok(o.s.salas.get(c.cod).S); assert.notEqual((await busca(o, 2, {n: 8})).cod, c.cod, 'quem pediu 8 não cai numa partida de 4 que já começou'); assert.equal((await busca(o, 3, {n: 99})).cod !== undefined, true);
+});
