@@ -1,20 +1,23 @@
-Rodada de 26/12/2026, 21:05:15
+Rodada de 26/12/2026, 22:05:19
 
-Coleta: 61 de 61 feeds responderam, 2192 itens.
+Coleta: 61 de 61 feeds responderam, 2184 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 770 antigas, 1373 já vistas, 25 de fonte não confiável, 4 sem relação com negociação.
-+ ATUALIZA  Luan Cândido → Athletico-PR [assinado] UOL: "Athletico anuncia a contratação do zagueiro Luan Cândido"
-+ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Rádio Itatiaia: "Athletico-PR anuncia a contratação de Luan Cândido, ex-Palmeiras e Grêmio"
-+ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Banda B: "Athletico oficializa contratação de Luan Cândido para as próximas duas temporadas"
+Filtro: 13 manchetes de mercado em fonte confiável. Fora: 771 antigas, 1362 já vistas, 24 de fonte não confiável, 8 sem relação com negociação.
++ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Band: "Athletico anuncia a contratação do defensor Luan Cândido"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+  foto de Adson: foto em campo, matéria sobre o jogador (sem legenda), https://netvasco.com.br/n/398928/destino-de-adson-deve-ser-o-fortaleza
+★ NOVA      Adson: Vasco → São Paulo [negociação] 1 fonte: "São Paulo avança por empréstimo de Adson, atacante do Vasco"
 … AGUARDA  Jemmes: Fluminense → São Paulo: só placar.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
+7 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Rádio Itatiaia: "Botafogo abre negociações para contratar atacante ex-Bahia e Atlético"
+   (não identifiquei o jogador) Terra: "Athletico anuncia primeiro reforço e aposta em esquema de Odair Hellmann"
+   (sem clube de destino) Lance!: "Vasco acerta venda de Nuno Moreira para clube do México"
    (sem clube de origem) UOL: "Botafogo encaminha a contratação do volante Jair, ex-Vasco"
    (não identifiquei o jogador) UOL: "Fortaleza rompe com fornecedora e fecha com nova marca por cinco anos"
-   (sem clube de origem) ge: "Vasco encaminha empréstimo de Lyncon ao Internacional"
-   (sem clube de destino) O Povo: "Ceará contrata lateral-direito Kauê Leonardo, ex-Botafogo e Londrina"
+   (não identifiquei o jogador) Terra: "Volante do Grêmio tem proposta de clube europeu e pode deixar o Brasil"
+   (não identifiquei o jogador) ESPN: "São Paulo abre conversas por atacante ex-Corinthians; Fortaleza e Inter também têm interesse"
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (2), tufutbolero.com (2), supervasco.com (2), avantemeutricolor.com.br (2), revistaoeste.com (1), tmc.com.br (1), msn.com (1), fatopaulista.com.br (1), soumaispop.com.br (1), jornalopiniao.net (1), midiamax.com.br (1), bnews.com.br (1), ciberjornal.com.br (1), abola.pt (1), fogaonet.com (1), nn1.com.br (1), sporttv.pt (1), riopress.com.br (1), saopaulosempre.com.br (1), tvfoco.uai.com.br (1), aloalobahia.com (1)
+Fontes fora da lista de confiáveis (ignoradas): netflu.com.br (3), brasileirao.com.br (2), gazetaweb.com (1), msn.com (1), thefootball.com.br (1), bahiapravoce.com.br (1), netfla.com.br (1), itamarajunoticias.com.br (1), esporte.ig.com.br (1), ogol.com.br (1), portalhortolandia.com.br (1), cartacapital.com.br (1), centraldatoca.com.br (1), aloalobahia.com (1), imirante.com (1), fatopaulista.com.br (1), bnews.com.br (1), tvsimbrasil.com.br (1), diariodeaparecida.com.br (1), esportenewsmundo.com.br (1), boca.com.br (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
