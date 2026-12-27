@@ -1,17 +1,20 @@
-Rodada de 27/12/2026, 10:05:14
+Rodada de 27/12/2026, 11:05:20
 
-Coleta: 61 de 61 feeds responderam, 2184 itens.
+Coleta: 61 de 61 feeds responderam, 2201 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 781 antigas, 1357 já vistas, 27 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  Fabrício Bruno → Vasco [negociação] Vasco Notícias: "Vasco oferece R$ 48 mi por Fabrício Bruno, mas Cruzeiro pede R$ 60 mi"
+Filtro: 10 manchetes de mercado em fonte confiável. Fora: 767 antigas, 1353 já vistas, 33 de fonte não confiável, 15 sem relação com negociação.
++ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Gazeta Esportiva: "Athletico-PR anuncia Luan Cândido como primeiro reforço para 2027"
++ ATUALIZA  Adson → São Paulo [negociação] Placar: "São Paulo negocia Adson e disputa atacante com Inter e Fortaleza"
++ ATUALIZA  Luiz Araújo → Grêmio [sondagem] Bolavip: "Concorrência pesada: mais dois clubes miram Luiz Araújo e desafiam o Grêmio"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Correio Braziliense: "Volante do Grêmio tem proposta de clube europeu e pode deixar o Brasil"
-   (não identifiquei o jogador) Terra: "São Paulo e Fortaleza fazem proposta por atacante do Vasco"
-   (sem clube de origem) NSC Total: "Ex-Atlético-MG e São Paulo, atacante Lucas Pratto é anunciado em novo clube como presente de Natal"
-   (não identifiquei o jogador) Mais Goiás: "Goleiro campeão da Libertadores pelo Flamengo negocia com o Goiás"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Estadão: "Sylvinho revela negociação para retornar ao Corinthians em 2026: ‘Tive uma conversa’"
+   (não identifiquei o jogador) R7: "São Paulo contrata meia-atacante do Vasco"
+   (assunto de técnico, dirigente ou fora de campo) Mais Goiás: "Destaque do Vila na Série B, lateral formado na base interessa ao São Paulo"
+   (não identifiquei o jogador) Lance!: "Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira para 2027"
+   (sem clube de origem) NSC Total: "Ex-Fluminense e Internacional, atacante Walter é anunciado no 28º clube da carreira"
 
-Fontes fora da lista de confiáveis (ignoradas): agoralitoral.com.br (6), jornalopiniao.net (3), esporte.ig.com.br (1), prensamercosur.org (1), paranaportal.com (1), portalgiro.com (1), tribunadosertao.com.br (1), noticiasaominuto.com.br (1), zeiro.com.br (1), mthoje.com.br (1), alagoas24horas.com.br (1), bahianoticias.com.br (1), abcdoabc.com.br (1), supervasco.com (1), nossoflu.com.br (1), abcdjornal.com.br (1), portalhortolandia.com.br (1), instagram.com (1), torcidaflamengo.com.br (1), soufortaleza.com (1)
+Fontes fora da lista de confiáveis (ignoradas): spfc.net (6), abcdoabc.com.br (3), jmonline.com.br (3), msn.com (1), piauihoje.com (1), carlosbatista.com.br (1), explosaotricolor.com.br (1), gazetaweb.com (1), cartacapital.com.br (1), m.supervasco.com (1), n3news.com.br (1), mthoje.com.br (1), jornaldacidadeonline.com.br (1), nossofla.com.br (1), tribunadejundiai.com.br (1), diariodoestadogo.com.br (1), 7segundos.com.br (1), 365scores.com (1), netflu.com.br (1), canalflunews.com.br (1), tvprefeito.com (1), agendadopoder.com.br (1), esportenewsmundo.com.br (1), tvfoco.uai.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 1 aguardando.

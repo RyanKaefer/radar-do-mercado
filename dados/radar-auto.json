@@ -1,5 +1,5 @@
 {
- "now": 1798376714611,
+ "now": 1798380320215,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2262,13 +2262,6 @@
    },
    "src": [
     {
-     "h": "ge.globo.com",
-     "d": 1797590611000,
-     "st": 2,
-     "t": "Athletico-PR encaminha o acerto com Luan Cândido, do Vitória.",
-     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYjlJdzBZMTEtclh0dUlOcmtoZGU3RlMtOGE5N0p1OE1XNmlCN0Q1Sl8tMnEyWW11bl85MXFhc3NSNE5sN2JyYkg2Yi1SNFdQcTFPSlVsVVREZVpvaFgxNDFtQkVYcEg4YVR4d19sOVYteW8wbi1jT2R5b0ttaTZoaUYwM1BPX1J0c1l2Vk80MEpKUUc4RS1GQ1d1M0NEY2ZXeDdINUFMcHdNTXg4RFNZQmdOUXRfaVQyYmc3VHRsX3JkamVVX1ZTaVlLNXIwdGlJOUkyb29pUjZKSjRnb0lV0gHuAUFVX3lxTE01d2ZnRUVtMXJaSzJTYzZvLWRETVVxV2tWTlFGZE5NenQ1SVN3MHFydUh5c0tET093MW9tQ3ROLW5UNG5LdUJodm1iSWFQakJ3Wk1pVHBCb2ZjOGd5OTZmU190b19rRGROT0RlQWxINWl1dkdKVml4X3ZxMDlCVzAyLXhaN3pGZ2N4Zk5venZRUGMwbV9VT2kyZTRjQk0yMS0teEtWWVdCOTMwUngyb0s5UDhVVjkwZk5nNUdSYVRNU01zSW5KNFdDVTEtVURGbVZMekFiV1FBSm9RdzVzdFkyNFU4RUZybVNYX1NhLWc?oc=5"
-    },
-    {
      "h": "boainformacao.com.br",
      "d": 1797609606000,
      "st": 2,
@@ -2330,6 +2323,13 @@
      "st": 3,
      "t": "Luan Cândido é confirmado como reforço do Athletico-PR.",
      "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3M1UWFOdTZhc3hBVUhZSlZEQlFTM0psdUhJdl83STI2R3dLUzVQNnhuTERydHdpMXlBMXp6UG5TUnYtQjE4MVlKY2hBd1V2TTItWlREOFVIczgtY2VYblYtZTM3OEVQY1htbm1nT1hOMmlDSG1oeVlUSi04UHNIZnc4MWFlZWJZelNrLTl6dGItbkVPeEowY2llNmFEd25mWTQwLTVZME92RVZXNGY1cTBNYjV3ckZJRktFdUVJbVAzN1ZtYV9oRDdtWllraGhMdklCVlZvS3AxaHlXTHZjSEJ5OXM3QWczYUpV0gH6AUFVX3lxTE1yVUkzdzZJVEdTY3ZfaFBicVYzRnhHb3dmeGVFY3hoUU9zS0hfcFN0elh5MlRZcldQSEtfZU8ydmx1SGlGampjcHkwMjlOQnhQV1BsTWpib0dsZEF5NEtxRWVGOTB1R2J0SHBuOFhnUzZzbkJLT3NqRFZjZmZMOHpwZ0xacC02MFIwYWQ2TW5jRF9aMDZfczJtNFpnczJvblR4ZnBWU1p3WlBLemY0bWtWcVFHRGdJYjVDYVh0SDdVdTA1RDBUZjU0VkVEcDdRTzJJQzBxZXRLRGFLSkNaOGlaM2lVc01yMHNTdlltam9zUFVXM1RFNlh1akE?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798378922000,
+     "st": 3,
+     "t": "Luan Cândido é confirmado como reforço do Athletico-PR.",
+     "u": "https://www.gazetaesportiva.com/times/athletico-paranaense/athletico-pr-anuncia-primeiro-reforco-2027/"
     }
    ]
   },
@@ -2691,13 +2691,6 @@
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3I4aUFrU3V6VEo0THFqYld3MUZpVGoyb3ZIWXdBbWdSNXFxMFp4eE9HMVpXQ3VHT0Rfa0dSLXFpMjRCalVzMlliQVBPdEhpMjFKY1V4VE1YLVp6OHBabEdrNVhMVW1IYldJbzZyMzFCdjhiMGF0dVBWVFhqSnNVSVNaMzl4WEJIbnJlTTJrV1FveWtLcTBrWXQxT3gzLVBkT3JKYnNoc2NFblptZU9ibkNXX3M2STFJYVZPRzZRNDPSAc8BQVVfeXFMUEQ1b2doMGYyTEk1Y285YVk0VzF3V3Y3WERNbzRWS2VnNU1WNmh2WE9JclVHQ3RBaTlQa2Vpak43NlFOM3FJWV9idUhnZVM0alhuV1NNSUIzNEtVREM2RDBzWnVzelJhNEhwWUZiWVRjYW5QTmdmNzlrNTljaV9JcTduWndkZWlQRVZfbktQenAtaEhRdDFNS2N4dVRDRkwtMlVsakdLTGNwWVd5Nm02aV9QTmtLSHZZTm1FZlRhYktqUjBGSUlLTV9MdjN5Z2VV?oc=5"
     },
     {
-     "h": "odia.ig.com.br",
-     "d": 1797778800000,
-     "st": 1,
-     "t": "Flamengo recebe consulta do Grêmio por Luiz Araújo.",
-     "u": "https://odia.ig.com.br/esporte/flamengo/2026/12/7333435-flamengo-recebe-consulta-do-gremio-por-atacante.html"
-    },
-    {
      "h": "mixvale.com.br",
      "d": 1797859291000,
      "st": 1,
@@ -2754,6 +2747,13 @@
      "st": 1,
      "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmotVUZGMGZxcFFZcG5zNEZyUndyM2hyWTc2SVNjMWR5TjFLWHVJa2NFUURyLTYxR2lPZF9mSjRiZnB6aFlYR21YZFFpWjY4S2N3NHg2MVBSdTEwUVNVUDhkNUlna0ZIM1o0ZGtxNDNhMF9YUzB4MWhWSi1CN2gxamtZSHc5d04teThSMUdhUy1JMzkwNERPQndfWjg?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798379631000,
+     "st": 0,
+     "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNrc1FkNEExRmZPRUYwQXZ5ekJLTkJWTzFIZU9mTnFTQjRKRWNuTEpEaHRoUHNCbDVHUE9fOHVSRmJJaG9ZZi1XZUtqbEFfUXdBejhuQk5LakNrQ3ExODRiOVpTSVZNa1JDTkNHR01fSUhpc0J0RnFSZ2JINGJSM2YyNndMWS1qU0stZFNEV1V5LVQ3ekgxcVNHZjNrMGp5RkFXRDlmTTZOYmFm?oc=5"
     }
    ]
   },
@@ -5447,6 +5447,13 @@
      "st": 1,
      "t": "São Paulo negocia a contratação de Adson, do Vasco. O negócio é por empréstimo.",
      "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/sao-paulo-avanca-por-emprestimo-de-adson-atacante-do-vasco.ghtm"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798378830000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Adson, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEg1RExZd1JlWGRYVjJrN3pMVE5Ja1ZmcURPSmJlZVpIaVlMUXFrNnFleW1TNzRjTkxwLWRTSzZxck9SUzJPM29QWjFEeWptdGt2RXhKMzdHVjEtbjItTlB0bWk2MVktdWttRzU2RG1Ybjg4YlYyamNLRUF4NFdicEpwTDUtYUs0WmIzcldLSHVnVVpaZ0x6NHB4M3EzZ0tSZFRyT2Q5dmZBOVVM?oc=5"
     }
    ]
   },
