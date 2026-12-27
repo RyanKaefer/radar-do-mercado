@@ -1,20 +1,19 @@
-Rodada de 27/12/2026, 11:05:20
+Rodada de 27/12/2026, 12:05:13
 
-Coleta: 61 de 61 feeds responderam, 2201 itens.
+Coleta: 61 de 61 feeds responderam, 2218 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 767 antigas, 1353 já vistas, 33 de fonte não confiável, 15 sem relação com negociação.
-+ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Gazeta Esportiva: "Athletico-PR anuncia Luan Cândido como primeiro reforço para 2027"
-+ ATUALIZA  Adson → São Paulo [negociação] Placar: "São Paulo negocia Adson e disputa atacante com Inter e Fortaleza"
-+ ATUALIZA  Luiz Araújo → Grêmio [sondagem] Bolavip: "Concorrência pesada: mais dois clubes miram Luiz Araújo e desafiam o Grêmio"
+Filtro: 11 manchetes de mercado em fonte confiável. Fora: 774 antigas, 1377 já vistas, 31 de fonte não confiável, 14 sem relação com negociação.
++ ATUALIZA  Adson → São Paulo [acerto] R7: "São Paulo acerta a contratação de Adson, ex-Vasco"
++ ATUALIZA  Kanu → São Paulo [acerto] UOL: "São Paulo chega a acordo com Bahia pelo zagueiro Kanu"
++ ATUALIZA  Adson → São Paulo [negociação] NetVasco: "Proposta do São Paulo por Adson prevê pagamento de 66% do salário de Adson e opção de compra de 2,5 milhões de euros"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Estadão: "Sylvinho revela negociação para retornar ao Corinthians em 2026: ‘Tive uma conversa’"
-   (não identifiquei o jogador) R7: "São Paulo contrata meia-atacante do Vasco"
-   (assunto de técnico, dirigente ou fora de campo) Mais Goiás: "Destaque do Vila na Série B, lateral formado na base interessa ao São Paulo"
-   (não identifiquei o jogador) Lance!: "Athletico-PR anuncia lateral ex-Palmeiras e Seleção Brasileira para 2027"
-   (sem clube de origem) NSC Total: "Ex-Fluminense e Internacional, atacante Walter é anunciado no 28º clube da carreira"
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) UOL: "Sylvinho revela negociação para retornar ao Corinthians em 2026: Tive uma conversa"
+   (não identifiquei o jogador) Bolavip: "Leonardo Jardim, ex-Flamengo, aceita convite para treinar uma Seleção"
+   (sem clube de destino) Bolavip: "Botafogo mira contratação de Lavega, do Fluminense"
+   (não identifiquei o jogador) Bolavip: "Contratação: Palmeiras mira meia do River Plate e encara gigantes europeus"
 
-Fontes fora da lista de confiáveis (ignoradas): spfc.net (6), abcdoabc.com.br (3), jmonline.com.br (3), msn.com (1), piauihoje.com (1), carlosbatista.com.br (1), explosaotricolor.com.br (1), gazetaweb.com (1), cartacapital.com.br (1), m.supervasco.com (1), n3news.com.br (1), mthoje.com.br (1), jornaldacidadeonline.com.br (1), nossofla.com.br (1), tribunadejundiai.com.br (1), diariodoestadogo.com.br (1), 7segundos.com.br (1), 365scores.com (1), netflu.com.br (1), canalflunews.com.br (1), tvprefeito.com (1), agendadopoder.com.br (1), esportenewsmundo.com.br (1), tvfoco.uai.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): spfc.net (2), soumaispop.com.br (2), spacemoney.com.br (2), esportenewsmundo.com.br (1), pensarpiaui.com (1), boca.com.br (1), kiosquedaaviacao.pt (1), tribuna.com (1), futebolnews.com.br (1), flamengorj.com.br (1), abcdoabc.com.br (1), saopaulo.blog (1), surgiu.com.br (1), tribunadosertao.com.br (1), vtvnews.com.br (1), nossofla.com.br (1), agendadopoder.com.br (1), diariodegoias.com.br (1), ofluminense.com.br (1), regiaonoroeste.com (1), netfla.com.br (1), uvesp.com.br (1), portalhortolandia.com.br (1), nn1.com.br (1), santistas.net (1)
 
 Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 1 aguardando.

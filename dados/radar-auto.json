@@ -1,5 +1,5 @@
 {
- "now": 1798380320215,
+ "now": 1798383913683,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4771,13 +4771,6 @@
    },
    "src": [
     {
-     "h": "uol.com.br",
-     "d": 1798035240000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Kanu, do Bahia.",
-     "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/23/sao-paulo-abre-negociacao-por-kanu-zagueiro-do-bahia.htm"
-    },
-    {
      "h": "futebolbaiano.com.br",
      "d": 1798077600000,
      "st": 1,
@@ -4839,6 +4832,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
      "u": "https://esportes.r7.com/lance/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia-24122026/"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1798353900000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
+     "u": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/27/sao-paulo-chega-a-acordo-com-bahia-pelo-zagueiro-kanu.ghtm"
     }
    ]
   },
@@ -5454,6 +5454,20 @@
      "st": 1,
      "t": "São Paulo negocia a contratação de Adson, do Vasco.",
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEg1RExZd1JlWGRYVjJrN3pMVE5Ja1ZmcURPSmJlZVpIaVlMUXFrNnFleW1TNzRjTkxwLWRTSzZxck9SUzJPM29QWjFEeWptdGt2RXhKMzdHVjEtbjItTlB0bWk2MVktdWttRzU2RG1Ybjg4YlYyamNLRUF4NFdicEpwTDUtYUs0WmIzcldLSHVnVVpaZ0x6NHB4M3EzZ0tSZFRyT2Q5dmZBOVVM?oc=5"
+    },
+    {
+     "h": "r7.com",
+     "d": 1798351860000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
+     "u": "https://esportes.r7.com/prisma/blog-do-nicola/sao-paulo-acerta-a-contratacao-de-adson-ex-vasco-27122026/"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1798380780000,
+     "st": 1,
+     "t": "São Paulo fez proposta por Adson, do Vasco. Valor citado: € 2,5 mi.",
+     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbkttQWF3Yk9ncDdobGdxbXozTkoxbkJBUXlUcFJFVFJnTjZ5M0MzS3pqRWM1QWp3VTIydVZOVnl6VXpkMy1ObFZ6S1VfeDA4SHBqNXp1TGEzYWpyMGNiRWItZWg5NUsxUllRdDFDY0Q1bHlOOXdwMnhhcTRVVWpyYnFKcU80MEN3UGpkN3VZb3NoLWlFMXkxc0FweWZhRm8xVWZuYkpfVHB0Yng2RzM0TGEtXzNLblBDRkpPdnhvLVhNVVk0Q0UyaVEySHdBQ2luSzg3a1JMVUJlN2FzaWhBU0cteXNkZw?oc=5"
     }
    ]
   },
@@ -6337,6 +6351,7 @@
   "fbn>pal": "2026-12-16",
   "ade>Botafogo (Série B)": "2026-12-26",
   "bat>cap": "2026-12-26",
-  "jir>cam": "2026-12-26"
+  "jir>cam": "2026-12-26",
+  "ads>sao": "2026-12-27"
  }
 }
