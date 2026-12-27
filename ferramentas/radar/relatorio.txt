@@ -1,20 +1,15 @@
-Rodada de 27/12/2026, 00:05:16
+Rodada de 27/12/2026, 01:05:19
 
-Coleta: 61 de 61 feeds responderam, 2175 itens.
+Coleta: 61 de 61 feeds responderam, 2162 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 776 antigas, 1348 já vistas, 23 de fonte não confiável, 3 sem relação com negociação.
-+ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Jogada10: "De olho na Libertadores, Athletico anuncia a contratação de Luan Cândido"
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 778 antigas, 1364 já vistas, 8 de fonte não confiável, 4 sem relação com negociação.
++ ATUALIZA  Luan Cândido → Athletico-PR [assinado] Terra: "De olho na Libertadores, Athletico anuncia a contratação de Luan Cândido"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
-  foto de Riquelme Felipe: foto em campo, legenda cita o jogador, https://jogada10.com.br/bragantino-tem-interesse-na-contratacao-de-riquelme-felipe-do-fluminense/
-★ NOVA      Riquelme Felipe: Fluminense → Bragantino [sondagem] 2 fontes: "Bragantino tem interesse na contratação de Riquelme Felipe, do Fluminense"
-  foto de Jemmes: foto em campo, legenda cita o jogador, https://jogada10.com.br/sao-paulo-demonstra-interesse-na-contratacao-de-jemmes-do-fluminense/
-★ NOVA      Jemmes: Fluminense → São Paulo [negociação] 3 fontes: "São Paulo demonstra interesse na contratação de Jemmes, do Fluminense"
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ESPN: "Botafogo acerta a contratação do volante Jair, do Vasco"
-   (não identifiquei o jogador) Bolavip: "Flamengo faz consulta pela contratação de craque do Instituto Córdoba"
-   (não identifiquei o jogador) Jogada10: "São Paulo avança pela contratação de atacante do Vasco"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Benfica prepara oferta para tirar zagueiro do Grêmio"
+   (não identifiquei o jogador) UOL: "Fortaleza rompe com fornecedora e fecha com nova marca por cinco anos"
 
-Fontes fora da lista de confiáveis (ignoradas): itamarajunoticias.com.br (3), boca.com.br (3), esporte.ig.com.br (3), brasileirao.com.br (2), conexao424.com.br (2), osul.com.br (1), fatopaulista.com.br (1), msn.com (1), agendadopoder.com.br (1), imirante.com (1), portalhortolandia.com.br (1), diario.dopovo.com.br (1), folhadoleste.com.br (1), gazetaweb.com (1), netflu.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), thefootball.com.br (1), zonamista.com.br (1), brasileirao.com.br (1), tribunadejundiai.com.br (1), futebolnews.com.br (1), imirante.com (1)
 
-Resultado: 2 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
