@@ -1,14 +1,13 @@
-Rodada de 27/12/2026, 04:05:18
+Rodada de 27/12/2026, 05:05:30
 
-Coleta: 61 de 61 feeds responderam, 2163 itens.
+Coleta: 61 de 61 feeds responderam, 2186 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 776 antigas, 1365 já vistas, 7 de fonte não confiável, 9 sem relação com negociação.
-+ ATUALIZA  Wallace → Benfica [sondagem] Bolavip: "Contratação: Benfica quer Wallace, mas Grêmio faz único pedido para liberar zagueiro"
+Filtro: 2 manchetes de mercado em fonte confiável. Fora: 783 antigas, 1386 já vistas, 9 de fonte não confiável, 5 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
 1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Vasco encaminha a saída de dez atletas e segue reformulação para enxugar elenco"
+   (renovação com o próprio clube citado) Bolavip: "Santos tem acordo encaminhado e deve renovar com Gabigol por pelo menos dois anos"
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), dm.com.br (1), tribunadosertao.com.br (1), gazetaweb.com (1), netflu.com.br (1), conexao424.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ecbahia.com (1), alagoas24horas.com.br (1), esporte.ig.com.br (1), instagram.com (1), dm.com.br (1), ocafezinho.com (1), conexao424.com.br (1), gp1.com.br (1), tufutbolero.com (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
