@@ -1,23 +1,22 @@
-Rodada de 27/12/2026, 13:05:32
+Rodada de 27/12/2026, 14:05:18
 
-Coleta: 61 de 61 feeds responderam, 2236 itens.
+Coleta: 61 de 61 feeds responderam, 2242 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 778 antigas, 1388 já vistas, 36 de fonte não confiável, 7 sem relação com negociação.
-+ ATUALIZA  Adson → São Paulo [acerto] ESPN: "São Paulo chega a acordo com Vasco e acerta a contratação de Adson, ex-Corinthians"
-+ ATUALIZA  Adson → São Paulo [acerto] Bolavip: "São Paulo vence concorrência de Inter e Fortaleza e acerta contratação de Adson"
-+ ATUALIZA  André → Napoli [negociação] Bolavip: "Napoli avança para fechar contratação de André, do Corinthians"
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 771 antigas, 1420 já vistas, 22 de fonte não confiável, 6 sem relação com negociação.
++ ATUALIZA  Adson → São Paulo [negociação] ge: "São Paulo avança pela contratação de Adson, do Vasco"
++ ATUALIZA  Adson → São Paulo [negociação] Mixvale: "São Paulo apresenta proposta de empréstimo por Adson, do Vasco"
++ ATUALIZA  Adson → São Paulo [acerto] NetVasco: "Vasco acerta empréstimo de Adson ao São Paulo"
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+… AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
-  foto de André Silva: foto em campo, legenda cita o jogador, https://esportes.r7.com/jogada-10/sao-paulo-vence-com-gols-de-andre-silva-e-fica-perto-das-oitavas-da-libertadores-07052025/
-★ NOVA      André Silva: São Paulo → Athletico-PR [acerto] 1 fonte: "Athletico-PR encaminha contratação do atacante André Silva, do São Paulo"
 
 5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) A Tarde: "Gigante da série A acerta a contratação de “Messi da Tanzânia”"
+   (sem clube de origem) ge: "Uberlândia anuncia meia Gustavinho, campeão com o Grêmio e ex-Athletic"
    (não identifiquei o jogador) Boa Informação: "Athletico contrata zagueiro ex-Vitória como primeiro reforço para 2027"
-   (assunto de técnico, dirigente ou fora de campo) Arena Rubro-Negra: "Avaí anuncia a contratação de volante revelado pelo Vitória - Arena Rubro-Negra"
-   (não identifiquei o jogador) Lance!: "Joias do Cruzeiro: quatro jovens para ficar de olho em 2027"
-   (sem clube de destino) Bolavip: "São Paulo acelera negociação por Higor Luiz e prepara troca envolvendo Mailton"
-   (não identifiquei o jogador) SouGremio: "Athletico-PR anuncia ex-Grêmio com contrato até o fim de 2028"
+   (não identifiquei o jogador) Mais Goiás: "Ex-CEO do Goiás, Luciano Paciello acerta com clube da Série A do Brasileirão"
+   (sem clube de origem) Bolavip: "Contratação: Palmeiras se interessa por Renê Sousa e pode avançar em janeiro"
 
-Fontes fora da lista de confiáveis (ignoradas): abcdjornal.com.br (3), boca.com.br (2), revistaoeste.com (2), portalhortolandia.com.br (2), abcdoabc.com.br (2), tufutbolero.com (2), osul.com.br (1), noataque.com.br (1), vtvnews.com.br (1), msn.com (1), paraibaonline.com.br (1), tnsul.com (1), onefootball.com (1), supervasco.com (1), futebolnews.com.br (1), cartacapital.com.br (1), regiaonoroeste.com (1), t.co (1), soumaispop.com.br (1), zonamista.com.br (1), tribunadosertao.com.br (1), soufortaleza.com (1), saopaulo.blog (1), ofutebolero.com.br (1), saopaulosempre.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): jornalopiniao.net (3), bahianoticias.com.br (2), tribunadejundiai.com.br (2), spfc.net (1), dm.com.br (1), bnews.com.br (1), portalmaratimba.com.br (1), revistaoeste.com (1), portaldozacarias.com.br (1), saopaulosempre.com.br (1), zonamista.com.br (1), abcdoabc.com.br (1), spacemoney.com.br (1), avantemeutricolor.com.br (1), tvfoco.uai.com.br (1), brasileirao.com.br (1), portalhortolandia.com.br (1), 365scores.com (1)
 
-Resultado: 1 negociações novas, 3 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 3 aguardando.
