@@ -1,10 +1,13 @@
-Rodada de 27/12/2026, 06:05:17
+Rodada de 27/12/2026, 07:05:43
 
-Coleta: 61 de 61 feeds responderam, 2184 itens.
+Coleta: 61 de 61 feeds responderam, 2197 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 1 manchetes de mercado em fonte confiável. Fora: 781 antigas, 1391 já vistas, 5 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 2 manchetes de mercado em fonte confiável. Fora: 771 antigas, 1401 já vistas, 8 de fonte não confiável, 13 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (1), bnews.com.br (1), tufutbolero.com (1), paranahoje.com.br (1), tvfoco.uai.com.br (1)
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) UmDois Esportes: "Athletico anuncia reforço polivalente e com bagagem internacional para 2027"
+
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (1), somosfanaticos.fans (1), tvfoco.uai.com.br (1), tufutbolero.com (1), tribunadejundiai.com.br (1), conexao424.com.br (1), tvsimbrasil.com.br (1), portalhortolandia.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
