@@ -1,5 +1,5 @@
 {
- "now": 1798409119939,
+ "now": 1798412721799,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -769,13 +769,6 @@
    "to": "Napoli (ITA)",
    "src": [
     {
-     "h": "placar.com.br",
-     "d": 1796993431000,
-     "st": 2,
-     "t": "Napoli encaminha o acerto com André, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkJiamYzVkxYM0xDV3ZOVm8yc05yQUhPM2xIMnY2YnZiV1RCcm1tUkt5RDJyTmhDdjJXaDh6RTdYRG1PZHJGSUcyandJVWpxVWZONzRQblR2SjVGVi1GTURhUi1XNVJGOVJSQXFIUVBzTWVWNzRXNld5MmdoMWE5a0htVy0zc2R0QnV1STQ1WmNSWFZmOGxMa1BvSnlJRTNwelkxY0lB?oc=5"
-    },
-    {
      "h": "lance.com.br",
      "d": 1797273268000,
      "st": 1,
@@ -837,6 +830,13 @@
      "st": 1,
      "t": "Napoli negocia a contratação de André, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzZVaVlNZnB1SWwzZ0JBM0ZESmlPdTkwNVNrR0ZLdnMtZnRUYV90dXVSTDFFWjNuckxkWW93bkdRMkwtWHVHZzlZYWdtSlg3S0NwX1ptRjc1cExRT1dvQjZlU285Vk1wcmVnMHdMS1pLSHhkRFpuOHJTRDZndDQwUzRKbFJSbHJVVmZFRDF3YlFOYkZRakF3MXpuU3hCczA5ZXZkekxvOVRuSXZiRVJrUQ?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798412476000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com André, do Corinthians. Valor citado: € 11 mi.",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml"
     }
    ]
   },
@@ -1699,6 +1699,13 @@
      "st": 1,
      "t": "Santos negocia a contratação de Gabigol, do Cruzeiro.",
      "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQkI4bDFZSmtacnkxTXJlU3pTcFBGSjQ1enBWVmpRN05iQy1Jem84UkNucUg5Zm9XNVZlY3BDTDFuS2pmMW4yNWxXMXVPX1VZYlFFMjdHVm5uSlRPNkc2VENUN1NibGl0Ylc5V1ZMSnhCTm14QnF0akNhWmx2bWZsZ01jS1V3cEZlaEV3SmwwOG53T1NBR0JrRWlmZ05XUGhCUXc3ejQ2NWJZTDVnNklFM1dkV1dQdkRNVHJrWmhWQlMxOWpOdWQtUXhsZm1FSjU1OUpNMkhFQ1Fick5JdmpQd3VDR09CdWxpQjk2cFhueXNjeWRTcUZvLXdxOA?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798411609000,
+     "st": 1,
+     "t": "Santos negocia a contratação de Gabigol, do Cruzeiro. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeThOSjhtZTZudm9nZFFYQzA4NC1pN2kxMmo0T05ycUNDNENhRmYxcmVKckpzY1V4TTBZWk93UzVaUGVncWN5UzBSeUJPQmczRmFFb0ZiZ3hzV0pLTG5Tb2hnN1E3NXdFS0ZPTWJVRkJtUjVBZ1hBU2xUd3lUU09ocVhOY2dHcWloX0ZuTkNDVHRxUkRyX240X2g3djJOUjRVOWJoZ3AxMmx4U2RSUVZ4TWkwZFA0NEQxZ0ZSYzF1ajNYTjlqWmp0dTJ3MmJLcjZFYlBTX3JrNVlMUzZ3dTJyTUZOZkpSVUJ6UHRV0gH6AUFVX3lxTE1fS2hlWnkzTDB4azh6ZjFCUmJQbTNWdnZ3Ymlfbmx3OFhmU0d2bHRSa1dIOTJCbFRvOXphYkI1WEdoZlNfZW1JNC1YODBMS2V1bGE1aFNtaVhoZzZYdW9uRHVSZjF1NnlFWS1TNUc1ZnBSUUxSSTY4ajRyMkVib0tuOS1MVUNIbnd3MEQ1bVd2VllWQ0phanBYT2RHT2lwOG1NTEtDUGJrNDk4U05rbXItSWlBU05wTnlybW9BeG1wczZ5ZnJJMTFrSlR5aFg4NXFsME1oYWkwMGttaExXZTVaSWRLR183c3A4STdDLTNrc3ZCcU9JNWhEUGc?oc=5"
     }
    ]
   },
@@ -6349,6 +6356,7 @@
   "cvi>vas": "2026-11-19",
   "cui>vas": "2026-12-14",
   "rre>vas": "2026-11-18",
+  "and>Napoli (ITA)": "2026-12-17",
   "vei>pal": "2026-12-03",
   "mos>vas": "2026-12-10",
   "mdc>gre": "2026-11-15",
