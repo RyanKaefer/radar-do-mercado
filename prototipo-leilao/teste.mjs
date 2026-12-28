@@ -213,7 +213,7 @@ if (process.argv[2] === 'simular') {
     agir(S, 0, {...o, da: y.j.i, quer: x.j.i, din: 0}); andar(S, S.agora + REGRAS.prazoProposta + 10); assert.equal(S.jan.props.length, 0, 'proposta vence');
   });
   test('leilão da janela: quem vence paga e manda um do mesmo setor para o vendedor', () => {
-    const S = roda(nova(4, 78, false), {ate: 'trocas'}), V = S.t[1], j = V.time.find(k => k.j.s === 'D').j, meu = S.t[0].time.filter(k => k.j.s === 'D').at(-1).j, g0 = S.t[0].grana, g1 = V.grana;
+    const S = roda(nova(4, 78, false), {ate: 'trocas'}), V = S.t[1], j = V.time.find(k => k.j.s === 'D').j, meu = S.t[0].time.filter(k => k.j.s === 'D').at(-1).j, g1 = V.grana, g0 = S.t[0].grana = 60; // caixa certo para o lance, seja qual for o sorteio
     agir(S, 1, {tipo: 'vitrine', j: j.i}); agir(S, 0, {tipo: 'segue'}); assert.equal(S.lote.j, j); andar(S, S.agora + 2500); assert.equal(S.fase, 'lance'); const v = S.lote.lance + 1;
     assert.ok(!agir(S, 1, {tipo: 'lance', v})); assert.ok(agir(S, 0, {tipo: 'libera', j: meu.i})); assert.equal(quemSai(S.t[0], 'D').j, meu); assert.ok(agir(S, 0, {tipo: 'lance', v})); andar(S, S.agora + 20000);
     assert.equal(S.fase, 'martelo'); assert.ok(S.t[0].time.some(k => k.j === j) && V.time.some(k => k.j === meu)); assert.equal(S.t[0].grana, g0 - v); assert.equal(V.grana, g1 + v); assert.ok(!agir(S, 2, {tipo: 'chapeu'}), 'na janela não tem chapéu');

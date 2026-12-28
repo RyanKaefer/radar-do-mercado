@@ -3,7 +3,8 @@
 # Cada jogador sai em dois tamanhos: na tira do clube (r01.jpg, 176 px por rosto) e num retrato próprio (p01-00.jpg, até 384 px), usado onde o rosto aparece grande.
 # O retrato vem da foto original do site do clube, guardada em grandes.json (clube-posição na tira de fotos/esc -> arquivo em img/).
 # Foto nova: pôr <clube>-<posição>.png, no mesmo enquadramento do retrato de 96 px, numa pasta e rodar com GRANDES=<pasta>. Sem foto grande, vale o retrato de 96 px.
-# Quem mudou de clube usa a foto grande do Radar, recortada no rosto com a marcação abaixo.
+# Quem mudou de clube usa novas/<sigla>.jpg (rosto já recortado em quadrado, com a camisa do clube novo; <sigla> é a do negócio no Radar).
+# Sem ela, vale a foto grande do Radar, recortada no rosto com a marcação abaixo.
 import io, json, re, os, colorsys, shutil
 from PIL import Image, ImageChops, ImageStat
 AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI); Z = 176; G = 384
@@ -59,7 +60,9 @@ for f in os.listdir(IMG):
     if re.fullmatch(r'p\d\d-\d\d\.jpg', f): os.remove(os.path.join(IMG, f))
 for j in J:
     f = F[j['i']]; l = por.setdefault(j['c'], []); j['f'] = [len(l)]; arq = f"p{NUM[j['c']]}-{len(l):02d}.jpg"; im = pronto = None
-    if f['de'] != j['c'] and f.get('foto') in ROSTO: im = recorte(f['foto'])[0]; origem[j['n']] = 'recorte'
+    nova = os.path.join(AQUI, 'novas', f"{f.get('foto')}.jpg")
+    if f['de'] != j['c'] and os.path.exists(nova): im = Image.open(nova).convert('RGB'); origem[j['n']] = 'camisa nova'
+    elif f['de'] != j['c'] and f.get('foto') in ROSTO: im = recorte(f['foto'])[0]; origem[j['n']] = 'recorte'
     if im is None:
         im, pronto = grande(f['de'], f['f'])
         if im: mapa[f"{f['de']}-{f['f']}"] = arq

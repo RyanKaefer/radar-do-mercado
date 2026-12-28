@@ -1,6 +1,7 @@
 // Jogadores do Chapéu: lê elencos, fotos e negócios do próprio site e grava dados.js.
 // Uso: node prototipo-leilao/gerar.mjs
 //      node prototipo-leilao/gerar.mjs notas   (só recalcula as notas; elencos, fotos e rostos ficam como estão)
+//      node prototipo-leilao/gerar.mjs times   (só passa para o clube novo quem o site já dá como anunciado; depois rodar rostos.py e servidor/copiar-chapeu.mjs)
 // Nota = valor de mercado corrigido pela idade e pelo quanto jogou em 2026 (e gols/assistências de quem
 // ataca), comparado com os outros. É a mesma régua para todo mundo: nenhum jogador é ajustado à mão.
 // O mercado paga o futuro: por isso o valor de quem é novo é descontado, e o de veterano que segue jogando, aumentado.
@@ -100,6 +101,18 @@ if (process.argv[2] === 'notas') {
   notas(par); J.forEach((j, k) => (j.o = par[k].o));
   fs.writeFileSync(arq, tx.replace(/JOGADORES=\[.*\];/, () => `JOGADORES=${JSON.stringify(J)};`));
   console.log(J.length, 'notas refeitas'); process.exit();
+}
+if (process.argv[2] === 'times') {
+  const arq = path.join(AQUI, 'dados.js'), arqF = path.join(AQUI, 'fontes.json'), tx = fs.readFileSync(arq, 'utf8'), J = JSON.parse(tx.match(/JOGADORES=(\[.*\]);/)[1]), F = JSON.parse(fs.readFileSync(arqF, 'utf8'));
+  const mudou = [], sai = [];
+  for (const r of R.filter(r => r.st === 3 && r.to !== r.fr)) {
+    const j = J.find(j => j.c === r.fr && acha([norm(j.n)], norm(r.p))); if (!j) continue;
+    if (!SERIE_A.includes(r.to)) { sai.push(`${j.n} (${r.fr} > ${r.to})`); continue; }
+    if (!PH[r.k]) { console.log('Sem foto, não mudou:', j.n); continue; }
+    j.c = r.to; F.find(f => f.i === j.i).foto = r.k; mudou.push(`${j.n} (${r.fr} > ${r.to})`);
+  }
+  fs.writeFileSync(arq, tx.replace(/JOGADORES=\[.*\];/, () => `JOGADORES=${JSON.stringify(J)};`)); fs.writeFileSync(arqF, JSON.stringify(F));
+  console.log('Mudaram de time:', mudou.join(', ') || 'ninguém', '| Foram para fora da Série A, só saem gerando tudo:', sai.join(', ') || 'ninguém'); process.exit();
 }
 // Negócio assinado entre clubes da Série A muda a camisa; quem assinou para fora sai do leilão
 let trocas = 0, saiu = 0;
