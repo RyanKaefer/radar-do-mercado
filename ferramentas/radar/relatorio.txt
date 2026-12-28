@@ -1,33 +1,20 @@
-Rodada de 28/12/2026, 15:56:58
+Rodada de 28/12/2026, 16:05:17
 
-Coleta: 61 de 61 feeds responderam, 2346 itens.
+Coleta: 61 de 61 feeds responderam, 2342 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 27 manchetes de mercado em fonte confiável. Fora: 778 antigas, 1486 já vistas, 32 de fonte não confiável, 14 sem relação com negociação.
-+ ATUALIZA  Adson → São Paulo [acerto] ge: "Adson é liberado de reapresentação do Vasco e fica perto de reforçar o São Paulo"
-+ ATUALIZA  João Klauss → Grêmio [assinado] O Povo: "Grêmio anuncia a contratação do atacante João Klauss para 2027"
-↺ VOLTA AO SITE Gabigol → Santos: notícia nova em Correio Braziliense.
-+ ATUALIZA  Gabigol → Santos [negociação] Correio Braziliense: "Reunião feita! Santos faz proposta por Gabigol e recebe resposta do Cruzeiro"
+Filtro: 10 manchetes de mercado em fonte confiável. Fora: 780 antigas, 1532 já vistas, 12 de fonte não confiável, 4 sem relação com negociação.
++ ATUALIZA  Adson → São Paulo [acerto] Gazeta Esportiva: "São Paulo chega a acordo com o Vasco para contratar Adson"
 … AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-13 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Gustavo Scarpa explica por que não se apresentou ao Atlético-MG e conta bastidores"
-   (sem clube de origem) Terra: "Rival do Flamengo na Libertadores pode assinar com Garoto do Ninho"
-   (não identifiquei o jogador) ESPN: "Anunciado pelo Inter, preparador Fábio Mahseredjian desfaz acordo e encaminha acerto com o Bahia"
-   (não identifiquei o jogador) Correio Braziliense: "Rival sonda volante do Fluminense e ouve pedida milionária"
-   (sem clube de destino) ge: "Santa Cruz anuncia contratação de zagueiro Ricardo Silva, ex-América-MG"
-   (não identifiquei o jogador) Lance!: "Inter perde preparador físico recém-anunciado para time da Série A"
-   (não identifiquei o jogador) Bem Paraná: "Argentino na mira do Coritiba vira reforço de clube da Série B"
-   (não identifiquei o jogador) Gazeta Esportiva: "Volante ex-Palmeiras, Patrick de Paula é anunciado como reforço do Goiás"
-   (não identifiquei o jogador) Correio Braziliense: "Grêmio libera zagueiro de graça e rival anuncia reforço até 2028"
-   (assunto de técnico, dirigente ou fora de campo) NSC Total: "Segundo maior artilheiro da Arena Corinthians, atacante Ángel Romero é anunciado em novo clube"
-   (sem clube de destino) Furacao.com: "Athletico-PR avalia futuro de Felipinho após sondagens de rivais da Série A"
-   (não identifiquei o jogador) NSC Total: "Ex-Palmeiras e Botafogo, Patrick de Paula é anunciado em novo clube brasileiro"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "Ricardinho comanda reunião no CT e Corinthians anuncia mudanças no departamento de futebol"
    (não identifiquei o jogador) Bem Paraná: "Coritiba tenta trazer zagueiro que ganhou apelido de Usain Bolt na Copinha"
+   (não identifiquei o jogador) Placar: "Feyenoord tenta ex-Flamengo e acirra disputa com o Vasco"
 
-Fontes fora da lista de confiáveis (ignoradas): gazetaweb.com (3), boca.com.br (2), jornalopiniao.net (2), gp1.com.br (2), opopular.com.br (2), onefootball.com (2), gremionews.com.br (1), acordacidade.com.br (1), fogaonet.com (1), rtiesporte.com.br (1), futebolinterior.com.br (1), varelanet.com.br (1), supervasco.com (1), ecbahia.com (1), diarioceleste.com.br (1), ogol.com.br (1), jornalmetropolitan.com.br (1), glomes.com.br (1), independente.com.br (1), surgiu.com.br (1), brasileirao.com.br (1), roacontece.com.br (1), grupochiru.com (1), juventude.com.br (1), aloalobahia.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (1), diarioceleste.com.br (1), noataque.com.br (1), abcmais.com (1), gp1.com.br (1), ecbahia.com (1), somosfanaticos.fans (1), portalhortolandia.com.br (1), jornaldacidadeonline.com.br (1), fogaonet.com (1), ojogo.pt (1), defato.com (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 5 aguardando.

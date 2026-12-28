@@ -1,5 +1,5 @@
 {
- "now": 1798484218394,
+ "now": 1798484717781,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5540,13 +5540,6 @@
      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWRTNhZHh3VUpvZlpqZ0REbnpyeGhjdkhHbjF6S0xFMWxtR1VFREt4bXFya0JfNWtKaExwU1VsTUVtaGNtWU1qcWhxUnp6cmM1cW1FZjh6ckNCWmNob0hHa0xhM1poYmRrQzRfQw?oc=5"
     },
     {
-     "h": "ge.globo.com",
-     "d": 1798389287000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Adson, do Vasco.",
-     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sao-paulo-avanca-pela-contratacao-de-adson-do-vasco.ghtml"
-    },
-    {
      "h": "netvasco.com.br",
      "d": 1798387860000,
      "st": 2,
@@ -5587,6 +5580,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
      "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/28/adson-e-liberado-de-reapresentacao-do-vasco-e-fica-perto-de-reforcar-o-sao-paulo.ghtml"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798484489000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
+     "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-adson-vasco/"
     }
    ]
   },
