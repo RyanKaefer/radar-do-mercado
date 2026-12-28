@@ -1,30 +1,14 @@
-Rodada de 28/12/2026, 02:05:27
+Rodada de 28/12/2026, 03:05:15
 
-· feed fora do ar (google cap): HTTP 503
-· feed fora do ar (google bah): HTTP 503
-· feed fora do ar (google cam): HTTP 503
-· feed fora do ar (google rbb): HTTP 503
-· feed fora do ar (google cor): HTTP 503
-· feed fora do ar (google cfc): HTTP 503
-· feed fora do ar (google cru): HTTP 503
-· feed fora do ar (google fla): HTTP 503
-· feed fora do ar (google flu): HTTP 503
-· feed fora do ar (google for): HTTP 503
-· feed fora do ar (google gre): HTTP 503
-· feed fora do ar (google juv): HTTP 503
-· feed fora do ar (google mir): HTTP 503
-· feed fora do ar (google nov): HTTP 503
-· feed fora do ar (google pal): HTTP 503
-· feed fora do ar (google san): HTTP 503
-· feed fora do ar (google sao): HTTP 503
-· feed fora do ar (google vas): HTTP 503
-· feed fora do ar (google vno): HTTP 503
-· feed fora do ar (google vit): HTTP 503
-Coleta: 41 de 61 feeds responderam, 1112 itens.
+Coleta: 61 de 61 feeds responderam, 2231 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 1 manchetes de mercado em fonte confiável. Fora: 780 antigas, 330 já vistas, 1 de fonte não confiável, 0 sem relação com negociação.
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 783 antigas, 1424 já vistas, 10 de fonte não confiável, 5 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+… AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
+… AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (1)
+Fontes fora da lista de confiáveis (ignoradas): ecosdanoticia.net (2), tribunadejundiai.com.br (1), rtiesporte.com.br (1), m.dongqiudi.com (1), jornalopiniao.net (1), agoralitoral.com.br (1), conexao424.com.br (1), boca.com.br (1), bh24horas.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
