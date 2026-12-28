@@ -62,12 +62,16 @@ jobs:
         if: steps.vez.outputs.rodar == 'sim'
         # Refaz a simulação com o mercado novo. Se der erro, a rodada do Radar segue e a projeção fica como estava.
         run: node projecao/gerar.mjs || (echo "::warning::A projeção não foi atualizada nesta rodada" && git checkout -- projecao/dados.js)
+      - name: Atualizar os times do Leilão do Brasileirão
+        if: steps.vez.outputs.rodar == 'sim'
+        # Quem foi anunciado muda de time no jogo, e reforço de fora entra. Se der erro, o jogo fica como estava.
+        run: node prototipo-leilao/gerar.mjs times || (echo "::warning::O elenco do Leilão não foi atualizado nesta rodada" && git checkout -- prototipo-leilao && git clean -fdq prototipo-leilao)
       - name: Gravar o resultado no repositório
         if: steps.vez.outputs.rodar == 'sim'
         run: |
           git config user.name "radar-automatico"
           git config user.email "radar-automatico@users.noreply.github.com"
-          git add dados fotos projecao/dados.js ferramentas/radar/estado.json ferramentas/radar/relatorio.txt
+          git add dados fotos prototipo-leilao projecao/dados.js ferramentas/radar/estado.json ferramentas/radar/relatorio.txt
           git diff --cached --quiet || git commit -m "Radar: rodada automática"
           # se alguém publicou no site durante a rodada, junta antes de enviar
           git push || (git pull --rebase && git push)

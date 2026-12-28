@@ -14,6 +14,7 @@
 //   MERCADOPAGO_SEGREDO   assinatura secreta dos avisos (Mercado Pago → Suas integrações → Webhooks, evento Order)
 //   SOCIO_ABERTO          1 = venda aberta para todos (precisa das duas de cima). Sem ela, só a conta do dono compra, para testar
 //   SO_CLOUDFLARE         1 = só atende o que vem pelo Cloudflare (api.radardobrasileirao.com.br). Se der problema, apague a variável
+//   ELENCO_URL            endereço do elenco do Leilão, só para testar no computador (no ar, é o do site)
 //   PORT                  o Railway define sozinho; no computador é 8787
 
 import http from 'node:http';
@@ -24,6 +25,7 @@ import {criarApp} from './app.mjs';
 import {criarRadar} from './radar.mjs';
 import {doGithub} from './figurinhas.mjs';
 import {criarMercadoPago} from './mercadopago.mjs';
+import {criarElenco} from './elenco.mjs';
 
 const env = process.env;
 const producao = !!(env.RAILWAY_ENVIRONMENT || env.NODE_ENV === 'production');
@@ -78,7 +80,8 @@ const radar = criarRadar({chave: producao ? (env.GITHUB_RADAR_TOKEN || '').trim(
 // Sócio do Radar. Só abre para todos com a chave e a assinatura dos avisos.
 const [mpToken, mpSegredo] = ['MERCADOPAGO_TOKEN', 'MERCADOPAGO_SEGREDO'].map(k => (env[k] || '').trim());
 const socio = {mp: mpToken && mpSegredo ? criarMercadoPago({token: mpToken, segredo: mpSegredo}) : undefined, vendedor: 'Radar do Brasileirão, contato@radardobrasileirao.com.br', aberto: env.SOCIO_ABERTO === '1' && !!(mpToken && mpSegredo)};
-const lidar = criarApp({radar, socio, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, verificarCopia, donoEmail: (env.DONO_EMAIL || '').trim(), buscarRascunho: producao ? doGithub() : undefined, soCloudflare: env.SO_CLOUDFLARE === '1'});
+const elenco = criarElenco({url: env.ELENCO_URL || (producao ? 'https://radardobrasileirao.com.br/leilao/dados.js' : '')});
+const lidar = criarApp({salas: {elenco}, radar, socio, db, segredo, googleClientId, verificarGoogle, siteUrl, origens, producao, enviarEmail, verificarCopia, donoEmail: (env.DONO_EMAIL || '').trim(), buscarRascunho: producao ? doGithub() : undefined, soCloudflare: env.SO_CLOUDFLARE === '1'});
 
 const servidor = http.createServer(lidar);
 // Quem abre conexão e manda o pedido a conta-gotas não segura o servidor por minutos.
@@ -89,6 +92,7 @@ servidor.listen(porta, () => {
   console.log(`Sites liberados: ${origens.join(', ')}${producao ? '' : ' e localhost'}`);
   console.log(`Radar de hora em hora: ${radar.iniciar() ? 'ligado' : 'desligado'}`);
   if (producao) lidar.figurinhas.iniciar();
+  elenco.iniciar();
   console.log(`Figurinhas: ${env.DONO_EMAIL ? 'aprovação ligada' : 'sem dono (falta DONO_EMAIL)'}`);
   console.log(`Sócio: ${socio.aberto ? 'venda aberta' : socio.mp ? 'só o dono compra (teste)' : 'desligado'}`);
   console.log(`Google: ${googleClientId ? 'ligado' : 'desligado'} · E-mail: ${enviarEmail ? 'ligado' : 'desligado'}`);

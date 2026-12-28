@@ -2,14 +2,13 @@
 import {criar, agir, andar, visao, premios, entrosamento, forca, tabela, escala, largura, previsao, TATICAS, FUNCAO, TEMPO, SETOR, REGRAS, MISSOES, HABS} from './motor.js';
 import {TURMA, ZOAS, criarBots, pensar} from './bots.js';
 import {TEM, abreSala, entraSala, procuraSala, conecta, espelho, acerta, ligaDe} from './online.js';
-import {JOGADORES, CLUBES} from './dados.js';
+import {JOGADORES, CLUBES, JOG, versao} from './elenco.js';
 import {toca, acorda, alternaSom, somLigado, preparaChute, bateBola} from './som.js';
 
 const $ = s => document.querySelector(s), app = $('#app'), cena = $('#cena'), dlg = $('#dlg');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
 const guarda = (k, v) => { try { localStorage.setItem('chapeu-' + k, JSON.stringify(v)); } catch {} };
 const pega = (k, p) => { try { return JSON.parse(localStorage.getItem('chapeu-' + k)) ?? p; } catch { return p; } };
-const JOG = Object.fromEntries(JOGADORES.map(j => [j.i, j]));
 const NOITES = 5, PONTOS = [5, 3, 2, 1];
 
 let ON = null; // sala com amigos: S vira o espelho do que o servidor manda
@@ -25,8 +24,8 @@ const chap = (c = '') => `<svg class="chp ${c}" viewBox="0 0 64 44" aria-hidden=
 const escudo = (c, z = 28, hd = z > 60) => `<img class="esc" src="${imgUrl((hd ? 'g' : 'e') + CLUBES[c].x + '.png')}" width="${z}" height="${z}" alt="${CLUBES[c]?.n || ''}">`;
 // Rosto grande usa o retrato do próprio jogador; a tira do clube fica por baixo e aparece enquanto ele carrega
 const foto = (j, cl = '') => {
-  const C = CLUBES[j.c], g = cl === 'g', url = f => `url(${imgUrl(f)})`, p2 = n => String(n).padStart(2, '0');
-  const st = `background-image:${g ? url(`p${C.x}-${p2(j.f[0])}.jpg`) + ',' : ''}${url('r' + C.x + '.jpg')};background-size:${g ? '100% 100%,' : ''}${C.nf * 100}% 100%;background-position:${g ? '0 0,' : ''}${C.nf > 1 ? j.f[0] / (C.nf - 1) * 100 : 0}% 0`;
+  const C = CLUBES[j.c], g = cl === 'g', url = f => `url(${imgUrl(f)})`;
+  const st = `background-image:${g ? url(`p${j.i}.jpg`) + ',' : ''}${url(C.r + '.jpg')};background-size:${g ? '100% 100%,' : ''}${C.nf * 100}% 100%;background-position:${g ? '0 0,' : ''}${C.nf > 1 ? j.f[0] / (C.nf - 1) * 100 : 0}% 0`;
   return `<span class="foto ${cl}" role="img" aria-label="${esc(j.n)}" style="--cl:${C.cor};${st}"></span>`;
 };
 // Imagem que falha (rede ruim) é pedida de novo, até 4 vezes; as tiras de rosto são carregadas antes do leilão
@@ -103,7 +102,7 @@ function comecar() {
   const sem = +new URLSearchParams(location.search).get('sem') || Math.floor(Math.random() * 1e9);
   S = criar({sem, jogadores: JOGADORES, tecnicos: liga.tec.map((t, i) => ({nome: t.nome, esc: t.esc, tatica: i ? null : conf.tat, bot: i ? TURMA.find(b => b.nome === t.nome) : null}))});
   B = criarBots(); rel = 0; ult = performance.now(); evVisto = 0; salvo = false; valorDe = null; vel = 1; fimEm = 0; olha = null;
-  S.clubes.forEach(c => adianta(`r${CLUBES[c].x}.jpg`));
+  S.clubes.forEach(c => adianta(CLUBES[c].r + '.jpg'));
   if (location.hash === '#teste') Object.assign(window, {CH: {get campo() { return campo; }, S, B, agir, vel: v => (vel = v)}});
   $('#bsair').hidden = false; if (!M3) { sem3d = false; carrega3d(); }
   desenha();
@@ -364,7 +363,7 @@ async function imagem() {
   const e = await carrega(imgUrl(`g${CLUBES[T.esc].x}.png`)); if (e) x.drawImage(e, 690, 100, 310, 310);
   F(900, 54); tx('LEILÃO DO BRASILEIRÃO', 70, 110, '#ff3b5c'); const lg = x.measureText('LEILÃO DO BRASILEIRÃO').width; F(700, 34); tx('jogo do Radar', 84 + lg, 110, '#a1a1a8');
   F(800, 44); tx(tituloFim().toUpperCase(), 70, 250, '#ffffffcc'); F(900, 150); tx(T.nome.toUpperCase(), 66, 390, '#fff', 610);
-  const rosto = async (j, X, Y, z) => { const i = await carrega(imgUrl(`r${CLUBES[j.c].x}.jpg`)); x.save(); x.beginPath(); x.arc(X + z / 2, Y + z / 2, z / 2, 0, 7); x.clip(); x.fillStyle = '#222'; x.fillRect(X, Y, z, z); if (i) x.drawImage(i, j.f[0] * i.height, 0, i.height, i.height, X, Y, z, z); x.restore(); };
+  const rosto = async (j, X, Y, z) => { const i = await carrega(imgUrl(CLUBES[j.c].r + '.jpg')); x.save(); x.beginPath(); x.arc(X + z / 2, Y + z / 2, z / 2, 0, 7); x.clip(); x.fillStyle = '#222'; x.fillRect(X, Y, z, z); if (i) x.drawImage(i, j.f[0] * i.height, 0, i.height, i.height, X, Y, z, z); x.restore(); };
   const tm = T.time.slice(0, 11), z = tm.length > 5 ? 84 : 118; for (let i = 0; i < tm.length; i++) await rosto(tm[i].j, 70 + i * (tm.length > 5 ? 87 : 134), 440, z);
   let y = 630; for (const [t, j, d] of cartoes(P)) { x.fillStyle = '#17171a'; x.beginPath(); x.roundRect(70, y, 940, 144, 22); x.fill(); await rosto(j, 92, y + 20, 104); F(800, 30); tx(t.toUpperCase(), 222, y + 46, '#ff5c7a'); F(900, 48); tx(j.n, 222, y + 90, '#fff', 760); F(600, 31); tx(d.replaceAll('Você', S.t[0].nome).replace('de você', 'de ' + S.t[0].nome), 222, y + 126, '#a1a1a8', 760); y += 160; }
   F(700, 32); tx('radardobrasileirao.com.br', 70, 1306, '#a1a1a8');
@@ -531,7 +530,7 @@ const lista = l => l.length > 1 ? l.slice(0, -1).join(', ') + ' e ' + l.at(-1) :
 const convite = () => { const c = new URLSearchParams(location.search).get('sala'); return TEM && /^[a-z0-9]{5}$/i.test(c || '') ? c.toUpperCase() : null; };
 const linkSala = c => `${location.origin}${location.pathname}?sala=${c}`;
 const endereco = c => { const u = new URL(location.href); c ? u.searchParams.set('sala', c) : u.searchParams.delete('sala'); history.replaceState(null, '', u); };
-const perfilS = () => ({nome: conf.nome, esc: conf.esc, tat: conf.tat});
+const perfilS = () => ({nome: conf.nome, esc: conf.esc, tat: conf.tat, v: versao()});
 async function vaiSala(modo, b) {
   const er = $('#erro'); if (er) er.textContent = ''; if (b) { b.disabled = true; b.dataset.t = b.textContent; b.textContent = 'Um instante...'; }
   try {
@@ -544,7 +543,7 @@ function ligaSala(cod) {
   let gente = 0;
   ON = conecta(cod, perfilS, {
     mudou(nova) {
-      if (nova) { evVisto = ON.evVisto; valorDe = null; fimEm = 0; cena.innerHTML = ''; ON.c.jogo?.clubes.forEach(c => adianta(`r${CLUBES[c].x}.jpg`)); }
+      if (nova) { evVisto = ON.evVisto; valorDe = null; fimEm = 0; cena.innerHTML = ''; ON.c.jogo?.clubes.forEach(c => adianta(CLUBES[c].r + '.jpg')); }
       if (ON.c.gente.length > gente && gente) toca('envelope'); gente = ON.c.gente.length; liga = ligaDe(ON);
       const tinha = S; S = espelho(ON); if (S) { B = {falas: S.falas}; if (!tinha) { evVisto = Math.max(evVisto, ON.evVisto); if (location.hash === '#teste') window.CH = {get S() { return S; }, get campo() { return campo; }, get ON() { return ON; }}; } } else { fimEm = 0; if (tinha && dlg.open) dlg.close(); }
       if (S) eventos(); desenha(); conta();

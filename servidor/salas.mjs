@@ -10,7 +10,8 @@
 import {randomInt} from 'node:crypto';
 import {criar, agir, andar, tabela, premios, FECHADAS, TATICAS} from './chapeu/motor.js';
 import {TURMA, ZOAS, criarBots, pensar} from './chapeu/bots.js';
-import {JOGADORES, CLUBES} from './chapeu/dados.js';
+import {CLUBES} from './chapeu/dados.js';
+import {criarElenco} from './elenco.mjs';
 import {ofensivo} from './nomes.mjs';
 
 export const NOITES = 5, PONTOS = [5, 3, 2, 1];
@@ -65,7 +66,7 @@ export function segredo(S, id) {
   return {...(S.jan && {sai: {...T.sai}, props: S.jan.props.filter(p => p.de === id || p.para === id).map(p => ({...p}))}), missao: T.missao, opcoes: T.missao ? null : T.opcoes, envio: S.lote?.envios[id]?.v ?? null, canto: P && P.bate === id ? P.canto : null, pulo: P && P.pega === id ? P.pulo : null};
 }
 
-export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), max = 300, ligado = true}) {
+export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), max = 300, ligado = true, elenco = criarElenco()}) {
   const salas = new Map();
   const HORA = 3_600_000, sorte = l => l[randomInt(l.length)], mistura = l => l.map(x => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
   const chaveOk = k => typeof k === 'string' && /^[0-9a-f]{32}$/.test(k);
@@ -82,6 +83,7 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
   const escLivre = (sala, quer, eu) => { const tem = new Set(sala.gente.filter(p => p !== eu).map(p => p.esc)), l = Object.keys(CLUBES).filter(c => !tem.has(c)); return Object.hasOwn(CLUBES, quer) && !tem.has(quer) ? quer : sorte(l); };
   const perfil = (sala, p, c) => { if ('nome' in c) p.nome = nomeDe(sala, c.nome, p); if ('esc' in c || !p.esc) p.esc = escLivre(sala, c.esc, p); if ('tat' in c || !p.tat) p.tat = Object.hasOwn(TATICAS, c.tat) ? c.tat : p.tat || '4-3-3'; };
   function novaPessoa(sala, corpo) {
+    if (!Number.isInteger(corpo.v)) throw new Erro(400, 'O jogo foi atualizado. Recarregue a página para jogar com amigos.'); // página aberta desde antes dos elencos que se atualizam sozinhos
     const p = {id: sala.prox, k: corpo.k, nome: '', esc: '', tat: '', con: new Set(), visto: relogio(), zoou: 0, saiu: false};
     perfil(sala, p, {nome: corpo.nome, esc: corpo.esc, tat: corpo.tat}); sala.prox++; sala.gente.push(p); ajustaMesa(sala); return p;
   }
@@ -118,9 +120,9 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
     // os bots que já estão na liga voltam na noite seguinte
     const deCasa = sala.liga.tec.filter(t => t.bot).map(t => t.id), turma = mistura(TURMA).sort((a, b) => deCasa.includes(b.nome) - deCasa.includes(a.nome)).slice(0, n - joga.length);
     const tecnicos = [...joga.map(p => ({nome: p.nome, esc: p.esc, tatica: p.tat, bot: null})), ...turma.map(b => { const esc = usados.has(b.esc) ? sorte(Object.keys(CLUBES).filter(c => !usados.has(c) && !turma.some(x => x.esc === c))) : b.esc; usados.add(esc); return {nome: b.nome, esc, bot: b}; })];
-    const S = criar({sem: randomInt(2 ** 31), jogadores: JOGADORES, tecnicos});
+    const E = elenco.agora(), S = criar({sem: randomInt(2 ** 31), jogadores: E.JOGADORES, tecnicos});
     S.t.forEach((t, i) => { t.cor = i < joga.length ? CORES[i % CORES.length] : t.bot.cor; });
-    Object.assign(sala, {S, B: criarBots(), t0: relogio(), noite: sala.noite + 1, lugar: joga.map(p => p.id), prontos: new Set(), chaveFase: '', prazo: null, contou: false, evVisto: 0});
+    Object.assign(sala, {v: E.V, S, B: criarBots(), t0: relogio(), noite: sala.noite + 1, lugar: joga.map(p => p.id), prontos: new Set(), chaveFase: '', prazo: null, contou: false, evVisto: 0});
   }
   function fecha(sala) { // a noite acabou: pontos da liga
     sala.contou = true; const {S, liga} = sala, C = S.camp, P = premios(S);
@@ -158,7 +160,7 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
     cod: sala.cod, mesa: sala.mesa, quer: sala.quer, dono: sala.dono, noite: sala.noite, noites: NOITES, prazo: sala.prazo ?? null, prontos: sala.S ? [...sala.prontos] : [], lugar: sala.S ? Array.from(sala.lugar, x => x ?? null) : [],
     gente: sala.gente.filter(p => !p.saiu || sala.S).map(p => ({id: p.id, nome: p.nome, esc: p.esc, tat: p.tat, on: naSala(p)})),
     geral: !!sala.geral, comeca: sala.geral && !sala.S ? Math.round(sala.comecaEm - sala.nasc) : null, liga: sala.geral ? null : sala.liga && {noite: sala.liga.noite, hist: sala.liga.hist.map(h => ({...h})), tec: sala.liga.tec.map(t => ({...t}))},
-    jogo: sala.S ? retrato(sala.S, sala.B) : null
+    v: sala.S ? sala.v : 0, jogo: sala.S ? retrato(sala.S, sala.B) : null
   });
   const seu = (sala, p) => { const l = sala.S ? sala.lugar.indexOf(p.id) : -1; return {eu: p.id, lugar: l < 0 ? null : l, ...(l >= 0 && segredo(sala.S, l))}; };
   const agoraDe = sala => Math.round(relogio() - (sala.S ? sala.t0 : sala.nasc));
@@ -248,5 +250,5 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
     }
     throw new Erro(404, 'Endereço não encontrado.');
   }
-  return {rotas: {'POST /sala': rota}, salas, vez, parar: () => clearInterval(timer), resumo: () => ({salas: salas.size, gente: [...salas.values()].reduce((s, x) => s + x.gente.filter(naSala).length, 0)})};
+  return {rotas: {'POST /sala': rota}, salas, vez, parar: () => clearInterval(timer), resumo: () => ({salas: salas.size, elenco: elenco.agora().V, gente: [...salas.values()].reduce((s, x) => s + x.gente.filter(naSala).length, 0)})};
 }

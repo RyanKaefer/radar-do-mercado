@@ -1,11 +1,11 @@
 // Leilão do Brasileirão com amigos: conversa com a sala no servidor (servidor/salas.mjs) e refaz aqui o estado do jogo,
 // com você sempre no lugar 0. A tela lê esse espelho do mesmo jeito que lê o jogo contra bots.
 import {precoQueda} from './motor.js';
-import {JOGADORES} from './dados.js';
+import {JOG, versao, renova} from './elenco.js';
 
 const CASA = /^(localhost|127\.0\.0\.1)$/.test(location.hostname), API = CASA ? `http://${location.hostname}:8787` : 'https://api.radardobrasileirao.com.br';
 export const TEM = !/\.workers\.dev$/.test(location.hostname); // o endereço de teste não fala com o servidor
-const JOG = Object.fromEntries(JOGADORES.map(j => [j.i, j])), dorme = ms => new Promise(r => setTimeout(r, ms));
+const dorme = ms => new Promise(r => setTimeout(r, ms));
 
 // segredo deste navegador: é ele que devolve a pessoa ao mesmo lugar da mesa
 let chave = null; try { chave = localStorage.getItem('chapeu-k'); } catch {}
@@ -34,13 +34,14 @@ export function conecta(cod, perfil, ouve) {
     manda: a => pede(`/${cod}/acao`, {a}).then(r => r.ok, e => { if (e.status === 429 || e.rede) ouve.aviso?.(e.rede ? 'Sem conexão. O toque não chegou.' : e.message); return false; }),
     sair() { vivo = false; clearInterval(vigia); removeEventListener('visibilitychange', volta, true); removeEventListener('offline', semNet); corte?.abort(); }
   };
-  const recebe = l => {
+  const recebe = async l => {
     const m = JSON.parse(l), antes = on.c?.noite; ultimo = performance.now();
     if (m.c) on.c = m.c; else if (!on.c) return; if (m.d) aplica(on.c, m.d);
     const nova = on.c.noite !== antes; if (nova || m.c) { on.ev = []; on.evVisto = m.c ? m.nev : 0; desvios = []; }
     desvios.push(m.a - ultimo); if (desvios.length > 40) desvios.shift();
     if (m.e) { on.ev.push(...m.e); if (on.ev.length > 200) on.ev.splice(0, 100); }
-    if (m.p) on.p = m.p; if (m.c || m.d || m.e || m.p) ouve.mudou(nova);
+    if (m.p) on.p = m.p; if (on.c.v > versao()) { await renova(on.c.v); if (!vivo) return; } // entrou gente nova no elenco depois que esta página abriu
+    if (m.c || m.d || m.e || m.p) ouve.mudou(nova);
   };
   async function laco() {
     while (vivo) {
@@ -49,7 +50,7 @@ export function conecta(cod, perfil, ouve) {
         const r = await pede(`/${cod}/fluxo`, {}, {signal: corte.signal, cru: true}), le = r.body.getReader(), dec = new TextDecoder(); let resto = '';
         for (;;) {
           const {value, done} = await le.read(); if (done) break;
-          resto += dec.decode(value, {stream: true}); const l = resto.split('\n'); resto = l.pop(); for (const x of l) if (x && vivo) recebe(x);
+          resto += dec.decode(value, {stream: true}); const l = resto.split('\n'); resto = l.pop(); for (const x of l) if (x && vivo) await recebe(x);
           if (tent) { tent = 0; ouve.rede(true); }
         }
       } catch (e) {

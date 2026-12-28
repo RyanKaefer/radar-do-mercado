@@ -4,15 +4,16 @@ import assert from 'node:assert/strict';
 import {existsSync, readFileSync} from 'node:fs';
 import {criarSalas, muda} from './salas.mjs';
 import {criarLimites} from './app.mjs';
-import {ARQS, origem, copia} from './copiar-chapeu.mjs';
+import {REGRAS, origem, copia} from './copiar-chapeu.mjs';
 import {podeFeira} from './chapeu/motor.js';
+import {criarElenco, lerElenco} from './elenco.mjs';
 
 class Erro extends Error { constructor(s, m, e) { super(m); this.status = s; this.extra = e; } }
 export const aplica = (a, m) => { for (const k of m.x || []) delete a[k]; Object.assign(a, structuredClone(m.s || {})); for (const k in m.d || {}) aplica(a[k], m.d[k]); return a; };
 const chave = n => String(n).padStart(32, 'a');
 function mesa(o = {}) {
   let t = 0; const s = criarSalas({Erro, lim: criarLimites(), ipDe: () => 'x', relogio: () => t, ligado: false, ...o}), rota = s.rotas['POST /sala'];
-  const manda = (k, partes, corpo = {}) => rota({req: {}, partes: ['sala', ...partes], corpo: {k: chave(k), ...corpo}});
+  const manda = (k, partes, corpo = {}) => rota({req: {}, partes: ['sala', ...partes], corpo: {k: chave(k), v: 1, ...corpo}});
   async function liga(k, cod) { // uma pessoa de mentira, que monta o estado só com o que chega
     const p = {linhas: 0, bytes: 0, c: null, p: null, ev: [], ouve: {}}, res = {writeHead() {}, write(l) { p.linhas++; p.bytes += l.length; const m = JSON.parse(l); p.a = m.a; if (m.c) p.c = m.c; if (m.d) aplica(p.c, m.d); if (m.e) p.ev.push(...m.e); if (m.p) p.p = m.p; }, end() { p.ouve.close?.(); }, on(e, f) { p.ouve[e] = f; }, writableLength: 0};
     p.cai = () => p.ouve.close(); (await manda(k, [cod, 'fluxo']))(res, null, {}); return p;
@@ -21,7 +22,7 @@ function mesa(o = {}) {
 }
 
 test('sala: as regras copiadas são as mesmas do jogo', {skip: !existsSync(origem('motor.js'))}, () => {
-  for (const f of ARQS) assert.equal(readFileSync(copia(f), 'utf8'), readFileSync(origem(f), 'utf8').replace(/\r\n/g, '\n'), f + ' mudou: rode node servidor/copiar-chapeu.mjs');
+  for (const f of REGRAS) assert.equal(readFileSync(copia(f), 'utf8'), readFileSync(origem(f), 'utf8').replace(/\r\n/g, '\n'), f + ' mudou: rode node servidor/copiar-chapeu.mjs');
 });
 
 test('sala: a mudança mandada refaz o retrato inteiro', () => {
@@ -129,4 +130,19 @@ test('busca: a mesa sai do tamanho pedido, e o maior pedido vale', async () => {
   const m = mesa(), a = await busca(m, 1, {n: 4}), A = await m.liga(1, a.cod), b = await busca(m, 2, {n: 8}); assert.equal(b.cod, a.cod); m.passa(100); assert.equal(A.c.mesa, 8); assert.equal((await busca(m, 3, {n: 4})).cod, a.cod);
   for (let k = 4; k <= 8; k++) assert.equal((await busca(m, k, {n: 8})).cod, a.cod); assert.notEqual((await busca(m, 9, {n: 8})).cod, a.cod);
   const o = mesa(), c = await busca(o, 1, {n: 4}); await o.liga(1, c.cod); o.passa(30_500); assert.ok(o.s.salas.get(c.cod).S); assert.notEqual((await busca(o, 2, {n: 8})).cod, c.cod, 'quem pediu 8 não cai numa partida de 4 que já começou'); assert.equal((await busca(o, 3, {n: 99})).cod !== undefined, true);
+});
+
+const RES = readFileSync(copia('dados.js'), 'utf8'), {V: V0, JOGADORES: J0} = lerElenco(RES), publicado = (v, l) => `export const V=${v};\nexport const JOGADORES=${JSON.stringify(l)};\n`;
+test('sala: elenco publicado no site entra só na partida seguinte', async () => {
+  const novo = {...J0.find(j => j.s === 'A'), i: 9999, n: 'Reforço Novo', o: 90}; let site = publicado(V0 + 1, [...J0.filter(j => j.s !== 'A' || j.c !== novo.c), ...J0.filter(j => j.s === 'A' && j.c === novo.c).slice(1), novo]), ok = true;
+  const elenco = criarElenco({url: 'x', buscar: async () => ({ok, status: 500, text: async () => site}), diz() {}}), m = mesa({elenco});
+  const {cod} = await m.manda(1, [], {nome: 'Ana', n: 4}), p = await m.liga(1, cod); await m.acao(1, cod, {tipo: 'comecar'}); m.passa(500); assert.equal(p.c.v, V0);
+  const S = m.s.salas.get(cod).S; assert.equal(await elenco.olha(), true); m.passa(500); assert.equal(m.s.salas.get(cod).S, S); assert.equal(p.c.v, V0, 'partida em andamento não muda'); assert.equal(m.s.resumo().elenco, V0 + 1);
+  const b = await m.manda(2, [], {nome: 'Bia', n: 8}), q = await m.liga(2, b.cod); assert.equal(q.c.v, 0); await m.acao(2, b.cod, {tipo: 'comecar'}); m.passa(500); assert.equal(q.c.v, V0 + 1);
+  for (const ruim of ['', 'export const V=99;', publicado(99, J0.slice(0, 100)), publicado(99, [...J0, J0[0]]), publicado(99, [...J0, {...J0[0], i: 5000, c: '__proto__'}]), publicado(99, J0).replace('"n":"', '"n":<')]) { site = ruim; assert.equal(await elenco.olha(), false); assert.equal(elenco.agora().V, V0 + 1); }
+  site = publicado(V0, J0); await elenco.olha(); assert.equal(elenco.agora().V, V0 + 1, 'não volta para um elenco mais velho'); ok = false; assert.equal(await elenco.olha(), false);
+});
+
+test('sala: página velha, sem elenco que se atualiza, é avisada para recarregar', async () => {
+  const m = mesa(); await assert.rejects(m.manda(1, [], {v: undefined}), e => e.status === 400 && /Recarregue/.test(e.message)); assert.equal(m.s.salas.size, 0);
 });
