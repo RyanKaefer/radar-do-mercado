@@ -1,10 +1,8 @@
-Rodada de 27/12/2026, 21:05:18
+Rodada de 27/12/2026, 21:58:27
 
 Coleta: 61 de 61 feeds responderam, 2246 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 8 manchetes de mercado em fonte confiável. Fora: 772 antigas, 1431 já vistas, 21 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  André → Napoli [negociação] Placar: "Napoli busca mais brasileiros e avança por André Luiz"
-· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 773 antigas, 1445 já vistas, 14 de fonte não confiável, 2 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 … AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
@@ -12,9 +10,11 @@ Filtro: 8 manchetes de mercado em fonte confiável. Fora: 772 antigas, 1431 já 
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Lance!: "Internacional encaminha contratação de zagueiro ex-Palmeiras para 2027"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Jair Ventura pede, e Internacional contrata joia do Vasco"
+   (sem clube de origem) Futebol Baiano: "Ex-centroavante do Vitória é anunciado como reforço de clube uruguaio"
+   (renovação com o próprio clube citado) Jogada10: "Santos aceita pagar salário integral de Gabigol para renovar empréstimo"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), imirante.com (2), empregosnabahia.com.br (2), dm.com.br (2), mancheteesportiva.com.br (1), msn.com (1), brasileirao.com.br (1), oimagem.com.br (1), t.co (1), bra1.com.br (1), torcidaflamengo.com.br (1), osaogoncalo.com.br (1), nn1.com.br (1), portalsaibamais.com.br (1), supervasco.com (1), riopress.com.br (1), agoralitoral.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), supervasco.com (2), msn.com (1), esportenewsmundo.com.br (1), abcdoabc.com.br (1), abcdjornal.com.br (1), futebolnews.com.br (1), cartacapital.com.br (1), tufutbolero.com (1), contilnetnoticias.com.br (1), somoscolorados.com (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 6 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 6 aguardando.
