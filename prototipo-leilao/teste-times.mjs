@@ -2,7 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {aplica, achaJogador, escolhe, linhas} from './times.mjs';
+import {aplica, achaJogador} from './times.mjs';
+import {escolhe, linhas, daLista} from './ficha.mjs';
 import {lerDados, texto, confere, foto, IMG} from './arquivo.mjs';
 
 const SA = ['gre', 'bah', 'mir', 'nov', 'fla'], j = (i, n, c, s = 'D', a = 25) => ({i, n, c, s, a}), neg = (k, p, fr, to, st = 3, pos = 'Zagueiro', m = 100) => ({k, p, fr, to, st, pos, src: [{st, m}]});
@@ -34,6 +35,10 @@ test('busca no Transfermarkt acha a pessoa certa ou ninguém', () => {
   assert.deepEqual(L.map(x => [x.id, x.a, x.valor]), [['1', 29, false], ['2', 25, true], ['3', 31, true], ['4', 44, false]]);
   assert.equal(escolhe(L, {p: 'Thiaguinho', pos: 'Atacante'}, ['CRB', 'Juventude']).id, '2'); assert.equal(escolhe(L, {p: 'Raphael Veiga', pos: 'Meia'}, ['Flamengo']).id, '3', 'nome completo, único');
   assert.equal(escolhe(L, {p: 'Thiaguinho', pos: 'Atacante'}, ['Santos']), null, 'nome curto sem o clube não serve'); assert.equal(escolhe(L, {p: 'Kaká', pos: 'Atacante'}, ['Vila Nova']), null, 'aposentado');
+});
+test('busca na ESPN só aceita nome idêntico no clube certo', () => {
+  const L = [['Edenilson', '1', 'Botafogo'], ['Edenilson', '2', 'Vitória'], ['Edenilson Mezquita', '3', 'Botafogo']].map(([displayName, id, t]) => ({displayName, id, teamRelationships: [{displayName: t}]}));
+  assert.equal(daLista(L, {p: 'Edenílson'}, ['Botafogo', 'Juventude']), '1'); assert.equal(daLista(L, {p: 'Edenilson'}, ['Santos']), null); assert.equal(daLista([], {p: 'X'}, ['Y']), null);
 });
 test('elenco no ar está inteiro', () => {
   const tx = fs.readFileSync(new URL('./dados.js', import.meta.url), 'utf8'), D = lerDados(tx); confere(D); assert.equal(texto(D), tx, 'o arquivo é o que o programa grava');

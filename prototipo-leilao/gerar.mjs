@@ -102,6 +102,8 @@ if (process.argv[2] === 'notas') {
   for (const j of todos) if (!fonte[j.i].de) j.o = e({s: j.s, q: fonte[j.i].q});
   D.V++; confere(D); gravarDados(D); console.log(todos.length, 'notas refeitas');
 } else if (process.argv[2] === 'times') {
+  // sem valor de mercado: um pouco abaixo do meio da tabela do setor
+  const meio = s => { const l = base.filter(p => p.s === s).map(p => p.q).sort((a, b) => a - b); return l[Math.floor(l.length * .35)]; };
   const e = escala(base), nomes = Object.fromEntries(C.map(c => [c.id, c.n]));
-  await times({R, serieA: SERIE_A, nomeClube: c => nomes[c] || (c?.length > 3 ? c : ''), dicas: JOG, fora: w.RADAR_AUTO?.fora || {}, mede: x => { const q = regua(x); return {q: +q.toFixed(3), o: e({s: x.s, q})}; }});
+  await times({R, serieA: SERIE_A, nomeClube: c => nomes[c] || (c?.length > 3 ? c : ''), dicas: JOG, fora: w.RADAR_AUTO?.fora || {}, mede: x => { const q = x.v ? regua(x) : meio(x.s); return {q: +q.toFixed(3), o: e({s: x.s, q})}; }});
 } else console.log('Use: gerar.mjs times | gerar.mjs notas');

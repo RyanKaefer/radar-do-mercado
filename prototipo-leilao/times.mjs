@@ -5,17 +5,9 @@
 // Se o Radar desmentir o negócio, o jogador volta para onde estava.
 import fs from 'node:fs';
 import path from 'node:path';
-import {mesmoClube} from '../ferramentas/radar/foto.mjs';
+import {norm, parecido, setores, briga, pega, ficha} from './ficha.mjs';
 import {rostos} from '../ferramentas/radar/rosto.mjs';
 import {AQUI, RAIZ, sharp, foto, lerDados, gravarDados, tiras, confere} from './arquivo.mjs';
-
-export const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
-const partes = s => norm(s).split(/[ -]+/).filter(Boolean);
-export const parecido = (a, b) => { const A = partes(a), B = partes(b); return A.every(x => B.includes(x)) || B.every(x => A.includes(x)); };
-/** Setores possíveis pela posição que o Radar escreve ("Jogador" não diz nada). */
-export const setores = p => /goleiro/i.test(p) ? 'G' : /zagueiro|lateral|defensor/i.test(p) ? 'D' : /meia-atacante/i.test(p) ? 'MA' : /volante|meia|meio/i.test(p) ? 'M' : /atacante|ponta|centro/i.test(p) ? 'A' : 'GDMA';
-// quem joga na beirada aparece ora como meia, ora como atacante, ora como lateral: só briga de verdade elimina
-const briga = (s, p) => { const t = setores(p); return !t.includes(s) && ((s === 'G') !== (t === 'G') || (s === 'A' && t === 'D') || (s === 'D' && t === 'A')); };
 
 /** O jogador do negócio dentro de uma lista do mesmo clube: nome igual primeiro; nome parecido ("Eduardo" e "Carlos Eduardo") só se for um só e do mesmo setor. */
 export function achaJogador(lista, nome, pos) {
@@ -50,48 +42,6 @@ export function aplica(D, F, R, serieA, fora = {}) {
     criar.push(r);
   }
   return {mudou, criar};
-}
-
-// ---------- quem chega de fora: idade, valor e jogos do Transfermarkt; sem ele, o que já está em projecao/valores-tm.txt
-const UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36', 'Accept-Language': 'pt-BR,pt;q=0.9'};
-const pega = async (u, como) => { const r = await fetch(u, {headers: UA, signal: AbortSignal.timeout(12_000)}); if (!r.ok) throw new Error(r.status + ' ' + new URL(u).host); return r[como](); };
-const API = 'https://tmapi-alpha.transfermarkt.technology/player/';
-const SIGLA = {GOL: 'G', ZAG: 'D', LE: 'D', LD: 'D', VOL: 'M', MC: 'M', MEI: 'M', ME: 'M', MD: 'M', PE: 'A', PD: 'A', SA: 'A', CA: 'A'};
-// pelo número, porque o nome da posição muda com o idioma da resposta
-export const POSICAO = {1: 'Goleiro', 2: 'Zagueiro', 3: 'Zagueiro', 4: 'Lateral-esquerdo', 5: 'Lateral-direito', 6: 'Volante', 7: 'Meio-campista', 8: 'Meio-campista', 9: 'Meio-campista', 10: 'Meia', 11: 'Ponta-Esquerda', 12: 'Ponta-Direita', 13: 'Centroavante', 14: 'Centroavante'};
-export function linhas(html) {
-  return [...html.replace(/\s+/g, ' ').matchAll(/<tr class="(?:odd|even)"> ?<td><table class="inline-table">(.*?)<\/table><\/td>(.*?)<\/tr>/g)].filter(m => /profil\/spieler/.test(m[1])).map(m => {
-    const z = [...m[2].matchAll(/<td class="zentriert">([^<]*)<\/td>/g)].map(x => x[1]);
-    return {id: m[1].match(/profil\/spieler\/(\d+)/)[1], n: m[1].match(/title="([^"]+)" href="[^"]*profil\/spieler/)?.[1] || '', clube: m[1].match(/<tr><td>(?:<a[^>]*>)?([^<]*)/)?.[1] || '', pos: z[0], a: +z[1] || null, valor: /\d/.test(m[2].match(/hauptlink">([^<]*)/)?.[1] || '')};
-  });
-}
-/** A pessoa certa na busca: o clube tem de bater. Sem isso, só nome completo idêntico, único em atividade, com valor de mercado e na mesma posição. */
-export function escolhe(L, r, clubes, dica) {
-  const vivos = L.filter(x => !/fim de carreira|^-+$/i.test(x.clube) && parecido(x.n, r.p) && !(SIGLA[x.pos] && briga(SIGLA[x.pos], r.pos)));
-  const doClube = vivos.filter(x => clubes.some(c => c && mesmoClube(c, x.clube)) || (dica?.a && x.a && Math.abs(x.a - dica.a) <= 1 && mesmoClube(dica.clube, x.clube)));
-  const um = l => l.length === 1 ? l[0] : l.filter(x => norm(x.n) === norm(r.p)).length === 1 ? l.find(x => norm(x.n) === norm(r.p)) : null;
-  if (doClube.length) return um(doClube);
-  const iguais = vivos.filter(x => norm(x.n) === norm(r.p)); return partes(r.p).length > 1 && iguais.length === 1 && iguais[0].valor ? iguais[0] : null;
-}
-const DO_RADAR = {Atacante: 'Centroavante', Defensor: 'Zagueiro', 'Meia-atacante': 'Meia'};
-export async function ficha(r, clubes, dica, pula) {
-  let falha = 'não achei no Transfermarkt', rede = false;
-  if (!pula) try {
-    const x = escolhe(linhas(await pega('https://www.transfermarkt.com.br/schnellsuche/ergebnis/schnellsuche?query=' + encodeURIComponent(r.p), 'text')), r, clubes, dica);
-    if (x) {
-      const d = (await pega(API + x.id, 'json')).data, ano = String(new Date().getUTCMonth() < 6 ? new Date().getUTCFullYear() - 1 : new Date().getUTCFullYear()); let min = 0, ga = 0;
-      // conta a última temporada cheia: até junho, a do ano passado
-      for (const g of (await pega(API + x.id + '/performance-game', 'json')).data.performance) if (g.gameInformation.date?.dateTimeUTC?.startsWith(ano)) { const s = g.statistics; min += s.playingTimeStatistics.playedMinutes || 0; ga += (s.goalStatistics.goalsScoredTotal || 0) + (s.goalStatistics.assists || 0); }
-      const pos = POSICAO[d.attributes?.position?.id], a = d.lifeDates?.age;
-      if (pos && a) return {pos, a, v: (d.marketValueDetails?.current?.value || 0) / 1e6 || .15, min, ga, e: d.nationalityDetails?.nationalities?.nationalityId === 26 ? 0 : 1, retrato: /default/.test(d.portraitUrl || 'default') ? null : d.portraitUrl};
-      falha = 'cadastro incompleto no Transfermarkt';
-    }
-  } catch (e) { falha = 'Transfermarkt não respondeu (' + e.message + ')'; rede = true; }
-  if (dica?.a && dica.pos) return {pos: dica.pos, a: dica.a, v: dica.v || .15, min: 1800, ga: null, e: 0, retrato: null, rede};
-  // o Transfermarkt respondeu e não tem o jogador (veio de liga pequena): vale a idade e a posição que o Radar leu nas matérias
-  const pos = DO_RADAR[r.pos] || (/^(Goleiro|Zagueiro|Lateral-esquerdo|Lateral-direito|Volante|Meio-campista|Meia|Centroavante)$/.test(r.pos) ? r.pos : null), a = r.age || dica?.a;
-  if (!rede && !pula && pos && a > 15) return {pos, a, v: dica?.v || .15, min: 1800, ga: null, e: 0, retrato: null};
-  return {falha, rede};
 }
 
 // ---------- rosto
@@ -129,24 +79,30 @@ export async function times({R, serieA, nomeClube, dicas, mede, fora}) {
   const D = lerDados(), arqF = path.join(AQUI, 'fontes.json'), F = JSON.parse(fs.readFileSync(arqF, 'utf8')), antes = JSON.stringify([D, F]);
   const {mudou, criar} = aplica(D, F, R, serieA, fora), espera = [];
   for (const f of F) if (f.neg) { const b = lerSe(path.join(AQUI, 'novas', f.neg.k + '.jpg')); if (b && !b.equals(lerSe(foto(f.i)) || Buffer.alloc(0)) && [...D.JOGADORES].some(j => j.i === f.i)) { fs.writeFileSync(foto(f.i), b); mudou.push('foto nova: ' + f.neg.k); } }
-  let mudo = 0; // site fora do ar: não insiste a rodada inteira, tenta de novo na próxima
+  const falou = [];
   for (const r of criar) {
-    if (mudo > 2 && !dicas[r.k]?.a) { espera.push(`${r.p} (${r.to}): Transfermarkt não respondeu`); continue; }
-    const x = await ficha(r, [r.fr, r.to].map(nomeClube), dicas[r.k], mudo > 2); if (x.rede) mudo++; if (x.falha) { espera.push(`${r.p} (${r.to}): ${x.falha}`); continue; }
+    const x = await ficha(r, [r.fr, r.to].map(nomeClube), dicas[r.k], m => falou.push(r.p + ', ' + m)); if (x.falha) { espera.push(`${r.p} (${r.to}): ${x.falha}`); continue; }
     // com a idade e a posição na mão, dá para reconhecer quem já estava no jogo com o nome escrito de outro jeito
     const s = setores(x.pos)[0], ja = D.JOGADORES.filter(j => (j.c === r.fr || j.c === r.to) && parecido(j.n, r.p) && j.s === s && Math.abs(j.a - x.a) <= 1);
     if (ja.length) { if (ja.length === 1 && ja[0].c === r.fr) mudou.push(muda(D, F, ja[0], r, true)); continue; }
     const buf = await retrato(r.k, x.retrato); if (!buf) { espera.push(`${r.p} (${r.to}): sem foto de rosto`); continue; }
     const i = Math.max(...D.JOGADORES.map(j => j.i), ...D.SAIRAM.map(j => j.i)) + 1, {q, o} = mede({...x, s});
-    D.JOGADORES.push({i, n: r.p, c: r.to, s, p: x.pos, a: x.a, e: x.e, o, f: [0], k: await tons(buf)}); F.push({i, de: null, foto: r.k, q, neg: {k: r.k, fr: null, to: r.to}}); fs.writeFileSync(foto(i), buf);
-    mudou.push(`${r.p}: chega ao ${r.to}, nota ${o}`);
+    D.JOGADORES.push({i, n: r.p, c: r.to, s, p: x.pos, a: x.a, e: x.e, o, f: [0], k: await tons(buf)}); F.push({i, de: null, foto: r.k, q, ...(x.prov && {prov: 1}), neg: {k: r.k, fr: null, to: r.to}}); fs.writeFileSync(foto(i), buf);
+    mudou.push(`${r.p}: chega ao ${r.to}, nota ${o}${x.prov ? ' (provisória)' : ''}`);
+  }
+  // nota provisória: quatro vezes por dia, tenta de novo as fontes completas
+  if (new Date().getUTCHours() % 6 === 0 || process.env.PROVISORIAS) for (const f of F.filter(f => f.prov && f.neg).slice(0, 4)) {
+    const j = D.JOGADORES.find(j => j.i === f.i), r = R.find(r => r.k === f.neg.k); if (!j || !r) continue;
+    const x = await ficha(r, [r.fr, r.to].map(nomeClube), dicas[r.k], m => falou.push(r.p + ', ' + m)); if (x.falha || x.prov) continue;
+    const s = setores(x.pos)[0], {q, o} = mede({...x, s}); Object.assign(j, {s, p: x.pos, a: x.a, e: x.e, o}); f.q = q; delete f.prov; mudou.push(`${j.n}: nota ${o}, com os dados completos`);
   }
   for (const f of F) if (!fs.existsSync(foto(f.i)) && f.foto) { const buf = await retrato(f.foto); if (buf) { fs.writeFileSync(foto(f.i), buf); const j = D.JOGADORES.find(j => j.i === f.i); if (j) j.k ||= await tons(buf); } }
   await tiras(D);
   if (JSON.stringify([D, F]) !== antes) { D.V++; confere(D); gravarDados(D); fs.writeFileSync(arqF, JSON.stringify(F)); }
   console.log(mudou.length ? 'Elenco do Leilão mudou:\n  ' + mudou.join('\n  ') : 'Elenco do Leilão: nada novo.'); if (espera.length) console.log('Esperando dados:\n  ' + espera.join('\n  '));
-  if (process.env.GITHUB_ACTIONS) { // aparece no resumo da rodada: sem o Transfermarkt, reforço de fora fica esperando
-    const x = await ficha({p: 'Raphael Veiga', pos: 'Meia'}, ['Palmeiras', 'América'], null); console.log(x.a ? `::notice::Leilão: Transfermarkt respondeu (${x.min} minutos)` : '::warning::Leilão: ' + x.falha);
+  if (process.env.GITHUB_ACTIONS) { // resumo da rodada: mostra se as fontes estão respondendo, mesmo sem reforço novo
+    if (!falou.length) await ficha({p: 'Raphael Veiga', pos: 'Meia'}, ['Palmeiras', 'América'], null, m => falou.push('teste das fontes, ' + m));
+    for (const m of falou) console.log('::notice::Leilão: ' + m);
   }
   fs.writeFileSync(path.join(AQUI, 'espera.txt'), espera.sort().join('\n') + '\n');
   return {mudou, espera};
