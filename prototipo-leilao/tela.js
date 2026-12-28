@@ -501,7 +501,7 @@ function regras() {
   <dt>Habilidades</dt><dd>Na hora da compra, na sorte: ${Math.round(REGRAS.habil * 100)}% dos jogadores vêm com uma. Ela aparece depois do martelo e vai junto se alguém der o chapéu.<div class="habs">${Object.entries(HABS).map(([k, h]) => `<div>${seloH(k)}<span><b>${h.n}</b>${h.d}</span></div>`).join('')}</div></dd>
   <dt>Entrosamento</dt><dd>Cada colega do mesmo clube vale +${REGRAS.entrosa} na nota do jogador, até +${REGRAS.entrosaMax}.</dd>
   <dt>Lote surpresa</dt><dd><b>Às cegas:</b> cada um escreve quanto paga, sem ver o dos outros. <b>Preço caindo:</b> o primeiro que apertar leva.</dd>
-  <dt>Campeonato</dt><dd>Todos contra todos, e os dois primeiros fazem a final. No intervalo, os times trocam de lado. <b>Segurar</b> esfria o jogo, bom para quem está ganhando. <b>Para cima</b> abre o jogo para os dois lados, bom para quem precisa do gol.</dd></dl><p class="cred">Modelos dos jogadores: Microsoft Rocketbox (licença MIT). Chutes: mocap.cs.cmu.edu.</p>`);
+  <dt>Campeonato</dt><dd>Todos contra todos, e os dois primeiros fazem a final. No intervalo, os times trocam de lado. <b>Segurar</b> esfria o jogo, bom para quem está ganhando. <b>Para cima</b> abre o jogo para os dois lados, bom para quem precisa do gol.</dd></dl>`);
 }
 const iconeSom = () => { const b = $('#bsom'), l = somLigado(); b.setAttribute('aria-label', l ? 'Desligar o som' : 'Ligar o som'); b.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/>${l ? '<path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>' : '<path d="m16 9.500 5 5m0-5-5 5"/>'}</svg>`; };
 
