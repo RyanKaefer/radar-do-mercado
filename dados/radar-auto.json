@@ -1,5 +1,5 @@
 {
- "now": 1798466718568,
+ "now": 1798470318065,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -3415,6 +3415,27 @@
      "st": 2,
      "t": "Grêmio encaminha o acerto com João Klauss, do LA Galaxy.",
      "u": "https://boainformacao.com.br/2026/12/gremio-contrata-joao-klauss-para-reforcar-ataque-ate-2027/"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798469834000,
+     "st": 3,
+     "t": "João Klauss é confirmado como reforço do Grêmio.",
+     "u": "https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-retorno-de-joao-klauss-para-2027/"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798466821000,
+     "st": 3,
+     "t": "João Klauss é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTU1vUEsxN1dKa3MxVTQwenppZklVUmN0QmRfc21TYmRNRlBrVThvR2hZVDQzUFpCdm9aTEZnOUdwQWxkQWg2eUo5RV9zQXprVTNHaFd6YmZLYUtCOXF3d2h5M0R6c3NIOEppNnh5OENKVHJWRFVaTkhacjdzeGNoeTdITGxlaUtMeWdSSUdqd0MwOXRRSGVIQldBTjFjNFVaNVdTUDVlM05EbEhTZ2FSaDRQeEMzTnl4TVJtaE0wTmQyTDBrdkxta1ZkTVJQVnpFWnFB?oc=5"
+    },
+    {
+     "h": "otempo.com.br",
+     "d": 1798469080000,
+     "st": 3,
+     "t": "João Klauss é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSUdUcVFpc3hHUW9uUk44M1V5V254cGZ1V1pyVjlMY0xzSFR2S2ZWUFJ0bWN0ZkxJTUFnRkJFeUFvUDM0SjdqdHJmbXRSQkhVMlpXSk5UZjdzSzU5cDhxR2hYOElPclNsRWdDUzBXMmhId19mM3g3enl3dXJaN3pOYnFESndVR2VQMEFSTUJoVjhNXzA3SlNEWEhkbEFJVzR2U0xycGVjZERpaEZPOVJKWXIzWEFzanRLTy1SOWdRbVVVb2JoaDhwclliTlQ?oc=5"
     }
    ]
   },
@@ -4321,13 +4342,6 @@
    },
    "src": [
     {
-     "h": "futebolbaiano.com.br",
-     "d": 1797896460000,
-     "st": 2,
-     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMk82NkY1dVZ3c2IxS2lFLThvSlRHbDBha0s1My1Tc3pxVVdsdE5DZ1FNcmxMZ3JNeTJTUWt5QUpvbEN5VDJORlBPZGkwZm5EWlhBZ3l4Vmw4Zm1GdWpQYVZ6VTFpVmRyZG9LNGgzaGdFNVJhSS1GQUVDZVJDRDJ0OVZTVlZSU0RadGFXV2l3NC1ncFA2NW84THo2X0VrWmMxQk1Ya3NxV0xwdUxR?oc=5"
-    },
-    {
      "h": "portalsalvadorfm.com.br",
      "d": 1797932957000,
      "st": 2,
@@ -4347,20 +4361,6 @@
      "st": 2,
      "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
      "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYVc1aE5sWFFYaFZ5T1NDNDRyU2l2eTRfOUg2ZEhzSVBMSkY1YVFFaVAzNkx5dzNpaEVSeF9pLWxFYV9QTUhCTFFuN015X1ZRa1ZNUWctVzduN2UxRWhIWTdpdFYwbjhKeWh6RUpNTjBPMnI0WmhVRW9WSS1aTkxEOHljcGp2UUU3cHp5b3MxOGdoR09mRGNzTkJJckVOeG5tU0lIelI4UUZLdGFnaHVEeUtZMXUzckpLQzlxRlRHMlM?oc=5"
-    },
-    {
-     "h": "gazetaesportiva.com",
-     "d": 1797948747000,
-     "st": 2,
-     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
-     "u": "https://www.gazetaesportiva.com/times/bahia/ex-vitoria-wagner-leonardo-encaminha-ida-ao-bahia/"
-    },
-    {
-     "h": "terra.com.br",
-     "d": 1797933420000,
-     "st": 2,
-     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
-     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-esta-perto-de-negociar-wagner-leonardo-com-o-bahia,16c723636e0951dca00efed830573bfe27obe02g.html"
     },
     {
      "h": "jogada10.com.br",
@@ -4389,6 +4389,27 @@
      "st": 3,
      "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
      "u": "https://www.gazetaesportiva.com/times/bahia/bahia-anuncia-wagner-leonardo-ex-vitoria-e-provoca-rival/"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1798464480000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbHd4djVqeDJvZHBCLWlON2NsNFZEdTN5b2ljUG5YRDZBOEgzcnFfY1EzTGQ0ZUxtQW1iaFFGazBOYmFGNGxNRWhqT1hWLTNvb2xpNG9xYXlJY1RjTW1VTkFIQ3NoN1NxZWdFcTFNQVVGZnF1U1EtMnJJQ2ZDYVdUTXNfV2U0OTU5T244SDVkZHVsRk1rTDNxX1pNWVU2ek54T0RnQ0FNb3hGa0NHano1RXoxWTJMQ1RXdDU2VUhEOV9QZ2M5Qk5hWUFMQ1BJN0tNeTRJVFFEbkJzeXFTNUszcWZ1ZTVuU3BvQjFPZ0xDLUlLX2p6NV9NZ3AzUnRPUXc?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798464883000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWElFMk9jaWNhS1F0d3dLT21Ubmt6UUJZSExnelVhRFVFcm1kQXpvajBCOF9qR0JfaGdTcFhCa196ekNHUWJIejByckpmMGMzT3FHb1FGaDdOVkw5amlFZ2tyYS1xQ3plQ0o5eERJZ2pJLXdSQWg1VGd4Z0xnOXFpWWV4ZDZPMzVMYkowb0lwNWN1M1JzVldOYW10RnhuSlZTVzZ5MUtnMDNBQmpLSFkwZ2VCbHhoRzZMcHlRZk5XU1c1VXhkMWEzam4zVVUtU1F1MFY2enBfcEZMTXZtUFpFMmhnRGp1UVBXdVdjVUtEUzNIY2JBV19JcGwxV0k5T2hV?oc=5"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1798465253000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPelY0S0ZQeWgxeGF3UjAzbGpfbDRERXdFYVpib2R6VE5NT0Y0clZVZW9XdTFEU1g2elRfS3Q5MVRRM0c0eDVQR2hmbG9HXzcwbTFFZXcwVHlYclV3eUlJbkJoQXExMzUxZ2NtVFZHV25CeTlIQjR1YnBkU19QaGJ6RkJGdW9NNm1Wak9fQkxxVjVCb1JpS1pjbUJaWTRKWVBzZm5ISnJHX3BLTkxjOG1lWF9ZZ1lSdldsczZlNzZKaFZtczlxRUhsZXhCc2s0b1paYlE?oc=5"
     }
    ]
   },
@@ -5614,6 +5635,33 @@
      "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcHRFMkc2dW5YMVlHMU14MG1KeG1taTlyWXJRRXlvYmJwNWJQMVdUOEJJX1hhcVp0Smh0MkZNTUVOei1kMk1qNVl6QkhlUWRRZEpyel9CNnNtbUloX1otY2VYV2R1OHdOQm9MMEVfWWVVb1hGVlF6WEt5T2RScS1pdkNubXhxNVlQZFdFXy1maTJ0X0h2dHJSWWgwTFdmTzltbkFlZjBZV09rYTRvQklmR2tuUXdkY3NLMS0yOVFjQTAyNnFDQ1UzTmJ6bUhBOVFJSkhOd0gtMmZfbnVXVGNFdWVSTGFGNVZwZjV0WTV2b1gtMlE?oc=5"
     }
    ]
+  },
+  {
+   "id": "bre>New York City (EUA)",
+   "k": "bre",
+   "to": "New York City (EUA)",
+   "novo": {
+    "p": "Brenner",
+    "pos": "Atacante",
+    "fr": "vas",
+    "to": "New York City (EUA)"
+   },
+   "src": [
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1798454243000,
+     "st": 1,
+     "t": "New York City fez proposta por Brenner, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNC15TjZzNEdTR190RHRxUW5Od3hFVV9vcWxELUV1NENLcmc4TUFQOWJhS04tdHF4ei0tOWZqZUlaMmhKc0NZelN6eU5hQ1BEam54Vm9LMUNpQldPQ01INGd3dFB3eHNWdTUzd01wRFRZVS1sRTVmTkJfZmg5RUFKclk5VURjNDFwd1ZaYXAxWk14SXJVUkln0gGcAUFVX3lxTFBUdVpRWHpZc19ueTlySnFDTDlCM0d3TVVjVE1WMTNwYmNhTVdyaWtFY1l4cjBSOEE0OVF5Y2FwWTZEektIZkRJWG0zdlZhekZhcjBzTU1IMEVzdHdIaHNGME42OHMxbWl4c1FWUi1YN3ZXTDNLbUdVMFJwa1pIX1hBb05sblQwaE5uZUVxNmZiUGk5SndqM25wY0NQWA?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1798469220000,
+     "st": 1,
+     "t": "New York City fez proposta por Brenner, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2FFWDU4TnZoSHl2VFdyQ2RyVGhTakZwUGVSSFVEcTdKZFpaTW1qQnJPSGMya28xc19GQW5udzNqSVNhaDQ4cWNFR2c0ZElTdGpwRXVXUEZMd2d1UFhqbFFUSWRYaXNIaHFBSWs0a3RaYWtnc1NLTE05RzlQNzRPeWJNZUk3ekk?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -6170,6 +6218,11 @@
    "Reprodução",
    "R7",
    "https://esportes.r7.com/jogada-10/sao-paulo-vence-com-gols-de-andre-silva-e-fica-perto-das-oitavas-da-libertadores-07052025/"
+  ],
+  "bre": [
+   "Reprodução",
+   "Placar",
+   "https://placar.com.br/brasileirao/brenner-recebe-sondagens-da-mls-e-vasco-estipula-valor/"
   ]
  },
  "cots": {
