@@ -1,5 +1,5 @@
 {
- "now": 1798459518561,
+ "now": 1798463119297,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4321,20 +4321,6 @@
    },
    "src": [
     {
-     "h": "atarde.com.br",
-     "d": 1797892851000,
-     "st": 2,
-     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbzhRbFZFY0ZTZWh1QXZZWlJtY3JYV01vYzlBTkI1QlFEWFY2MVFfTHBQYk9QckxwMm5tRWY2a3gtckNZNFpLbjhBejNfZndNZDVhUkQ0b1QxeGxUWHpYNkV5bHROWGFMZHFTQ25wTEJmQXc3ZnlneUFYZVRGU1F6SHAwX2oxcXhYcHpKcE9GdlpYeVcwQjNzZ0dvd2Y5T0l2ZWxLMFFia0N0d9IBsgFBVV95cUxPdjlCRkJzcW8xLW41UHhwLUhTWm9Wd3otVGViNHF0dmg5RzRpbzVqSFlodWdFeXNZNzhVa3IyOHp1X0FUZkFPVHhtMS01bUNZekZyLXMyRFcxNlVVYmtuV1MtRENhelFjZmNYRFpGY0FRM1NCa2FkcF9zeEd1NHd0MWpTWW5jU3JjZ1NLeFE5NFZHRkszZUFlTUwzMHhPTUxHVVJpZVplUEtEVkt4b180S2RB?oc=5"
-    },
-    {
-     "h": "bahia.ba",
-     "d": 1797895424000,
-     "st": 1,
-     "t": "Bahia negocia a contratação de Wagner Leonardo, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDJrZWhkU0tsTDIyY0czRl91RzUyQlFjakxSbGVGYTVEU1JDM0pBR3ROX1d6YU5CVG1jaldfdUJnTzFPa3BHUHNpR0ZxT2ZSUUNVZ1RZb0lDOTEtU21SalJoZWlWZGN2cnBUR3dvOGYwZzVMTTNUdnR4d2IxVGJmR2tRdWwwcTI4Qmdac1FtZw?oc=5"
-    },
-    {
      "h": "futebolbaiano.com.br",
      "d": 1797896460000,
      "st": 2,
@@ -4389,6 +4375,20 @@
      "st": 2,
      "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
      "u": "https://bahia.ba/esporte/acertado-com-o-bahia-wagner-leonardo-limpa-vitoria-do-instagram/"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798423080000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://www.lance.com.br/bahia/bahia-anuncia-wagner-leonardo-e-provoca-o-vitoria-nas-redes-sociais.html"
+    },
+    {
+     "h": "bahia.ba",
+     "d": 1798461551000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalFzRXpyQnRtdWdyRDVXdnlUdTFSbDZRSlFLSmIxcDAwZ2hxZ1R4Z1hqQzZ4ZUtzbW90cVZ1ZllKVkNfVlJhM1lYX3ZyTjI0LXpGYV9nN0ktOGpDTmtRcnMxNW10VEdJbmdzTEFPNHhTZlMzVWkzRURJRlZjTmJnSXBVTFVWQjU4czJYd1pKbkFtT2VYUzRjS0tsTQ?oc=5"
     }
    ]
   },
@@ -5456,13 +5456,6 @@
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEg1RExZd1JlWGRYVjJrN3pMVE5Ja1ZmcURPSmJlZVpIaVlMUXFrNnFleW1TNzRjTkxwLWRTSzZxck9SUzJPM29QWjFEeWptdGt2RXhKMzdHVjEtbjItTlB0bWk2MVktdWttRzU2RG1Ybjg4YlYyamNLRUF4NFdicEpwTDUtYUs0WmIzcldLSHVnVVpaZ0x6NHB4M3EzZ0tSZFRyT2Q5dmZBOVVM?oc=5"
     },
     {
-     "h": "r7.com",
-     "d": 1798351860000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
-     "u": "https://esportes.r7.com/prisma/blog-do-nicola/sao-paulo-acerta-a-contratacao-de-adson-ex-vasco-27122026/"
-    },
-    {
      "h": "espn.com.br",
      "d": 1798384040000,
      "st": 2,
@@ -5482,13 +5475,6 @@
      "st": 1,
      "t": "São Paulo negocia a contratação de Adson, do Vasco.",
      "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/27/sao-paulo-avanca-pela-contratacao-de-adson-do-vasco.ghtml"
-    },
-    {
-     "h": "mixvale.com.br",
-     "d": 1798360050000,
-     "st": 1,
-     "t": "São Paulo fez proposta por Adson, do Vasco. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUW1QMEJ2dVhCSEM5ZDNFM3R5Q2V0am1XaVpWYWY4QVRvcGlrei1ISmx3SDJoZ1V5X3hMVzlnMmlRUEVuZGx1aElhcnNrNjhJOE9WckhxMlpPYzQ3cGNwMWZzUFR3RV81MkJyX1pweUVZbC02bGhzQVBqbFRPM1FBb1VtYWNNVjhtbFVlYTloVTUzMURJVW5PbUtudEc4eFN0MVHSAacBQVVfeXFMUDRYWVdqWlQySnFLNXdkT2JUd0RZNmlUMFZYVmlvQUVfeFhLREVtY2lrbmk4UEh0NThoOF9fYzlCYXpMSHljLWNlWXh4ZXFxa1U2QUhrbUx6NXRMbmx2cnhUVmR1SG5QV3lxU09KUXBuN1JZSFlhNDFscEZyb2p2Z2ZmTUFWSTdsSm83dFd6YzJSTGFOMGVudVloNTJtUzhBZ2tLX3IwSFE?oc=5"
     },
     {
      "h": "netvasco.com.br",
@@ -5517,6 +5503,20 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZU1GTEJUYlNlV2s2Ny1paGhfMDVjN0R0RHRWYVN2MTBDanJ4emFqMnhISzJsdmotdzdFNkFHM3ZWZWJGVjhlRThUcVg4VGVueC12NE80OFFWUloxd2hsazlQV21DM3lnWmU4M2wyVUZrUjdoaDVBdURpZWp6SVFkMU1vUUEyRlBSN18yalJDMW00OEZnMlcySGZvdjdFX1BiV0E1UWFoaU43dmYzSlB3OWd6cDBFTEtCQ3ZXZjNxb1NGLXpwaGI1U2p3VGFDSEpvTGtGbkNINU9pX3JYVUVMZ1YtN19UYW9Kc1NNcG1PQ2NmY090Slo4V0NnNy0?oc=5"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798459492000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV2dONHpuSEdKOU1yLUkyQUJUUDUwSko0NzFMa1pyMXpEWjRBQzFTVlRDTk9QWHpWbGw5NGl3blp6SHZ1dEVKejZ3U1NJOHFLOThMNFZ2LU1sUmJrU3FlYjFOX3lDZFBkNWpRZzhwUFh4UXBGNjFoRHdQS19WUnRKSUpKY05ITVZPc092S0NGNWVWNldwT0h5dVdkUHZfbk55MTJGSkp3Tkx5MGZrclIweGlaaVdXQQ?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798462800000,
+     "st": 0,
+     "t": "São Paulo tem interesse em Adson, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQnA4SlRQREVfVnpwWXF2clRrNkNobWNWTllrS21VMHJLSXVMd2lyLXdTRFRrME5RdlJUeUxpb3RHWHdNWVpBYmdzMmRhOHd4VnFfMktyQjJCa2I5OVdrM1dteVVFSGtjY2lvVlNfOG82b0xFLUpaVE1YQjZqcDdNYlJGVkFxajhqU0hHNm9YX0ZwVTE3NE1SRnpYYVU5WUV6YmJ5M0dndU9ScDZSa3ROdC1oZU9NclNMWEhvQ3pqSlM?oc=5"
     }
    ]
   },
