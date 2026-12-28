@@ -23,9 +23,11 @@ const din = v => `R$ ${v}<small> mi</small>`;
 const dinT = v => `R$ ${v} mi`;
 const chap = (c = '') => `<svg class="chp ${c}" viewBox="0 0 64 44" aria-hidden="true"><use href="#ic-chapeu"/></svg>`;
 const escudo = (c, z = 28, hd = z > 60) => `<img class="esc" src="${imgUrl((hd ? 'g' : 'e') + CLUBES[c].x + '.png')}" width="${z}" height="${z}" alt="${CLUBES[c]?.n || ''}">`;
+// Rosto grande usa o retrato do próprio jogador; a tira do clube fica por baixo e aparece enquanto ele carrega
 const foto = (j, cl = '') => {
-  const st = `background-image:url(${imgUrl('r' + CLUBES[j.c].x + '.jpg')});background-size:${CLUBES[j.c].nf * 100}% 100%;background-position:${CLUBES[j.c].nf > 1 ? j.f[0] / (CLUBES[j.c].nf - 1) * 100 : 0}% 0`;
-  return `<span class="foto ${cl}" role="img" aria-label="${esc(j.n)}" style="--cl:${CLUBES[j.c].cor};${st}"></span>`;
+  const C = CLUBES[j.c], g = cl === 'g', url = f => `url(${imgUrl(f)})`, p2 = n => String(n).padStart(2, '0');
+  const st = `background-image:${g ? url(`p${C.x}-${p2(j.f[0])}.jpg`) + ',' : ''}${url('r' + C.x + '.jpg')};background-size:${g ? '100% 100%,' : ''}${C.nf * 100}% 100%;background-position:${g ? '0 0,' : ''}${C.nf > 1 ? j.f[0] / (C.nf - 1) * 100 : 0}% 0`;
+  return `<span class="foto ${cl}" role="img" aria-label="${esc(j.n)}" style="--cl:${C.cor};${st}"></span>`;
 };
 // Imagem que falha (rede ruim) é pedida de novo, até 4 vezes; as tiras de rosto são carregadas antes do leilão
 const NOVA = {}, imgUrl = f => 'img/' + f + (NOVA[f] ? '?t=' + NOVA[f] : '');

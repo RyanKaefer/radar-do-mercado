@@ -1,9 +1,12 @@
 # Monta as imagens do jogo (img/): tiras de rosto, escudos e o tom de pele e cabelo dos bonecos. Rodar depois de gerar.mjs:
 #   python prototipo-leilao/rostos.py
-# O retrato oficial tem 96 px. As fotos grandes do Radar entram recortadas no rosto, com a marcação abaixo.
-import json, re, os, colorsys, shutil
-from PIL import Image, ImageStat
-AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI); Z = 176
+# Cada jogador sai em dois tamanhos: na tira do clube (r01.jpg, 176 px por rosto) e num retrato próprio (p01-00.jpg, até 384 px), usado onde o rosto aparece grande.
+# O retrato vem da foto original do site do clube, guardada em grandes.json (clube-posição na tira de fotos/esc -> arquivo em img/).
+# Foto nova: pôr <clube>-<posição>.png, no mesmo enquadramento do retrato de 96 px, numa pasta e rodar com GRANDES=<pasta>. Sem foto grande, vale o retrato de 96 px.
+# Quem mudou de clube usa a foto grande do Radar, recortada no rosto com a marcação abaixo.
+import io, json, re, os, colorsys, shutil
+from PIL import Image, ImageChops, ImageStat
+AQUI = os.path.dirname(os.path.abspath(__file__)); RAIZ = os.path.dirname(AQUI); Z = 176; G = 384
 # foto: (centro do rosto, alto da cabeça, queixo), numa foto de 200 x 250
 ROSTO = dict(kjo=(148,5,118),ped=(101,45,100),bid=(102,12,118),rre=(98,22,88),cui=(98,0,98),fbr=(98,6,122),hhe=(105,8,78),mar=(66,52,138),yur=(112,18,142),gab=(108,5,90),
  ker=(0,0,0),bar=(95,14,92),ara=(98,8,72),phe=(92,70,102),mor=(104,8,72),sca=(103,14,88),pla=(100,2,172),jac=(98,52,104),fra=(100,12,132),ter=(108,12,78),emi=(105,5,125),mos=(102,62,152),ale=(98,24,60),
@@ -40,21 +43,40 @@ def tons(im):
     return pele, cabelo
 # nomes neutros (img/r01.jpg, img/e01.png): bloqueador de anúncio e filtro de rede barram arquivo chamado "cam", que é a sigla do Atlético-MG
 IMG = os.path.join(AQUI, 'img'); os.makedirs(IMG, exist_ok=True); NUM = {c: f'{i + 1:02d}' for i, c in enumerate(C)}
-por = {}; origem = {}
+GR = os.path.join(AQUI, 'grandes.json'); PASTA = os.environ.get('GRANDES', '')
+VELHAS = {k: open(os.path.join(IMG, v), 'rb').read() for k, v in (json.load(open(GR, encoding='utf8')) if os.path.exists(GR) else {}).items()}
+def grande(c, i): # (imagem, bytes já prontos). Confere com o retrato de 96 px: se a tira do clube mudou de ordem, a foto velha não serve
+    k = f'{c}-{i}'; novo = os.path.join(PASTA, k + '.png'); pronto = None
+    if PASTA and os.path.exists(novo): im = Image.open(novo).convert('RGB')
+    elif k in VELHAS: pronto = VELHAS[k]; im = Image.open(io.BytesIO(pronto)).convert('RGB')
+    else: return None, None
+    p = lambda x: x.resize((24, 24), Image.BOX).convert('L')
+    dif = ImageStat.Stat(ImageChops.difference(p(im), p(clareia(retrato(c, i)) if pronto else retrato(c, i)))).mean[0]
+    if dif > 14: print('foto grande não bate com o retrato:', k, round(dif)); return None, None
+    return im, pronto
+por = {}; origem = {}; mapa = {}; prontos = {}
+for f in os.listdir(IMG):
+    if re.fullmatch(r'p\d\d-\d\d\.jpg', f): os.remove(os.path.join(IMG, f))
 for j in J:
-    f = F[j['i']]; im = None
-    if f.get('foto') in ROSTO:
-        rec, l = recorte(f['foto'])
-        if l >= 150 or f['de'] != j['c']: im = rec; origem[j['n']] = 'recorte'
-    if im is None: im = retrato(f['de'], f['f'])
-    im = clareia(im); j['k'] = tons(im)
-    l = por.setdefault(j['c'], []); j['f'] = [len(l)]; l.append(im.resize((Z, Z), Image.LANCZOS))
+    f = F[j['i']]; l = por.setdefault(j['c'], []); j['f'] = [len(l)]; arq = f"p{NUM[j['c']]}-{len(l):02d}.jpg"; im = pronto = None
+    if f['de'] != j['c'] and f.get('foto') in ROSTO: im = recorte(f['foto'])[0]; origem[j['n']] = 'recorte'
+    if im is None:
+        im, pronto = grande(f['de'], f['f'])
+        if im: mapa[f"{f['de']}-{f['f']}"] = arq
+    if im is None: im = retrato(f['de'], f['f']); origem[j['n']] = 'só 96 px'
+    if not pronto: im = clareia(im)
+    if 'k' not in j: j['k'] = tons(im) # quem já tem tom fica com ele
+    l.append(im.resize((Z, Z), Image.LANCZOS))
+    if im.width > G: im = im.resize((G, G), Image.LANCZOS)
+    if pronto: open(os.path.join(IMG, arq), 'wb').write(pronto)
+    else: im.save(os.path.join(IMG, arq), quality=84, optimize=True, progressive=True)
+json.dump(mapa, open(GR, 'w', encoding='utf8', newline='\n'), separators=(',', ':'))
 for c, l in por.items():
     W = Image.new('RGB', (Z * len(l), Z))
     for i, im in enumerate(l): W.paste(im, (i * Z, 0))
-    W.save(os.path.join(IMG, f'r{NUM[c]}.jpg'), quality=82, optimize=True, progressive=True); C[c]['nf'] = len(l); C[c]['x'] = NUM[c]
+    W.save(os.path.join(IMG, f'r{NUM[c]}.jpg'), quality=84, optimize=True, progressive=True); C[c]['nf'] = len(l); C[c]['x'] = NUM[c]
 for c in C:
     shutil.copyfile(os.path.join(RAIZ, 'escudos', c + '.png'), os.path.join(IMG, f'e{NUM[c]}.png')); shutil.copyfile(os.path.join(RAIZ, 'escudos', 'hd', c + '.png'), os.path.join(IMG, f'g{NUM[c]}.png'))
 D = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 open(os.path.join(AQUI, 'dados.js'), 'w', encoding='utf8', newline='\n').write(f'// Gerado por gerar.mjs e rostos.py. Não editar à mão.\nexport const PELE={D(PELE)};\nexport const CLUBES={D(C)};\nexport const JOGADORES={D(J)};\n')
-print(len(J), 'rostos |', len(origem), 'recortados de foto grande |', round(sum(os.path.getsize(os.path.join(IMG, f)) for f in os.listdir(IMG)) / 1e6, 2), 'MB')
+print(len(J), 'rostos |', len(mapa), 'com foto original |', origem, '|', round(sum(os.path.getsize(os.path.join(IMG, f)) for f in os.listdir(IMG)) / 1e6, 2), 'MB')
