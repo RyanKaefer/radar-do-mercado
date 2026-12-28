@@ -1,5 +1,5 @@
 {
- "now": 1798423736385,
+ "now": 1798427118837,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2691,13 +2691,6 @@
    },
    "src": [
     {
-     "h": "globo.com",
-     "d": 1797795218000,
-     "st": 1,
-     "t": "Grêmio negocia a contratação de Luiz Araújo, do Flamengo.",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3I4aUFrU3V6VEo0THFqYld3MUZpVGoyb3ZIWXdBbWdSNXFxMFp4eE9HMVpXQ3VHT0Rfa0dSLXFpMjRCalVzMlliQVBPdEhpMjFKY1V4VE1YLVp6OHBabEdrNVhMVW1IYldJbzZyMzFCdjhiMGF0dVBWVFhqSnNVSVNaMzl4WEJIbnJlTTJrV1FveWtLcTBrWXQxT3gzLVBkT3JKYnNoc2NFblptZU9ibkNXX3M2STFJYVZPRzZRNDPSAc8BQVVfeXFMUEQ1b2doMGYyTEk1Y285YVk0VzF3V3Y3WERNbzRWS2VnNU1WNmh2WE9JclVHQ3RBaTlQa2Vpak43NlFOM3FJWV9idUhnZVM0alhuV1NNSUIzNEtVREM2RDBzWnVzelJhNEhwWUZiWVRjYW5QTmdmNzlrNTljaV9JcTduWndkZWlQRVZfbktQenAtaEhRdDFNS2N4dVRDRkwtMlVsakdLTGNwWVd5Nm02aV9QTmtLSHZZTm1FZlRhYktqUjBGSUlLTV9MdjN5Z2VV?oc=5"
-    },
-    {
      "h": "mixvale.com.br",
      "d": 1797859291000,
      "st": 1,
@@ -2761,6 +2754,13 @@
      "st": 0,
      "t": "Grêmio tem interesse em Luiz Araújo, do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTUNrc1FkNEExRmZPRUYwQXZ5ekJLTkJWTzFIZU9mTnFTQjRKRWNuTEpEaHRoUHNCbDVHUE9fOHVSRmJJaG9ZZi1XZUtqbEFfUXdBejhuQk5LakNrQ3ExODRiOVpTSVZNa1JDTkNHR01fSUhpc0J0RnFSZ2JINGJSM2YyNndMWS1qU0stZFNEV1V5LVQ3ekgxcVNHZjNrMGp5RkFXRDlmTTZOYmFm?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798410660000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Luiz Araújo, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCanhzcndIZ0J1Vkp4SURla2w3VDBfSlQxRTBSOUwwa0dHR25Hd0l4OGNRUmY0MjhfeU9veUZtSHc3cHZWUS1KNXBWTWN2UGlqcV9QM1lzSXBwblJ1UVhLbkppMU9FYW8x?oc=5"
     }
    ]
   },
@@ -6387,6 +6387,7 @@
   "bro>gre": "2026-12-19",
   "mou>nov": "2026-12-18",
   "rau>Internacional (Série B)": "2026-12-19",
+  "ara>gre": "2026-12-27",
   "tch>Botafogo (Série B)": "2026-12-18",
   "vin>cfc": "2026-12-20",
   "kak>vno": "2026-11-29",
