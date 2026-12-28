@@ -1,8 +1,9 @@
-Rodada de 27/12/2026, 22:05:17
+Rodada de 27/12/2026, 23:08:56
 
-Coleta: 61 de 61 feeds responderam, 2240 itens.
+Coleta: 61 de 61 feeds responderam, 2243 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 8 manchetes de mercado em fonte confiável. Fora: 778 antigas, 1445 já vistas, 4 de fonte não confiável, 2 sem relação com negociação.
+Filtro: 8 manchetes de mercado em fonte confiável. Fora: 778 antigas, 1437 já vistas, 8 de fonte não confiável, 6 sem relação com negociação.
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
 … AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
@@ -11,9 +12,9 @@ Filtro: 8 manchetes de mercado em fonte confiável. Fora: 778 antigas, 1445 já 
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
 2 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Bolavip: "Grêmio vence concorrência e encaminha acerto com Melk"
-   (assunto de técnico, dirigente ou fora de campo) Placar: "Ex-volante negocia volta para trabalhar na base do Corinthians"
+   (não identifiquei o jogador) Rádio Itatiaia: "Ex-zagueiro de Grêmio e Bahia é anunciado por clube da Série B"
+   (não identifiquei o jogador) Placar: "Vila Nova oficializa contratação de atacante ex-Coritiba para 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): supervasco.com (1), antenadosnofutebol.com.br (1), esporte.ig.com.br (1), m.supervasco.com (1)
+Fontes fora da lista de confiáveis (ignoradas): sobralonline.com.br (1), brasileirao.com.br (1), esporte.ig.com.br (1), sopacultural.com (1), bnews.com.br (1), jornaldotocantins.com.br (1), zonamista.com.br (1), jornalopiniao.net (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 6 aguardando.
