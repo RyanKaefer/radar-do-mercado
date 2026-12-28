@@ -1,5 +1,5 @@
 {
- "now": 1798463119297,
+ "now": 1798466718568,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -769,13 +769,6 @@
    "to": "Napoli (ITA)",
    "src": [
     {
-     "h": "lance.com.br",
-     "d": 1797273268000,
-     "st": 1,
-     "t": "Napoli fez proposta por André, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1NzRm10alpZejVJQm44WFlMRkFlZy0ycUZyMko4cDloYmhCcElaN1FIaE9QREkyZkk0YWlYYTNLc0s3Z2Q1dkpQOERqVUN5RWROWWhWQWl4bW1YZ3l6SXdZTERMRS14aFVXdl92ZUdESGpJdE1vUHFtTWFrMTFlWHhoNGRrd3BmRTkxUkN5cER6U2c2emV6NUlQX25tbG5LSy1Udjd6bkV5MEZ6U2FIQUoyWWhnTER5cG10RXQ4c2Y?oc=5"
-    },
-    {
      "h": "eotimedopovo.com.br",
      "d": 1797294309000,
      "st": 1,
@@ -837,6 +830,13 @@
      "st": 1,
      "t": "Napoli negocia a contratação de André, do Corinthians.",
      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXJ1VHRNRzBKdFlPMVhXWmttU3VVaHNMM1ZsakhJMFRYNl82T05yTkl3Ul9wc3dQNV9jaHA2Z28yTS01dkhfNmF4QVpNZ2hoREJIUDBZaHFEQjFiV1pIWldkeWlFMlh3V3FnQlhqQjU2eFdyZ3drYy1ucTRTRVQyTGpfZGVIbDFYWVZybG5fY3c3akNFcVJR?oc=5"
+    },
+    {
+     "h": "meutimao.com.br",
+     "d": 1798462800000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com André, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObm1qbVViOHB1TzU2eklNc2ZDTTE5cmIyQ2M2aVFXeHRTUi1FMUhVa3g4S1JTZ3gzRGVrcDNkdWF3SVdxQ0dzdXI4MkNJOFRXX2V4U1ZrclBMdEc3LUtfY2tJRThvdzA2bVdvWUJqMVRfekVBb1JrVHVlNWRJZkVQMUFFeE1kOTBhSl90bS1tYkZxVm5peS1KZHlaM1pkT2Q4WTctbVhmdEVIS3p4WmkzNjFBV2o0dkVzOWtJcHVR?oc=5"
     }
    ]
   },
@@ -4370,13 +4370,6 @@
      "u": "https://jogada10.com.br/gremio-esta-perto-de-negociar-wagner-leonardo-com-o-bahia/"
     },
     {
-     "h": "bahia.ba",
-     "d": 1798199520000,
-     "st": 2,
-     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
-     "u": "https://bahia.ba/esporte/acertado-com-o-bahia-wagner-leonardo-limpa-vitoria-do-instagram/"
-    },
-    {
      "h": "lance.com.br",
      "d": 1798423080000,
      "st": 3,
@@ -4389,6 +4382,13 @@
      "st": 3,
      "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalFzRXpyQnRtdWdyRDVXdnlUdTFSbDZRSlFLSmIxcDAwZ2hxZ1R4Z1hqQzZ4ZUtzbW90cVZ1ZllKVkNfVlJhM1lYX3ZyTjI0LXpGYV9nN0ktOGpDTmtRcnMxNW10VEdJbmdzTEFPNHhTZlMzVWkzRURJRlZjTmJnSXBVTFVWQjU4czJYd1pKbkFtT2VYUzRjS0tsTQ?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798464440000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://www.gazetaesportiva.com/times/bahia/bahia-anuncia-wagner-leonardo-ex-vitoria-e-provoca-rival/"
     }
    ]
   },
@@ -5320,6 +5320,13 @@
      "st": 2,
      "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
      "u": "https://www.tupi.fm/sentinelas/botafogo-acerta-contratacao-ademir-bahia/"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1798463726000,
+     "st": 2,
+     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUlBZ2FvdS1MLXNjZnVuYUd1ZFdteGJoRWpIZ21CR0VPdXpMemVmSXFnRkJTcGhnam9XTDM5aW01ekl6czRHRWRnb3BCMzZhQmdLNy1nY2g4MG10Wl9WZzE3czZqWGV6NlF2WEVEb24ybkNCZm1ieDlxdUMtRWljSk9KQ2lfY2phc1BpdUQ0U09JVU8zYjBaVjRmZ1c0dw?oc=5"
     }
    ]
   },
