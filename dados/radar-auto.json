@@ -1,5 +1,5 @@
 {
- "now": 1798470318065,
+ "now": 1798473919601,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4342,13 +4342,6 @@
    },
    "src": [
     {
-     "h": "portalsalvadorfm.com.br",
-     "d": 1797932957000,
-     "st": 2,
-     "t": "Bahia encaminha o acerto com Wagner Leonardo, do Grêmio.",
-     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUZqVTlWdWxxTGI5Zmk1WUhMYlJpeHZvMjdFaXZMaG0xTHRkeDF1clI2MHVSem9yTE0tT0ZwZU9rVWxFTzNFbmdZaHdBUnVfMjFDdTljSlFSLUFwT2kta3BXUDF4enJlcXRwOHJ3WnlaaUxJemhIeEFTSnFNM3EtV2Rvd1RjX3A0RW1ublB3QjlqV19nTWZv?oc=5"
-    },
-    {
      "h": "mixvale.com.br",
      "d": 1797942174000,
      "st": 2,
@@ -4410,6 +4403,13 @@
      "st": 3,
      "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPelY0S0ZQeWgxeGF3UjAzbGpfbDRERXdFYVpib2R6VE5NT0Y0clZVZW9XdTFEU1g2elRfS3Q5MVRRM0c0eDVQR2hmbG9HXzcwbTFFZXcwVHlYclV3eUlJbkJoQXExMzUxZ2NtVFZHV25CeTlIQjR1YnBkU19QaGJ6RkJGdW9NNm1Wak9fQkxxVjVCb1JpS1pjbUJaWTRKWVBzZm5ISnJHX3BLTkxjOG1lWF9ZZ1lSdldsczZlNzZKaFZtczlxRUhsZXhCc2s0b1paYlE?oc=5"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798469801000,
+     "st": 3,
+     "t": "Wagner Leonardo é confirmado como reforço do Bahia.",
+     "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzRuWnlwMTZRcUQwNVRHcUtTclpuMGkzUXdZRHpUMEI4dllGcWJ4aXkzUVk0Y1FmMjJuN2ZXWjdybmltbXRPTW9DLVFnajJvYTJGZ0UzWlctNEVEUWwzdzRCOTFDUnh1ZmN4NTFNb19zOGZFS0VkUUtqeWJGa2E3dC12dnd0WUtnZlRhWkV5eWg5REc4OGdHUE1jQU8zbnFsWGVwbjB3Sm5KbXVRWE93dk80VXduZ3ZQdVRvWHROSFNZc21vSzdfbHlB?oc=5"
     }
    ]
   },
@@ -5662,6 +5662,26 @@
      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2FFWDU4TnZoSHl2VFdyQ2RyVGhTakZwUGVSSFVEcTdKZFpaTW1qQnJPSGMya28xc19GQW5udzNqSVNhaDQ4cWNFR2c0ZElTdGpwRXVXUEZMd2d1UFhqbFFUSWRYaXNIaHFBSWs0a3RaYWtnc1NLTE05RzlQNzRPeWJNZUk3ekk?oc=5"
     }
    ]
+  },
+  {
+   "id": "lep>juv",
+   "k": "lep",
+   "to": "juv",
+   "novo": {
+    "p": "Willean Lepo",
+    "pos": "Lateral-direito",
+    "fr": "vit",
+    "to": "juv"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798473134000,
+     "st": 2,
+     "t": "Juventude encaminha o acerto com Willean Lepo, do Vitória.",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYUQ4cWJxVFVvbHZFSC1KSUdjVnpHaXRvV2hIbkVCODF1RVExdGhyS1lZVG9NdHp3ZEJKMXdCMUVqWDZNVlNBMXQ5LUJMRHRpSW01RnlOazF3X1JnbWxPSHR4NmVUX01zMzEzOFBINVltNFVPVFBSY2tpM2gxUkUwVHczNVF0cFlaRm9uWTdSN0VlWFdDTldLdUJyeWVSR0JzVHdXUHBNRmdjUmN3UlhfNnhWeWoxRFNFclNrcXM0MC1UZTVLeU5v0gHWAUFVX3lxTE1qanFNblJldWw0VnI2TG1QZjl5NmFVRnIxZVR5cHFKV0NVdlI2RlBqR1hwalMtQWxONEluLWdxVm5JMXViVzRWZldPV1o5MURuaXYtd01LNXBuZzR1Y085QkxVVzRWcmtkZ0V0WmRTSnJBYmszWWJxV24xc2dESmsxekV4T0hONGZKSmV6dDljX0JtRWkyZG5sWXlFanVJdEJNMEhoZ2daRGprX1ZsZWZzc3lUY0VVSk9FYmkySkk5VG56YWZJMW10Uy1ISnJ6SkRzWGNzQnc?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -6223,6 +6243,11 @@
    "Reprodução",
    "Placar",
    "https://placar.com.br/brasileirao/brenner-recebe-sondagens-da-mls-e-vasco-estipula-valor/"
+  ],
+  "lep": [
+   "Reprodução",
+   "Arena Rubro-Negra",
+   "https://arenarubronegra.com/vitoria-analisa-tres-propostas-por-willean-lepo/"
   ]
  },
  "cots": {
@@ -6410,6 +6435,11 @@
    6.0765,
    5.6779,
    7.2609
+  ],
+  "2026-12-28": [
+   6.0529,
+   5.6691,
+   7.2451
   ]
  },
  "trava": {
@@ -6488,6 +6518,7 @@
   "bat>cap": "2026-12-26",
   "jir>cam": "2026-12-26",
   "ads>sao": "2026-12-27",
-  "sil>cap": "2026-12-27"
+  "sil>cap": "2026-12-27",
+  "lep>juv": "2026-12-28"
  }
 }
