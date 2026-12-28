@@ -7,11 +7,11 @@ export const REGRAS = {
   lance: 9000, minimo: 4000,        // tempo do lote e o que cada lance garante
   cegas: 14000, janela: 4500,       // lote às cegas e tempo para dar o chapéu
   multa: .3, multaMin: 3,           // o chapéu custa 30% a mais, e o extra vai para quem foi roubado
-  entrosa: 2, entrosaMax: 6,        // cada colega do mesmo clube vale +2, até +6
+  entrosa: 1, entrosaMax: 3,        // cada colega do mesmo clube vale +1, até +3
   feira: 1.6,                       // no fim de feira, 60% acima do preço justo
   missao: 2,
   habil: .15,                       // chance de o jogador vir com habilidade na compra
-  verba: 40, minJan: .5, prazoProposta: 25000 // janela: dinheiro extra de cada técnico, lance inicial (parte do preço justo) e validade da proposta
+  verba: 10, minJan: .5, prazoProposta: 25000 // janela: dinheiro extra de cada técnico, lance inicial (parte do preço justo) e validade da proposta
 };
 export const TAM = 11;
 // Funções em campo: s setor (qual jogador serve), n nome da vaga, f profundidade (1 é o próprio gol, 0 é o meio do campo).
@@ -502,8 +502,10 @@ function proximaRodada(S) {
 // Postura: para cima, chove chance dos dois lados e a bola fica no campo do outro; segurando, o jogo morre.
 const ATAQUE = {atacar: 1.9, normal: 1, segurar: .4}, CEDE = {atacar: 1.85, normal: 1, segurar: .4}, BOLA = {atacar: 1.9, normal: 1, segurar: .5}, CAMPO = {atacar: .22, normal: 0, segurar: -.22};
 const risco = T => TATICAS[T.tatica].g;
-export function gols(A, B) { return 1.5 * Math.exp((A.f.ata - B.f.def) / 13 + risco(A) + risco(B)) * ATAQUE[A.postura] * CEDE[B.postura]; }
-const PG = {D: .5, M: 1.6, A: 3.2}, pesoGol = x => PG[x.j.s] * Math.exp((x.j.o - 75) / 14) * (HABS[x.hab]?.conv ? 1.6 : 1), linhaDe = T => T.time.filter(x => x.j.s !== 'G');
+// PESO: quanto menor, mais a diferença de nota decide o jogo
+const PESO = 10;
+export function gols(A, B) { return 1.5 * Math.exp((A.f.ata - B.f.def) / PESO + risco(A) + risco(B)) * ATAQUE[A.postura] * CEDE[B.postura]; }
+const PG = {D: .5, M: 1.6, A: 3.2}, pesoGol = x => PG[x.j.s] * Math.exp((x.j.o - 75) / 10) * (HABS[x.hab]?.conv ? 1.6 : 1), linhaDe = T => T.time.filter(x => x.j.s !== 'G');
 const cortes = V => Math.min(2, quemTem(V, 'carrinho').length) * HABS.carrinho.mult, pesoPasse = x => (x.hab === 'garcom' ? 3 : 1);
 /** Quanto as habilidades dos dois times mudam os gols de A contra B (1 = nada). */
 export function efeito(A, B) {
