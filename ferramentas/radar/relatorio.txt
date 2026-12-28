@@ -1,12 +1,30 @@
-Rodada de 28/12/2026, 01:05:17
+Rodada de 28/12/2026, 02:05:27
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 42 de 61 feeds responderam, 1174 itens.
+· feed fora do ar (google cap): HTTP 503
+· feed fora do ar (google bah): HTTP 503
+· feed fora do ar (google cam): HTTP 503
+· feed fora do ar (google rbb): HTTP 503
+· feed fora do ar (google cor): HTTP 503
+· feed fora do ar (google cfc): HTTP 503
+· feed fora do ar (google cru): HTTP 503
+· feed fora do ar (google fla): HTTP 503
+· feed fora do ar (google flu): HTTP 503
+· feed fora do ar (google for): HTTP 503
+· feed fora do ar (google gre): HTTP 503
+· feed fora do ar (google juv): HTTP 503
+· feed fora do ar (google mir): HTTP 503
+· feed fora do ar (google nov): HTTP 503
+· feed fora do ar (google pal): HTTP 503
+· feed fora do ar (google san): HTTP 503
+· feed fora do ar (google sao): HTTP 503
+· feed fora do ar (google vas): HTTP 503
+· feed fora do ar (google vno): HTTP 503
+· feed fora do ar (google vit): HTTP 503
+Coleta: 41 de 61 feeds responderam, 1112 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 775 antigas, 394 já vistas, 2 de fonte não confiável, 1 sem relação com negociação.
+Filtro: 1 manchetes de mercado em fonte confiável. Fora: 780 antigas, 330 já vistas, 1 de fonte não confiável, 0 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
-… AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): abcdoabc.com.br (1), noticiasaominuto.com (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
