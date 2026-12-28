@@ -57,8 +57,8 @@ const UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit
 const pega = async (u, como) => { const r = await fetch(u, {headers: UA, signal: AbortSignal.timeout(12_000)}); if (!r.ok) throw new Error(r.status + ' ' + new URL(u).host); return r[como](); };
 const API = 'https://tmapi-alpha.transfermarkt.technology/player/';
 const SIGLA = {GOL: 'G', ZAG: 'D', LE: 'D', LD: 'D', VOL: 'M', MC: 'M', MEI: 'M', ME: 'M', MD: 'M', PE: 'A', PD: 'A', SA: 'A', CA: 'A'};
-export const POSICAO = {'Goalkeeper': 'Goleiro', 'Sweeper': 'Zagueiro', 'Centre-Back': 'Zagueiro', 'Left-Back': 'Lateral-esquerdo', 'Right-Back': 'Lateral-direito', 'Defensive Midfield': 'Volante', 'Central Midfield': 'Meio-campista', 'Left Midfield': 'Meio-campista', 'Right Midfield': 'Meio-campista',
-  'Attacking Midfield': 'Meia', 'Left Winger': 'Ponta-Esquerda', 'Right Winger': 'Ponta-Direita', 'Second Striker': 'Centroavante', 'Centre-Forward': 'Centroavante'};
+// pelo número, porque o nome da posição muda com o idioma da resposta
+export const POSICAO = {1: 'Goleiro', 2: 'Zagueiro', 3: 'Zagueiro', 4: 'Lateral-esquerdo', 5: 'Lateral-direito', 6: 'Volante', 7: 'Meio-campista', 8: 'Meio-campista', 9: 'Meio-campista', 10: 'Meia', 11: 'Ponta-Esquerda', 12: 'Ponta-Direita', 13: 'Centroavante', 14: 'Centroavante'};
 export function linhas(html) {
   return [...html.replace(/\s+/g, ' ').matchAll(/<tr class="(?:odd|even)"> ?<td><table class="inline-table">(.*?)<\/table><\/td>(.*?)<\/tr>/g)].filter(m => /profil\/spieler/.test(m[1])).map(m => {
     const z = [...m[2].matchAll(/<td class="zentriert">([^<]*)<\/td>/g)].map(x => x[1]);
@@ -74,7 +74,7 @@ export function escolhe(L, r, clubes, dica) {
   const iguais = vivos.filter(x => norm(x.n) === norm(r.p)); return partes(r.p).length > 1 && iguais.length === 1 && iguais[0].valor ? iguais[0] : null;
 }
 const DO_RADAR = {Atacante: 'Centroavante', Defensor: 'Zagueiro', 'Meia-atacante': 'Meia'};
-async function ficha(r, clubes, dica, pula) {
+export async function ficha(r, clubes, dica, pula) {
   let falha = 'não achei no Transfermarkt', rede = false;
   if (!pula) try {
     const x = escolhe(linhas(await pega('https://www.transfermarkt.com.br/schnellsuche/ergebnis/schnellsuche?query=' + encodeURIComponent(r.p), 'text')), r, clubes, dica);
@@ -82,8 +82,9 @@ async function ficha(r, clubes, dica, pula) {
       const d = (await pega(API + x.id, 'json')).data, ano = String(new Date().getUTCMonth() < 6 ? new Date().getUTCFullYear() - 1 : new Date().getUTCFullYear()); let min = 0, ga = 0;
       // conta a última temporada cheia: até junho, a do ano passado
       for (const g of (await pega(API + x.id + '/performance-game', 'json')).data.performance) if (g.gameInformation.date?.dateTimeUTC?.startsWith(ano)) { const s = g.statistics; min += s.playingTimeStatistics.playedMinutes || 0; ga += (s.goalStatistics.goalsScoredTotal || 0) + (s.goalStatistics.assists || 0); }
-      const pos = POSICAO[d.attributes?.position?.name], a = d.lifeDates?.age;
+      const pos = POSICAO[d.attributes?.position?.id], a = d.lifeDates?.age;
       if (pos && a) return {pos, a, v: (d.marketValueDetails?.current?.value || 0) / 1e6 || .15, min, ga, e: d.nationalityDetails?.nationalities?.nationalityId === 26 ? 0 : 1, retrato: /default/.test(d.portraitUrl || 'default') ? null : d.portraitUrl};
+      falha = 'cadastro incompleto no Transfermarkt';
     }
   } catch (e) { falha = 'Transfermarkt não respondeu (' + e.message + ')'; rede = true; }
   if (dica?.a && dica.pos) return {pos: dica.pos, a: dica.a, v: dica.v || .15, min: 1800, ga: null, e: 0, retrato: null, rede};
@@ -144,6 +145,9 @@ export async function times({R, serieA, nomeClube, dicas, mede, fora}) {
   await tiras(D);
   if (JSON.stringify([D, F]) !== antes) { D.V++; confere(D); gravarDados(D); fs.writeFileSync(arqF, JSON.stringify(F)); }
   console.log(mudou.length ? 'Elenco do Leilão mudou:\n  ' + mudou.join('\n  ') : 'Elenco do Leilão: nada novo.'); if (espera.length) console.log('Esperando dados:\n  ' + espera.join('\n  '));
+  if (process.env.GITHUB_ACTIONS) { // aparece no resumo da rodada: sem o Transfermarkt, reforço de fora fica esperando
+    const x = await ficha({p: 'Raphael Veiga', pos: 'Meia'}, ['Palmeiras', 'América'], null); console.log(x.a ? `::notice::Leilão: Transfermarkt respondeu (${x.min} minutos)` : '::warning::Leilão: ' + x.falha);
+  }
   fs.writeFileSync(path.join(AQUI, 'espera.txt'), espera.sort().join('\n') + '\n');
   return {mudou, espera};
 }
