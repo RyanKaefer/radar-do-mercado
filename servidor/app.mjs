@@ -252,7 +252,7 @@ export function criarApp(o) {
   // ----- Rotas -----
 
   const rotas = {
-    'GET /saude': async ({req}) => ({ok: true, cloudflare: conexao(req, producao).cf, jogando: sal.resumo().gente > 0, /* olhar antes de publicar: publicar derruba as salas do Chapéu */ ...(radar ? {radar: radar.estado()} : {})}),
+    'GET /saude': async ({req}) => ({ok: true, cloudflare: conexao(req, producao).cf, jogando: sal.resumo().gente > 0, /* olhar antes de publicar: publicar derruba as salas do Leilão do Brasileirão */ ...(radar ? {radar: radar.estado()} : {})}),
 
     // Cópia de segurança diária, criptografada (ver copia.mjs). Só a tarefa do repositório privado de backup recebe.
     'GET /copia': async ({req}) => {

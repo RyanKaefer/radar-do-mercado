@@ -1,6 +1,6 @@
 // Os amigos de mentira: cada um tem um jeito de gastar e uma língua solta.
 // Eles usam as mesmas portas do motor que uma pessoa usa, sem ver o segredo de ninguém.
-import {agir, ajuda, podeFeira, cabe, faltam, maximo, abertas, SETOR, TAM} from './motor.js';
+import {agir, ajuda, podeFeira, cabe, faltam, maximo, abertas, entrosamento, andamento, quemSai, SETOR, TAM} from './motor.js';
 
 // mao: quanto paga perto do preço justo · pulo: chance de subir o lance de 5 ou 10 · zoa: sobe lance só para encarecer
 // tat: a tática preferida · clube: quanto a mais paga pelo time do coração · chap: vontade de dar o chapéu · calma: demora para responder
@@ -39,6 +39,44 @@ export function vale(S, T, j) {
   return v * P.mao;
 }
 
+// ---------- janela: quanto o time melhora, em pontos de nota somados, se sair um jogador e entrar outro
+function pontos(S, T, meu) { const e = T.time.reduce((s, x) => s + x.j.o + entrosamento(T, x.j), 0); return e + (meu && T.missao && andamento(S, T).ok ? 22 : 0); }
+export function melhora(S, T, sai, entra, meu = true) { const antes = pontos(S, T, meu), t = {...T, time: T.time.map(x => (x.j === sai ? {...x, j: entra} : x))}; return pontos(S, t, meu) - antes; }
+const MOEDA = 3; // R$ mi que um ponto vale na troca
+/** Até quanto este técnico paga num lote da janela: o dinheiro não serve para mais nada depois, então no fim ele solta a mão. */
+export function valeJan(S, T, j) {
+  const L = S.lote; if (L.jan.de === T.id) return 0;
+  const g = melhora(S, T, quemSai(T, j.s).j, j), falta = L.jan.m - L.jan.k;
+  return g < 1 ? 0 : Math.min(T.grana, g * 3.4 * (T.bot || T.auto).mao * (1 + 1.3 / (falta + 1)));
+}
+function negocia(S, B, bots) {
+  const J = S.jan; if (B.jan !== J) { B.jan = J; B.tro = {}; B.viu = {}; }
+  for (const t of bots) {
+    const m = B.tro[t.id] ||= {prox: S.agora + R(S, 2500, 11000), n: 0, vit: false, nao: {}};
+    if (!m.vit) { // põe na vitrine alguém que não entrosa com o time, menos o craque
+      m.vit = true; const l = t.time.filter(x => x.j.s !== 'G' && !entrosamento(t, x.j)).sort((a, b) => b.j.o - a.j.o).slice(1);
+      if (t.bot && l.length && S.r() < .6) agir(S, t.id, {tipo: 'vitrine', j: l[Math.floor(S.r() * l.length)].j.i});
+    }
+    const p = J.props.find(p => p.para === t.id);
+    if (p) {
+      const em = B.viu[p.n] ??= S.agora + R(S, 1300, 3600); if (S.agora < em) continue;
+      const g = melhora(S, t, S.t[t.id].time.find(x => x.j.i === p.quer)?.j, S.t[p.de].time.find(x => x.j.i === p.da)?.j), v = g * MOEDA + Math.max(-60, Math.min(60, p.din));
+      agir(S, t.id, {tipo: t.bot && v >= 1 + R(S, 0, 4) ? 'aceitar' : 'recusar', n: p.n}); continue;
+    }
+    if (!t.bot || S.agora < m.prox || m.n >= 2 || J.props.some(p => p.de === t.id)) continue;
+    m.prox = S.agora + R(S, 7000, 16000); m.n++;
+    // procura uma troca boa para ele e que o outro tenha motivo para aceitar (sem saber a missão do outro)
+    let bom = null, nota = 0;
+    for (const o of S.t) if (o !== t && !J.props.some(p => p.para === o.id)) for (const y of o.time) for (const x of t.time) {
+      if (x.j.s !== y.j.s || m.nao[x.j.i + '-' + y.j.i]) continue;
+      const a = melhora(S, t, x.j, y.j), b = melhora(S, o, y.j, x.j, false); if (a <= 1) continue;
+      const din = b >= 1 ? 0 : Math.ceil((1.5 - b) * MOEDA); if (din > t.grana * .6 || din > a * MOEDA) continue;
+      const n = (a - din / MOEDA + Math.max(0, b) * .5) * R(S, .5, 1.3) * (o.bot ? 1 : 1.5); if (n > nota) { nota = n; bom = {para: o.id, da: x.j.i, quer: y.j.i, din}; }
+    }
+    if (bom) { m.nao[bom.da + '-' + bom.quer] = 1; agir(S, t.id, {tipo: 'propor', ...bom}); }
+  }
+}
+
 const fala = (S, T, que, B) => { if (!T.bot || S.agora < (T.mudo || 0)) return; const l = T.bot.fala[que]; if (!l) return; T.mudo = S.agora + 7000; B.falas.push({t: T.id, tx: l[Math.floor(S.r() * l.length)], em: S.agora}); };
 
 export function criarBots() { return {falas: [], lote: null, visto: 0}; }
@@ -53,12 +91,14 @@ export function pensar(S, B) {
   const bots = S.t.filter(t => t.bot || t.auto), L = S.lote;
   if (S.fase === 'missao') { for (const t of bots) if (!t.missao) agir(S, t.id, {tipo: 'missao', id: t.opcoes[Math.floor(S.r() * 2)]}); }
 
+  if (S.fase === 'trocas') negocia(S, B, bots);
   if (L && B.lote !== L) { // lote novo: cada um decide até onde vai
     B.lote = L; B.p = {};
   }
   if (L) {
     for (const t of bots) {
       if (B.p[t.id]) continue;
+      if (L.jan) { B.p[t.id] = {teto: Math.floor(Math.min(t.grana, valeJan(S, t, L.j) * R(S, .8, 1.15))), em: 0, chap: 0}; continue; }
       const v = vale(S, t, L.j) * R(S, .82, 1.2);
       const zoa = S.r() < jeito(t).zoa ? S.ref(L.j.o) * R(S, .5, .85) : 0;
       B.p[t.id] = {teto: Math.min(maximo(S, t), Math.max(1, Math.round(Math.max(v, zoa)))), em: 0, chap: 0};
@@ -116,6 +156,7 @@ export function pensar(S, B) {
       if (e.preco > ref * 1.4 && e.preco > 15) { const o = outro(); if (o) fala(S, o, 'caro', B); }
       else if (S.r() < .4) { if (T.bot) fala(S, T, 'levei', B); else { const o = outro(); if (o) fala(S, o, 'perdi', B); } }
     } else if (e.tipo === 'chapeu') { T.mudo = 0; S.t[e.de].mudo = 0; fala(S, T, 'roubei', B); fala(S, S.t[e.de], 'roubado', B); }
+    else if (e.tipo === 'troca') fala(S, S.t[S.r() < .5 ? e.t : e.de], 'levei', B);
     else if (e.tipo === 'gol') { if (S.r() < .6) fala(S, T, 'gol', B); if (S.r() < .4) fala(S, S.t[e.contra], 'sofri', B); }
   }
   if (B.falas.length > 40) B.falas.splice(0, 20);

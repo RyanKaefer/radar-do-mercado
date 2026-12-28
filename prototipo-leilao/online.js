@@ -1,4 +1,4 @@
-// Chapéu com amigos: conversa com a sala no servidor (servidor/salas.mjs) e refaz aqui o estado do jogo,
+// Leilão do Brasileirão com amigos: conversa com a sala no servidor (servidor/salas.mjs) e refaz aqui o estado do jogo,
 // com você sempre no lugar 0. A tela lê esse espelho do mesmo jeito que lê o jogo contra bots.
 import {precoQueda} from './motor.js';
 import {JOGADORES} from './dados.js';
@@ -73,16 +73,17 @@ export function conecta(cod, perfil, ouve) {
 export function espelho(on) {
   const {c, p} = on, J = c?.jogo, eu = p?.lugar; if (!J || eu == null) return null;
   const n = J.t.length, r = i => (i == null ? i : (i - eu + n) % n), chaves = o => Object.fromEntries(Object.entries(o || {}).map(([k, v]) => [r(+k), v])), j = i => (i == null ? null : JOG[i]);
-  const t = J.t.map((_, i) => { const o = (i + eu) % n, x = J.t[o]; return {...x, id: i, o, bot: x.bot ? {cor: x.cor} : null, time: x.time.map(([a, preco, como, hab]) => ({j: j(a), preco, como, hab})), missao: i ? x.missao ?? null : p.missao, opcoes: i ? [] : p.opcoes || []}; });
-  const L = J.lote, F = J.feira, C = J.camp, P = J.pen, ate = v => v ?? Infinity;
+  const t = J.t.map((_, i) => { const o = (i + eu) % n, x = J.t[o]; return {...x, id: i, o, bot: x.bot ? {cor: x.cor} : null, time: x.time.map(([a, preco, como, hab]) => ({j: j(a), preco, como, hab})), sai: i ? {} : p.sai || {}, missao: i ? x.missao ?? null : p.missao, opcoes: i ? [] : p.opcoes || []}; });
+  const L = J.lote, F = J.feira, N = J.jan, C = J.camp, P = J.pen, ate = v => v ?? Infinity;
   const S = {
     fase: J.fase, ate: ate(J.ate), agora: on.agora(), clubes: J.clubes, il: J.il, lotes: {length: J.total}, t,
-    lote: L && {...L, j: j(L.j), lance: L.lance ?? 0, lider: r(L.lider), dono: r(L.dono), passou: chaves(L.passou), semChapeu: chaves(L.semChapeu), hist: L.hist.map(h => ({...h, t: r(h.t)})), podem: L.podem?.map(r),
+    lote: L && {...L, j: j(L.j), lance: L.lance ?? 0, lider: r(L.lider), dono: r(L.dono), passou: chaves(L.passou), semChapeu: chaves(L.semChapeu), hist: L.hist.map(h => ({...h, t: r(h.t)})), podem: L.podem?.map(r), jan: L.jan && {...L.jan, de: r(L.jan.de)},
       envios: Object.fromEntries(L.enviou.map(i => [r(i), {v: i === eu ? p.envio : undefined}])), chapeu: L.chapeu && {...L.chapeu, de: r(L.chapeu.de), por: r(L.chapeu.por)}, ordem: L.ordem?.map(o => ({...o, t: r(o.t)}))},
+    jan: N && {...N, vit: chaves(N.vit), ref: N.ref.map(j), trocas: N.trocas.map(x => ({...x, de: r(x.de), para: r(x.para)})), fila: N.comecou ? [] : null, props: (p.props || []).map(x => ({...x, de: r(x.de), para: r(x.para)}))},
     feira: F && {...F, vez: r(F.vez), op: F.op.map(j)},
     camp: C && {...C, campeao: r(C.campeao), vice: r(C.vice), jogos: C.jogos.map(g => ({...g, a: r(g.a), b: r(g.b), posse: r(g.posse), ev: g.ev.map(e => ({...e, t: r(e.t)})), lance: g.lance && {...g.lance, t: r(g.lance.t), contra: r(g.lance.contra), p: j(g.lance.p), q: j(g.lance.q), c: j(g.lance.c)}}))},
     pen: P && {...P, a: r(P.a), b: r(P.b), bate: r(P.bate), pega: r(P.pega), j: j(P.j), canto: P.canto ?? p.canto, pulo: P.pulo ?? p.pulo},
-    hist: J.hist.map(h => ({...h, j: j(h.j), t: r(h.t), chapeu: h.chapeu && {...h.chapeu, de: r(h.chapeu.de), por: r(h.chapeu.por)}})),
+    hist: J.hist.map(h => ({...h, j: j(h.j), t: r(h.t), ...('de' in h && {de: r(h.de)}), chapeu: h.chapeu && {...h.chapeu, de: r(h.chapeu.de), por: r(h.chapeu.por)}})),
     ev: on.ev.map(e => ({...e, t: r(e.t), de: r(e.de), contra: r(e.contra), g: e.g?.map(r), j: j(e.j), p: j(e.p), heroi: j(e.heroi)})),
     falas: J.falas.map(f => ({...f, t: r(f.t)})), prazo: c.prazo, prontos: c.prontos.map(r)
   };

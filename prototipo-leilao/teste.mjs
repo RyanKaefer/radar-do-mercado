@@ -2,15 +2,17 @@
 // node prototipo-leilao/teste.mjs simular 150 [0 a 2]   (equilíbrio: leilões inteiros só com bots; o número roda um caso só, para abrir vários ao mesmo tempo)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {criar, agir, andar, visao, faltam, maximo, abertas, custoChapeu, forca, entrosamento, premios, andamento, naTela, previsao, efeito, HABS, podeTatica, TATICAS, TAM, escala, REGRAS} from './motor.js';
-import {TURMA, criarBots, pensar} from './bots.js';
+import {criar, agir, andar, visao, faltam, maximo, abertas, custoChapeu, forca, entrosamento, premios, andamento, naTela, previsao, efeito, HABS, podeTatica, TATICAS, TAM, escala, REGRAS, FUNCAO, quemSai, trocaVale, tabela} from './motor.js';
+import {TURMA, criarBots, pensar, melhora} from './bots.js';
 import {JOGADORES} from './dados.js';
 
 const nova = (n = 4, sem = 1, humano = false, tatica) => criar({sem, jogadores: JOGADORES, tecnicos: TURMA.concat(TURMA).slice(0, n).map((b, i) => ({nome: b.nome + (i > 6 ? ' 2' : ''), esc: b.esc, tatica, bot: humano && i === 0 ? null : b}))});
-function roda(S, {ate = 'fim', olhar} = {}) {
-  const B = criarBots(); let t = S.agora, voltas = 0;
+// espera: quanto tempo a janela de trocas fica aberta antes de ir para o leilão
+function roda(S, {ate = 'fim', olhar, espera = 0} = {}) {
+  const B = criarBots(); let t = S.agora, voltas = 0, abriu = null;
   while (S.fase !== ate) {
     t += 50; andar(S, t); pensar(S, B); olhar?.(S);
+    if (S.fase === 'trocas' && S.fase !== ate) { abriu ??= t; if (t - abriu >= espera) agir(S, 0, {tipo: 'segue'}); }
     if (['missoes', 'pre', 'pos'].includes(S.fase) && S.fase !== ate) agir(S, 0, {tipo: 'segue'});
     if (++voltas > 2e5) throw new Error('travou na fase ' + S.fase);
   }
@@ -34,14 +36,15 @@ if (process.argv[2] === 'simular') {
   for (const n of [4, 6, 8].filter((_, i) => process.argv[4] == null || i === +process.argv[4])) {
     const tit = {}, z = {ms: 0, lotes: 0, chap: 0, miss: 0, caixa: 0, feira: 0, enc: 0, pen: 0, gols: 0, jogos: 0, melhor: 0, max: 0, over: 0};
     for (let i = 0; i < N; i++) {
-      const S = roda(nova(n, 1000 + i), {ate: 'missoes'});
-      z.ms += S.agora; z.lotes += S.hist.filter(h => h.tipo !== 'feira').length; z.chap += S.t.filter(t => !t.chapeu).length; z.miss += S.t.filter(t => t.res.ok).length;
+      const S = roda(nova(n, 1000 + i), {ate: 'trocas'}), antes = S.agora; z.verba = (z.verba || 0) + S.t.reduce((s, t) => s + t.grana, 0) / n; const f0 = S.t.map(t => forca(S, t).total); roda(S, {ate: 'missoes', espera: 45000}); z.jan = (z.jan || 0) + S.agora - antes; z.tro = (z.tro || 0) + S.jan.trocas.length; z.vj = (z.vj || 0) + S.hist.filter(h => h.tipo === 'janela').length; z.lj = (z.lj || 0) + S.jan.fila.length; z.sobe = (z.sobe || 0) + S.t.reduce((s, t, i) => s + t.f.total - f0[i], 0) / n;
+      z.ms += S.agora; z.lotes += S.hist.filter(h => !['feira', 'janela'].includes(h.tipo)).length; z.chap += S.t.filter(t => !t.chapeu).length; z.miss += S.t.filter(t => t.res.ok).length;
       z.caixa += S.t.reduce((s, t) => s + t.grana, 0) / n; z.feira += S.hist.filter(h => h.tipo === 'feira').length; z.enc += S.sobra.length; z.max += Math.max(...S.hist.map(h => h.preco));
       const f = S.t.slice().sort((a, b) => b.f.total - a.f.total)[0].id;
       roda(S); tit[S.t[S.camp.campeao].nome] = (tit[S.t[S.camp.campeao].nome] || 0) + 1; if (S.camp.campeao === f) z.melhor++; if (S.pen) z.pen++;
       S.t.forEach(t => { z.gols += t.gp; z.jogos += (t.v + t.e + t.d) / 2; });
     }
     console.log(`\n${n} técnicos: leilão ${(z.ms / N / 60000).toFixed(1)} min, ${(z.lotes / N).toFixed(1)} vendas, chapéus ${(z.chap / N).toFixed(1)}/${n}, missões ${(z.miss / N).toFixed(1)}/${n}, sobra R$ ${(z.caixa / N).toFixed(0)}, feira ${(z.feira / N).toFixed(1)}, compra mais cara ${(z.max / N).toFixed(0)}, gols/jogo ${(z.gols / z.jogos).toFixed(2)}, final nos pênaltis ${(z.pen / N * 100).toFixed(0)}%, melhor time campeão ${(z.melhor / N * 100).toFixed(0)}%`);
+    console.log(`janela: ${(z.jan / N / 60000).toFixed(1)} min com 45 s de trocas, ${(z.tro / N).toFixed(1)} trocas, ${(z.vj / N).toFixed(1)} de ${(z.lj / N).toFixed(1)} lotes vendidos, caixa na abertura ${(z.verba / N).toFixed(0)}, nota do time +${(z.sobe / N).toFixed(2)}`);
     console.log(Object.entries(tit).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${(v / N * 100).toFixed(0)}%`).join(' · '));
   }
 } else if (!process.argv[2]) {
@@ -100,18 +103,23 @@ if (process.argv[2] === 'simular') {
     console.log('efeito nos gols:', ef.join(', '));
   });
   test('os botões da partida mudam o jogo de verdade', () => {
-    const S = nova(4, 33, true); agir(S, 0, {tipo: 'missao', id: S.t[0].opcoes[0]}); roda(S, {ate: 'pre'}); S.fase = 'jogo';
-    const g = naTela(S), eu = g.a === 0 ? 0 : 2, com = (p, m, meu, dele) => { S.t.forEach(t => (t.postura = 'normal')); agir(S, 0, {tipo: 'postura', p}); g.m = m; [g.ga, g.gb] = eu ? [dele, meu] : [meu, dele]; const r = previsao(S, g); assert.ok(Math.abs(r[0] + r[1] + r[2] - 1) < 1e-9); return eu ? r.reverse() : r; };
-    assert.ok(com('segurar', 60, 1, 0)[0] > com('normal', 60, 1, 0)[0] + .05, 'segurar protege quem ganha');
-    assert.ok(com('atacar', 60, 0, 1)[2] < com('normal', 60, 0, 1)[2] - .04, 'para cima ajuda quem perde');
-    assert.ok(com('segurar', 60, 0, 1)[2] > com('atacar', 60, 0, 1)[2] + .1);
+    const z = [0, 0, 0], N = 10; // vale para qualquer confronto; o tamanho do efeito é a média, porque muda com a diferença entre os times
+    for (let i = 0; i < N; i++) {
+      const S = nova(4, 33 + i); roda(S, {ate: 'pre'}); S.fase = 'jogo'; // times montados de verdade: quem fica parado sai fraco demais para medir
+      const g = S.camp.jogos.find(g => g.a === 0 || g.b === 0), eu = g.a === 0 ? 0 : 2, com = (p, m, meu, dele) => { S.t.forEach(t => (t.postura = 'normal')); agir(S, 0, {tipo: 'postura', p}); g.m = m; [g.ga, g.gb] = eu ? [dele, meu] : [meu, dele]; const r = previsao(S, g); assert.ok(Math.abs(r[0] + r[1] + r[2] - 1) < 1e-9); return eu ? r.reverse() : r; };
+      const d = [com('segurar', 60, 1, 0)[0] - com('normal', 60, 1, 0)[0], com('normal', 60, 0, 1)[2] - com('atacar', 60, 0, 1)[2], com('segurar', 60, 0, 1)[2] - com('atacar', 60, 0, 1)[2]];
+      d.forEach((v, k) => { assert.ok(v > 0, ['segurar protege quem ganha', 'para cima ajuda quem perde', 'segurar perdendo é pior'][k]); z[k] += v / N; });
+    }
+    assert.ok(z[0] > .05 && z[1] > .04 && z[2] > .1, z.map(v => v.toFixed(3)).join(' '));
   });
   test('tática: define as vagas e só troca se o elenco couber', () => {
     for (const [n, x] of Object.entries(TATICAS)) { assert.equal(1 + x.D + x.M + x.A, TAM); assert.equal(n, x.l.map(k => k.n).join('-')); }
+    for (const n of ['4-2-3-1', '4-3-3', '4-1-4-1', '4-2-1-3', '4-2-4', '3-4-3', '5-2-3']) assert.ok(TATICAS[n].l.some(k => k.v[0] === 'PE' && k.v.at(-1) === 'PD') && FUNCAO.PE.s === 'A', n + ': ponta é atacante');
+    for (const n of ['3-5-2', '3-4-3', '3-4-1-2', '3-4-2-1']) { assert.equal(TATICAS[n].D, 5, n + ': ala é lateral'); assert.ok(TATICAS[n].l[1].v.includes('AE')); }
     const S = ateLance(nova(4, 3), 'normal'), T = S.t[0]; T.tatica = '4-3-3';
-    JOGADORES.filter(j => j.s === 'A' && j !== S.lote.j).slice(0, 3).forEach(j => T.time.push({j, preco: 1}));
+    JOGADORES.filter(j => j.s === 'A' && j !== S.lote.j).slice(0, 3).forEach(j => T.time.push({j, preco: 1})); assert.ok(podeTatica(S, T, '4-2-3-1'));
     assert.ok(!agir(S, 0, {tipo: 'tatica', v: '4-4-2'})); assert.ok(!agir(S, 0, {tipo: 'tatica', v: '2-2-6'}));
-    assert.ok(agir(S, 0, {tipo: 'tatica', v: '3-4-3'})); assert.deepEqual(abertas(S, T), {G: 1, D: 3, M: 4, A: 0});
+    assert.ok(agir(S, 0, {tipo: 'tatica', v: '3-4-3'})); assert.deepEqual(abertas(S, T), {G: 1, D: 5, M: 2, A: 0});
     roda(S, {ate: 'feira'}); assert.ok(!podeTatica(S, T, '4-3-3'));
   });
   test('trocar de tática no meio do leilão não quebra a conta', () => {
@@ -125,10 +133,10 @@ if (process.argv[2] === 'simular') {
   test('cem partidas inteiras fecham sem quebrar regra', () => {
     for (let i = 0; i < 100; i++) {
       const n = [4, 6, 8][i % 3], S = nova(n, i);
-      roda(S, {ate: 'missoes', olhar: s => { if (s.fase === 'martelo' || s.fase === 'chapeu') confere(s); }});
+      roda(S, {ate: 'trocas', olhar: s => { if (s.fase === 'martelo' || s.fase === 'chapeu') confere(s); }});
       const {gasto, caixa} = confere(S);
       assert.ok(S.t.every(t => t.time.length === TAM), 'time incompleto');
-      assert.equal(gasto + caixa, n * REGRAS.grana + multas(S), 'dinheiro sumiu ou apareceu');
+      assert.equal(gasto + caixa, n * (REGRAS.grana + REGRAS.verba) + multas(S), 'dinheiro sumiu ou apareceu');
       roda(S);
       assert.ok(S.camp.campeao != null);
       assert.ok(S.t.every(t => t.v + t.e + t.d === n - 1));
@@ -184,6 +192,40 @@ if (process.argv[2] === 'simular') {
     const S = ateLance(nova(4, 9), 'normal'), v = visao(S, 0);
     assert.ok(v.missao); assert.ok(v.t.every(t => !('missao' in t) && !('opcoes' in t) && t.res === null)); assert.ok(v.t.slice(1).every(t => t.f === null));
     roda(S, {ate: 'missoes'}); assert.ok(visao(S, 0).t.every(t => t.res.n)); assert.equal(andamento(S, S.t[1]).ok, S.t[1].res.ok);
+  });
+  test('janela: trocas e leilão mantêm 11 em cada time, ninguém em dois, e a conta fecha', () => {
+    let tro = 0, vend = 0, vit = 0;
+    for (let i = 0; i < 40; i++) {
+      const n = [4, 6, 8][i % 3], S = roda(nova(n, 3000 + i), {ate: 'trocas'}); let cx = S.t.reduce((s, t) => s + t.grana, 0), livres = 0; const vagas0 = S.t.map(t => JSON.stringify(abertas(S, t)));
+      roda(S, {ate: 'missoes', espera: 40000, olhar: s => { confere(s); assert.ok(s.t.every(t => t.time.length === TAM)); }});
+      for (const h of S.hist.filter(h => h.tipo === 'janela')) { vend++; if (h.de == null) livres += h.preco; else vit++; }
+      assert.equal(S.t.reduce((s, t) => s + t.grana, 0) + livres, cx, 'só o lote sem dono tira dinheiro da mesa'); assert.deepEqual(S.t.map(t => JSON.stringify(abertas(S, t))), vagas0); tro += S.jan.trocas.length;
+    }
+    console.log(`em 40 janelas: ${tro} trocas, ${vend} vendas, ${vit} de jogador que já tinha time`); assert.ok(tro > 40 && vend > 80 && vit > 10);
+  });
+  test('troca: só do mesmo setor, com dinheiro no caixa, e só quem recebeu pode aceitar', () => {
+    const S = roda(nova(4, 77), {ate: 'trocas'}), [A, B] = S.t, x = A.time.find(k => k.j.s === 'D'), y = B.time.find(k => k.j.s === 'D'), z = B.time.find(k => k.j.s === 'M'), ga = A.grana, gb = B.grana, o = {tipo: 'propor', para: 1, da: x.j.i, quer: y.j.i, din: 5};
+    assert.ok(!agir(S, 0, {...o, quer: z.j.i})); assert.ok(!agir(S, 0, {...o, din: ga + 1})); assert.ok(!agir(S, 0, {...o, din: -gb - 1})); assert.ok(!agir(S, 0, {...o, din: .5})); assert.ok(!agir(S, 0, {...o, din: NaN})); assert.ok(!agir(S, 0, {...o, para: 0})); for (const para of [9, -1, 'length', '__proto__', null, 1.5]) assert.ok(!agir(S, 0, {...o, para})); assert.ok(!agir(S, 2, o));
+    assert.ok(agir(S, 0, o)); const {n} = S.jan.props[0]; assert.equal(visao(S, 1).jan.props.length, 1); assert.equal(visao(S, 2).jan.props.length, 0, 'proposta é só dos dois');
+    assert.ok(!agir(S, 0, {tipo: 'aceitar', n})); assert.ok(!agir(S, 2, {tipo: 'aceitar', n})); agir(S, 0, {tipo: 'vitrine', j: x.j.i});
+    assert.ok(agir(S, 1, {tipo: 'aceitar', n})); assert.ok(A.time.some(k => k.j === y.j && k.hab === y.hab) && B.time.some(k => k.j === x.j)); assert.equal(A.grana, ga - 5); assert.equal(B.grana, gb + 5); assert.equal(S.jan.vit[0], undefined); assert.equal(S.jan.props.length, 0);
+    agir(S, 0, {...o, da: y.j.i, quer: x.j.i, din: 0}); andar(S, S.agora + REGRAS.prazoProposta + 10); assert.equal(S.jan.props.length, 0, 'proposta vence');
+  });
+  test('leilão da janela: quem vence paga e manda um do mesmo setor para o vendedor', () => {
+    const S = roda(nova(4, 78, false), {ate: 'trocas'}), V = S.t[1], j = V.time.find(k => k.j.s === 'D').j, meu = S.t[0].time.filter(k => k.j.s === 'D').at(-1).j, g0 = S.t[0].grana, g1 = V.grana;
+    agir(S, 1, {tipo: 'vitrine', j: j.i}); agir(S, 0, {tipo: 'segue'}); assert.equal(S.lote.j, j); andar(S, S.agora + 2500); assert.equal(S.fase, 'lance'); const v = S.lote.lance + 1;
+    assert.ok(!agir(S, 1, {tipo: 'lance', v})); assert.ok(agir(S, 0, {tipo: 'libera', j: meu.i})); assert.equal(quemSai(S.t[0], 'D').j, meu); assert.ok(agir(S, 0, {tipo: 'lance', v})); andar(S, S.agora + 20000);
+    assert.equal(S.fase, 'martelo'); assert.ok(S.t[0].time.some(k => k.j === j) && V.time.some(k => k.j === meu)); assert.equal(S.t[0].grana, g0 - v); assert.equal(V.grana, g1 + v); assert.ok(!agir(S, 2, {tipo: 'chapeu'}), 'na janela não tem chapéu');
+  });
+  test('segundo tempo: intervalo, troca de lado e saída do outro time', () => {
+    const S = nova(4, 61, true); agir(S, 0, {tipo: 'missao', id: S.t[0].opcoes[0]}); roda(S, {ate: 'pre'}); let pausas = 0, tempos = new Set(), ant = null; const vistos = new Set();
+    roda(S, {olhar: s => { if (s.fase !== 'jogo') return; const g = naTela(s); tempos.add(g.tempo); if (g.pausa) { assert.equal(g.m, 45); assert.equal(g.lance, null); if (ant !== g) pausas++; ant = g; } else if (ant === g && !vistos.has(g)) { vistos.add(g); assert.equal(g.tempo, 2); assert.equal(g.posse, g.b); } }});
+    assert.deepEqual([...tempos], [1, 2]); assert.ok(pausas >= 3 && vistos.size === pausas);
+  });
+  test('impedimento: quem cobra fica com a bola, e a chance do outro espera', () => {
+    let n = 0; for (let i = 0; i < 30; i++) { const S = nova(4, 5200 + i, true); agir(S, 0, {tipo: 'missao', id: S.t[0].opcoes[0]}); roda(S, {ate: 'pre'}); let at = null;
+      roda(S, {olhar: s => { if (s.fase !== 'jogo') return (at = null); const g = naTela(s); if (at?.g === g && at.l && !g.lance && (at.l.tipo === 'imp' || at.l.anula)) { at = {g, m: g.m, t: at.l.contra}; n++; return; } if (at?.t != null) { if (at.g === g && g.m - at.m <= 14 && g.m < 87 && !(g.m >= 45 && at.m < 46)) { assert.equal(g.posse, at.t, 'perdeu a bola na cobrança'); if (g.m - at.m < 7) assert.equal(g.lance, null); } else at = null; } if (!at || at.t == null || g.lance) at = {g, l: g.lance}; }}); }
+    assert.ok(n > 40, 'poucos impedimentos: ' + n);
   });
   test('uma pessoa parada não trava a partida', () => {
     const S = nova(4, 21, true); agir(S, 0, {tipo: 'missao', id: S.t[0].opcoes[0]}); roda(S); assert.equal(S.t[0].time.length, TAM);

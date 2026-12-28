@@ -54,7 +54,7 @@ async function noite(h, n, {cai} = {}) {
   const m = mesa({lim: SEM_LIMITE}), {cod} = await m.manda(1, [], {nome: 'P1', n}); for (let i = 2; i <= h; i++) await m.manda(i, [cod, 'entra'], {nome: 'P' + i});
   const G = []; for (let i = 1; i <= h; i++) G.push(await m.liga(i, cod)); m.passa(100);
   assert.equal(await m.acao(1, cod, {tipo: 'comecar'}), true); m.passa(100);
-  const sala = m.s.salas.get(cod), fases = new Set(), lances = {}; let passos = 0;
+  const sala = m.s.salas.get(cod), jan = {props: 0, vit: 0}, fases = new Set(), lances = {}; let passos = 0;
   while (sala.S.fase !== 'fim' && passos++ < 40_000) {
     m.passa(100); const S = sala.S; fases.add(S.fase);
     if (cai && passos === 300) G[1].cai();
@@ -63,6 +63,13 @@ async function noite(h, n, {cai} = {}) {
       if (J.fase === 'missao' && !g.p.missao) assert.ok(await m.acao(k, cod, {tipo: 'missao', id: g.p.opcoes[0]}));
       else if (J.fase === 'lance' && Math.random() < .12) { const L = J.lote; await m.acao(k, cod, L.tipo === 'cegas' ? {tipo: 'envelope', v: 9, n: L.n} : L.tipo === 'queda' ? {tipo: Math.random() < .1 ? 'pega' : 'x', n: L.n} : L.lance < 14 ? {tipo: 'lance', v: L.lance + 1, n: L.n} : {tipo: 'passar', n: L.n}); }
       else if (J.fase === 'martelo' && J.lote.podem?.includes(l) && Math.random() < .02) await m.acao(k, cod, {tipo: 'chapeu', n: J.lote.n});
+      else if (J.fase === 'trocas') {
+        assert.ok((g.p.props || []).every(p => p.de === l || p.para === l), 'proposta dos outros vazou'); assert.ok(!('props' in J.jan) && J.t.every(t => !('sai' in t)));
+        const recebi = g.p.props.find(p => p.para === l); if (recebi && Math.random() < .3) await m.acao(k, cod, {tipo: Math.random() < .5 ? 'aceitar' : 'recusar', n: recebi.n});
+        else if (Math.random() < .05) { const o = (l + 1) % J.t.length, x = J.t[l].time[0], X = S.t[l].time.find(a => a.j.i === x[0]), y = S.t[o].time.find(a => a.j.s === X.j.s); if (await m.acao(k, cod, {tipo: 'propor', para: o, da: x[0], quer: y.j.i, din: 3})) jan.props++; }
+        else if (Math.random() < .02 && await m.acao(k, cod, {tipo: 'vitrine', j: J.t[l].time[1][0]})) jan.vit++;
+        else if (S.agora > sala.prazo - 30_000 && !g.c.prontos.includes(l)) await m.acao(k, cod, {tipo: 'segue'});
+      }
       else if (['missoes', 'pre', 'pos'].includes(J.fase) && !g.c.prontos.includes(l)) await m.acao(k, cod, {tipo: 'segue'});
       else if (J.fase === 'feira' && J.feira.vez === l) await m.acao(k, cod, {tipo: 'feira', j: podeFeira(S)[0].i});
       else if (J.fase === 'penalti' && !J.pen.res && [J.pen.bate, J.pen.pega].includes(l)) await m.acao(k, cod, {tipo: 'penalti', l: 1});
@@ -71,10 +78,10 @@ async function noite(h, n, {cai} = {}) {
     }
   }
   assert.equal(sala.S.fase, 'fim'); m.passa(200);
-  return {m, cod, G, sala, fases, lances, min: sala.S.agora / 60000};
+  return {m, cod, G, sala, fases, lances, jan, min: sala.S.agora / 60000};
 }
 test('sala: noite inteira com 3 pessoas e 1 bot', async () => {
-  const {m, cod, G, sala, lances, min} = await noite(3, 4), S = sala.S;
+  const {m, cod, G, sala, lances, jan, min} = await noite(3, 4), S = sala.S; assert.ok(jan.props > 0 && jan.vit > 0 && S.jan.trocas.length > 0); assert.ok(G[0].c.jogo.camp.jogos.every(g => !g.pausa));
   for (const g of G) { assert.equal(g.c.jogo.fase, 'fim'); assert.equal(g.c.jogo.camp.campeao, S.camp.campeao); assert.equal(g.c.liga.noite, 1); assert.deepEqual(g.c, JSON.parse(JSON.stringify(sala.pub)), 'quem só recebeu mudanças tem o mesmo retrato'); }
   assert.ok(S.t.every(t => t.time.length === 11)); assert.ok([0, 1, 2].every(l => lances[l]?.size > 5), 'cada um vê as jogadas do próprio jogo');
   console.log(`noite de ${min.toFixed(1)} min, ${Math.round(G[0].bytes / 1024)} KB por pessoa, ${G[0].linhas} linhas`);

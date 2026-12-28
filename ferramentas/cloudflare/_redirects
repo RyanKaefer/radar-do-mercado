@@ -1,0 +1,2 @@
+/chapeu /leilao/ 301
+/chapeu/* /leilao/:splat 301

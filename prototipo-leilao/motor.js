@@ -1,4 +1,4 @@
-// Chapéu: regras do leilão e do campeonato. Não sabe nada de tela.
+// Leilão do Brasileirão: regras do leilão e do campeonato. Não sabe nada de tela.
 // Tudo passa por três portas: criar(), agir() (o que um técnico faz) e andar() (o relógio).
 // Assim o mesmo arquivo roda hoje no navegador, contra bots, e depois no servidor, com amigos.
 
@@ -10,42 +10,61 @@ export const REGRAS = {
   entrosa: 2, entrosaMax: 6,        // cada colega do mesmo clube vale +2, até +6
   feira: 1.6,                       // no fim de feira, 60% acima do preço justo
   missao: 2,
-  habil: .15                        // chance de o jogador vir com habilidade na compra
+  habil: .15,                       // chance de o jogador vir com habilidade na compra
+  verba: 40, minJan: .5, prazoProposta: 25000 // janela: dinheiro extra de cada técnico, lance inicial (parte do preço justo) e validade da proposta
 };
 export const TAM = 11;
-// A tática define as vagas do leilão, o desenho em campo (linhas, da defesa para o ataque) e o risco:
+// Funções em campo: s setor (qual jogador serve), n nome da vaga, f profundidade (1 é o próprio gol, 0 é o meio do campo).
+// Ala é vaga de lateral, e ponta é vaga de atacante: é assim que os clubes usam.
+export const FUNCAO = {
+  GOL: {s: 'G', n: 'goleiro', f: .97}, ZAG: {s: 'D', n: 'zagueiro', f: .63}, LE: {s: 'D', n: 'lateral-esquerdo', f: .57}, LD: {s: 'D', n: 'lateral-direito', f: .57}, AE: {s: 'D', n: 'ala-esquerdo', f: .3}, AD: {s: 'D', n: 'ala-direito', f: .3},
+  VOL: {s: 'M', n: 'volante', f: .43}, MC: {s: 'M', n: 'meio-campista', f: .32}, ME: {s: 'M', n: 'meia-esquerda', f: .27}, MD: {s: 'M', n: 'meia-direita', f: .27}, MEI: {s: 'M', n: 'meia', f: .14},
+  PE: {s: 'A', n: 'ponta-esquerda', f: -.01}, PD: {s: 'A', n: 'ponta-direita', f: -.01}, SA: {s: 'A', n: 'segundo atacante', f: .05}, CA: {s: 'A', n: 'centroavante', f: -.08}
+};
+const ABERTAS = ['LE', 'LD', 'AE', 'AD', 'ME', 'MD', 'PE', 'PD'];
+// A tática define as vagas do leilão, o desenho em campo (linhas, da defesa para o ataque, da esquerda para a direita) e o risco:
 // g > 0 abre o jogo dos dois lados, g < 0 fecha. Não existe tática melhor: o que muda é o tipo de jogo e quem você precisa comprar.
-const TT = (l, g, d) => { const c = {D: 0, M: 0, A: 0}; l = l.split(' ').map(x => ({s: x[0], n: +x[1]})); l.forEach(x => (c[x.s] += x.n)); return {...c, l, g, d}; };
+const TT = (l, g, d) => { const c = {D: 0, M: 0, A: 0}; l = l.split('|').map(x => { const v = x.split(' '); v.forEach(r => c[FUNCAO[r].s]++); return {v, n: v.length}; }); return {...c, l, g, d}; };
+const Q4 = 'LE ZAG ZAG LD|', T3Z = 'ZAG ZAG ZAG|', Q5 = 'LE ZAG ZAG ZAG LD|';
 export const TATICAS = {
-  '4-3-3': TT('D4 M3 A3', .08, 'Ofensiva, com dois pontas abertos.'),
-  '4-4-2': TT('D4 M4 A2', 0, 'A clássica, equilibrada.'),
-  '4-2-3-1': TT('D4 M2 M3 A1', .02, 'Dois volantes, três meias e um centroavante.'),
-  '4-1-4-1': TT('D4 M1 M4 A1', -.05, 'Um volante protege a zaga, e o meio fica cheio.'),
-  '4-5-1': TT('D4 M5 A1', -.1, 'Fechada, com um só na frente.'),
-  '4-3-2-1': TT('D4 M3 M2 A1', -.02, 'Árvore de Natal: afunila pelo meio.'),
-  '4-1-2-1-2': TT('D4 M1 M2 M1 A2', .03, 'Losango no meio e dupla de ataque.'),
-  '4-3-1-2': TT('D4 M3 M1 A2', .02, 'Um meia armador atrás de dois atacantes.'),
-  '4-4-1-1': TT('D4 M4 A1 A1', -.04, 'Duas linhas de quatro e um segundo atacante.'),
-  '4-2-1-3': TT('D4 M2 M1 A3', .1, 'Um armador para três atacantes.'),
-  '4-2-4': TT('D4 M2 A4', .18, 'Quatro na frente, meio vazio e muitos gols dos dois lados.'),
-  '3-5-2': TT('D3 M5 A2', .04, 'Alas abertos e meio cheio.'),
-  '3-4-3': TT('D3 M4 A3', .15, 'Para cima o tempo todo, com espaço atrás.'),
-  '3-4-1-2': TT('D3 M4 M1 A2', .06, 'Três zagueiros, com armador e dupla de ataque.'),
-  '3-4-2-1': TT('D3 M4 A2 A1', .08, 'Dois atacantes jogam por dentro, atrás do centroavante.'),
-  '5-3-2': TT('D5 M3 A2', -.12, 'Retranca com contra-ataque.'),
-  '5-4-1': TT('D5 M4 A1', -.2, 'O ônibus na frente do gol.'),
-  '5-2-3': TT('D5 M2 A3', -.02, 'Cinco atrás e três prontos para correr.')
+  '4-3-3': TT(Q4 + 'MC VOL MC|PE CA PD', .08, 'Um volante, dois meio-campistas e dois pontas abertos.'),
+  '4-4-2': TT(Q4 + 'ME VOL VOL MD|CA CA', 0, 'Duas linhas de quatro e dupla de ataque.'),
+  '4-2-3-1': TT(Q4 + 'VOL VOL|PE MEI PD|CA', .05, 'Dois volantes, um meia armador, dois pontas e o centroavante.'),
+  '4-1-4-1': TT(Q4 + 'VOL|PE MC MC PD|CA', -.02, 'Um volante atrás, e os pontas voltam para fechar o meio.'),
+  '4-5-1': TT(Q4 + 'ME MC VOL MC MD|CA', -.1, 'Fechada: cinco no meio e um só na frente.'),
+  '4-3-2-1': TT(Q4 + 'MC VOL MC|MEI MEI|CA', -.02, 'Árvore de Natal: dois meias por dentro, sem pontas.'),
+  '4-1-2-1-2': TT(Q4 + 'VOL|MC MC|MEI|CA CA', .03, 'Losango no meio e dupla de ataque.'),
+  '4-3-1-2': TT(Q4 + 'MC VOL MC|MEI|CA CA', .02, 'Um meia armador atrás de dois atacantes.'),
+  '4-4-1-1': TT(Q4 + 'ME VOL VOL MD|SA|CA', -.04, 'Duas linhas de quatro e um segundo atacante.'),
+  '4-2-1-3': TT(Q4 + 'VOL VOL|MEI|PE CA PD', .1, 'Um armador para três atacantes.'),
+  '4-2-4': TT(Q4 + 'VOL VOL|PE CA CA PD', .18, 'Dois pontas e dois centroavantes, com o meio vazio.'),
+  '3-5-2': TT(T3Z + 'AE MC VOL MC AD|CA CA', .04, 'Três zagueiros, laterais soltos como alas e dupla de ataque.'),
+  '3-4-3': TT(T3Z + 'AE VOL VOL AD|PE CA PD', .15, 'Alas e pontas abertos: para cima, com espaço atrás.'),
+  '3-4-1-2': TT(T3Z + 'AE VOL VOL AD|MEI|CA CA', .06, 'Alas, um armador e dupla de ataque.'),
+  '3-4-2-1': TT(T3Z + 'AE VOL VOL AD|MEI MEI|CA', .03, 'Alas abertos e dois meias por dentro, atrás do centroavante.'),
+  '5-3-2': TT(Q5 + 'MC VOL MC|CA CA', -.12, 'Retranca com contra-ataque: os laterais ficam.'),
+  '5-4-1': TT(Q5 + 'ME VOL VOL MD|CA', -.2, 'O ônibus na frente do gol.'),
+  '5-2-3': TT(Q5 + 'VOL VOL|PE CA PD', -.02, 'Cinco atrás e três prontos para correr.')
 };
 export const vagas = T => ({G: 1, ...TATICAS[T.tatica]});
-/** Quem joga onde: uma lista por linha da tática (goleiro primeiro), com cada vaga {s, j} da esquerda para a direita. */
+/** Onde cada vaga da linha fica na largura do campo: -1 é a lateral esquerda, 1 é a direita. */
+export function largura(v) {
+  const meio = v.filter(r => !ABERTAS.includes(r)).length, k = [0, 0, .27, v[0] === 'ZAG' ? .5 : .42][meio]; let i = 0;
+  return v.map((r, a) => ABERTAS.includes(r) ? (a ? 1 : -1) * (v[0] === 'PE' && v.length === 3 ? .78 : .84) : meio > 1 ? (i++ / (meio - 1) * 2 - 1) * k : 0);
+}
+// Quanto cada posição estranha cada vaga (0 é a dela)
+const ENCAIXA = {
+  Zagueiro: {ZAG: 0, LE: 2, LD: 2, AE: 3, AD: 3}, 'Lateral-esquerdo': {LE: 0, AE: 0, LD: 3, AD: 3, ZAG: 4}, 'Lateral-direito': {LD: 0, AD: 0, LE: 3, AE: 3, ZAG: 4},
+  Volante: {VOL: 0, MC: 1, ME: 3, MD: 3, MEI: 4}, 'Meio-campista': {MC: 0, VOL: 1.2, ME: 1.6, MD: 1.6, MEI: 1.6}, Meia: {MEI: 0, ME: 1, MD: 1, MC: 1.5, VOL: 4},
+  'Ponta-Esquerda': {PE: 0, PD: 1.5, SA: 2, CA: 3}, 'Ponta-Direita': {PD: 0, PE: 1.5, SA: 2, CA: 3}, Centroavante: {CA: 0, SA: 1, PE: 4, PD: 4}
+};
+/** Quem joga onde: uma lista por linha da tática (goleiro primeiro), com cada vaga {r, s, x} da esquerda para a direita. */
 export function escala(T) {
-  const L = [{s: 'G', n: 1}, ...TATICAS[T.tatica].l].map(x => Array.from({length: x.n}, () => ({s: x.s, x: null})));
-  // cada posição procura o seu canto: lateral e ponta abertos, volante na linha de trás, meia na da frente
-  const quer = {'Lateral-esquerdo': [-1, 0], 'Lateral-direito': [1, 0], 'Ponta-Esquerda': [-1, .5], 'Ponta-Direita': [1, .5], Volante: [0, 0], 'Meio-campista': [0, .5], Meia: [0, 1]};
-  for (const x of T.time) {
-    const [lado, alt] = quer[x.j.p] || [0, x.j.s === 'A' ? 1 : 0], ls = L.filter(l => l[0].s === x.j.s); let m = null, mc = 1e9;
-    ls.forEach((l, a) => l.forEach((v, i) => { if (v.x) return; const u = l.length > 1 ? i / (l.length - 1) * 2 - 1 : 0, c = Math.abs((ls.length > 1 ? a / (ls.length - 1) : .5) - alt) * 2 + Math.abs(u - lado); if (c < mc) { mc = c; m = v; } }));
-    if (m) m.x = x;
+  const L = [{v: ['GOL']}, ...TATICAS[T.tatica].l].map(x => x.v.map(r => ({r, s: FUNCAO[r].s, x: null})));
+  for (const s of 'GDMA') { // a combinação do setor em que menos gente fica fora da própria posição
+    const v = L.flat().filter(x => x.s === s), t = T.time.filter(x => x.j.s === s).slice(0, v.length); let bom = null, mc = 1e9; const usa = [];
+    const tenta = (i, c) => { if (c >= mc) return; if (i === t.length) { mc = c; bom = usa.slice(); return; } for (let k = 0; k < v.length; k++) if (!usa.includes(k)) { usa[i] = k; tenta(i + 1, c + (ENCAIXA[t[i].j.p]?.[v[k].r] ?? 0)); usa.length = i; } };
+    tenta(0, 0); bom?.forEach((k, i) => (v[k].x = t[i]));
   }
   return L;
 }
@@ -112,9 +131,9 @@ export function abertas(S, T) { // vagas livres por setor
 /** Dá para trocar de tática no leilão, e entre as rodadas, enquanto o elenco couber na nova. */
 export function podeTatica(S, T, n) {
   const v = TATICAS[n], L = S.lote;
-  if (!v || !['missao', 'abre', 'lance', 'revela', 'martelo', 'chapeu', 'encalhou', 'missoes', 'pre', 'pos'].includes(S.fase)) return false;
+  if (!v || !['missao', 'abre', 'lance', 'revela', 'martelo', 'chapeu', 'encalhou', 'trocas', 'missoes', 'pre', 'pos'].includes(S.fase)) return false;
   const c = {D: 0, M: 0, A: 0, G: 0}; T.time.forEach(x => c[x.j.s]++);
-  if (['lance', 'revela'].includes(S.fase) && (L.lider === T.id || L.envios[T.id]?.v > 0)) c[L.j.s]++; // já ofereceu por este
+  if (!L?.jan && ['lance', 'revela'].includes(S.fase) && (L.lider === T.id || L.envios[T.id]?.v > 0)) c[L.j.s]++; // já ofereceu por este
   return ['D', 'M', 'A'].every(s => c[s] <= v[s]);
 }
 export const faltam = (S, T) => TAM - T.time.length;
@@ -134,7 +153,7 @@ export function forca(S, T) {
 
 // ---------- montar a partida
 export function criar({tecnicos, sem = Date.now(), jogadores}) {
-  const S = {sem, r: sorteador(sem), agora: 0, fase: 'missao', ate: 0, ev: [], nev: 0, il: -1, hist: [], sobra: [], lote: null, camp: null};
+  const S = {sem, r: sorteador(sem), agora: 0, fase: 'missao', ate: 0, ev: [], nev: 0, il: -1, hist: [], sobra: [], lote: null, camp: null, jan: null};
   S.t = tecnicos.map((t, i) => ({id: i, nome: t.nome, esc: t.esc, bot: t.bot || null, grana: REGRAS.grana, time: [], chapeu: true, missao: null, opcoes: [], gols: 0,
     tatica: TATICAS[t.tatica] ? t.tatica : t.bot?.tat && S.r() < .6 ? t.bot.tat : um(S, Object.keys(TATICAS))}));
   const n = S.t.length;
@@ -180,7 +199,7 @@ export {evento};
 
 // ---------- andamento do leilão
 const incompletos = S => S.t.filter(t => faltam(S, t) > 0);
-const podeDar = (S, T, v) => faltam(S, T) > 0 && cabe(S, T, S.lote.j) && maximo(S, T) >= v;
+const podeDar = (S, T, v) => S.lote.jan ? T.id !== S.lote.jan.de && T.grana >= v : faltam(S, T) > 0 && cabe(S, T, S.lote.j) && maximo(S, T) >= v;
 
 function proximo(S) {
   S.il++;
@@ -207,14 +226,14 @@ function vende(S, T, preco, como) {
   S.ate = S.agora + (L.podem.length ? REGRAS.janela : 2000) + (hab ? 900 : 0);
   evento(S, 'vendido', {j: L.j, t: T.id, preco, hab});
 }
-function encalha(S) { S.sobra.push(S.lote.j); S.fase = 'encalhou'; S.ate = S.agora + 1500; evento(S, 'encalhou', {j: S.lote.j}); }
+function encalha(S) { if (!S.lote.jan) S.sobra.push(S.lote.j); S.fase = 'encalhou'; S.ate = S.agora + 1500; evento(S, 'encalhou', {j: S.lote.j}); }
 function abreEnvelopes(S) {
   const L = S.lote;
   L.ordem = Object.entries(L.envios).map(([id, e]) => ({t: +id, v: e.v, em: e.em})).filter(e => e.v > 0).sort((a, b) => a.v - b.v || b.em - a.em);
   S.fase = 'revela'; S.ate = S.agora + 900 + L.ordem.length * 900;
   evento(S, 'envelopes', {n: L.ordem.length});
 }
-function fechaCompra(S) { const L = S.lote; S.hist.push({j: L.j, tipo: L.tipo, t: L.dono, preco: L.preco, ref: Math.round(S.ref(L.j.o)), chapeu: L.chapeu}); }
+function fechaCompra(S) { const L = S.lote; S.hist.push({j: L.j, tipo: L.jan ? 'janela' : L.tipo, t: L.dono, preco: L.preco, ref: Math.round(S.ref(L.j.o)), chapeu: L.chapeu, ...(L.jan && {de: L.jan.de, foi: L.foi})}); }
 
 // ---------- fim de feira: cada vaga vazia escolhe entre três que sobraram, a preço de tabela
 // (sem isso, ficar parado o leilão inteiro e pegar as sobras de graça ganhava o campeonato)
@@ -249,8 +268,56 @@ function pegaFeira(S, T, j) {
   evento(S, 'feirou', {j, t: T.id, hab});
   vezFeira(S);
 }
-function fechaLeilao(S) {
-  S.fase = 'missoes'; S.ate = Infinity; S.feira = null;
+function fechaLeilao(S) { S.feira = null; abreJanela(S); }
+
+// ---------- janela: com os times fechados, trocas entre os técnicos e um segundo leilão. Todo time fica com 11 o tempo todo:
+// na troca, sai um e entra um do mesmo setor; no leilão, quem vence entrega um jogador do mesmo setor (para o vendedor, se o lote era de alguém).
+function abreJanela(S) {
+  const q = S.t.length / 2 + 1, tem = {G: 0, D: 0, M: 0, A: 0}, livres = [...new Set([...S.sobra, ...S.reserva])], ref = [];
+  while (ref.length < q) { const l = livres.filter(j => !ref.includes(j) && tem[j.s] < (j.s === 'G' ? 1 : 2)); if (!l.length) break; const j = sorteiaPeso(S, l, x => Math.exp((x.o - 75) / 2.5)); ref.push(j); tem[j.s]++; }
+  S.sobra = S.sobra.filter(j => !ref.includes(j)); S.reserva = S.reserva.filter(j => !ref.includes(j));
+  S.t.forEach(t => { t.grana += REGRAS.verba; t.sai = {}; });
+  S.jan = {vit: {}, ref: ref.sort((a, b) => a.o - b.o), props: [], np: 0, trocas: [], fila: null, k: 0};
+  S.lote = null; S.fase = 'trocas'; S.ate = Infinity; evento(S, 'janela');
+}
+const item = (T, i) => T.time.find(x => x.j.i === i), poeNo = (T, sai, entra) => { T.time[T.time.indexOf(sai)] = entra; };
+/** A proposta ainda vale? de entrega `da` e recebe `quer`; din > 0 sai do caixa de quem propôs, din < 0 do outro. */
+export function trocaVale(S, p) {
+  const A = S.t[p.de], B = Number.isInteger(p.para) ? S.t[p.para] : null, x = A && item(A, p.da), y = B && item(B, p.quer);
+  return !!([p.para, p.da, p.quer].every(Number.isInteger) && x && y && A !== B && x.j.s === y.j.s && Number.isInteger(p.din) && A.grana >= p.din && B.grana >= -p.din);
+}
+function fazTroca(S, p) {
+  const A = S.t[p.de], B = S.t[p.para], x = item(A, p.da), y = item(B, p.quer), J = S.jan;
+  poeNo(A, x, {...y, como: 'troca'}); poeNo(B, y, {...x, como: 'troca'}); A.grana -= p.din; B.grana += p.din;
+  J.trocas.push({de: A.id, para: B.id, da: p.da, quer: p.quer, din: p.din});
+  for (const id of [A.id, B.id]) if ([p.da, p.quer].includes(J.vit[id])) delete J.vit[id];
+  J.props = J.props.filter(o => o !== p && trocaVale(S, o));
+  evento(S, 'troca', {t: A.id, de: B.id, j: x.j, p: y.j, din: p.din});
+}
+/** Quem deixa o time se ele vencer um lote deste setor: o escolhido pelo técnico ou, sem escolha, o que rende menos. */
+export function quemSai(T, s) { const l = T.time.filter(x => x.j.s === s); return l.find(x => x.j.i === T.sai?.[s]) || l.slice().sort((a, b) => a.j.o + entrosamento(T, a.j) - b.j.o - entrosamento(T, b.j))[0]; }
+function comecaJanela(S) {
+  const J = S.jan; J.props = [];
+  J.fila = [...baralha(S, Object.entries(J.vit).map(([t, i]) => ({j: item(S.t[t], i).j, de: +t}))), ...J.ref.map(j => ({j, de: null}))];
+  proximoJan(S);
+}
+function proximoJan(S) {
+  const J = S.jan, f = J.fila[J.k++]; if (!f) return fechaJanela(S);
+  if (f.de != null && !item(S.t[f.de], f.j.i)) return proximoJan(S);
+  const L = S.lote = {j: f.j, tipo: 'normal', n: S.lotes.length + J.k, lance: Math.max(1, Math.round(S.ref(f.j.o) * REGRAS.minJan)) - 1, lider: null, passou: {}, hist: [], envios: {}, preco: 0, dono: null, chapeu: null, jan: {k: J.k, m: J.fila.length, de: f.de}};
+  for (const t of S.t) if (!podeDar(S, t, L.lance + 1)) L.passou[t.id] = 'fora';
+  S.fase = 'abre'; S.ate = S.agora + 2400; evento(S, 'lote', {j: f.j, lote: 'normal'});
+}
+function vendeJan(S, T, preco) {
+  const L = S.lote, V = L.jan.de == null ? null : S.t[L.jan.de], sai = quemSai(T, L.j.s), meu = V && item(V, L.j.i), hab = V ? meu.hab : sorteiaHab(S, L.j);
+  poeNo(T, sai, {j: L.j, preco, como: 'janela', hab}); T.grana -= preco;
+  if (V) { poeNo(V, meu, {...sai, como: 'troca'}); V.grana += preco; } else S.reserva.push(sai.j);
+  Object.assign(L, {dono: T.id, preco, custo: null, hab, foi: sai.j.i, vendeu: V ? S.agora - 5000 : S.agora, podem: [], semChapeu: {}});
+  S.fase = 'martelo'; S.ate = S.agora + 2600 + (hab && !V ? 900 : 0);
+  evento(S, 'vendido', {j: L.j, t: T.id, preco, hab: V ? null : hab});
+}
+function fechaJanela(S) {
+  S.lote = null; S.fase = 'missoes'; S.ate = Infinity;
   S.t.forEach(t => { t.f = forca(S, t); t.res = andamento(S, t); });
   evento(S, 'fimLeilao');
 }
@@ -270,7 +337,7 @@ export function agir(S, id, a) {
       T.tatica = a.v;
       if (L && ['abre', 'lance'].includes(S.fase)) {
         if (!podeDar(S, T, L.tipo === 'normal' ? L.lance + 1 : 1)) L.passou[id] ||= 'fora'; else if (L.passou[id] === 'fora') delete L.passou[id];
-      } else if (L && S.fase === 'martelo') L.podem = S.t.filter(t => t.id !== L.dono && t.chapeu && podeDar(S, t, L.custo)).map(t => t.id);
+      } else if (L && !L.jan && S.fase === 'martelo') L.podem = S.t.filter(t => t.id !== L.dono && t.chapeu && podeDar(S, t, L.custo)).map(t => t.id);
       return true;
     }
     case 'lance': {
@@ -328,7 +395,31 @@ export function agir(S, id, a) {
       pegaFeira(S, T, j);
       return true;
     }
+    case 'propor': { // uma proposta aberta por técnico: a nova toma o lugar da antiga
+      const p = {de: id, para: a.para, da: a.da, quer: a.quer, din: a.din};
+      if (S.fase !== 'trocas' || !trocaVale(S, p)) return false;
+      const J = S.jan; J.props = J.props.filter(o => o.de !== id); J.props.push({n: ++J.np, ...p, em: S.agora, ate: S.agora + REGRAS.prazoProposta});
+      return true;
+    }
+    case 'aceitar': case 'recusar': {
+      const p = S.fase === 'trocas' && S.jan.props.find(o => o.n === a.n);
+      if (!p || (p.para !== id && (p.de !== id || a.tipo === 'aceitar'))) return false;
+      if (a.tipo === 'aceitar') { if (!trocaVale(S, p)) return false; fazTroca(S, p); return true; }
+      S.jan.props = S.jan.props.filter(o => o !== p); if (p.para === id) evento(S, 'recusou', {t: id, de: p.de});
+      return true;
+    }
+    case 'vitrine': { // põe um jogador seu no leilão da janela; sem jogador, tira
+      if (S.fase !== 'trocas') return false;
+      if (a.j == null) { delete S.jan.vit[id]; return true; }
+      if (!item(T, a.j)) return false;
+      S.jan.vit[id] = a.j; return true;
+    }
+    case 'libera': { // quem deixa o time se você vencer um lote deste setor
+      const x = item(T, a.j); if (!x || !S.jan || !['trocas', 'abre', 'lance'].includes(S.fase)) return false;
+      T.sai[x.j.s] = a.j; return true;
+    }
     case 'segue': // as telas entre uma etapa e outra
+      if (S.fase === 'trocas') { comecaJanela(S); return true; }
       if (S.fase === 'missoes') { comecaCampeonato(S); return true; }
       if (S.fase === 'pre') { S.fase = 'jogo'; S.ate = S.agora; S.camp.jogos.forEach(g => (g.ate = S.agora)); evento(S, 'apito'); return true; }
       if (S.fase === 'pos') { proximaRodada(S); return true; }
@@ -356,6 +447,8 @@ function apressa(S) {
   if (!vivos.length) S.ate = Math.min(S.ate, S.agora + (L.lider == null ? 500 : 1100));
 }
 
+/** Fases em que a missão e a nota dos outros ainda são segredo. */
+export const FECHADAS = ['missao', 'abre', 'lance', 'revela', 'martelo', 'chapeu', 'encalhou', 'feira', 'trocas'];
 /** Avança o relógio até `agora` (milissegundos desde o começo). */
 export function andar(S, agora) {
   if (agora > S.agora) S.agora = agora;
@@ -366,16 +459,17 @@ export function andar(S, agora) {
     return;
   }
   if (S.fase === 'jogo') return andaJogo(S);
+  if (S.fase === 'trocas') { const J = S.jan; if (J.props.some(p => p.ate <= S.agora)) J.props = J.props.filter(p => p.ate > S.agora); return; }
   if (S.agora < S.ate) return;
   switch (S.fase) {
     case 'abre': S.fase = 'lance'; L.comeco = S.agora; S.ate = L.tipo === 'normal' ? S.agora + REGRAS.lance : L.tipo === 'cegas' ? S.agora + REGRAS.cegas : Infinity; evento(S, 'valendo'); break;
     case 'lance':
       if (L.tipo === 'cegas') abreEnvelopes(S);
-      else if (L.lider == null) encalha(S); else vende(S, S.t[L.lider], L.lance, 'lance');
+      else if (L.lider == null) encalha(S); else if (L.jan) vendeJan(S, S.t[L.lider], L.lance); else vende(S, S.t[L.lider], L.lance, 'lance');
       break;
     case 'revela': { const g = L.ordem.at(-1); if (g) vende(S, S.t[g.t], g.v, 'cegas'); else encalha(S); break; }
-    case 'martelo': case 'chapeu': fechaCompra(S); proximo(S); break;
-    case 'encalhou': proximo(S); break;
+    case 'martelo': case 'chapeu': fechaCompra(S); L.jan ? proximoJan(S) : proximo(S); break;
+    case 'encalhou': L.jan ? proximoJan(S) : proximo(S); break;
     case 'feira': pegaFeira(S, S.t[S.feira.vez], podeFeira(S)[0]); break;
     case 'penalti': andaPenalti(S); break;
   }
@@ -400,7 +494,7 @@ function proximaRodada(S) {
   C.r++;
   let pares = C.rod[C.r];
   if (!pares) { C.final = true; const [a, b] = tabela(S); pares = [[a.id, b.id]]; }
-  C.jogos = pares.map(([a, b]) => ({a, b, m: 0, ga: 0, gb: 0, ev: [], bola: 0, posse: a, lance: null, xa: 0, xb: 0, fim: false}));
+  C.jogos = pares.map(([a, b]) => ({a, b, m: 0, ga: 0, gb: 0, ev: [], bola: 0, posse: a, lance: null, xa: 0, xb: 0, fim: false, tempo: 1}));
   S.t.forEach(t => (t.postura = 'normal'));
   S.fase = 'pre'; S.ate = Infinity;
   evento(S, 'pre', {final: C.final});
@@ -439,7 +533,7 @@ const NARRA = {
 };
 // O jogo da tela para o relógio quando sai uma chance: a jogada acontece inteira (g.lance) e só no fim dela o placar muda.
 // Nos outros jogos da rodada a chance se resolve na hora.
-export const TEMPO = {minuto: 230, lance: 3700, festa: 2700, folga: 700, impedido: 2700, bandeira: 2300, var: 3500, anulado: 2200, confirmado: 3900, bici: 5650};
+export const TEMPO = {minuto: 230, lance: 3700, festa: 2700, folga: 700, impedido: 2700, bandeira: 2300, var: 3500, anulado: 2200, confirmado: 3900, bici: 5650, intervalo: 5600};
 // Impedimento: vem além das chances normais, então não tira gol de ninguém. A cada chance esperada, IMP viram bandeira na hora
 // e ANULA viram gol que o VAR anula. VARGOL é a parte dos gols legais que também passa pela checagem.
 const IMP = .5, ANULA = .13, VARGOL = .13;
@@ -448,29 +542,33 @@ const duraDepois = l => l.var && !l.checando ? TEMPO.var : l.anula ? TEMPO.anula
 export const naTela = S => noAr(S)[0];
 /** Jogos com alguém assistindo: cada um tem o próprio relógio. Só com bots, vale o primeiro. */
 const noAr = S => { const l = S.camp.jogos.filter(g => !S.t[g.a].bot || !S.t[g.b].bot); return l.length ? l : S.camp.jogos.slice(0, 1); };
+// Depois de uma jogada, a bola é de quem recomeça o jogo: até o minuto `ate` ela não muda de lado, e até `calma` nem sai chance
+// (é a hora de cobrar o impedimento ou dar a saída). A chance sorteada nesse meio tempo não se perde: espera na fila.
+const segura = (g, t, ate, calma) => { g.trava = {t, ate: g.m + ate, calma: g.m + calma}; };
 function minuto(S, g) {
-  const A = S.t[g.a], B = S.t[g.b];
+  const A = S.t[g.a], B = S.t[g.b], fila = g.fila ||= [];
   g.m++;
-  const la = gols(A, B), lb = gols(B, A);
+  const la = gols(A, B), lb = gols(B, A), tr = g.trava && g.m <= g.trava.ate && g.m < 87 ? g.trava : null;
   // quem está melhor fica mais com a bola e mais perto do gol
-  if (S.r() < .3) { const pa = la / ATAQUE[A.postura] / CEDE[B.postura] * BOLA[A.postura], pb = lb / ATAQUE[B.postura] / CEDE[A.postura] * BOLA[B.postura]; g.posse = S.r() < pa / (pa + pb) ? g.a : g.b; }
+  if (tr) g.posse = tr.t;
+  else if (S.r() < .3) { const pa = la / ATAQUE[A.postura] / CEDE[B.postura] * BOLA[A.postura], pb = lb / ATAQUE[B.postura] / CEDE[A.postura] * BOLA[B.postura]; g.posse = S.r() < pa / (pa + pb) ? g.a : g.b; }
   g.bola = Math.max(-.8, Math.min(.8, g.bola * .5 + (g.posse === g.a ? 1 : -1) * entre(S, 0, .6) + CAMPO[A.postura] - CAMPO[B.postura]));
-  for (const [T, V, l] of [[A, B, la], [B, A, lb]]) {
-    if (S.r() >= l / 90 / NORMAL) continue;
-    const {p, q} = dupla(S, T);
-    if (S.r() < cortes(V)) return arma(S, g, T, V, {p, q, tipo: 'corte', c: um(S, quemTem(V, 'carrinho'))});
-    // jogada especial de quem finaliza, ou o passe do garçom
-    const hp = habDe(T, p), jog = HABS[hp]?.conv && S.r() < ESPECIAL ? hp : null, gar = !jog && habDe(T, q) === 'garcom', conv = jog ? HABS[jog].conv : NORMAL + (gar ? HABS.garcom.mult : 0);
-    const y = S.r(), x = S.r(); let tipo = y < conv ? 'gol' : x < .46 ? 'def' : x < .89 ? 'fora' : 'trave', pega = false;
-    if (tipo === 'gol' && quemTem(V, 'paredao').length && S.r() < HABS.paredao.mult) { tipo = 'def'; pega = true; }
-    const chec = tipo === 'gol' && !jog && S.r() < VARGOL;
-    return arma(S, g, T, V, {p, q, tipo, passe: tipo === 'gol' && (gar || chec || S.r() < .55), ...(jog && {jog}), ...(gar && {gar}), ...(pega && {pega}), ...(chec && {var: true, cm: entre(S, 4, 34)})});
-  }
-  for (const [T, V, l] of [[A, B, la], [B, A, lb]]) {
-    const x = S.r() * 90 / l; if (x >= IMP + ANULA) continue;
-    return arma(S, g, T, V, x < ANULA ? {tipo: 'gol', anula: true, var: true, cm: entre(S, 5, 42)} : {tipo: 'imp'});
-  }
+  for (const [T, V, l] of [[A, B, la], [B, A, lb]]) if (S.r() < l / 90 / NORMAL) fila.push({t: T.id, v: V.id});
+  if (!fila.length) for (const [T, V, l] of [[A, B, la], [B, A, lb]]) { const x = S.r() * 90 / l; if (x < IMP + ANULA) { fila.push({t: T.id, v: V.id, imp: x < ANULA ? 'anula' : 'imp'}); break; } }
+  const i = tr ? (g.m <= tr.calma ? -1 : fila.findIndex(f => f.t === tr.t)) : 0;
+  if (fila[i]) { const [f] = fila.splice(i, 1); return chance(S, g, S.t[f.t], S.t[f.v], f.imp); }
   vira(S, g);
+}
+function chance(S, g, T, V, imp) {
+  if (imp) return arma(S, g, T, V, imp === 'anula' ? {tipo: 'gol', anula: true, var: true, cm: entre(S, 5, 42)} : {tipo: 'imp'});
+  const {p, q} = dupla(S, T);
+  if (S.r() < cortes(V)) return arma(S, g, T, V, {p, q, tipo: 'corte', c: um(S, quemTem(V, 'carrinho'))});
+  // jogada especial de quem finaliza, ou o passe do garçom
+  const hp = habDe(T, p), jog = HABS[hp]?.conv && S.r() < ESPECIAL ? hp : null, gar = !jog && habDe(T, q) === 'garcom', conv = jog ? HABS[jog].conv : NORMAL + (gar ? HABS.garcom.mult : 0);
+  const y = S.r(), x = S.r(); let tipo = y < conv ? 'gol' : x < .46 ? 'def' : x < .89 ? 'fora' : 'trave', pega = false;
+  if (tipo === 'gol' && quemTem(V, 'paredao').length && S.r() < HABS.paredao.mult) { tipo = 'def'; pega = true; }
+  const chec = tipo === 'gol' && !jog && S.r() < VARGOL;
+  return arma(S, g, T, V, {p, q, tipo, passe: tipo === 'gol' && (gar || chec || S.r() < .55), ...(jog && {jog}), ...(gar && {gar}), ...(pega && {pega}), ...(chec && {var: true, cm: entre(S, 4, 34)})});
 }
 const dupla = (S, T) => { const l = linhaDe(T), p = sorteiaPeso(S, l, x => pesoGol(x)), q = sorteiaPeso(S, l.filter(x => x !== p), pesoPasse); return {p: p.j, q: q.j}; };
 /** Monta a jogada: p finaliza (ou é pego impedido) e q dá o passe. */
@@ -490,7 +588,7 @@ function resolve(S, g) {
   if (anula || tipo === 'imp') {
     g.imp = (g.imp || 0) + 1; g.ev.push({m: g.m, tipo: anula ? 'anulado' : 'imp', t, p: p.i, tx: anula ? `Gol anulado! ${p.n} estava ${cm} cm impedido.` : um(S, NARRA.imp).replace('{p}', p.n).replace('{q}', q.n)});
     if (ao) evento(S, anula ? 'anulado' : 'impedido', {t, p, cm, g: G});
-    g.posse = contra; g.bola = 0; return vira(S, g);
+    g.posse = contra; g.bola = 0; segura(g, contra, 14, 7); return vira(S, g);
   }
   if (eA) g.xa++; else g.xb++;
   const lista = l.jog ? NARRA[l.jog][tipo] : NARRA[l.pega ? 'paredao' : tipo], novas = lista.filter(f => !(g.usou ||= []).includes(f)); // não repete frase até gastar todas
@@ -507,11 +605,11 @@ function resolve(S, g) {
   } else if (ao) evento(S, 'quase', {t, g: G, res: tipo, contra, heroi: l.c || (l.pega && gol) || null});
   ev.tx = fr.replace('{p}', p.n).replace('{q}', q.n).replace('{c}', l.c?.n).replace('{g}', gol ? gol.n : 'o goleiro');
   g.ev.push(ev);
-  g.posse = contra; g.bola = 0; // a saída é de quem se defendeu
+  g.posse = contra; g.bola = 0; segura(g, contra, 6, 1); // a saída é de quem se defendeu
   vira(S, g);
 }
 function vira(S, g) {
-  if (g.m === 45) g.ev.push({m: 45, tipo: 'meio', tx: 'Intervalo.'});
+  if (g.m === 45) g.ev.push({m: 45, tipo: 'meio', tx: 'Intervalo. Os times trocam de lado.'});
   if (g.m >= 90) { g.fim = true; g.ev.push({m: 90, tipo: 'fim', tx: 'Fim de jogo.'}); }
 }
 function andaJogo(S) {
@@ -523,6 +621,10 @@ function andaJogo(S) {
       S.ate = d.ate; if (S.agora < d.ate) return;
       if (d.lance) { d.ate += duraDepois(d.lance); resolve(S, d); if (ar.every(g => g.fim && !g.lance)) for (const g of resto) while (!g.fim) minuto(S, g); }
       else if (d.fim) d.acabou = true;
+      else if (d.m >= 45 && d.tempo !== 2) { // intervalo: os times saem, trocam de lado e quem não deu a primeira saída recomeça
+        if (!d.pausa) { d.pausa = true; d.ate += TEMPO.intervalo; evento(S, 'intervalo', {g: [d.a, d.b]}); }
+        else { d.pausa = false; d.tempo = 2; d.posse = d.b; d.bola = 0; segura(d, d.b, 6, 2); d.ev.push({m: 46, tipo: 'meio', tx: 'Começa o segundo tempo.'}); d.ate += 400; evento(S, 'segundo', {g: [d.a, d.b]}); }
+      }
       else { const m = d.m; C.jogos.forEach(g => { if (g === d || (resto.includes(g) && !g.fim && g.m <= m)) minuto(S, g); }); d.ate += d.lance ? duraLance(d.lance) : TEMPO.minuto; }
       continue;
     }
@@ -575,7 +677,7 @@ function andaPenalti(S) {
 
 // ---------- resumo da noite
 export function premios(S) {
-  const pago = S.hist.filter(h => h.tipo !== 'feira'), dif = h => h.preco - h.ref;
+  const pago = S.hist.filter(h => h.tipo !== 'feira' && h.tipo !== 'janela'), dif = h => h.preco - h.ref;
   const por = (l, f) => l.slice().sort((a, b) => f(b) - f(a))[0];
   const art = Object.entries(S.camp?.art || {}).sort((a, b) => b[1] - a[1])[0];
   const acha = i => S.t.flatMap(t => t.time.map(x => ({t: t.id, j: x.j}))).find(x => x.j.i === +i);
@@ -587,7 +689,7 @@ export function premios(S) {
 
 // ---------- o que cada técnico pode ver (o segredo dos outros não sai daqui)
 export function visao(S, id) {
-  const L = S.lote, aberto = !['missao', 'abre', 'lance', 'revela', 'martelo', 'chapeu', 'encalhou', 'feira'].includes(S.fase);
+  const L = S.lote, J = S.jan, aberto = !FECHADAS.includes(S.fase);
   return {
     fase: S.fase, tam: TAM, eu: id, resta: S.ate === Infinity ? null : Math.max(0, S.ate - S.agora), clubes: S.clubes, il: S.il, total: S.lotes.length,
     t: S.t.map(t => ({id: t.id, nome: t.nome, esc: t.esc, bot: !!t.bot, grana: t.grana, time: t.time, chapeu: t.chapeu, tatica: t.tatica, falta: faltam(S, t), pronto: !!t.missao, f: aberto ? t.f : t.id === id ? forca(S, t) : null, res: aberto ? t.res : null, postura: t.postura, pts: t.pts, v: t.v, e: t.e, d: t.d, gp: t.gp, gc: t.gc})),
@@ -595,8 +697,9 @@ export function visao(S, id) {
     taticas: Object.fromEntries(Object.keys(TATICAS).map(n => [n, n === S.t[id].tatica || podeTatica(S, S.t[id], n)])),
     missao: S.t[id].missao ? andamento(S, S.t[id]) : null,
     lote: L && {j: L.j, tipo: L.tipo, n: L.n, lance: L.lance, lider: L.lider, passou: L.passou, hist: L.hist.slice(-4), ini: L.ini, enviou: Object.keys(L.envios).map(Number), meu: L.envios[id]?.v, ordem: S.fase === 'lance' ? null : L.ordem, dono: L.dono, preco: L.preco, custo: L.custo, podem: L.podem, semChapeu: L.semChapeu, chapeu: L.chapeu, hab: L.hab, giro: L.vendeu != null ? S.agora - L.vendeu : 0,
-      cabe: cabe(S, S.t[id], L.j), max: maximo(S, S.t[id]), ent: S.t[id].time.filter(x => x.j !== L.j && x.j.c === L.j.c).length, ajuda: ajuda(S, S.t[id], L.j)},
+      jan: L.jan, foi: L.foi, sai: L.jan && L.jan.de !== id ? quemSai(S.t[id], L.j.s) : null, cabe: L.jan ? L.jan.de !== id : cabe(S, S.t[id], L.j), max: maximo(S, S.t[id]), ent: S.t[id].time.filter(x => x.j !== L.j && x.j.c === L.j.c).length, ajuda: ajuda(S, S.t[id], L.j)},
     feira: S.feira && {vez: S.feira.vez, setor: S.feira.setor, op: S.feira.op, precos: S.feira.precos},
+    jan: J && {vit: J.vit, ref: J.ref, trocas: J.trocas, comecou: !!J.fila, k: J.k, props: J.props.filter(p => p.de === id || p.para === id)},
     camp: S.camp, pen: S.pen && {...S.pen, canto: S.pen.res || S.pen.bate === id ? S.pen.canto : null, pulo: S.pen.res || S.pen.pega === id ? S.pen.pulo : null}
   };
 }

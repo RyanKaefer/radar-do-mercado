@@ -1,4 +1,4 @@
-// Chapéu com amigos: salas na memória, sem conta e sem banco. Quem cria manda o link; lugar vazio vira bot.
+// Leilão do Brasileirão (antes, Chapéu) com amigos: salas na memória, sem conta e sem banco. Quem cria manda o link; lugar vazio vira bot.
 // O jogo inteiro roda aqui, com o mesmo motor do navegador (chapeu/motor.js). Cada pessoa recebe por um fluxo
 // aberto (uma linha de JSON por mudança) só o que pode ver, e manda os toques em pedidos separados.
 //   POST /sala                {k, nome, esc, tat, n}  abre a sala
@@ -8,13 +8,13 @@
 //   POST /sala/COD/acao       {k, a: {tipo, ...}}
 // k é o segredo de cada navegador: reconecta no mesmo lugar e nunca vai para os outros.
 import {randomInt} from 'node:crypto';
-import {criar, agir, andar, tabela, premios, TATICAS} from './chapeu/motor.js';
+import {criar, agir, andar, tabela, premios, FECHADAS, TATICAS} from './chapeu/motor.js';
 import {TURMA, ZOAS, criarBots, pensar} from './chapeu/bots.js';
 import {JOGADORES, CLUBES} from './chapeu/dados.js';
 import {ofensivo} from './nomes.mjs';
 
 export const NOITES = 5, PONTOS = [5, 3, 2, 1];
-const PRAZO = {missao: 40_000, missoes: 45_000, pre: 15_000, pos: 12_000}; // ninguém fica preso esperando quem saiu para beber água
+const PRAZO = {missao: 40_000, missoes: 45_000, trocas: 80_000, pre: 15_000, pos: 12_000}; // ninguém fica preso esperando quem saiu para beber água
 // Partida geral: mesa de 4, 6 ou 8 que abre sozinha; se os pedidos forem diferentes, vale o maior. Quem chega logo no começo do leilão assume o time de um bot.
 const BUSCA = {espera: 30_000, chegou: 10_000, cheia: 5_000, ateLote: 12};
 const LETRAS = 'BCDFGHJKMNPQRSTVWXZ23456789', MESAS = [4, 6, 8], MAX_GENTE = 8;
@@ -39,8 +39,8 @@ const ji = j => (j ? j.i : null), n2 = v => (typeof v === 'number' ? Math.round(
 const infinito = v => (v === Infinity ? null : Math.round(v));
 function lanceDe(l) { if (!l) return null; const o = {...l, p: ji(l.p), q: ji(l.q)}; if (l.c) o.c = ji(l.c); return o; }
 export function retrato(S, B) {
-  const L = S.lote, F = S.feira, C = S.camp, P = S.pen;
-  const aberto = !['missao', 'abre', 'lance', 'revela', 'martelo', 'chapeu', 'encalhou', 'feira'].includes(S.fase);
+  const L = S.lote, F = S.feira, N = S.jan, C = S.camp, P = S.pen;
+  const aberto = !FECHADAS.includes(S.fase);
   return {
     fase: S.fase, ate: infinito(S.ate), clubes: S.clubes.slice(), il: S.il, total: S.lotes.length,
     t: S.t.map(t => ({nome: t.nome, esc: t.esc, cor: t.cor, bot: !!t.bot, auto: !!t.auto, grana: t.grana, chapeu: t.chapeu, tatica: t.tatica, pronto: !!t.missao, postura: t.postura ?? null,
@@ -48,10 +48,11 @@ export function retrato(S, B) {
       ...(C && {pts: t.pts, v: t.v, e: t.e, d: t.d, gp: t.gp, gc: t.gc})})),
     lote: L ? {j: ji(L.j), tipo: L.tipo, n: L.n, ...(L.tipo === 'queda' && S.fase === 'lance' ? {} : {lance: L.lance}), lider: L.lider, passou: {...L.passou}, hist: L.hist.slice(-4).map(h => ({...h})), enviou: Object.keys(L.envios).map(Number),
       ini: L.ini ?? null, passo: L.passo ?? null, comeco: L.comeco ?? null, preco: L.preco, custo: L.custo ?? null, dono: L.dono, chapeu: L.chapeu && {...L.chapeu}, ordem: S.fase !== 'lance' && L.ordem ? L.ordem.map(o => ({...o})) : null,
-      podem: L.podem ? L.podem.slice() : null, semChapeu: {...L.semChapeu}, hab: L.hab ?? null, vendeu: L.vendeu ?? null} : null,
+      podem: L.podem ? L.podem.slice() : null, semChapeu: {...L.semChapeu}, hab: L.hab ?? null, vendeu: L.vendeu ?? null, ...(L.jan && {jan: {...L.jan}, foi: L.foi ?? null})} : null,
     feira: F?.op ? {vez: F.vez, setor: F.setor, op: F.op.map(ji), precos: {...F.precos}} : null,
+    jan: N ? {vit: {...N.vit}, ref: N.ref.map(ji), trocas: N.trocas.map(t => ({...t})), comecou: !!N.fila, k: N.k} : null,
     camp: C ? {r: C.r, rod: C.rod, final: C.final, campeao: C.campeao, vice: C.vice ?? null, art: S.fase === 'fim' ? {...C.art} : {},
-      jogos: C.jogos.map(g => ({a: g.a, b: g.b, m: g.m, ga: g.ga, gb: g.gb, bola: n2(g.bola), posse: g.posse, fim: g.fim, ev: g.ev.slice(), lance: lanceDe(g.lance)}))} : null,
+      jogos: C.jogos.map(g => ({a: g.a, b: g.b, m: g.m, ga: g.ga, gb: g.gb, bola: n2(g.bola), posse: g.posse, fim: g.fim, tempo: g.tempo, pausa: !!g.pausa, ev: g.ev.slice(), lance: lanceDe(g.lance)}))} : null,
     pen: P ? {a: P.a, b: P.b, na: P.na, nb: P.nb, ca: P.ca.slice(), cb: P.cb.slice(), j: ji(P.j), bate: P.bate, pega: P.pega, res: P.res, canto: P.res ? P.canto : null, pulo: P.res ? P.pulo : null} : null,
     hist: S.fase === 'fim' ? S.hist.map(h => ({...h, j: ji(h.j)})) : [],
     falas: B.falas.slice(-5)
@@ -61,7 +62,7 @@ const evento = e => { const o = {...e}; for (const k of ['j', 'p', 'heroi']) if 
 /** Só o dono do lugar recebe isto. */
 export function segredo(S, id) {
   const T = S.t[id], P = S.pen;
-  return {missao: T.missao, opcoes: T.missao ? null : T.opcoes, envio: S.lote?.envios[id]?.v ?? null, canto: P && P.bate === id ? P.canto : null, pulo: P && P.pega === id ? P.pulo : null};
+  return {...(S.jan && {sai: {...T.sai}, props: S.jan.props.filter(p => p.de === id || p.para === id).map(p => ({...p}))}), missao: T.missao, opcoes: T.missao ? null : T.opcoes, envio: S.lote?.envios[id]?.v ?? null, canto: P && P.bate === id ? P.canto : null, pulo: P && P.pega === id ? P.pulo : null};
 }
 
 export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), max = 300, ligado = true}) {
@@ -200,7 +201,7 @@ export function criarSalas({Erro, lim, ipDe, relogio = () => performance.now(), 
     zoa(sala, p, a) { const l = sala.S ? sala.lugar.indexOf(p.id) : -1, t = relogio(); if (l < 0 || !ZOAS[a.v] || t - p.zoou < 1200) return false; p.zoou = t; sala.B.falas.push({t: l, tx: ZOAS[a.v], em: Math.round(sala.S.agora)}); return true; },
     segue(sala, p) { const l = sala.S ? sala.lugar.indexOf(p.id) : -1; if (l < 0 || sala.prazo == null || sala.S.fase === 'missao') return false; sala.prontos.add(l); return true; }
   };
-  const DO_JOGO = new Set(['missao', 'tatica', 'lance', 'passar', 'envelope', 'pega', 'chapeu', 'feira', 'postura', 'penalti']);
+  const DO_JOGO = new Set(['missao', 'tatica', 'lance', 'passar', 'envelope', 'pega', 'chapeu', 'feira', 'propor', 'aceitar', 'recusar', 'vitrine', 'libera', 'postura', 'penalti']);
   const solta = p => { for (const c of p.con) c.res.end(); p.con.clear(); };
   function some(sala, p) { solta(p); sala.gente = sala.gente.filter(x => x !== p); ajustaMesa(sala); if (!sala.gente.length) apaga(sala); }
 

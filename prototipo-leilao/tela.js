@@ -1,5 +1,5 @@
-// Chapéu: as telas. Só lê a visão do técnico (motor.visao) e manda ações (motor.agir).
-import {criar, agir, andar, visao, premios, entrosamento, tabela, escala, previsao, TATICAS, SETOR, REGRAS, MISSOES, HABS} from './motor.js';
+// Leilão do Brasileirão: as telas. Só lê a visão do técnico (motor.visao) e manda ações (motor.agir).
+import {criar, agir, andar, visao, premios, entrosamento, forca, tabela, escala, largura, previsao, TATICAS, FUNCAO, TEMPO, SETOR, REGRAS, MISSOES, HABS} from './motor.js';
 import {TURMA, ZOAS, criarBots, pensar} from './bots.js';
 import {TEM, abreSala, entraSala, procuraSala, conecta, espelho, acerta, ligaDe} from './online.js';
 import {JOGADORES, CLUBES} from './dados.js';
@@ -67,15 +67,15 @@ function inicio() {
   <section class="capa">
     <div class="capa-t">
       <h1>Compre bem.<br>Ou roube<br>de quem comprou.</h1>
-      <p>Você e os rivais têm ${dinT(REGRAS.grana)} cada para montar um time de 11 no leilão. Uma vez por noite, dá para passar o chapéu e levar o jogador que um rival acabou de comprar.</p>
+      <p>Você e os rivais têm ${dinT(REGRAS.grana)} cada para montar um time de 11 no leilão. Uma vez por noite, dá para passar o chapéu e levar o jogador que um rival acabou de comprar. No fim, a janela abre para trocas e um segundo leilão.</p>
     </div>
     <form class="ficha" id="fconf">
       ${cv ? `<div class="noite"><b>Mesa ${cv}</b><span>Você foi chamado para jogar</span></div>` : emLiga ? `<div class="noite"><b>Noite ${liga.noite + 1} de ${NOITES}</b><span>Liga da galera em andamento</span></div>` : ''}
       <label class="cpo"><span>Seu nome de técnico</span><input name="nome" maxlength="16" autocomplete="off" placeholder="Ex.: Professor" value="${esc(conf.nome)}"></label>
       <div class="cpo"><span>Seu escudo</span><div class="escs" role="radiogroup" aria-label="Seu escudo">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" role="radio" aria-checked="${c === conf.esc}" data-a="esc" data-v="${c}" title="${x.n}">${escudo(c, 30)}</button>`).join('')}</div></div>
-      ${cv ? '' : `<div class="cpo"><span>Tamanho da mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div><p class="nota">Você contra ${conf.n - 1} rivais. ${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[conf.n]} de leilão.</p></div>`}
+      ${cv ? '' : `<div class="cpo"><span>Tamanho da mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="n" data-v="${n}" aria-pressed="${n === conf.n}">${n}</button>`).join('')}</div><p class="nota">Você contra ${conf.n - 1} rivais. ${{4: 'Uns 10 minutos', 6: 'Uns 15 minutos', 8: 'Uns 20 minutos'}[conf.n]} de leilão.</p></div>`}
       ${botaoT(conf.tat, true)}
-      ${cv ? `<button class="b1" type="submit" data-vai="entra">Entrar na sala</button><p class="erro" id="erro" role="alert"></p><p class="nota"><button type="button" class="lk" data-a="sembots">Prefiro jogar contra bots</button></p>` : `${TEM ? '<button class="b1" type="submit" data-vai="busca">Procurar partida</button><div class="dois"><button class="b1 b3" type="submit" data-vai="abre">Chamar os amigos</button>' : '<a class="b1 bfull" href="https://radardobrasileirao.com.br/chapeu/">Procurar partida</a><div class="dois"><a class="b1 b3" href="https://radardobrasileirao.com.br/chapeu/">Chamar os amigos</a>'}<button class="b1 b4" type="submit" data-vai="bots">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Jogar contra bots'}</button></div><p class="erro" id="erro" role="alert"></p>
+      ${cv ? `<button class="b1" type="submit" data-vai="entra">Entrar na sala</button><p class="erro" id="erro" role="alert"></p><p class="nota"><button type="button" class="lk" data-a="sembots">Prefiro jogar contra bots</button></p>` : `${TEM ? '<button class="b1" type="submit" data-vai="busca">Procurar partida</button><div class="dois"><button class="b1 b3" type="submit" data-vai="abre">Chamar os amigos</button>' : '<a class="b1 bfull" href="https://radardobrasileirao.com.br/leilao/">Procurar partida</a><div class="dois"><a class="b1 b3" href="https://radardobrasileirao.com.br/leilao/">Chamar os amigos</a>'}<button class="b1 b4" type="submit" data-vai="bots">${emLiga ? `Abrir a noite ${liga.noite + 1}` : 'Jogar contra bots'}</button></div><p class="erro" id="erro" role="alert"></p>
       <p class="nota">Procurar partida junta quem está no site. Com amigos, você manda o link. Lugar vazio vira bot.${emLiga && liga.n !== conf.n ? ` A liga da galera continua com os mesmos ${liga.n} técnicos. Para mudar, comece outra liga.` : ''}</p>`}
       <p class="nota"><a class="lk" href="../">Voltar ao Radar</a></p>
     </form>
@@ -109,18 +109,18 @@ function comecar() {
 
 // ---------- meu time em campo
 function campinho(V, T, meu) {
-  const vaga = v => { const x = v.x; return x ? `<div class="pj" style="--cl:${CLUBES[x.j.c].cor}">${foto(x.j)}<i>${x.j.o}</i>${entrosamento(T, x.j) ? `<em title="Entrosamento">+${entrosamento(T, x.j)}</em>` : ''}${seloH(habV(x))}<b>${esc(curto(x.j.n))}</b>${meu ? `<small>${x.como === 'chapeu' ? chap() : ''}${x.preco}</small>` : ''}</div>` : `<div class="pj vz"><span></span><b>${SETOR[v.s]}</b></div>`; };
+  const vaga = v => { const x = v.x; return x ? `<div class="pj" style="--cl:${CLUBES[x.j.c].cor}">${foto(x.j)}<i>${x.j.o}</i>${entrosamento(T, x.j) ? `<em title="Entrosamento">+${entrosamento(T, x.j)}</em>` : ''}${seloH(habV(x))}<b>${esc(curto(x.j.n))}</b>${meu ? `<small>${x.como === 'chapeu' ? chap() : ''}${x.preco}</small>` : ''}</div>` : `<div class="pj vz"><span></span><b>${FUNCAO[v.r].n.replace(/-(esq|dir)\w+/, '-$1.')}</b></div>`; };
   return `<div class="campo">${escala(T).reverse().map(l => `<div class="q${l.length}">${l.map(vaga).join('')}</div>`).join('')}</div>`;
 }
 // Desenho pequeno da tática, com o ataque para cima
 function desenhoT(n) {
   const l = TATICAS[n].l, K = {D: '#5b9dff', M: '#ffd23f', A: '#ff5c7a'};
-  return `<svg viewBox="0 0 60 72" aria-hidden="true"><rect x="1" y="1" width="58" height="70" rx="5" fill="#123d28" stroke="#ffffff38"/><path d="M1 36h58M20 71v-7h20v7" fill="none" stroke="#ffffff38"/><circle cx="30" cy="67" r="3" fill="#fff"/>${l.map((x, a) => { const y = 56 - a * (46 / (l.length - 1)); return Array.from({length: x.n}, (_, i) => { const u = x.n > 1 ? i / (x.n - 1) * 2 - 1 : 0, ab = x.n > 3 ? 23 : x.n === 3 ? 18 : 10; return `<circle cx="${30 + u * ab}" cy="${(y + (x.n > 2 ? -Math.abs(u) * 3 : 0)).toFixed(1)}" r="3.400" fill="${K[x.s]}"/>`; }).join(''); }).join('')}</svg>`;
+  return `<svg viewBox="0 0 60 72" aria-hidden="true"><rect x="1" y="1" width="58" height="70" rx="5" fill="#123d28" stroke="#ffffff38"/><path d="M1 36h58M20 71v-7h20v7" fill="none" stroke="#ffffff38"/><circle cx="30" cy="67" r="3" fill="#fff"/>${l.map((x, a) => { const y = 56 - a * (46 / (l.length - 1)), U = largura(x.v); return x.v.map((r, i) => `<circle cx="${(30 + U[i] * 27).toFixed(1)}" cy="${(y - (/^(PE|PD|AE|AD)$/.test(r) && x.n > 2 ? 3 : 0)).toFixed(1)}" r="3.400" fill="${K[FUNCAO[r].s]}"/>`).join(''); }).join('')}</svg>`;
 }
 const botaoT = (n, d) => `<button type="button" class="tatb" data-a="taticas">${desenhoT(n)}<span><small>Tática</small><b>${n}</b>${d ? `<em>${TATICAS[n].d}</em>` : ''}</span><i>Trocar</i></button>`;
 function escolheT() {
   const V = S && visao(S, 0), at = V ? V.t[0].tatica : conf.tat, l = Object.entries(TATICAS), risco = g => g > .05 ? 'aberta' : g < -.03 ? 'fechada' : 'equilibrada';
-  abre(`<h2>Tática do time</h2><p>${V && V.t[0].falta === 0 ? 'Com o time fechado, dá para usar as que têm as mesmas vagas do seu elenco.' : 'Ela decide quem você precisa comprar. Aberta traz mais gols dos dois lados; fechada, menos.'}</p>${[[4, 'Quatro atrás'], [3, 'Três atrás'], [5, 'Cinco atrás']].map(([k, t]) => `<h3>${t}</h3><div class="tats">${l.filter(([, x]) => x.D === k).map(([n, x]) => `<button data-a="tat" data-v="${n}" aria-pressed="${n === at}" ${V && !V.taticas[n] ? 'disabled' : ''}>${desenhoT(n)}<span><b>${n}</b><em>${x.d}</em><small class="${risco(x.g)}">${risco(x.g)}</small></span></button>`).join('')}</div>`).join('')}`);
+  abre(`<h2>Tática do time</h2><p>${V && V.t[0].falta === 0 ? 'Com o time fechado, dá para usar as que têm as mesmas vagas do seu elenco.' : 'Ela decide quem você precisa comprar. Aberta traz mais gols dos dois lados; fechada, menos.'}</p><p class="leg"><i class="D"></i>defensor<i class="M"></i>meio-campista<i class="A"></i>atacante</p>${[[4, 'Quatro atrás'], [3, 'Três atrás'], [5, 'Cinco atrás']].map(([k, t]) => `<h3>${t}</h3><div class="tats">${l.filter(([, x]) => x.l[0].n === k).map(([n, x]) => `<button data-a="tat" data-v="${n}" aria-pressed="${n === at}" ${V && !V.taticas[n] ? 'disabled' : ''}>${desenhoT(n)}<span><b>${n}</b><em>${x.d}</em><small class="${risco(x.g)}">${risco(x.g)}</small></span></button>`).join('')}</div>`).join('')}`);
 }
 const missaoHtml = m => `<div class="mis ${m.ok ? 'ok' : ''}"><span>Missão secreta</span><b>${m.n}</b><p>${m.d}</p><div class="prog">${Array.from({length: m.q}, (_, i) => `<i class="${i < m.tem ? 'on' : ''}"></i>`).join('')}<em>${m.ok ? 'cumprida' : `${m.tem} de ${m.q}`}</em></div></div>`;
 
@@ -147,23 +147,23 @@ function tLeilao(V) {
   const selo = V.fase === 'encalhou' ? '<div class="carimbo nada">Ninguém quis</div>' : V.fase === 'martelo' ? `<div class="carimbo ${L.dono === 0 ? 'eu' : ''}">${L.dono === 0 ? 'É seu' : 'Vendido'}</div>` : '';
   if (poe('palco', `<div class="lote ${L.tipo}" style="--cl:${cl.cor}">
       <img class="fundo" src="${imgUrl('g' + CLUBES[L.j.c].x + '.png')}" alt="">
-      <div class="lt"><span>Lote ${L.n} de ${V.total}</span>${L.tipo !== 'normal' ? `<b class="tp">${TIPO[L.tipo]}</b>` : ''}</div>
+      <div class="lt"><span>${L.jan ? `Janela, lote ${L.jan.k} de ${L.jan.m}` : `Lote ${L.n} de ${V.total}`}</span>${L.jan ? `<b class="tp">${L.jan.de == null ? 'Reforço' : L.jan.de === 0 ? 'Seu jogador' : 'De ' + esc(V.t[L.jan.de].nome)}</b>` : ''}${L.tipo !== 'normal' ? `<b class="tp">${TIPO[L.tipo]}</b>` : ''}</div>
       <div class="ret">${foto(L.j, 'g')}<strong class="ovr">${L.j.o}</strong><div id="selo"></div></div>
       <div class="info"><h2>${esc(L.j.n)}</h2><p>${escudo(L.j.c, 22)} ${cl.n} · ${L.j.p} · ${L.j.a} anos${L.j.e ? ' · estrangeiro' : ''}</p>
       <div class="dicas" id="dicas"></div></div>
       <div class="rel" id="rel"></div><div class="preco" id="preco"></div></div>`)) ['preco', 'selo', 'dicas'].forEach(k => cache.delete(k));
   poe('selo', selo);
-  if (['abre', 'lance'].includes(V.fase)) poe('dicas', `${!L.cabe && L.dono !== 0 ? `<span class="nao">${eu.falta ? `Sem vaga para ${SETOR[L.j.s]} no ${eu.tatica}` : 'Seu time está fechado'}</span>` : `${L.ent ? `<span class="ent">Entrosa com ${L.ent} do seu time</span>` : ''}${L.ajuda ? '<span class="aj">Serve para a sua missão</span>' : ''}`}`);
+  if (['abre', 'lance'].includes(V.fase)) poe('dicas', `${!L.cabe && L.dono !== 0 ? `<span class="nao">${L.jan ? 'Quem vencer paga para você e manda um jogador do mesmo setor' : eu.falta ? `Sem vaga para ${SETOR[L.j.s]} no ${eu.tatica}` : 'Seu time está fechado'}</span>` : `${L.ent ? `<span class="ent">Entrosa com ${L.ent} do seu time</span>` : ''}${L.ajuda ? '<span class="aj">Serve para a sua missão</span>' : ''}`}`);
   if (['martelo', 'chapeu'].includes(V.fase)) { // a sorte roda e para
     const r = Object.keys(HABS), g = Math.floor(L.giro / 95);
-    poe('dicas', L.giro < 950 && V.fase === 'martelo' ? `<span class="gira">${iconeH(r[g % r.length])}Habilidade?</span>` : L.hab ? `<span class="hb2">${iconeH(L.hab)}<span><b>${HABS[L.hab].n}</b> ${HABS[L.hab].d}</span></span>` : '<span class="nao">Veio sem habilidade</span>');
+    poe('dicas', L.jan && L.jan.de != null ? (L.hab ? `<span class="hb2">${iconeH(L.hab)}<span><b>${HABS[L.hab].n}</b> ${HABS[L.hab].d}</span></span>` : '') : L.giro < 950 && V.fase === 'martelo' ? `<span class="gira">${iconeH(r[g % r.length])}Habilidade?</span>` : L.hab ? `<span class="hb2">${iconeH(L.hab)}<span><b>${HABS[L.hab].n}</b> ${HABS[L.hab].d}</span></span>` : '<span class="nao">Veio sem habilidade</span>');
   }
   // Preço
   const P = {
     abre: () => L.tipo === 'normal' ? '<span>Vai começar</span>' : `<span class="anun">${L.tipo === 'cegas' ? 'Lote surpresa: cada um escreve quanto paga, sem ver o dos outros.' : 'Lote surpresa: o preço vai caindo, e o primeiro que apertar leva.'}</span>`,
     lance: () => L.tipo === 'cegas' ? `<div class="envs">${V.t.map(t => L.passou[t.id] ? '' : `<i class="${L.enviou.includes(t.id) ? 'on' : ''}" title="${esc(t.nome)}">${escudo(t.esc, 24)}</i>`).join('')}</div><span>${L.enviou.length} envelope${L.enviou.length === 1 ? '' : 's'} na mesa</span>`
       : L.tipo === 'queda' ? `<b id="queda">${din(L.lance)}</b><span>caindo até alguém apertar</span>`
-      : L.lider == null ? '<b class="vz">Sem lance</b><span>começa em R$ 1 mi</span>' : `<b class="pulo">${din(L.lance)}</b><span class="lid" style="--c:${cor(L.lider)}">${quem(L.lider)} está na frente</span>`,
+      : L.lider == null ? `<b class="vz">Sem lance</b><span>começa em ${dinT(L.lance + 1)}</span>` : `<b class="pulo">${din(L.lance)}</b><span class="lid" style="--c:${cor(L.lider)}">${quem(L.lider)} está na frente</span>`,
     revela: () => { const passo = Math.floor((900 + L.ordem.length * 900 - V.resta) / 900); return `<ol class="abertos">${L.ordem.map((e, i) => i < passo ? `<li class="${i === L.ordem.length - 1 ? 'venceu' : ''}">${escudo(V.t[e.t].esc, 24)}<span>${esc(quem(e.t))}</span><b>${din(e.v)}</b></li>` : '').join('')}</ol>${L.ordem.length ? '' : '<span>Ninguém quis pagar nada</span>'}`; },
     martelo: () => `<b>${din(L.preco)}</b><span class="lid" style="--c:${cor(L.dono)}">${L.dono === 0 ? 'Você levou' : quem(L.dono) + ' levou'}</span>`,
     chapeu: () => `<b>${din(L.preco)}</b><span class="lid" style="--c:${cor(L.dono)}">${L.dono === 0 ? 'Agora é seu' : 'Agora é de ' + quem(L.dono)}</span>`,
@@ -176,21 +176,24 @@ function tLeilao(V) {
   acoes(V, L, eu); rivais(V, L);
   poe('meu', `${caixa(eu)}${missaoHtml(V.missao)}${botaoT(eu.tatica)}${campinho(V, eu, true)}${listaH(eu, true)}`);
 }
-const caixa = eu => `<div class="cx"><div><span>Seu caixa</span><b>${din(eu.grana)}</b></div><div><span>${eu.falta ? 'Média por vaga' : 'Time fechado'}</span><b>${eu.falta ? din(Math.floor(eu.grana / eu.falta)) : '✓'}</b></div><div class="${eu.chapeu ? '' : 'ja'}"><span>Chapéu</span><b>${chap()}${eu.chapeu ? '' : ' usado'}</b></div><div><span>Nota do time</span><b>${eu.time.length ? eu.f.total.toFixed(1).replace('.', ',') : '–'}</b></div></div>`;
+// Na janela, quem vence um lote entrega um jogador do mesmo setor: por padrão o que rende menos
+const quemVai = L => L.sai ? `<p class="vai"><span>Se você levar, sai</span>${foto(L.sai.j)}<b>${esc(curto(L.sai.j.n))}</b><i>${L.sai.j.o}</i><button class="lk" data-a="escolheSai">Trocar</button></p>` : '';
+const caixa = eu => `<div class="cx"><div><span>Seu caixa</span><b>${din(eu.grana)}</b></div><div><span>${eu.falta ? 'Média por vaga' : 'Time fechado'}</span><b>${eu.falta ? din(Math.floor(eu.grana / eu.falta)) : '✓'}</b></div>${S.jan ? '' : `<div class="${eu.chapeu ? '' : 'ja'}"><span>Chapéu</span><b>${chap()}${eu.chapeu ? '' : ' usado'}</b></div>`}<div><span>Nota do time</span><b>${eu.time.length ? eu.f.total.toFixed(1).replace('.', ',') : '–'}</b></div></div>`;
 function acoes(V, L, eu) {
   let h = '';
   const fora = L.passou[0];
   if (V.fase === 'martelo' && L.podem.includes(0) && !L.semChapeu[0]) h = `<div class="ac-ch"><button class="bch" data-r="chapeu">${chap()}<span>Dar o chapéu<small>leva por ${dinT(L.custo)}<kbd> · tecla C</kbd></small></span></button><button class="b2" data-r="passar">Deixa pra lá</button></div>`;
   else if (V.fase === 'martelo' && L.dono === 0 && L.podem.length) h = `<p class="esp alerta">${chap()} Segura! ${L.podem.length === 1 ? quem(L.podem[0]) + ' ainda pode' : `${L.podem.length} rivais ainda podem`} dar o chapéu. Se derem, você recebe ${dinT(L.custo)}.</p>`;
   else if (V.fase === 'lance' && !fora) {
-    if (L.tipo === 'normal') h = L.lider === 0 ? '<p class="esp bom">Você está na frente. Agora é torcer.</p>' : `<div class="ac-l">${[1, 5, 10].map((k, i) => `<button class="bl" data-r="lance" data-v="${k}" ${L.lance + k > L.max ? 'disabled' : ''}><b>+${k}</b><small>${dinT(L.lance + k)}</small><kbd>${i + 1}</kbd></button>`).join('')}<button class="b2" data-r="passar">Passar<kbd>P</kbd></button></div>`;
+    if (L.tipo === 'normal') h = L.lider === 0 ? `<p class="esp bom">Você está na frente. Agora é torcer.</p>${quemVai(L)}` : `<div class="ac-l">${[1, 5, 10].map((k, i) => `<button class="bl" data-r="lance" data-v="${k}" ${L.lance + k > L.max ? 'disabled' : ''}><b>+${k}</b><small>${dinT(L.lance + k)}</small><kbd>${i + 1}</kbd></button>`).join('')}<button class="b2" data-r="passar">Passar<kbd>P</kbd></button></div>${quemVai(L)}`;
     else if (L.tipo === 'queda') h = `<div class="ac-q"><button class="bq" data-r="pega" ${L.lance > L.max ? 'disabled' : ''}>${L.lance > L.max ? `Seu limite é ${dinT(L.max)}` : 'É meu!'}<kbd>espaço</kbd></button></div>`;
     else if (L.meu != null) h = `<p class="esp">${L.meu ? `Seu envelope: <b>${dinT(L.meu)}</b>. Esperando os outros.` : 'Você ficou de fora deste.'}</p>`;
     else {
       if (valorDe !== L.n) { valorDe = L.n; valor = Math.min(L.max, Math.max(1, Math.floor(eu.grana / eu.falta))); }
       h = `<div class="ac-c"><div class="vl"><button class="b2" data-r="val" data-v="-5">−5</button><button class="b2" data-r="val" data-v="-1">−1</button><output id="oval">${din(valor)}</output><button class="b2" data-r="val" data-v="1">+1</button><button class="b2" data-r="val" data-v="5">+5</button></div><input id="rval" type="range" min="1" max="${L.max}" value="${valor}" aria-label="Quanto você paga"><button class="b1" data-r="envelope">Lacrar o envelope</button><button class="b2" data-r="passar">Não quero</button></div>`;
     }
-  } else if (V.fase === 'lance') h = `<p class="esp">${fora === 'passou' ? 'Você passou este.' : fora === 'teto' ? 'Passou do que você pode pagar.' : eu.falta ? `Sem vaga para ${SETOR[L.j.s]}. Assista à briga.` : 'Seu time está fechado. Assista à briga e fique de olho.'}</p>`;
+  } else if (V.fase === 'lance') h = `<p class="esp">${fora === 'passou' ? 'Você passou este.' : fora === 'teto' ? 'Passou do que você pode pagar.' : L.jan ? (L.jan.de === 0 ? 'Este é o seu. O dinheiro do lance vai para o seu caixa.' : 'Você não tem dinheiro para este.') : eu.falta ? `Sem vaga para ${SETOR[L.j.s]}. Assista à briga.` : 'Seu time está fechado. Assista à briga e fique de olho.'}</p>`;
+  else if (V.fase === 'martelo' && L.jan && L.foi != null) h = `<p class="esp">${esc(JOG[L.foi].n)} ${L.jan.de == null ? `sai do time de ${L.dono === 0 ? 'você' : esc(quem(L.dono))}` : `vai para ${L.jan.de === 0 ? 'o seu time' : 'o time de ' + esc(quem(L.jan.de))}`}.</p>`.replace('do time de você', 'do seu time');
   else if (V.fase === 'chapeu') h = `<p class="esp">${L.chapeu.de === 0 ? `Levaram o seu, mas você recebeu ${dinT(L.preco)}.` : L.chapeu.por === 0 ? 'Seu chapéu foi usado.' : `${quem(L.chapeu.de)} recebeu ${dinT(L.preco)} de volta.`}</p>`;
   poe('acoes', h);
 }
@@ -207,6 +210,40 @@ function tFeira(V) {
   const eu = V.t[0];
   poe('meu', `${caixa(eu)}${missaoHtml(V.missao)}${botaoT(eu.tatica)}${campinho(V, eu, true)}${listaH(eu, true)}`);
 }
+
+// ---------- janela: trocas entre os técnicos e escolha de quem vai a leilão
+let TR = {rival: 1, da: null, quer: null, din: 0}, jaVi = 0;
+const SIG = {Goleiro: 'GOL', Zagueiro: 'ZAG', 'Lateral-esquerdo': 'LE', 'Lateral-direito': 'LD', Volante: 'VOL', 'Meio-campista': 'MC', Meia: 'MEI', 'Ponta-Esquerda': 'PE', 'Ponta-Direita': 'PD', Centroavante: 'CA'};
+const comTroca = (T, da, quer) => forca(S, {...T, missao: S.t[T.id].missao, time: T.time.map(x => (x.j.i === da ? {...x, j: JOG[quer]} : x))}).total;
+const dinDe = d => d > 0 ? `Você paga ${dinT(d)}` : d < 0 ? `Você recebe ${dinT(-d)}` : 'Sem dinheiro';
+function linhaJ(T, x, {sel, fora, vit, de}) {
+  const e = entrosamento(T, x.j);
+  return `<button class="jl" data-a="tr" data-v="${de}-${x.j.i}" aria-pressed="${!!sel}" ${fora ? 'disabled' : ''}>${foto(x.j)}<span><b>${esc(x.j.n)}${x.hab ? seloH(x.hab) : ''}</b><small>${SIG[x.j.p]} · ${CLUBES[x.j.c].n}${vit ? ' · <u>vai a leilão</u>' : ''}</small></span><em title="Entrosamento">${e ? '+' + e : ''}</em><i>${x.j.o}</i></button>`;
+}
+const elenco = (T, f) => ['G', 'D', 'M', 'A'].map(s => `<h4>${{G: 'Goleiro', D: 'Defesa', M: 'Meio', A: 'Ataque'}[s]}</h4>${T.time.filter(x => x.j.s === s).sort((a, b) => b.j.o - a.j.o).map(f).join('')}`).join('');
+function tTrocas(V) {
+  const J = V.jan, eu = V.t[0]; if (!V.t[TR.rival] || TR.rival === 0) TR.rival = 1;
+  const riv = V.t[TR.rival]; if (!eu.time.some(x => x.j.i === TR.da)) TR.da = null; if (!riv.time.some(x => x.j.i === TR.quer)) TR.quer = null;
+  const sa = JOG[TR.da]?.s, sq = JOG[TR.quer]?.s; if (sa && sq && sa !== sq) TR.da = null;
+  tela('trocas', `<section class="jan"><div class="jt"><div><h1>Janela de transferências</h1><p class="sub">Todo mundo ganhou ${dinT(REGRAS.verba)}. Troque com os rivais, ponha um jogador à venda e guarde dinheiro para o leilão da janela, logo depois.</p></div><div id="jseg"></div></div><div id="jprop"></div><div class="jg"><div><h2>Seu time</h2><div id="jmeu" class="jls"></div></div><div><div id="jriv"></div><div id="jdele" class="jls"></div></div><aside><div id="jcx"></div><div id="jlei"></div><div id="jfeed"></div></aside></div>${ON ? '<div id="zoas" class="zoas"></div><div id="ditos"></div>' : ''}<div id="jmonta" class="jm"></div></section>`);
+  zoas(); poe('jseg', segueB('Ir para o leilão'));
+  const novas = J.props.filter(p => p.para === 0), minha = J.props.find(p => p.de === 0); if (novas.some(p => p.n > jaVi)) { jaVi = Math.max(...novas.map(p => p.n)); toca('envelope'); }
+  poe('jprop', novas.map(p => { const d = comTroca(eu, p.quer, p.da) - eu.f.total; return `<article class="pp" style="--c:${cor(p.de)}"><p><b>${esc(quem(p.de))}</b> propõe uma troca</p><div class="pt">${foto(JOG[p.da])}<span><small>Você recebe</small><b>${esc(JOG[p.da].n)}</b><i>${JOG[p.da].o}</i></span><strong>⇄</strong>${foto(JOG[p.quer])}<span><small>Você entrega</small><b>${esc(JOG[p.quer].n)}</b><i>${JOG[p.quer].o}</i></span></div><p class="pn2">${p.din ? dinDe(-p.din) + ' · ' : ''}${efeitoN(d)}</p><div class="ln"><button class="b1" data-r="aceita" data-v="${p.n}">Aceitar</button><button class="b2" data-r="recusa" data-v="${p.n}">Recusar</button></div></article>`; }).join(''));
+  poe('jmeu', elenco(eu, x => linhaJ(eu, x, {de: 0, sel: x.j.i === TR.da, fora: sq && x.j.s !== sq, vit: J.vit[0] === x.j.i})));
+  poe('jriv', `<h2>Time de ${esc(riv.nome)}</h2><div class="jtabs" role="group" aria-label="Escolha o rival">${V.t.slice(1).map(t => `<button data-a="trRival" data-v="${t.id}" aria-pressed="${t.id === TR.rival}" title="${esc(t.nome)}">${escudo(t.esc, 28)}</button>`).join('')}<span>${dinT(riv.grana)} no caixa</span></div>`);
+  poe('jdele', elenco(riv, x => linhaJ(riv, x, {de: riv.id, sel: x.j.i === TR.quer, vit: J.vit[riv.id] === x.j.i})));
+  poe('jcx', `<div class="cx"><div><span>Seu caixa</span><b>${din(eu.grana)}</b></div><div><span>Nota do time</span><b>${n1(eu.f.total)}</b></div></div>${missaoHtml(V.missao)}`);
+  const vend = V.t.filter(t => J.vit[t.id] != null);
+  poe('jlei', `<h3>Vão a leilão</h3><div class="jref">${vend.map(t => `<div>${foto(JOG[J.vit[t.id]])}<span><b>${esc(JOG[J.vit[t.id]].n)}</b><small>${SIG[JOG[J.vit[t.id]].p]} · de ${t.id ? esc(t.nome) : 'você'}</small></span><i>${JOG[J.vit[t.id]].o}</i></div>`).join('')}${J.ref.map(j => `<div>${foto(j)}<span><b>${esc(j.n)}</b><small>${SIG[j.p]} · reforço sem time</small></span><i>${j.o}</i></div>`).join('')}</div><p class="nota">Quem vence paga o lance e entrega um jogador do mesmo setor. Se o lote tinha dono, o dinheiro e esse jogador vão para ele.</p>`);
+  poe('jfeed', J.trocas.length ? `<h3>Trocas feitas</h3><ul class="jf">${feed(J.trocas.slice(-5).reverse())}</ul>` : '');
+  const dito = TR.msg && S.agora - TR.em < 6000 ? TR.msg : '';
+  poe('jmonta', minha ? `<p class="esp">Proposta enviada para ${esc(quem(minha.para))}: ${esc(JOG[minha.da].n)} por ${esc(JOG[minha.quer].n)}. Esperando a resposta.<button class="b2" data-r="recusa" data-v="${minha.n}">Cancelar</button></p>`
+    : TR.da != null && TR.quer != null ? `<div class="pt">${foto(JOG[TR.da])}<span><small>Você entrega</small><b>${esc(JOG[TR.da].n)}</b></span><strong>⇄</strong>${foto(JOG[TR.quer])}<span><small>Você recebe</small><b>${esc(JOG[TR.quer].n)}</b></span></div><div class="jd"><button class="b2" data-r="trDin" data-v="-5" aria-label="Menos 5">−5</button><button class="b2" data-r="trDin" data-v="-1" aria-label="Menos 1">−1</button><output><b>${dinDe(TR.din)}</b><small>${efeitoN(comTroca(eu, TR.da, TR.quer) - eu.f.total)}</small></output><button class="b2" data-r="trDin" data-v="1" aria-label="Mais 1">+1</button><button class="b2" data-r="trDin" data-v="5" aria-label="Mais 5">+5</button></div><button class="b1" data-r="propoe">Enviar proposta</button>`
+    : TR.da != null ? `<p class="esp">${foto(JOG[TR.da])}<span><b>${esc(JOG[TR.da].n)}</b><br>Toque em quem você quer no outro time, ou venda no leilão.</span></p><button class="b1 b3" data-r="vende" data-v="${J.vit[0] === TR.da ? '' : TR.da}">${J.vit[0] === TR.da ? 'Tirar do leilão' : 'Pôr no leilão'}</button>`
+    : `<p class="esp">${dito || (TR.quer != null ? `Agora toque em quem você entrega por ${esc(JOG[TR.quer].n)}.` : 'Toque em um jogador seu e em um do rival para montar uma troca.')}</p>`);
+}
+const efeitoN = d => Math.abs(d) < .05 ? 'A nota do seu time não muda' : `Nota do seu time ${d > 0 ? '+' : '−'}${n1(Math.abs(d))}`;
+const feed = l => l.map(x => `<li>${foto(JOG[x.da])}${foto(JOG[x.quer])}<span><b>${esc(quem(x.de))}</b> mandou ${esc(JOG[x.da].n)}${x.din > 0 ? ` e ${dinT(x.din)}` : ''} e recebeu ${esc(JOG[x.quer].n)}${x.din < 0 ? ` e ${dinT(-x.din)}` : ''} de <b>${quem(x.para) === 'Você' ? 'você' : esc(quem(x.para))}</b></span></li>`).join('');
 
 // ---------- missões reveladas
 const n1 = v => v.toFixed(1).replace('.', ',');
@@ -256,7 +293,7 @@ function tCamp(V) {
   const C = V.camp, g = C.jogos.find(g => g.a === 0 || g.b === 0) || C.jogos[0], tem = g.a === 0 || g.b === 0;
   tela('camp', `<div class="cmp"><section class="jogo"><div id="pl"></div><div id="gr"></div><div id="post"></div><div id="prev" hidden><p></p><div class="pv" role="img"><i></i><i></i><i></i></div></div>${ON ? '<div id="zoas" class="zoas"></div><div id="ditos"></div>' : ''}<ol id="narra"></ol></section><aside><div id="outros"></div><div id="tab"></div></aside></div>`);
   const A = V.t[g.a], Bt = V.t[g.b], tit = C.final ? 'Final' : `Rodada ${C.r + 1} de ${C.rod.length}`;
-  poe('pl', `<div class="pl"><span class="rd">${tit}${V.fase === 'jogo' ? ` · ${g.m}'` : ['pos', 'fim'].includes(V.fase) ? ' · fim' : ''}</span><div><span class="tm">${escudo(A.esc, 64, true)}<b>${esc(A.nome)}</b><small>${uni(0)}${A.f.total.toFixed(1).replace('.', ',')} · ${A.tatica}</small></span><span class="gs">${V.fase === 'pre' ? '<i>x</i>' : placar(g)}</span><span class="tm">${escudo(Bt.esc, 64, true)}<b>${esc(Bt.nome)}</b><small>${uni(1)}${Bt.f.total.toFixed(1).replace('.', ',')} · ${Bt.tatica}</small></span></div></div>`);
+  poe('pl', `<div class="pl"><span class="rd">${tit}${V.fase === 'jogo' ? (g.pausa ? ' · intervalo' : ` · ${g.tempo === 2 ? 2 : 1}º tempo · ${g.m}'`) : ['pos', 'fim'].includes(V.fase) ? ' · fim' : ''}</span><div><span class="tm">${escudo(A.esc, 64, true)}<b>${esc(A.nome)}</b><small>${uni(0)}${A.f.total.toFixed(1).replace('.', ',')} · ${A.tatica}</small></span><span class="gs">${V.fase === 'pre' ? '<i>x</i>' : placar(g)}</span><span class="tm">${escudo(Bt.esc, 64, true)}<b>${esc(Bt.nome)}</b><small>${uni(1)}${Bt.f.total.toFixed(1).replace('.', ',')} · ${Bt.tatica}</small></span></div></div>`);
   poe('gr', CAMPO); garanteCampo(`${C.r}-${g.a}-${g.b}-${A.tatica}`, A, Bt);
   const eu = V.t[0]; zoas();
   poe('post', V.fase === 'pre' ? `${segueB('Bola rolando')}${tem ? botaoT(eu.tatica) : ''}` : V.fase === 'pos' ? segueB(C.r + 1 < C.rod.length ? 'Próxima rodada' : 'Ver a final')
@@ -323,7 +360,7 @@ async function imagem() {
   x.fillStyle = '#0d0d0f'; x.fillRect(0, 0, 1080, 1350);
   const gr = x.createRadialGradient(820, 260, 40, 820, 260, 720); gr.addColorStop(0, CLUBES[T.esc].cor + '99'); gr.addColorStop(1, '#0d0d0f00'); x.fillStyle = gr; x.fillRect(0, 0, 1080, 900);
   const e = await carrega(imgUrl(`g${CLUBES[T.esc].x}.png`)); if (e) x.drawImage(e, 690, 100, 310, 310);
-  F(900, 54); tx('CHAPÉU', 70, 110, '#ff3b5c'); F(700, 34); tx('o leilão do Radar', 232, 110, '#a1a1a8');
+  F(900, 54); tx('LEILÃO DO BRASILEIRÃO', 70, 110, '#ff3b5c'); const lg = x.measureText('LEILÃO DO BRASILEIRÃO').width; F(700, 34); tx('jogo do Radar', 84 + lg, 110, '#a1a1a8');
   F(800, 44); tx(tituloFim().toUpperCase(), 70, 250, '#ffffffcc'); F(900, 150); tx(T.nome.toUpperCase(), 66, 390, '#fff', 610);
   const rosto = async (j, X, Y, z) => { const i = await carrega(imgUrl(`r${CLUBES[j.c].x}.jpg`)); x.save(); x.beginPath(); x.arc(X + z / 2, Y + z / 2, z / 2, 0, 7); x.clip(); x.fillStyle = '#222'; x.fillRect(X, Y, z, z); if (i) x.drawImage(i, j.f[0] * i.height, 0, i.height, i.height, X, Y, z, z); x.restore(); };
   const tm = T.time.slice(0, 11), z = tm.length > 5 ? 84 : 118; for (let i = 0; i < tm.length; i++) await rosto(tm[i].j, 70 + i * (tm.length > 5 ? 87 : 134), 440, z);
@@ -350,6 +387,11 @@ function eventos() {
     else if (e.tipo === 'apito' || e.tipo === 'apitoFinal') toca('apito');
     else if (e.tipo === 'gol' && (e.g.includes(0) || S.camp.final)) { toca(e.t === 0 || !e.g.includes(0) ? 'gol' : 'sofri'); const f = `<div class="gl" style="--c:${doClube(e.t)}">${foto(e.p)}<b>${e.jog ? 'Golaço!' : 'Gol!'}</b><span>${esc(e.p.n)}${e.jog ? `<em>${{bici: 'de bicicleta', testa: 'de cabeça', bomba: 'de muito longe'}[e.jog]}</em>` : ''}</span></div>`;
       if (e.cm) aviso(`<div class="vr sim"><b>VAR</b><span>Gol confirmado<em>${esc(e.p.n)}: legal por ${e.cm} cm</em></span></div>`, 1200, () => aviso(f, 2300)); else aviso(f, 2300); }
+    else if (e.tipo === 'intervalo') { const g = S.camp.jogos.find(x => x.a === e.g[0]); if (!g?.pausa) continue; toca('apito'); const x = [g.a, g.b].map(i => S.t[i]); aviso(`<div class="itv"><h2>Intervalo</h2><div>${escudo(x[0].esc, 56)}<b>${g.ga} x ${g.gb}</b>${escudo(x[1].esc, 56)}</div><p>Os times trocam de lado</p></div>`, TEMPO.intervalo - 250); }
+    else if (e.tipo === 'segundo') { toca('apito'); aviso('<div class="itv t2"><h2>Segundo tempo</h2></div>', 1500); }
+    else if (e.tipo === 'janela') { TR = {rival: 1, da: null, quer: null, din: 0}; jaVi = 0; toca('surpresa'); }
+    else if (e.tipo === 'troca') { toca(e.t === 0 || e.de === 0 ? 'ganhei' : 'envelope'); if (e.t === 0 || e.de === 0) { const eu = e.t === 0, v = eu ? e.p : e.j, vai = eu ? e.j : e.p; TR.da = TR.quer = null; TR.din = 0; momento(`<div class="ch-c hbm tro" style="--c:${cor(eu ? e.de : e.t)}"><div class="pt">${foto(vai, 'g')}<strong>⇄</strong>${foto(v, 'g')}</div><h2>Troca feita!</h2><p><b>${esc(v.n)}</b> chegou ao seu time.</p></div>`, 1900, 'ch hbx'); } }
+    else if (e.tipo === 'recusou') { if (e.de === 0) { TR.msg = `${esc(quem(e.t))} recusou a proposta. Tente outro jogador ou ponha mais dinheiro.`; TR.em = S.agora; TR.da = TR.quer = null; TR.din = 0; toca('nada'); } }
     else if (e.tipo === 'ataque') toca('ataque');
     else if (e.tipo === 'impedido') { toca('impedido'); aviso(`<div class="gl imp" style="--c:${doClube(e.t)}">${foto(e.p)}<b>Impedido</b><span>${esc(e.p.n)}</span></div>`, 2100); }
     else if (e.tipo === 'var') { toca('var'); aviso(`<div class="vr"><b>VAR</b><span>Possível impedimento<em>${esc(e.p.n)}</em></span></div>`, 1e6); }
@@ -361,8 +403,8 @@ function eventos() {
 }
 
 // ---------- laço
-const PASSOS = [['missao', 'Missão'], ['leilao', 'Leilão'], ['missoes', 'Times'], ['camp', 'Campeonato'], ['fim', 'Campeão']];
-const etapa = () => PASSOS.findIndex(p => p[0] === (telaAtual.startsWith('v-') ? 'fim' : {pen: 'camp', missao2: 'missao'}[telaAtual] || telaAtual));
+const PASSOS = [['missao', 'Missão'], ['leilao', 'Leilão'], ['trocas', 'Janela'], ['missoes', 'Times'], ['camp', 'Campeonato'], ['fim', 'Campeão']];
+const etapa = () => PASSOS.findIndex(p => p[0] === (telaAtual.startsWith('v-') ? 'fim' : telaAtual === 'leilao' && S?.jan ? 'trocas' : {pen: 'camp', missao2: 'missao'}[telaAtual] || telaAtual));
 // Rever a noite: as etapas que já passaram continuam abertas nos botões do topo. No fim elas trocam a tela; com o jogo andando, abrem numa janela.
 let olha = null, placares = {};
 function anota() { // guarda o placar de cada rodada, que o motor não guarda
@@ -372,9 +414,10 @@ function anota() { // guarda o placar de cada rodada, que o motor não guarda
 const REVE = {
   missao: V => { const fim = V.t[0].res; return `<h1>Missões da noite</h1>${fim ? `<div class="tms">${V.t.map(t => `<article class="${t.id === 0 ? 'eu' : ''}"><header>${escudo(t.esc, 34)}<b>${esc(t.nome)}</b></header><div class="ms ${t.res.ok ? 'ok' : 'no'}"><b>${t.res.n}</b><span>${t.res.d}</span><em>${t.res.ok ? `cumpriu, +${REGRAS.missao}` : `ficou em ${t.res.tem} de ${t.res.q}`}</em></div></article>`).join('')}</div>` : `${V.missao ? missaoHtml(V.missao) : ''}<p class="nota">As missões dos outros aparecem quando o leilão terminar.</p>`}`; },
   leilao: V => {
-    const l = S.hist.length ? S.hist.filter(h => h.t != null) : V.t.flatMap(t => t.time.map(x => ({j: x.j, t: t.id, preco: x.preco, chapeu: x.como === 'chapeu'}))).sort((a, b) => b.preco - a.preco);
-    return `<h1>Compras da noite</h1><ol class="cps">${l.map(h => `<li class="${h.t === 0 ? 'eu' : ''}">${foto(h.j)}<span><b>${esc(h.j.n)}</b><small>${[h.j.o, CLUBES[h.j.c]?.n, h.tipo === 'feira' ? 'fim de feira' : (TIPO[h.tipo] || '').toLowerCase(), h.chapeu ? (h.chapeu.de != null ? `chapéu em ${quem(h.chapeu.de) === 'Você' ? 'você' : esc(quem(h.chapeu.de))}` : 'no chapéu') : ''].filter(Boolean).join(' · ')}</small></span><i>${escudo(V.t[h.t].esc, 24)}<em>${esc(quem(h.t))}</em></i><strong>${din(h.preco)}</strong></li>`).join('')}</ol>`;
+    const l = S.hist.length ? S.hist.filter(h => h.t != null && h.tipo !== 'janela') : V.t.flatMap(t => t.time.map(x => ({j: x.j, t: t.id, preco: x.preco, chapeu: x.como === 'chapeu'}))).sort((a, b) => b.preco - a.preco);
+    return `<h1>Compras da noite</h1><ol class="cps">${l.map(h => `<li class="${h.t === 0 ? 'eu' : ''}">${foto(h.j)}<span><b>${esc(h.j.n)}</b><small>${[h.j.o, CLUBES[h.j.c]?.n, h.tipo === 'feira' ? 'fim de feira' : h.tipo === 'janela' ? 'leilão da janela' : (TIPO[h.tipo] || '').toLowerCase(), h.chapeu ? (h.chapeu.de != null ? `chapéu em ${quem(h.chapeu.de) === 'Você' ? 'você' : esc(quem(h.chapeu.de))}` : 'no chapéu') : ''].filter(Boolean).join(' · ')}</small></span><i>${escudo(V.t[h.t].esc, 24)}<em>${esc(quem(h.t))}</em></i><strong>${din(h.preco)}</strong></li>`).join('')}</ol>`;
   },
+  trocas: V => { const l = S.hist.length ? S.hist.filter(h => h.tipo === 'janela') : V.t.flatMap(t => t.time.filter(x => x.como === 'janela').map(x => ({j: x.j, t: t.id, preco: x.preco}))); return `<h1>Janela da noite</h1><h3>Trocas</h3>${V.jan?.trocas.length ? `<ul class="jf">${feed(V.jan.trocas)}</ul>` : '<p class="nota">Ninguém trocou.</p>'}<h3>Leilão da janela</h3>${l.length ? `<ol class="cps">${l.map(h => `<li class="${h.t === 0 ? 'eu' : ''}">${foto(h.j)}<span><b>${esc(h.j.n)}</b><small>${h.j.o} · ${h.de != null ? 'era de ' + (h.de === 0 ? 'você' : esc(quem(h.de))) : CLUBES[h.j.c].n}</small></span><i>${escudo(V.t[h.t].esc, 24)}<em>${esc(quem(h.t))}</em></i><strong>${din(h.preco)}</strong></li>`).join('')}</ol>` : '<p class="nota">Nenhuma compra.</p>'}`; },
   missoes: V => `<h1>Times da noite</h1>${timesHtml(V)}`,
   camp: V => `<h1>Campeonato</h1><div class="rvc"><div>${Object.entries(placares).reverse().map(([n, l]) => `<h3>${n}</h3>${l.map(x => `<div class="oj">${escudo(V.t[x.a].esc, 24)}<span>${esc(V.t[x.a].nome)}</span><b>${x.ga} x ${x.gb}</b><span>${esc(V.t[x.b].nome)}</span>${escudo(V.t[x.b].esc, 24)}</div>${x.pen ? `<p class="nota">${x.pen}</p>` : ''}`).join('')}`).join('') || '<p class="nota">Nenhuma rodada terminou ainda.</p>'}</div><div><h3>Classificação</h3>${classifHtml()}</div></div>`
 };
@@ -392,6 +435,7 @@ function desenha() {
   if (f !== 'fim') olha = null;
   if (olha) tela('v-' + olha, `<section class="rev">${REVE[olha](V)}<button class="b1" data-a="etapa" data-v="fim">Voltar ao campeão</button></section>`);
   else if (f === 'missao') tMissao(V);
+  else if (f === 'trocas') tTrocas(V);
   else if (f === 'missoes') tMissoes(V);
   else if (['pre', 'jogo', 'pos'].includes(f)) tCamp(V);
   else if (f === 'penalti') tPen(V);
@@ -418,6 +462,9 @@ function faz(a) { if (!S) return; if (ON) { ON.manda(S.lote ? {...a, n: S.lote.n
 const RAPIDO = {
   lance: v => faz({tipo: 'lance', v: S.lote.lance + +v}), passar: () => faz({tipo: 'passar'}), pega: () => faz({tipo: 'pega'}), chapeu: () => faz({tipo: 'chapeu'}),
   envelope: () => faz({tipo: 'envelope', v: valor}), feira: v => faz({tipo: 'feira', j: +v}), postura: p => faz({tipo: 'postura', p}), pen: l => faz({tipo: 'penalti', l: +l}),
+  aceita: n => faz({tipo: 'aceitar', n: +n}), recusa: n => faz({tipo: 'recusar', n: +n}), vende: j => { faz({tipo: 'vitrine', j: j === '' ? null : +j}); TR.da = null; desenha(); },
+  trDin: d => { const max = S.t[0].grana, min = -S.t[TR.rival].grana; TR.din = Math.max(min, Math.min(max, TR.din + +d)); desenha(); },
+  propoe: () => faz({tipo: 'propor', para: TR.rival, da: TR.da, quer: TR.quer, din: TR.din}),
   val: d => { const r = $('#rval'); if (r) mudaValor(Math.max(1, Math.min(+r.max, valor + +d))); }
 };
 function mudaValor(v) { valor = v; $('#rval').value = v; $('#oval').innerHTML = din(v); }
@@ -432,6 +479,10 @@ const ACOES = {
   som: () => { alternaSom(); iconeSom(); }, regras, fecha: () => dlg.close(),
   sair: () => ON?.c?.geral && (!S || S.fase === 'fim') ? largaSala(true) : ON ? pergunta(ON.c?.geral ? 'Sair da partida?' : 'Sair da sala?', ON.c?.geral ? 'O seu time joga no automático até o fim.' : S && S.fase !== 'fim' ? 'O seu time segue no automático. Pelo mesmo link, você volta para ele.' : 'Pelo mesmo link, você pode voltar.', 'Sair', () => largaSala(true)) : S?.fase === 'fim' ? inicio() : pergunta('Sair desta noite?', 'O leilão de hoje não conta para a liga.', 'Sair', inicio),
   etapa: vaiEtapa,
+  tr: v => { const [de, i] = v.split('-').map(Number), k = de ? 'quer' : 'da'; TR[k] = TR[k] === i ? null : i; TR.din = 0; TR.msg = ''; desenha(); },
+  trRival: v => { TR.rival = +v; TR.quer = null; TR.din = 0; desenha(); },
+  escolheSai: () => { const L = S.lote; if (!L?.jan) return; const eu = S.t[0]; abre(`<h2>Quem sai se você levar?</h2><p>Precisa ser do mesmo setor de ${esc(L.j.n)}.</p><div class="jls">${eu.time.filter(x => x.j.s === L.j.s).sort((a, b) => a.j.o - b.j.o).map(x => linhaJ(eu, x, {de: 0, sel: visao(S, 0).lote.sai?.j === x.j}).replace('data-a="tr"', 'data-a="saiEste"')).join('')}</div>`); },
+  saiEste: v => { dlg.close(); faz({tipo: 'libera', j: +v.split('-')[1]}); },
   time: v => { const V = visao(S, 0), t = V.t[+v]; abre(`<h2>${escudo(t.esc, 30)} ${esc(t.nome)}</h2><p>${dinT(t.grana)} no caixa · joga no ${t.tatica} · ${t.chapeu ? 'ainda tem o chapéu' : 'já usou o chapéu'}</p>${campinho(V, t, true)}${listaH(t)}`); }
 };
 function leNome() { const i = document.querySelector('[name=nome]'); if (i) conf.nome = i.value.trim().slice(0, 16); }
@@ -442,13 +493,14 @@ function regras() {
   <dt>Procurar partida</dt><dd>Junta quem está no site, sem convite, numa mesa do tamanho que você escolheu. Se alguém pediu uma maior, vale a maior. O jogo começa em cerca de meio minuto, e lugar vazio vira bot. Quem chega logo no começo do leilão assume o time de um bot.</dd>
   <dt>Com amigos</dt><dd>Abra uma sala e mande o link. Entram até 8 pessoas, cada uma no próprio aparelho, e lugar vazio vira bot. Quem cair joga no automático até voltar pelo mesmo link.</dd>
   <dt>Leilão</dt><dd>Cada técnico tem ${dinT(REGRAS.grana)}. Um jogador por vez, e o maior lance leva. Cada lance garante mais 4 segundos. O que sobrar não vale nada. Vaga vazia no fim escolhe entre as sobras, a preço de tabela.</dd>
-  <dt>${chap()} Chapéu</dt><dd>Uma vez por noite, logo depois do martelo, você leva o jogador de quem acabou de comprar. Custa 30% a mais, e esse dinheiro vai para o dono roubado.</dd>
-  <dt>Tática</dt><dd>Ela decide quantos defensores, meias e atacantes você precisa comprar. São 18. Dá para trocar durante o leilão e antes de cada jogo, enquanto o seu elenco couber na nova. Tática aberta traz mais gols dos dois lados; fechada, menos.</dd>
+  <dt>${chap()} Chapéu</dt><dd>Uma vez por noite, no primeiro leilão, logo depois do martelo, você leva o jogador de quem acabou de comprar. Custa 30% a mais, e esse dinheiro vai para o dono roubado.</dd>
+  <dt>Janela</dt><dd>Com os times fechados, cada técnico ganha ${dinT(REGRAS.verba)}. Primeiro vêm as trocas: você propõe um jogador seu por um do rival, do mesmo setor, com ou sem dinheiro. Depois, um segundo leilão com reforços sem time e com quem cada um pôs à venda. Quem vence paga e entrega um jogador do mesmo setor.</dd>
+  <dt>Tática</dt><dd>Ela decide quantos defensores, meio-campistas e atacantes você precisa comprar. Ponta é atacante, e ala é lateral. São 18. Dá para trocar durante o leilão e antes de cada jogo, enquanto o seu elenco couber na nova. Tática aberta traz mais gols dos dois lados; fechada, menos.</dd>
   <dt>Missão secreta</dt><dd>Escolha uma de duas. Cumprida, soma na nota do time inteiro.</dd>
   <dt>Habilidades</dt><dd>Na hora da compra, na sorte: ${Math.round(REGRAS.habil * 100)}% dos jogadores vêm com uma. Ela aparece depois do martelo e vai junto se alguém der o chapéu.<div class="habs">${Object.entries(HABS).map(([k, h]) => `<div>${seloH(k)}<span><b>${h.n}</b>${h.d}</span></div>`).join('')}</div></dd>
   <dt>Entrosamento</dt><dd>Cada colega do mesmo clube vale +${REGRAS.entrosa} na nota do jogador, até +${REGRAS.entrosaMax}.</dd>
   <dt>Lote surpresa</dt><dd><b>Às cegas:</b> cada um escreve quanto paga, sem ver o dos outros. <b>Preço caindo:</b> o primeiro que apertar leva.</dd>
-  <dt>Campeonato</dt><dd>Todos contra todos, e os dois primeiros fazem a final. <b>Segurar</b> esfria o jogo, bom para quem está ganhando. <b>Para cima</b> abre o jogo para os dois lados, bom para quem precisa do gol.</dd></dl><p class="cred">Modelos dos jogadores: Microsoft Rocketbox (licença MIT). Chutes: mocap.cs.cmu.edu.</p>`);
+  <dt>Campeonato</dt><dd>Todos contra todos, e os dois primeiros fazem a final. No intervalo, os times trocam de lado. <b>Segurar</b> esfria o jogo, bom para quem está ganhando. <b>Para cima</b> abre o jogo para os dois lados, bom para quem precisa do gol.</dd></dl><p class="cred">Modelos dos jogadores: Microsoft Rocketbox (licença MIT). Chutes: mocap.cs.cmu.edu.</p>`);
 }
 const iconeSom = () => { const b = $('#bsom'), l = somLigado(); b.setAttribute('aria-label', l ? 'Desligar o som' : 'Ligar o som'); b.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/>${l ? '<path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>' : '<path d="m16 9.500 5 5m0-5-5 5"/>'}</svg>`; };
 
@@ -532,7 +584,7 @@ function tSala() {
   poe('sl-sub', rola ? 'A partida já está rolando. Você entra na próxima noite.' : c.gente.length > 1 ? 'Mais alguém? O link continua valendo.' : 'Mande o link no grupo. Cada um abre no próprio celular ou computador.');
   poe('sl-gente', `<h2>Na mesa: ${c.gente.length} de ${c.mesa}</h2><ul class="gts">${c.gente.map(g => `<li class="${g.id === p.eu ? 'eu' : ''} ${g.on ? '' : 'off'}">${escudo(g.esc, 34)}<span><b>${esc(g.nome)}${g.id === p.eu ? ' (você)' : ''}</b><small>${g.id === c.dono ? 'dono da sala · ' : ''}${g.on ? g.tat : 'fora do ar'}</small></span>${dono && !rola && g.id !== p.eu ? `<button class="lk" data-a="tira" data-v="${g.id}" aria-label="Tirar ${esc(g.nome)} da sala">Tirar</button>` : ''}</li>`).join('')}${Array.from({length: c.mesa - c.gente.length}, () => '<li class="vz"><i></i><span><b>Lugar vago</b><small>vira bot se ninguém entrar</small></span></li>').join('')}</ul>`);
   poe('sl-mesa', dono && !rola ? `<div class="cpo"><span>Lugares na mesa</span><div class="seg">${[4, 6, 8].map(n => `<button type="button" data-a="mesa" data-v="${n}" aria-pressed="${n === c.mesa}" ${n < c.gente.length ? 'disabled' : ''}>${n}</button>`).join('')}</div></div>` : '');
-  poe('sl-vai', rola ? '<p class="esp">Esperando esta noite terminar.</p>' : dono ? `<button class="b1" data-a="abremesa">${liga?.noite && liga.noite < NOITES ? `Abrir a noite ${liga.noite + 1}` : 'Abrir o leilão'}</button><p class="nota">${{4: 'Uns 8 minutos', 6: 'Uns 12 minutos', 8: 'Uns 16 minutos'}[c.mesa]} de leilão, e depois o campeonato.</p>` : `<p class="esp">Esperando ${esc(donoS())} abrir o leilão.</p>`);
+  poe('sl-vai', rola ? '<p class="esp">Esperando esta noite terminar.</p>' : dono ? `<button class="b1" data-a="abremesa">${liga?.noite && liga.noite < NOITES ? `Abrir a noite ${liga.noite + 1}` : 'Abrir o leilão'}</button><p class="nota">${{4: 'Uns 10 minutos', 6: 'Uns 15 minutos', 8: 'Uns 20 minutos'}[c.mesa]} de leilão, e depois o campeonato.</p>` : `<p class="esp">Esperando ${esc(donoS())} abrir o leilão.</p>`);
   poe('sl-eu', meuPerfil(eu));
   poe('sl-liga', liga?.noite ? `<div class="cab"><h2>Liga da galera: ${liga.noite} de ${NOITES} noites</h2></div>${tabLiga()}` : '');
   if ($('#passos').innerHTML) $('#passos').innerHTML = '';
@@ -544,7 +596,7 @@ Object.assign(ACOES, {
   tira: v => { const g = ON.c.gente.find(x => x.id === +v); if (g) pergunta(`Tirar ${esc(g.nome)}?`, 'Essa pessoa não consegue voltar para esta sala.', 'Tirar', () => ON?.manda({tipo: 'tira', id: g.id})); },
   escs: () => { const tem = new Set(ON.c.gente.filter(g => g.id !== ON.p.eu).map(g => g.esc)), eu = ON.c.gente.find(g => g.id === ON.p.eu); abre(`<h2>Seu escudo</h2><p>Cada um na mesa usa um diferente.</p><div class="escs gr">${Object.entries(CLUBES).map(([c, x]) => `<button type="button" aria-pressed="${c === eu.esc}" aria-checked="${c === eu.esc}" data-a="esc" data-v="${c}" title="${x.n}" ${tem.has(c) ? 'disabled' : ''}>${escudo(c, 40)}</button>`).join('')}</div>`); },
   copia: async () => { const b = document.querySelector('[data-a=copia]'), l = linkSala(ON.cod); try { await navigator.clipboard.writeText(l); } catch { const r = document.createRange(); r.selectNodeContents($('#sl-link')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); if (!document.execCommand('copy')) return; } if (b) { b.textContent = 'Copiado'; setTimeout(() => (b.textContent = 'Copiar'), 1600); } },
-  convida: async () => { const l = linkSala(ON.cod), txt = 'Bora de Chapéu? Entra na minha mesa: '; if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({title: 'Chapéu, o leilão do Radar', text: txt, url: l}); } catch {} } else open('https://wa.me/?text=' + encodeURIComponent(txt + l), '_blank', 'noopener'); }
+  convida: async () => { const l = linkSala(ON.cod), txt = 'Bora de Leilão do Brasileirão? Entra na minha mesa: '; if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({title: 'Leilão do Brasileirão', text: txt, url: l}); } catch {} } else open('https://wa.me/?text=' + encodeURIComponent(txt + l), '_blank', 'noopener'); }
 });
 iconeSom();
 // recarregou a página no meio: volta sozinho para o mesmo lugar

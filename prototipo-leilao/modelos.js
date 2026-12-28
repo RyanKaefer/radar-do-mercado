@@ -22,7 +22,7 @@ export const pronto = Promise.all([pacote('jogador.bin'), pacote('estadio.bin')]
     g.setAttribute('luz', new THREE.BufferAttribute(e.le(Uint8Array, m.c), 1, true)); g.setIndex(new THREE.BufferAttribute(e.le(Uint16Array, m.i), 1)); est[n] = g;
   }
   for (const [n, c] of Object.entries(j.h.clipes)) { const q = j.le(Int16Array, c.q), f = new Float32Array(q.length); for (let i = 0; i < q.length; i++) f[i] = q[i] / 32767; clipe[n] = {...c, q: f, n: c.h.length, dur: (c.h.length - (c.ciclo ? 0 : 1)) / c.fps}; }
-  return (MOD = {malha, est, clipe, ossos: j.h.ossos, pai: j.h.pai, pos: j.h.pos, filas: e.h.filas, caminho: e.h.caminho});
+  return (MOD = {malha, est, clipe, ossos: j.h.ossos, pai: j.h.pai, pos: j.h.pos, mao: j.h.mao, filas: e.h.filas, caminho: e.h.caminho});
 });
 pronto.catch(e => console.warn('modelos', e));
 

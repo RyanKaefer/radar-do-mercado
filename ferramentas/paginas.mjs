@@ -113,7 +113,7 @@ ${G.map(([tp, t]) => lista(t, R.filter(r => r.tp === tp).sort(ordem))).join('\n'
 <p class="lede">Se era uma negociação, ela esfriou, foi desmentida ou mudou de destino. As que estão em andamento continuam na lista.</p>
 <p class="bts"><a class="bt pri" href="/negociacao/">Ver as negociações</a><a class="bt" href="/">Ir para o início</a></p>`});
 
-  for (const p of ['', 'chapeu/', 'figurinhas/', 'socio/', 'privacidade', 'termos']) mapa.unshift([SITE + p, p === '' ? iso(NOW) : '']);
+  for (const p of ['', 'leilao/', 'figurinhas/', 'socio/', 'privacidade', 'termos']) mapa.unshift([SITE + p, p === '' ? iso(NOW) : '']);
   saida['sitemap.xml'] = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${mapa.map(([u, d]) => `<url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('\n')}\n</urlset>\n`;
   saida['robots.txt'] = `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`;
   return saida;

@@ -14,9 +14,11 @@ mkdir _site/socio
 cp -r prototipo-socio/index.html prototipo-socio/estadio.js prototipo-socio/estadio _site/socio/
 sed -i 's#\.\./prototipo-figurinhas/clubes\.js#../figurinhas/clubes.js#' _site/socio/index.html
 grep -q '"\.\./figurinhas/clubes\.js"' _site/socio/index.html
-mkdir _site/chapeu
-(cd prototipo-leilao && cp -r index.html estilo.css tela.js motor.js bots.js dados.js online.js campo3d.js modelos.js som.js img modelos sons ../_site/chapeu/)
-cp ferramentas/cloudflare/_headers _site/ # só o Cloudflare usa
+mkdir _site/leilao
+(cd prototipo-leilao && cp -r index.html estilo.css tela.js motor.js bots.js dados.js online.js campo3d.js modelos.js som.js img modelos sons ../_site/leilao/)
+# o jogo se chamava Chapéu: links antigos (e convites com ?sala=) vão para o endereço novo
+mkdir _site/chapeu && cp ferramentas/chapeu-antigo/* _site/chapeu/
+cp ferramentas/cloudflare/_headers ferramentas/cloudflare/_redirects _site/ # só o Cloudflare usa
 node ferramentas/teste-seguranca.mjs
 node ferramentas/csp.mjs _site
 node ferramentas/paginas.mjs _site # páginas de negociação e de clube, mapa do site e 404

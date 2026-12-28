@@ -1,7 +1,7 @@
 // O jogo em 3D: estádio à noite, câmera de TV e jogadores (modelos do Blender, em modelos.js) com a camisa do clube de cada técnico.
 // O motor decide o que acontece (g.posse, g.bola e g.lance); aqui a jogada é encenada: passe, chute, defesa ou gol.
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.module.min.js';
-import {TEMPO, escala} from './motor.js';
+import {TEMPO, FUNCAO, escala, largura} from './motor.js';
 import {CLUBES, PELE} from './dados.js';
 import {MOD, pronto, textura, quando, novaPose, amostra, mistura, BRACOS, novoEsqueleto, veste, pessoa, matCorpo, matCabeca} from './modelos.js';
 export {pronto};
@@ -87,7 +87,7 @@ export function criaCampo(el, casa, fora) {
   const piso = new THREE.Mesh(guarda(new THREE.PlaneGeometry(320, 240)), mat({color: '#101218'})); piso.rotation.x = -PI / 2; piso.position.y = -.05; cena.add(piso);
 
   // placas de publicidade
-  const placa = guarda(tela2d(2048, 64, (x, w) => { const l = ['CHAPÉU, O LEILÃO DO RADAR', 'RADAR DO BRASILEIRÃO', CLUBES[casa.esc].n.toUpperCase() + ' x ' + CLUBES[fora.esc].n.toUpperCase()]; l.forEach((t, i) => { const a = w / 3; x.fillStyle = ['#d4143a', '#15161b', '#f2f2f2'][i]; x.fillRect(a * i, 0, a, 64); x.fillStyle = i === 2 ? '#111' : '#fff'; x.font = '900 44px "Sofia Sans Extra Condensed", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, a * (i + .5), 35, a - 40); }); }));
+  const placa = guarda(tela2d(2048, 64, (x, w) => { const l = ['LEILÃO DO BRASILEIRÃO', 'RADAR DO BRASILEIRÃO', CLUBES[casa.esc].n.toUpperCase() + ' x ' + CLUBES[fora.esc].n.toUpperCase()]; l.forEach((t, i) => { const a = w / 3; x.fillStyle = ['#d4143a', '#15161b', '#f2f2f2'][i]; x.fillRect(a * i, 0, a, 64); x.fillStyle = i === 2 ? '#111' : '#fff'; x.font = '900 44px "Sofia Sans Extra Condensed", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, a * (i + .5), 35, a - 40); }); }));
   placa.wrapS = THREE.RepeatWrapping;
   const poePlaca = (w, x, z, r, rep) => { const t = guarda(placa.clone()); t.repeat.x = rep; const m = new THREE.Mesh(guarda(new THREE.PlaneGeometry(w, 1.5)), guarda(new THREE.MeshBasicMaterial({map: t, side: THREE.DoubleSide, toneMapped: false, color: '#c8c8c8'}))); m.position.set(x, .75, z); m.rotation.y = r; cena.add(m); };
   poePlaca(HL * 2 + 8, 0, -HW - 4.4, 0, 1); for (const s of [-1, 1]) for (const l of [-1, 1]) poePlaca(HW - GW - 2, s * (HL + 6.6), l * (HW + GW + 2) / 2, -s * PI / 2, .34);
@@ -131,13 +131,15 @@ export function criaCampo(el, casa, fora) {
   const todos = [];
   [casa, fora].forEach((T, l) => {
     const d0 = l ? -1 : 1; // a esquerda do time, vista de quem ataca
-    const E = escala(T), nM = E.filter(l => l[0].s === 'M').length, nA = E.filter(l => l[0].s === 'A').length; let iM = 0, iA = 0, conta = 0;
-    // profundidade de cada linha: 1 é o próprio gol, 0 é o meio do campo
-    const FX = E.map(l => ({G: () => .97, D: () => .62, M: () => nM > 1 ? .42 - iM++ * (nM > 2 ? .17 : .27) : .27, A: () => nA > 1 ? .07 - iA++ * .17 : -.07})[l[0].s]());
-    E.forEach((linha, a) => linha.forEach(({s, x: {j}}, i) => {
-      const n = linha.length, k = s === 'G' ? kGol[l] : kits[l], alt = ESC * (.965 + (j.i * 37 % 9) / 110);
-      todos.push({j, l, dir: l ? -1 : 1, s, n: i, k, alt, larg: alt * (.97 + (j.i * 13 % 7) / 100), raiz: new THREE.Matrix4(), pose: novaPose(), num: ++conta, bx: FX[a] - (n > 2 ? abs(i / (n - 1) * 2 - 1) * .06 : 0), bz: n > 1 ? (i / (n - 1) * 2 - 1) * [0, 0, .33, .58, .8, .88][n] * d0 : 0, x: 0, z: 0, vx: 0, vz: 0, y: 0, rot: 0, fase: random(), solto: random() * 60, golpe: null, passo: 0, chuta: 0, gira: 0, mergulho: 0, festa: 0, m: 0, ruido: random() * 9});
-    }));
+    let conta = 0;
+    escala(T).forEach(linha => {
+      // cada um na profundidade da sua função, puxado para perto da linha em que joga
+      const v = linha.map(x => x.r), U = largura(v), meia = v.reduce((s, r) => s + FUNCAO[r].f, 0) / v.length;
+      linha.forEach(({s, r, x: {j}}, i) => {
+        const k = s === 'G' ? kGol[l] : kits[l], alt = ESC * (.965 + (j.i * 37 % 9) / 110);
+        todos.push({j, l, dir: l ? -1 : 1, s, r, n: i, k, alt, larg: alt * (.97 + (j.i * 13 % 7) / 100), raiz: new THREE.Matrix4(), pose: novaPose(), num: ++conta, bx: FUNCAO[r].f * .6 + meia * .4, bz: U[i] * d0, x: 0, z: 0, vx: 0, vz: 0, y: 0, rot: 0, fase: random(), solto: random() * 60, golpe: null, passo: 0, chuta: 0, gira: 0, mergulho: 0, festa: 0, m: 0, ruido: random() * 9});
+      });
+    });
   });
   // cada jogador: corpo e cabeça no mesmo esqueleto
   const N = todos.length, L_ = TOQUE ? 'L' : '', TEC = l => { const c = cor3(l.costas || l.b); return c.r * .3 + c.g * .59 + c.b * .11 > .3; }, mats = [], esqs = [];
@@ -151,10 +153,10 @@ export function criaCampo(el, casa, fora) {
   const auxs = [1, -1].map((d, i) => {
     const kit = {b: corA, s: '#15161b', m: '#15161b', c: ['#15161b']}, j = {i: 5 + i * 9, n: 'Assistente'}, pe = pessoa(PELE[i ? 2 : 4], null, j.i), esq = novoEsqueleto(), alt = ESC * .99, z = -d * (HW + 1.5); esqs.push(esq);
     const mc = matCorpo({clube: null, kit, pele: pe.pele, bota: '#23252d', num: 14, numCor: '#15161b', numBorda: '#15161b', goleiro: false, relevo: !TOQUE}), mk = matCabeca(pe); mats.push(mc, mk);
-    const malhas = [[MOD.malha['corpo' + L_], mc], [MOD.malha['cab' + pe.forma + L_], mk]].map(([g, m]) => { const o = new THREE.SkinnedMesh(g, m); o.bindMode = 'detached'; o.bind(esq, new THREE.Matrix4()); o.frustumCulled = false; o.castShadow = R.shadowMap.enabled; o.visible = false; quando(m.map, () => (o.visible = true)); cena.add(o); return o; });
-    // a bandeira segue a mão: haste na direção do braço
-    const band = new THREE.Group(), haste = new THREE.Mesh(guarda(new THREE.CylinderGeometry(.013, .013, .62, 8).translate(0, .25, 0)), mat({color: '#f0f0f0', roughness: .5})), tec = new THREE.Mesh(guarda(new THREE.PlaneGeometry(.42, .34, 8, 1).translate(.21, .39, 0)), guarda(new THREE.MeshStandardMaterial({map: pano, side: THREE.DoubleSide, roughness: .8, emissive: '#ffffff', emissiveMap: pano, emissiveIntensity: .25})));
-    band.matrixAutoUpdate = false; band.add(haste, tec); haste.frustumCulled = tec.frustumCulled = false; haste.castShadow = tec.castShadow = R.shadowMap.enabled; cena.add(band);
+    const malhas = [[MOD.malha['corpoB' + L_] || MOD.malha['corpo' + L_], mc], [MOD.malha['cab' + pe.forma + L_], mk]].map(([g, m]) => { const o = new THREE.SkinnedMesh(g, m); o.bindMode = 'detached'; o.bind(esq, new THREE.Matrix4()); o.frustumCulled = false; o.castShadow = R.shadowMap.enabled; o.visible = false; quando(m.map, () => (o.visible = true)); cena.add(o); return o; });
+    // o corpo dele tem a mão direita fechada (feita no Blender), e o cabo passa por dentro dela
+    const band = new THREE.Group(), haste = new THREE.Mesh(guarda(new THREE.CylinderGeometry(.0095, .0095, .62, 8).translate(0, .235, 0)), mat({color: '#f0f0f0', roughness: .5})), punho = new THREE.Mesh(guarda(new THREE.CylinderGeometry(.0125, .0125, .17, 10).translate(0, -.005, 0)), mat({color: '#17181d', roughness: .7})), tec = new THREE.Mesh(guarda(new THREE.PlaneGeometry(.4, .32, 8, 1).translate(.2, .38, 0)), guarda(new THREE.MeshStandardMaterial({map: pano, side: THREE.DoubleSide, roughness: .8, emissive: '#ffffff', emissiveMap: pano, emissiveIntensity: .25})));
+    band.matrixAutoUpdate = false; band.add(haste, punho, tec); haste.frustumCulled = punho.frustumCulled = tec.frustumCulled = false; haste.castShadow = tec.castShadow = R.shadowMap.enabled; cena.add(band);
     return {j, d, dir: d, s: 'X', num: i + 1, alt, larg: alt * .98, raiz: new THREE.Matrix4(), pose: novaPose(), x: d * 12, z, vx: 0, vz: 0, y: 0, rot: 0, fase: random(), solto: random() * 60, golpe: null, gira: 0, mergulho: 0, festa: 0, ruido: random() * 9, esq, malhas, band, tec, braco: 0, ergue: 0};
   });
   const M = new THREE.Matrix4();
@@ -174,7 +176,9 @@ export function criaCampo(el, casa, fora) {
   const time = l => todos.filter(p => p.l === l), gol = l => todos.find(p => p.l === l && p.s === 'G'), lado = id => (id === casa.id ? 0 : 1), acha = j => todos.find(p => p.j.i === j.i);
   const dist = (p, x, z) => hypot(p.x - x, p.z - z), perto = (l, x, z, f = () => 1) => todos.filter(p => p.l === l && f(p)).sort((p, q) => dist(p, x, z) - dist(q, x, z))[0];
   // impedimento: o atacante não pode estar à frente da bola, do meio do campo e do penúltimo defensor ao mesmo tempo
-  const linha = l => { const d = l ? -1 : 1; let a = -1e9, c = -1e9; for (const p of todos) if (p.l !== l) { const v = d * p.x; if (v > a) { c = a; a = v; } else if (v > c) c = v; } return max(c, d * b.x, 0); };
+  let sen = 1; // 1 no primeiro tempo (a casa ataca para a direita), -1 no segundo
+  const viraLado = () => { sen = -sen; for (const p of todos) { p.dir = -p.dir; p.bz = -p.bz; } };
+  const linha = l => { const d = l ? -sen : sen; let a = -1e9, c = -1e9; for (const p of todos) if (p.l !== l) { const v = d * p.x; if (v > a) { c = a; a = v; } else if (v > c) c = v; } return max(c, d * b.x, 0); };
   let LI = [0, 0];
   const legal = p => p.dir * p.x <= linha(p.l) + .02;
   function posto(p, bx, posse, post) { // onde cada um deveria estar, dado onde está a bola
@@ -269,7 +273,7 @@ export function criaCampo(el, casa, fora) {
     if (rep.fora == null && g.lance?.n !== rep.n) rep.fora = rep.t;
     if (rep.fora != null && rep.t - rep.fora > (rep.anula ? TEMPO.anulado / 1000 - .25 : 1.15)) {
       const r = rep; some(); rastro.visible = false; b.voo = null;
-      if (r.anula) { const F = r.F.at(-1); todos.forEach((q, i) => { const f = F.P[i]; q.x = f.x; q.z = f.z; q.rot = f.rot; q.vx = q.vz = q.festa = q.mergulho = q.y = 0; q.pulo = q.livre = q.golpe = null; }); festeiro = null; tiroLivre(r.def); }
+      if (r.anula) { const F = r.F.at(-1); todos.forEach((q, i) => { const f = F.P[i]; q.x = f.x; q.z = f.z; q.rot = f.rot; q.vx = q.vz = q.festa = q.mergulho = q.y = 0; q.pulo = q.livre = q.golpe = null; }); festeiro = null; tiroLivre(r.def, r.pts[1].x, r.p.z); }
       else { pausa = TEMPO.confirmado / 1000 - 1.2; saida = {t: pausa - .75, posse: 1 - r.la}; }
       return true;
     }
@@ -281,8 +285,27 @@ export function criaCampo(el, casa, fora) {
     rep.para = (t1 - t0) / .68; rep.k = lim(T / rep.para, 0, 1);
     linhas.forEach((o, i) => { const v = rep.fora != null ? 1 : suave(lim((T - rep.para - .15 - i * .45) / .4, 0, 1)), P = rep.pts[i]; o.g.visible = v > 0; o.ch.position.x = o.pr.position.x = o.po.position.x = P.x; o.ch.scale.z = v; o.ch.position.z = P.z * (1 - v); o.pr.position.z = o.po.position.z = P.z; o.pr.position.y = P.y * (1 - v); o.pr.scale.y = max(.001, P.y * v); o.po.position.y = P.y; });
   }
-  // recomeça com a defesa, no lugar da infração
-  function tiroLivre(q) { b.voo = null; q.x = lim(b.x = q.x, -HL + 4, HL - 4); b.z = q.z; b.y = RB; b.dono = q; q.vx = q.vz = 0; tPasse = .7; saida = null; todos.forEach(p => (p.ergue = 0)); auxs.forEach(a => (a.ergue = 0)); corte = true; api.corte = true; }
+  // distância do adversário mais perto do caminho da bola: é o que diz se o passe chega
+  function folga(l, x0, z0, x, z) { const dx = x - x0, dz = z - z0, n = dx * dx + dz * dz || 1; let m = 99; for (const o of todos) if (o.l !== l) { const u = lim(((o.x - x0) * dx + (o.z - z0) * dz) / n, .12, 1); m = min(m, hypot(o.x - x0 - dx * u, o.z - z0 - dz * u)); } return m; }
+  // Cobrança do impedimento, no lugar da infração: a barreira de distância é respeitada, o time se abre e a bola sai no companheiro livre.
+  let falta = null, calmo = 0;
+  function tiroLivre(q, x, z) {
+    b.voo = null; b.dono = null; saida = null; festeiro = null; b.x = lim(x, -HL + 5, HL - 5); b.z = lim(z, -HW + 4, HW - 4); b.y = RB; auxs.forEach(a => (a.ergue = 0));
+    for (let k = 0; k < 2; k++) { for (const p of todos) { const [X, Z] = posto(p, b.x, q.l, 'normal'); p.x = X; p.z = Z; p.vx = p.vz = p.festa = p.mergulho = p.y = p.ergue = 0; p.pulo = p.livre = p.golpe = null; p.rot = atan2(b.x - p.x, b.z - p.z); } LI = [linha(0), linha(1)]; }
+    q.x = b.x - q.dir * 2.6; q.z = b.z + (b.z > 0 ? -.7 : .7); q.rot = q.dir * PI / 2;
+    const longeDaBola = (o, m) => { const d = dist(o, b.x, b.z); if (d < m) { const a = d > .3 ? atan2(o.x - b.x, o.z - b.z) : -o.dir * PI / 2; o.x = lim(b.x + sin(a) * m, -HL + 2, HL - 2); o.z = lim(b.z + cos(a) * m, -HW + 1.5, HW - 1.5); } };
+    for (const o of todos) if (o !== q && o.s !== 'G') longeDaBola(o, o.l === q.l ? 6.5 : 9);
+    const nota = p => { const d = dist(p, b.x, b.z); return min(folga(q.l, b.x, b.z, p.x, p.z), 7) * 1.6 - abs(d - 13) * .45 + q.dir * (p.x - b.x) * .12; }, r = time(q.l).filter(p => p !== q && p.s !== 'G' && legal(p)).sort((p, o) => nota(o) - nota(p))[0] || time(q.l).find(p => p !== q && p.s !== 'G');
+    // quem estava no caminho do passe marca por fora dele
+    const dx = r.x - b.x, dz = r.z - b.z, n = hypot(dx, dz) || 1; for (const o of todos) if (o.l !== q.l && o.s !== 'G') { const u = ((o.x - b.x) * dx + (o.z - b.z) * dz) / n, la = ((o.x - b.x) * dz - (o.z - b.z) * dx) / n; if (u > 0 && u < n + 5 && abs(la) < 5) { const k = 5 * (sign(la) || 1) - la; o.x = lim(o.x + dz / n * k, -HL + 2, HL - 2); o.z = lim(o.z - dx / n * k, -HW + 1.5, HW - 1.5); } }
+    falta = {q, r, l: q.l, t: 0}; b.para = q; corte = true; api.corte = true;
+  }
+  const BATE = .95;
+  function andaFalta(dt) {
+    const {q, r} = falta; falta.t += dt; const f = BATE - falta.t;
+    if (f > 0) { if (falta.t > .3) q.livre = {x: b.x - q.dir * .75, z: b.z, t: max(.08, f)}; if (f < .3) golpeia(q, 'passe', f, atan2(r.x - b.x, r.z - b.z)); }
+    else { b.dono = q; passe(r, r.x + r.vx * .3, r.z + r.vz * .3); tPasse = 1; calmo = 2.4; falta = null; }
+  }
   function comemora() { const c = {x: lim(L.p.x + L.d * 5, -HL + 4, HL - 4), z: min(L.p.z + 12, HW - 2)}; L.p.livre = {...c, t: 1.7}; time(1 - L.la).filter(q => q.s !== 'G' && dist(q, c.x, c.z) < 17).forEach(q => (q.livre = {x: q.x - L.d * sorte(9, 14), z: q.z - sorte(5, 10), t: 3.2})); time(L.la).filter(p => p !== L.p && p.s !== 'G').sort((a, b) => dist(a, L.p.x, L.p.z) - dist(b, L.p.x, L.p.z)).slice(0, 4).forEach((p, i) => { p.festa = 1; p.livre = {x: c.x + [-1.9, 1.9, -3.6, 3.6][i], z: c.z - [.7, 1.1, 1.9, 2.3][i], t: 2}; }); }
 
   const CLIPE = {bici: 'bicicleta', testa: 'cabeca'};
@@ -301,7 +324,7 @@ export function criaCampo(el, casa, fora) {
 
   function fimLance() { // a câmera fica no herói; depois a TV corta e a bola volta ao meio
     const g = L.g;
-    if (L.tipo === 'imp') { b.dono = null; b.voo = null; pausa = TEMPO.bandeira / 1000; saida = {t: pausa - .2, falta: L.ref}; band = auxs.find(a => a.d === L.d); band.ergue = 1; corte = true; api.corte = true; }
+    if (L.tipo === 'imp') { b.dono = null; b.voo = null; pausa = TEMPO.bandeira / 1000; saida = {t: pausa - .2, falta: L.ref, x: L.d * L.px, z: L.pz}; band = auxs.find(a => a.d === L.d); band.ergue = 1; corte = true; api.corte = true; }
     else if (L.var && L.quadros.length) { comemora(); comecaReplay(); }
     else if (L.tipo === 'gol') { pausa = TEMPO.festa / 1000 - .05; saida = {t: pausa - .75, posse: 1 - L.la}; comemora(); }
     else { pausa = TEMPO.folga / 1000; saida = {t: .35, goleiro: g}; }
@@ -312,7 +335,7 @@ export function criaCampo(el, casa, fora) {
   let pen = null;
   function preparaPenalti(P) {
     const l = lado(P.bate), p = acha(P.j), g = gol(1 - l); pen = {P, chave: P.ca.length + '-' + P.cb.length + '-' + P.bate, p, g, t: 0, foi: false}; modo = 'penalti'; L = null; saida = null; rastro.visible = false; b.voo = null; b.dono = null;
-    let n = 0; for (const q of todos) { q.festa = q.mergulho = q.y = q.vx = q.vz = 0; q.pulo = q.livre = q.golpe = null; if (q === p) { q.x = HL - 13.6; q.z = -1.1; } else if (q === g) { q.x = HL - .5; q.z = 0; } else { q.x = -3 - (n % 2) * 1.6; q.z = (n / max(1, N - 3) - .5) * HW * 1.3; n++; } q.rot = q === g ? -PI / 2 : PI / 2; }
+    let n = 0; for (const q of todos) { q.dir = q.l === l ? 1 : -1; q.festa = q.mergulho = q.y = q.vx = q.vz = 0; q.pulo = q.livre = q.golpe = null; if (q === p) { q.x = HL - 13.6; q.z = -1.1; } else if (q === g) { q.x = HL - .5; q.z = 0; } else { q.x = -3 - (n % 2) * 1.6; q.z = (n / max(1, N - 3) - .5) * HW * 1.3; n++; } q.rot = q === g ? -PI / 2 : PI / 2; }
     b.x = HL - 9.6; b.z = 0; b.y = RB; corte = true;
   }
   function andaPenalti(dt, P) {
@@ -338,13 +361,16 @@ export function criaCampo(el, casa, fora) {
     const a = 1 - Math.exp(-dt * (p.livre ? 14 : 5)); p.vx = mix(p.vx, vx, a); p.vz = mix(p.vz, vz, a); p.x += p.vx * dt; p.z += p.vz * dt;
   }
   const X1 = novaPose(), X2 = novaPose(), EU = new THREE.Euler(), QT = new THREE.Quaternion(), PV = new THREE.Vector3(), EV = new THREE.Vector3(), {clipe: CL} = MOD;
-  // braço direito para o alto (bandeirinha e zagueiro pedindo impedimento)
-  const ALTO = [11, 12, 13].map((o, i) => { const f = MOD.pos[[12, 13, 13][i]], a = MOD.pos[[11, 12, 12][i]]; return new THREE.Vector3(f[0] - a[0], f[1] - a[1], f[2] - a[2]).normalize(); }), CIMA = new THREE.Vector3(-.1, 1, .06).normalize(), PB = novaPose(), QA = new THREE.Quaternion(), QB = new THREE.Quaternion();
+  // Braço direito para o alto (bandeirinha e zagueiro pedindo impedimento): braço aberto para fora, palma para a frente e o pulso
+  // dobrado para o lado do dedo mínimo, que é o que deixa o cabo da bandeira em pé.
+  const v_ = (x, y, z) => new THREE.Vector3(x, y, z).normalize(), eixos = (f, p) => { const P = p.clone().addScaledVector(f, -p.dot(f)).normalize(); return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(f, P, f.clone().cross(P))); };
+  const MAO = MOD.mao || {centro: [-.033, -.072, .018], cabo: [-.04, -.257, .966], dedos: [-.596, -.733, .329], palma: [.735, -.663, -.146]}, PALMA = v_(...MAO.palma), FRENTE = v_(0, 0, 1), QA = new THREE.Quaternion(), PB = novaPose();
+  const ALTO = [11, 12].map(o => { const a = MOD.pos[o], f = MOD.pos[o + 1]; return v_(f[0] - a[0], f[1] - a[1], f[2] - a[2]); }), giro = (de, para, meia) => { const q = eixos(para, FRENTE).multiply(eixos(de, PALMA).invert()); return meia ? new THREE.Quaternion().setFromUnitVectors(de, para).slerp(q, meia) : q; };
+  const CLAV = new THREE.Quaternion(0, 0, -.13, .9915), BR = giro(ALTO[0], v_(-.34, .94, .04), .5), AB = giro(ALTO[1], v_(-.36, .93, .1)), MA = giro(v_(...MAO.dedos), v_(-.8, .6, .1));
+  const LOCAIS = [CLAV, CLAV.clone().invert().multiply(BR), BR.clone().invert().multiply(AB), AB.clone().invert().multiply(MA)];
   function ergueBraco(p, dt) {
-    p.braco = mix(p.braco ?? 0, p.ergue ? 1 : 0, 1 - Math.exp(-dt * 9)); if (p.braco < .01) return; PB.q.set(p.pose.q);
-    const V_ = v3.set(-.35, .94, 0).normalize(); PB.q.set([0, 0, -.13, .9915], 40); QA.setFromUnitVectors(ALTO[0], V_); PB.q.set([QA.x, QA.y, QA.z, QA.w], 44); // ombro e braço
-    QB.setFromUnitVectors(ALTO[1], CIMA); QB.premultiply(QA.invert()); PB.q.set([QB.x, QB.y, QB.z, QB.w], 48); PB.q.set([0, 0, 0, 1], 52); // antebraço e mão, já descontado o giro do braço
-    mistura(p.pose, PB, p.braco, [10, 11, 12, 13]);
+    p.braco = mix(p.braco ?? 0, p.ergue ? 1 : 0, 1 - Math.exp(-dt * 9)); if (p.braco < .01) return;
+    LOCAIS.forEach((q, i) => PB.q.set([q.x, q.y, q.z, q.w], (10 + i) * 4)); mistura(p.pose, PB, p.braco, [10, 11, 12, 13]);
   }
   const ANDAR = [[1, CL.anda, .03, 1.2], [3, CL.trote, .52, 2.35], [5.9, CL.corre, .11, 3.5]]; // velocidade natural (m/s), fase do pé direito e metros por passada
   function corpo(p, dt, i) {
@@ -370,10 +396,10 @@ export function criaCampo(el, casa, fora) {
   }
 
   const BL = new THREE.Matrix4(), BD = new THREE.Vector3(0, 1, 0);
-  { const h = MOD.pos[13]; QA.setFromUnitVectors(BD, ALTO[1]); BL.compose(v3.set(ALTO[1].x * .09, ALTO[1].y * .09, ALTO[1].z * .09), QA, new THREE.Vector3(1, 1, 1)); }
+  BL.compose(v3.set(...MAO.centro), QA.setFromUnitVectors(BD, v_(...MAO.cabo)), new THREE.Vector3(1, 1, 1));
   function andaAux(dt) {
     auxs.forEach((a, i) => {
-      const x = lim(a.d * LI[a.d > 0 ? 0 : 1], ...(a.d > 0 ? [0, HL - 2] : [-HL + 2, 0])); if (!a.ergue) { const v = lim((x - a.x) * 2.2, -11, 11); a.vx = abs(v) < .5 ? 0 : mix(a.vx, v, 1 - Math.exp(-dt * 6)); } else a.vx *= Math.exp(-dt * 10);
+      const x = lim(a.d * LI[a.d * sen > 0 ? 0 : 1], ...(a.d > 0 ? [0, HL - 2] : [-HL + 2, 0])); if (!a.ergue) { const v = lim((x - a.x) * 2.2, -11, 11); a.vx = abs(v) < .5 ? 0 : mix(a.vx, v, 1 - Math.exp(-dt * 6)); } else a.vx *= Math.exp(-dt * 10);
       a.vz = 0; a.x += a.vx * dt; a.festa = 0; corpo(a, dt, N + 1 + i); a.band.matrix.multiplyMatrices(a.esq.bones[13].matrixWorld, BL);
       const P = a.tec.geometry.attributes.position; for (let k = 0; k < P.count; k++) { const u = P.getX(k) / .42; P.setZ(k, sin(u * 5 - T0 * 9 + i) * .05 * u); } P.needsUpdate = true;
     });
@@ -403,7 +429,7 @@ export function criaCampo(el, casa, fora) {
   }
 
   function tamanho() { const w = el.clientWidth, h = el.clientHeight; if (!w || !h || (w === R.lw && h === R.lh && R.dono === cena && R.lp === R.pr)) return; R.lw = w; R.lh = h; R.lp = R.pr; R.dono = cena; R.setPixelRatio(R.pr); R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
-  let lentos = 0, quadros = 0, antes = 0;
+  let calmoL = null, perdeu = 0, lentos = 0, quadros = 0, antes = 0;
   formacao(0);
   const api = {
     kits, cena, todos, b, auxs, linha, get rep() { return rep; }, set aoBater(f) { aoBater = f; }, get lance() { return L; },
@@ -414,36 +440,46 @@ export function criaCampo(el, casa, fora) {
       const agora = performance.now(); if (antes && ++quadros > 40) { if (agora - antes > 30 && agora - antes < 400) lentos++; if (quadros > 160) { if (lentos > 70 && R.pr > .9) { R.pr = max(.9, R.pr * .75); if (R.pr < 1.2) sol.castShadow = false; } quadros = lentos = 0; } } antes = agora;
       if (fase === 'penalti' || P?.res) andaPenalti(dt, P);
       else if (g) {
-        modo = 'jogo'; const posse = lado(g.posse);
+        modo = 'jogo'; if ((g.tempo === 2 ? -1 : 1) !== sen) { L = rep = band = saida = falta = null; linhas.forEach(o => (o.g.visible = false)); rastro.visible = false; pausa = calmo = 0; auxs.concat(todos).forEach(p => { p.ergue = 0; p.pulo = null; }); viraLado(); formacao(lado(g.posse)); corte = true; this.corte = true; }
+        calmo = max(0, calmo - dt); const posse = falta ? falta.l : calmo && calmoL != null ? calmoL : lado(g.posse); calmoL = calmo || falta ? posse : null;
         LI = [linha(0), linha(1)];
-        if (g.lance && g.lance.n !== visto) { visto = g.lance.n; if (rep) { const r = rep; some(); if (!r.anula) saida = {posse: 1 - r.la}; } if (band) { band = null; corte = true; } auxs.concat(todos).forEach(p => (p.ergue = 0)); if (saida?.posse != null) formacao(saida.posse); saida = null; pausa = 0; festeiro = null; todos.forEach(p => (p.festa = 0)); armaLance(g.lance); }
+        if (g.lance && g.lance.n !== visto) { visto = g.lance.n; if (rep) { const r = rep; some(); if (!r.anula) saida = {posse: 1 - r.la}; } if (band) { band = null; corte = true; } auxs.concat(todos).forEach(p => (p.ergue = 0)); if (saida?.posse != null) formacao(saida.posse); saida = falta = null; pausa = calmo = 0; festeiro = null; todos.forEach(p => (p.festa = 0)); armaLance(g.lance); }
         if (L && (!g.lance || g.lance.n !== L.n) && L.t < L.D - .4) { L = null; rastro.visible = false; formacao(posse); corte = true; } // a aba ficou escondida: retoma do presente
         if (rep) { if (andaReplay(dt, g)) { corte = true; api.corte = true; } }
         else if (L) { andaLance(dt); if (L.t >= L.D) fimLance(); }
-        else if (saida) { saida.t -= dt; if (saida.t <= 0) { if (saida.falta) { band = null; tiroLivre(saida.falta); } else if (saida.posse != null) { formacao(saida.posse); corte = true; this.corte = true; } else { const d = saida.goleiro; b.voo = null; b.dono = d; d.mergulho = d.y = 0; tPasse = .35; } saida = null; } }
-        else if (fase === 'jogo' && b.dono) {
-          tPasse -= dt; const p = b.dono, l = p.l, bx = g.bola * HL * .8; if (tPasse < .3 && tPasse > 0 && !p.golpe) golpeia(p, 'passe', tPasse, p.rot);
+        else if (saida) { saida.t -= dt; if (saida.t <= 0) { if (saida.falta) { band = null; tiroLivre(saida.falta, saida.x, saida.z); } else if (saida.posse != null) { formacao(saida.posse); corte = true; this.corte = true; } else { const d = saida.goleiro; b.voo = null; b.dono = d; d.mergulho = d.y = 0; tPasse = .35; } saida = null; } }
+        else if (falta) andaFalta(dt);
+        else if (fase === 'jogo' && b.dono && !g.pausa) {
+          tPasse -= dt; const p = b.dono, l = p.l, bx = g.bola * HL * .8 * sen; if (tPasse < .3 && tPasse > 0 && !p.golpe) golpeia(p, 'passe', tPasse, p.rot);
           if (tPasse <= 0) {
-            if (l !== posse) { const r = perto(posse, p.x, p.z, q => q.s !== 'G'); passe(r, mix(p.x, r.x, .8), mix(p.z, r.z, .8)); }
-            else { const op = time(l).filter(q => q !== p && q.s !== 'G'), nota = q => { const d = dist(q, p.x, p.z); return -abs(q.x - bx) * .5 - abs(d - 13) * .5 + random() * 11 - (d < 4 ? 12 : 0) - (q.dir * q.x > LI[l] - .15 ? 99 : 0); /* não toca para quem está impedido */ }; const r = op.sort((a, c) => nota(c) - nota(a))[0]; if (r && r.dir * r.x <= LI[l] - .1) { passe(r, r.x + r.vx * .35, r.z + r.vz * .35); tPasse = 1; } else tPasse = .3; }
+            if (l !== posse) { // perdeu a bola: o marcador toma dele, ou o passe para um companheiro é cortado no caminho
+              const r = perto(posse, p.x, p.z, q => q.s !== 'G');
+              if (dist(r, p.x, p.z) < 2.7) { b.dono = r; r.livre = null; tPasse = .55; aoBater?.(.3); perdeu = 0; }
+              else if (++perdeu < 7) tPasse = .14;
+              else { perdeu = 0; const c = time(l).filter(q => q !== p && q.s !== 'G').sort((q, o) => dist(q, p.x, p.z) - dist(o, p.x, p.z))[1], u = lim(((r.x - p.x) * (c.x - p.x) + (r.z - p.z) * (c.z - p.z)) / (dist(c, p.x, p.z) ** 2 || 1), .35, .9); passe(r, mix(mix(p.x, c.x, u), r.x, .45), mix(mix(p.z, c.z, u), r.z, .45)); }
+            }
+            else { const op = time(l).filter(q => q !== p && q.s !== 'G'), nota = q => { const d = dist(q, p.x, p.z); return -abs(q.x - bx) * (calmo ? .15 : .5) - abs(d - 13) * .5 + random() * (calmo ? 3 : 11) - (d < 4 ? 12 : 0) - max(0, (calmo ? 5 : 3) - folga(l, b.x, b.z, q.x, q.z)) * (calmo ? 9 : 5) - (q.dir * q.x > LI[l] - .15 ? 99 : 0); /* não toca para quem está impedido */ }; const r = op.sort((a, c) => nota(c) - nota(a))[0]; if (r && r.dir * r.x <= LI[l] - .1) { passe(r, r.x + r.vx * .35, r.z + r.vz * .35); tPasse = 1; } else tPasse = .3; }
           }
         }
       }
-      const vendo = naTelaVar(), pressao = !L && !saida && b.dono && modo === 'jogo' ? perto(1 - b.dono.l, b.x, b.z, p => p.s !== 'G') : null, posseAgora = L ? L.la : g ? lado(g.posse) : 2;
+      const vendo = naTelaVar(), pressao = !L && !saida && !falta && !g?.pausa && b.dono && modo === 'jogo' ? perto(1 - b.dono.l, b.x, b.z, p => p.s !== 'G') : null, posseAgora = L ? L.la : g ? lado(g.posse) : 2;
       if (!TOQUE || N < 12) for (let i = 0; i < N; i++) for (let k = i + 1; k < N; k++) { const p = todos[i], q = todos[k], dx = q.x - p.x, dz = q.z - p.z, d = hypot(dx, dz) || .01; if (d < 1.5) { const f = (1.5 - d) * .5 * min(1, dt * 8) / d; p.x -= dx * f; p.z -= dz * f; q.x += dx * f; q.z += dz * f; } }
       if (vendo) pintaReplay(); else todos.forEach((p, i) => {
         if (p.preso) p.preso = false;
         else if (modo === 'penalti') { if (p.livre) move(p, dt); else p.vx = p.vz = 0; }
         else if (p.pulo || p.mergulho) { /* no ar */ }
         else if (fase === 'pre') { p.vx *= .8; p.vz *= .8; }
+        else if (g?.pausa && !L && !saida) move(p, dt, [(p.l ? 5 : -5) + (p.num % 4 - 1.5) * 1.5, -HW + 1 + (p.num % 3) * 1.5, 4.2]); // intervalo: vão para o vestiário
+        else if (falta && p.l !== falta.l && p.s !== 'G' && dist(p, b.x, b.z) < 9) move(p, dt, [p.x + (p.x - b.x), p.z + (p.z - b.z), 3]);
+        else if (falta && (p === falta.q || p === falta.r)) move(p, dt, [p.x, p.z]);
         else if (p === b.dono && !p.livre && g) move(p, dt, [lim(p.x + p.dir * 6, -HL + 5, HL - 7), p.z + sin(T0 + p.ruido) * 3, 5.2]);
-        else if (p === pressao) move(p, dt, [b.x - (b.dono?.dir || 1) * -1.6, b.z, 7.5]);
+        else if (p === pressao) move(p, dt, [b.x + (b.dono?.dir || 1) * (calmo ? 4.5 : g && lado(g.posse) === p.l ? .8 : 1.6), b.z, calmo ? 5 : 8]);
         else move(p, dt, posto(p, lim(b.x, -HL, HL), posseAgora, posturas[p.l]));
         corpo(p, dt, i);
       });
       andaAux(dt); if (!vendo) { bolaAnda(dt); if (sombras) sombras.setMatrixAt(N, M.makeScale(.34, 1, .34).setPosition(b.x, .035, b.z)); } if (sombras) sombras.instanceMatrix.needsUpdate = true;
       if (L?.var && L.passo === 0 && L.t > .9 && !(L.t - L.quadros.at(-1)?.t < .025)) fotografa();
-      const heroi = vendo || band ? null : modo === 'penalti' ? pen.p : L ? (L.passo ? L.p : L.q) : festeiro || b.dono || (b.voo && !saida && !pausa ? b.para : null); anel.visible = !!heroi && !festeiro; if (heroi) { anel.position.set(heroi.x, .045, heroi.z); COR.set(L && (L.jog && heroi === L.p || L.gar && heroi === L.q) ? '#ffd23f' : CLUBES[heroi.l ? fora.esc : casa.esc].cor); anel.material.color.copy(COR); }
+      const heroi = vendo || band || g?.pausa && !L && !saida ? null : modo === 'penalti' ? pen.p : L ? (L.passo ? L.p : L.q) : festeiro || falta?.q || b.dono || (b.voo && !saida && !pausa ? b.para : null); anel.visible = !!heroi && !festeiro; if (heroi) { anel.position.set(heroi.x, .045, heroi.z); COR.set(L && (L.jog && heroi === L.p || L.gar && heroi === L.q) ? '#ffd23f' : CLUBES[heroi.l ? fora.esc : casa.esc].cor); anel.material.color.copy(COR); }
       for (const s of [-1, 1]) { const u = redes[s].userData; if (u.t > 0) { u.t = max(0, u.t - dt * 1.6); redes[s].scale.x = 1 + sin(u.t * 14) * .16 * u.t; } }
       onda = onda.map(v => mix(v, .12, min(1, dt * .55))); fita.offset.x = T0 * .012; festa.value.set(CALMO ? .05 : onda[0], CALMO ? .05 : onda[1]);
       if (chao.material.roughness) sol.target.position.set(0, 0, 0);

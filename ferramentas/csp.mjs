@@ -17,9 +17,9 @@ const VISITAS = 'https://static.cloudflareinsights.com';
 const IMAGENS = {'figurinhas/index.html': ['https://i.ytimg.com'], 'figurinhas/aprovar.html': ['https://i.ytimg.com']};
 // O vídeo das boas-vindas (boas-vindas/) é baixado pelo site e tocado da memória.
 const VIDEOS = {'index.html': 'blob:'};
-// O Chapéu desenha a partida com o three.js (só esta versão, só deste endereço) e mostra a imagem da noite feita na hora.
-const TRES = {'chapeu/index.html': 'https://cdn.jsdelivr.net/npm/three@0.185.0/build/'};
-export const PAGINAS = ['chapeu/index.html', 'index.html', 'privacidade.html', 'termos.html', 'socio/index.html', ...Object.keys(IMAGENS)];
+// O Leilão do Brasileirão desenha a partida com o three.js (só esta versão, só deste endereço) e mostra a imagem da noite feita na hora.
+const TRES = {'leilao/index.html': 'https://cdn.jsdelivr.net/npm/three@0.185.0/build/'};
+export const PAGINAS = ['leilao/index.html', 'index.html', 'privacidade.html', 'termos.html', 'socio/index.html', ...Object.keys(IMAGENS)];
 
 export function comTrava(html, pagina = '') {
   if (/http-equiv=["']?Content-Security-Policy/i.test(html)) throw new Error('a página já tem a trava');
