@@ -1,14 +1,15 @@
-Rodada de 28/12/2026, 03:05:15
+Rodada de 28/12/2026, 04:05:20
 
-Coleta: 61 de 61 feeds responderam, 2231 itens.
+Coleta: 61 de 61 feeds responderam, 2242 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 783 antigas, 1424 já vistas, 10 de fonte não confiável, 5 sem relação com negociação.
+Filtro: 7 manchetes de mercado em fonte confiável. Fora: 782 antigas, 1445 já vistas, 1 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+… AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): ecosdanoticia.net (2), tribunadejundiai.com.br (1), rtiesporte.com.br (1), m.dongqiudi.com (1), jornalopiniao.net (1), agoralitoral.com.br (1), conexao424.com.br (1), boca.com.br (1), bh24horas.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): onefootball.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 6 aguardando.
