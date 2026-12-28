@@ -1,28 +1,35 @@
-Rodada de 28/12/2026, 13:05:19
+Rodada de 28/12/2026, 14:05:19
 
-Coleta: 61 de 61 feeds responderam, 2305 itens.
+Coleta: 61 de 61 feeds responderam, 2308 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 21 manchetes de mercado em fonte confiável. Fora: 784 antigas, 1417 já vistas, 38 de fonte não confiável, 18 sem relação com negociação.
-+ ATUALIZA  Wagner Leonardo → Bahia [assinado] CNN Brasil: "Com provocação ao rival, Bahia anuncia contratação do zagueiro Wagner Leonardo"
-· a manchete fala em troca por Gabigol, mas não achei o outro jogador em fonte confiável.
+Filtro: 29 manchetes de mercado em fonte confiável. Fora: 776 antigas, 1428 já vistas, 42 de fonte não confiável, 13 sem relação com negociação.
+✗ SAI DO SITE  Gabigol → Santos: desmentido/recuo em ge. "Cruzeiro recua sobre venda e alinha novo empréstimo de Gabigol ao Santos"
++ ATUALIZA  João Klauss → Grêmio [assinado] Terra: "Grêmio anuncia a contratação de João Klauss como segundo reforço"
++ ATUALIZA  Kaio César → Vasco [sondagem] NetVasco: "Vasco segue tentando contratar Kaio César e Matheus Gonçalves"
++ ATUALIZA  Brenner → New York City [negociação] Bolavip: "Vasco recebe proposta do New York City FC, dos Estados Unidos, por Brenner"
 … AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
-  foto de Willean Lepo: foto em campo, legenda cita o jogador, https://arenarubronegra.com/vitoria-analisa-tres-propostas-por-willean-lepo/
-★ NOVA      Willean Lepo: Vitória → Juventude [acerto] 1 fonte: "Juventude acerta contratação de lateral-direito Willean Lepo, do Vitória"
 
-7 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) NSC Total: "Primeira contratação do Flamengo para 2027 chega ao Rio de Janeiro para apresentação oficial"
-   (não identifiquei o jogador) UmDois Esportes: "Gringo no radar do Coritiba encaminha acerto com clube rebaixado para a Série B"
-   (não identifiquei o jogador) Placar: "Grêmio oficializa contratação de centroavante do Los Angeles Galaxy, da MLS"
-   (não identifiquei o jogador) Rádio Itatiaia: "Lateral ex-Cruzeiro deixa MLS e é anunciado como reforço de clube da Série A"
-   (não identifiquei o jogador) NSC Total: "Campeão brasileiro pelo Flamengo, Leonardo Jardim assina com seleção surpresa da Copa do Mundo de 2014"
+15 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Criciúma anuncia retorno de Paulo Vitor por empréstimo junto ao Atlético-MG"
+   (não identifiquei o jogador) Boa Informação: "Botafogo contrata lateral argentino Gastón Benedetti"
+   (sem clube de origem) ESPN: "Leonardo Jardim encaminha acerto com seleção que disputou a Copa de 2026 após deixar o Flamengo"
    (não identifiquei o jogador) Rádio Itatiaia: "Ex-Cruzeiro desfaz acordo com o Internacional após anúncio e reforça o Bahia"
-   (não identifiquei o jogador) ESPN: "Cruzeiro discute contratação de zagueiro e mira nome na Inglaterra, antigo alvo do Palmeiras e brasileiro na Rússia"
+   (sem clube de origem) Bolavip: "Cruzeiro mira Igor Julio, Tuta e Tormena para a zaga"
+   (sem clube de origem) Terra: "Náutico anuncia chegada de Anderson Jesus, zagueiro que conquistou acesso à Série A pelo Vila Nova"
+   (não identifiquei o jogador) A Tarde: "Meia que negociou com o Vitória não se reapresenta em seu clube"
+   (não identifiquei o jogador) Rádio Itatiaia: "Lateral ex-Cruzeiro deixa MLS e é anunciado como reforço de clube da Série A"
+   (não identifiquei o jogador) Placar: "Grêmio oficializa contratação de centroavante do Los Angeles Galaxy, da MLS"
+   (não identifiquei o jogador) Lance!: "Romero, ex-Corinthians, acerta com novo clube e terá companhia de irmão"
+   (sem clube de origem) Terra: "Rival do Flamengo na Libertadores pode assinar com Garoto do Ninho"
+   (não identifiquei o jogador) GZH: "Zagueiro do Grêmio é anunciado como reforço do Bahia"
+   (não identifiquei o jogador) NSC Total: "São Paulo encaminha reforço vindo do Vasco que já defendeu o Corinthians para 2027"
+   (sem clube de origem) Terra: "Flamengo dá resposta ao interesse do River Plate na contratação de Erick Pulgar"
+   (não identifiquei o jogador) NSC Total: "Athletico anuncia ex-Palmeiras e Grêmio como primeiro reforço para Libertadores 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): netflu.com.br (3), msn.com (2), ecbahia.com (2), jornalopiniao.net (2), gp1.com.br (2), tufutbolero.com (2), opiniaoce.com.br (2), sports.sbt.com.br (1), portaldogremista.com.br (1), spacemoney.com.br (1), jornalempauta.com.br (1), fatopaulista.com.br (1), jornalforcadovale.com.br (1), vietnam.vn (1), supervasco.com (1), diarioceleste.com.br (1), futebolinterior.com.br (1), revistaoeste.com (1), tribunadoagreste.com.br (1), tribunadosertao.com.br (1), nossofla.com.br (1), brasileirao.com.br (1), saopaulo.blog (1), paranahoje.com.br (1), coxanautas.com.br (1)
-Cotação do Banco Central de 2026-12-28: € 6.0529 · US$ 5.6691 · £ 7.2451
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (2), soutigrao.com (2), 180graus.com (2), fatopaulista.com.br (2), ogol.com.br (2), spacemoney.com.br (2), abola.pt (1), spfc.net (1), pensarpiaui.com (1), obairrista.news (1), gazetadoparana.com.br (1), msn.com (1), paponacolina.com.br (1), tnsul.com (1), sports.sbt.com.br (1), gaz.com.br (1), abcdoabc.com.br (1), m.supervasco.com (1), portalmaratimba.com.br (1), 4oito.com.br (1), centraldatoca.com.br (1), sapo.pt (1), ecbahia.com (1), nacaotricolor.com (1), fatoamazonico.com.br (1)
 
-Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 1 retiradas, 5 aguardando.
