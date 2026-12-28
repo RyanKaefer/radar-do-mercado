@@ -1,24 +1,20 @@
-Rodada de 27/12/2026, 20:05:21
+Rodada de 27/12/2026, 21:05:18
 
-Coleta: 61 de 61 feeds responderam, 2212 itens.
+Coleta: 61 de 61 feeds responderam, 2246 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 775 antigas, 1378 já vistas, 22 de fonte não confiável, 13 sem relação com negociação.
-+ ATUALIZA  André → Napoli [acerto] ge: "Corinthians encaminha venda de André para o Napoli por 11 milhões de euros"
-+ ATUALIZA  Gabigol → Santos [negociação] ge: "Santos insiste em novo empréstimo de Gabigol e negocia com o Cruzeiro"
+Filtro: 8 manchetes de mercado em fonte confiável. Fora: 772 antigas, 1431 já vistas, 21 de fonte não confiável, 6 sem relação com negociação.
++ ATUALIZA  André → Napoli [negociação] Placar: "Napoli busca mais brasileiros e avança por André Luiz"
+· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Reinaldo: Mirassol → São Paulo: só r7.com noticiou; espero uma segunda fonte.
+… AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) UmDois Esportes: "Sem espaço no Athletico, meia gringo acerta ida para o Ceará de Alex"
-   (não identifiquei o jogador) NSC Total: "Ex-Bragantino e Grêmio, Luan Cândido é anunciado em novo clube da Série A"
+1 manchetes de mercado ficaram de fora por falta de dado:
    (sem clube de origem) Lance!: "Internacional encaminha contratação de zagueiro ex-Palmeiras para 2027"
-   (não identifiquei o jogador) Goal: "Em questão de horas: Valencia está muito perto de contratar astro da seleção marroquina"
-   (assunto de técnico, dirigente ou fora de campo) ge: "Cristian revela conversas para trabalhar na base do Corinthians: "Este convite não posso falar não""
-   (sem clube de origem) ge: "Náutico anuncia contratação do zagueiro Anderson Jesus, ex-Vila Nova"
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (2), ofluminense.com.br (1), mancheteesportiva.com.br (1), vgnoticias.com.br (1), osaogoncalo.com.br (1), esporte.ig.com.br (1), imirante.com (1), 4oito.com.br (1), bnews.com.br (1), meuvitoria.com.br (1), portaldopalestra.com.br (1), ogol.com.br (1), folhape.com.br (1), empregosnabahia.com.br (1), 365scores.com (1), tufutbolero.com (1), onefootball.com (1), ofutebolero.com.br (1), interiordabahia.com.br (1), pbesportes.net (1), primeirapaginasc.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), imirante.com (2), empregosnabahia.com.br (2), dm.com.br (2), mancheteesportiva.com.br (1), msn.com (1), brasileirao.com.br (1), oimagem.com.br (1), t.co (1), bra1.com.br (1), torcidaflamengo.com.br (1), osaogoncalo.com.br (1), nn1.com.br (1), portalsaibamais.com.br (1), supervasco.com (1), riopress.com.br (1), agoralitoral.com.br (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 6 aguardando.
