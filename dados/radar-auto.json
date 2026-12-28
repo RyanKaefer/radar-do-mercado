@@ -1,5 +1,5 @@
 {
- "now": 1798495520942,
+ "now": 1798499118224,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1054,6 +1054,13 @@
      "st": 1,
      "t": "Napoli libera a saída de David Neres, e o agente negocia com o Palmeiras.",
      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFc2dWtPRkNjNUtYM3VXM0lUdWV0bWVjQUt6blNUc2pxSU5kRDBnU3EyOUwydmdEMWN3bXdveHN5a3plTmhTQlJXQnNMaUlZRGNyekhuZGhCZi1Xa01YVGN4bVBxcGpCVnJzdkRxNVpWbUxzT2RLMWJWSGlGYXREUW9CdVFoLUhDNlNUaVFxZVptd0JGRmVBUkxsS2xFSnFBcl9LSw?oc=5"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798498827000,
+     "st": 1,
+     "t": "Palmeiras fez proposta por David Neres, do Napoli.",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclJVZDB4VXdOd2VzT0NpaHhZWl9oam5HdGdkQjNLZm9LdEVvUk9BYTN5TWl0SU1zb0wwd3RRTDNiVUExNjRPenFjNHRiUjRWWGg2ZHV4VS1PdWxDQ056MS10UHQ1VnBGS0JaSWQtSEFGMTZoMVo4TGM5TjVXbFA1eWtkYmRIZjdmcUp5SnRLdWEtUG9ET0wzV0RlZklhdmZzRFZFV3JhMjB5emhTdXc?oc=5"
     }
    ]
   },
@@ -1659,13 +1666,6 @@
    "to": "san",
    "src": [
     {
-     "h": "r7.com",
-     "d": 1797246600000,
-     "st": 1,
-     "t": "Santos fez proposta por Gabigol, do Cruzeiro.",
-     "u": "https://esportes.r7.com/prisma/cosme-rimoli/santos-ambicioso-comprara-gabigol-fez-oferta-por-claudinhosonda-danilo-se-cuca-sairrenato-esta-engatilhado-direcao-ve-o-clube-como-favorito-no-14122026/"
-    },
-    {
      "h": "odia.ig.com.br",
      "d": 1797778800000,
      "st": 0,
@@ -1727,6 +1727,13 @@
      "st": 1,
      "t": "Santos fez proposta por Gabigol, do Cruzeiro.",
      "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORjBmSlE5VlM3b3hFcjQtY0ZmdXlzenktcDFxZW41cHJWcE5vR2dPTlpKWlFnVEdYSXFMalU0d3BJYmlaVG0ybXRWY05VWGtkVVMyX3k0N2J2RlVTX0RzUm80bV9fOFl0VTJUZ190XzFUdy0yamNMeWpXNW90MzBuV1RCWVllUldNbC0yelBFNFRvSWhUUDNEWFRmajhLNW9UaEdqQmdSbmZHYVMyanJUSHpxdllhdEN0dVNKNHJHTXM5WTNyMXZrS2MzYll5TXhRenZKekx4YklMNU5lZDlBdjd3?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798483287000,
+     "st": 2,
+     "t": "Santos encaminha o acerto com Gabigol, do Cruzeiro. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXVILVRUT2dpYWYtM3V4dFJRWWRZUVNDRHVVSTRsYzhZRFI2Z2h2UXBqT0VTWUJUNFVtcEk4ZGYwMWJkVWJEWDA4WDJuVXRfQ2xoRGVrT3p6ckRPREk4VENGdnlGU3IwOG1RT1lXUzl6R3hlTVpuQldDVEFKY2Y0c2xnVDBnRk9RSXQ3MTZwc3dRc1ZYVWltQVVJV2FxRUFweHFmc3lBd3Z6UmNfNFNKMGpvNUZRWFZQ?oc=5"
     }
    ]
   },
@@ -3762,6 +3769,20 @@
      "st": 3,
      "t": "Edenilson é confirmado como reforço do Juventude.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/juventude-anuncia-edenilson-ex-botafogo,da4e5927ce6d2a5b03255043e3752e9bvz496m8b.html"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798496273000,
+     "st": 3,
+     "t": "Edenilson é confirmado como reforço do Juventude.",
+     "u": "https://www.gazetaesportiva.com/times/juventude/de-volta-a-elite-juventude-anuncia-contratacao-de-edenilson/"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798455780000,
+     "st": 3,
+     "t": "Edenilson é confirmado como reforço do Juventude.",
+     "u": "https://placar.com.br/brasil/juventude-anuncia-a-contratacao-do-volante-edenilson/"
     }
    ]
   },
