@@ -1,25 +1,34 @@
-Rodada de 29/12/2026, 14:05:26
+Rodada de 29/12/2026, 15:05:24
 
-Coleta: 61 de 61 feeds responderam, 2335 itens.
+Coleta: 61 de 61 feeds responderam, 2318 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 15 manchetes de mercado em fonte confiável. Fora: 743 antigas, 1517 já vistas, 34 de fonte não confiável, 17 sem relação com negociação.
-✗ SAI DO SITE  Danilo → Palmeiras: desmentido/recuo em ESPN. "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista"
-+ ATUALIZA  Lucas Rodrigues → Vasco [negociação] Vasco Notícias: "Goiás não espera o Vasco e negocia Lucas Rodrigues com o Bragantino"
+Filtro: 25 manchetes de mercado em fonte confiável. Fora: 755 antigas, 1478 já vistas, 38 de fonte não confiável, 17 sem relação com negociação.
+· a manchete fala em troca por Gabigol, mas não achei o outro jogador em fonte confiável.
+… AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
-9 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) ge: "Freitas revela que tenta imitar Pedro nos treinos do Flamengo: "Tenho aprendido muito""
+18 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "‘Continuar acreditando’, pede Pochettino para sequência do United"
+   (não identifiquei o jogador) R7: "Corinthians terá retorno de emprestados e monitora mercado por propostas"
+   (sem clube de origem) Terra: "Juventude anuncia Vitor Bueno e chega a três reforços para Série A 2027"
+   (sem clube de destino) Terra: "Atlético-MG hoje: possível compra de Castaño por 28 Mi, interesse em Vitinho, saída de Júnior Santos, chegada de Cadu Santoro, golaço de Gabriel Veneno e 4 jogadores ..."
+   (sem verbo de mercado sobre esta negociação) Terra: "Cruzeiro hoje: exigência para liberar Gabigol ao Santos, decisão de Pedrinho sobre reforços, interesse em Maicon, Peñarol de olho em Lucho Rodríguez, prêmio de Matheus ..."
+   (sem clube de destino) NetVasco: "Lucas Freitas desperta interesse do Ludogorets-BUL"
+   (sem clube de origem) Estadão: "Cruzeiro anuncia saída do lateral Viña, e torcedores cobram diretoria: ‘Contratação que é bom, nada’"
    (não identifiquei o jogador) Jogada10: "Fluminense encaminha saída de joia de Xerém para o Coritiba"
-   (não identifiquei o jogador) ge: "Sem Macris, Praia Clube anuncia contratação da levantadora Heloíse"
-   (sem clube de destino) ge: "Ceará anuncia contratação de lateral-direito Kauê Leonardo"
-   (sem clube de origem) Terra: "Coritiba encaminha contratação de João Loiola, zagueiro do Fluminense"
-   (sem clube de origem) ge: "Atlético-PI contrata lateral Katielle, ex-Santos e Grêmio, e anuncia mais três renovações"
-   (não identifiquei o jogador) Terra: "Fluminense encaminha saída de joia de Xerém para o Coritiba"
-   (não identifiquei o jogador) GZH: "Juventude anuncia a contratação de meia ex-Remo, São Paulo e Santos até o fim de 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "Titular de clube da Série A aceita oferta do Oriente Médio e tem saída confirmada"
+   (não identifiquei o jogador) GZH: "Após oito temporadas nos Emirados Árabes, meia formado pelo Juventude acerta retorno ao Brasil"
+   (sem clube de destino) UOL: "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões"
+   (sem clube de origem) ge: "Novorizontino encaminha a contratação do atacante Vinícius, ex-Náutico"
+   (sem clube de destino) Band: "Tiago Volpi deixa o Red Bull Bragantino e acerta com clube saudita"
+   (não identifiquei o jogador) Terra: "São Paulo acerta mais uma saída e aumenta necessidade de contratação para 2027"
+   (não identifiquei o jogador) Terra: "São Paulo avança em duas negociações com rival do clube no Brasileirão"
+   (sem clube de destino) Terra: "Atlético-MG hoje: possível compra de Castaño por R$ 28 milhões, interesse em Vitinho, saída de Júnior Santos, chegada de Cadu Santoro, golaço de Gabriel Veneno e 4 jogadores premiados"
+   (não identifiquei o jogador) Meu Timão: "Clube turco prepara nova proposta por atacante do Corinthians"
+   (sem clube de origem) Jogada10: "Clube russo prepara investida por Krovinovic, meia do Grêmio"
+   (não identifiquei o jogador) Rádio Itatiaia: "Vasco é comunicado pelo Goiás, e RB Bragantino fica perto de contratar volante"
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), diariodorio.com (2), tribunadosertao.com.br (2), instagram.com (2), tribunadejundiai.com.br (1), 4oito.com.br (1), brasileirao.com.br (1), portalmorada.com.br (1), msn.com (1), brasilemfolhas.com.br (1), esportenewsmundo.com.br (1), esportegoiano.com.br (1), jornalopiniao.net (1), glorioso1904.pt (1), opopular.com.br (1), trbn.com.br (1), cartacapital.com.br (1), bahiaeconomica.com.br (1), meuvitoria.com.br (1), m.supervasco.com (1), tribunadoplanalto.com.br (1), torcidaflamengo.com.br (1), pm.ce.gov.br (1), 93noticias.com.br (1), opiniaoce.com.br (1)
-Cotação do Banco Central de 2026-12-29: € 6.0546 · US$ 5.6797 · £ 7.257
+Fontes fora da lista de confiáveis (ignoradas): paponacolina.com.br (4), futebolinterior.com.br (3), sports.sbt.com.br (2), msn.com (1), revistaoeste.com (1), cidadesnanet.com (1), fogaonet.com (1), dgabc.com.br (1), brusque.portaldacidade.com (1), portalgo.com.br (1), sampi.net.br (1), vavel.com (1), deolhonacidade.net (1), portal.gremio.net (1), trbn.com.br (1), portaltanosite.com (1), agazetarm.com.br (1), rtiesporte.com.br (1), esporte.ig.com.br (1), portalmorada.com.br (1), tribunadoagreste.com.br (1), netflu.com.br (1), osul.com.br (1), portaldogremista.com.br (1), opopular.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 1 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
