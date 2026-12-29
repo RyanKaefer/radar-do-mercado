@@ -1,20 +1,21 @@
-Rodada de 28/12/2026, 22:05:17
+Rodada de 28/12/2026, 23:05:19
 
-Coleta: 61 de 61 feeds responderam, 2340 itens.
+Coleta: 61 de 61 feeds responderam, 2337 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 759 antigas, 1538 já vistas, 21 de fonte não confiável, 5 sem relação com negociação.
-+ ATUALIZA  Kevin Serna → Athletico-PR [sondagem] Banda B: "Kevin Viveros, artilheiro do Athletico, entra na mira de gigante argentino após venda frustrada à Rússia"
-· a manchete fala em troca por Lucas Barbosa, mas não achei o outro jogador em fonte confiável.
+Filtro: 13 manchetes de mercado em fonte confiável. Fora: 760 antigas, 1541 já vistas, 15 de fonte não confiável, 4 sem relação com negociação.
++ ATUALIZA  Felipe Anderson → Athletico-PR [sondagem] Furacao.com: "Athletico-PR avalia cenário para avançar por Felipe Anderson"
++ ATUALIZA  André → Napoli [acerto] Terra: "Corinthians encaminha venda de André ao Napoli - MERCADO DA BOLA"
 · a manchete fala em troca por Lucas Rodrigues, mas não achei o outro jogador em fonte confiável.
-… AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Rádio Itatiaia: "Campeão da Série B é anunciado como reforço de tradicional clube brasileiro"
-   (não identifiquei o jogador) Mais Goiás: "Anderson Jesus deixa o Vila Nova e acerta com clube da Série B do Brasileiro"
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Mais Goiás: "Atleta estava livre no mercado após passagem pelo futebol da Romênia e assina até o final de 2027."
+   (não identifiquei o jogador) ge: "Vasco encaminha a saída de dez atletas e segue reformulação para enxugar elenco"
+   (não identifiquei o jogador) O Dia: "Clube da Série A mira contratação de promessa do Fluminense"
+   (não identifiquei o jogador) Terra: "A pedido de Rafael Guanaes, São Paulo acerta mais uma contratação para 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): futebolinterior.com.br (2), ogol.com.br (2), radioondaviva.pt (1), observador.pt (1), obairrista.news (1), opopular.com.br (1), rtiesporte.com.br (1), brasileirao.com.br (1), paranahoje.com.br (1), diadejogo.pt (1), portaldopalestra.com.br (1), soumaispop.com.br (1), interiordabahia.com.br (1), tufutbolero.com (1), arqtricolor.com (1), sopacultural.com (1), diariodegoias.com.br (1), spfc.net (1), midiabahia.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): netflu.com.br (2), tnsul.com (1), rede98.com.br (1), ciberjornal.com.br (1), agendadopoder.com.br (1), brasileirao.com.br (1), ac24horas.com (1), boca.com.br (1), ofutebolero.com.br (1), jornalimpressobrasil.com.br (1), observador.pt (1), diariodegoias.com.br (1), portaldecamaqua.com.br (1), ogol.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 3 aguardando.
