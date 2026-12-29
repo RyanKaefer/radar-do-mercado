@@ -1,26 +1,23 @@
-Rodada de 28/12/2026, 20:05:18
+Rodada de 28/12/2026, 21:05:21
 
-Coleta: 61 de 61 feeds responderam, 2328 itens.
+Coleta: 61 de 61 feeds responderam, 2341 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 17 manchetes de mercado em fonte confiável. Fora: 758 antigas, 1504 já vistas, 27 de fonte não confiável, 13 sem relação com negociação.
-+ ATUALIZA  Edenilson → Juventude [assinado] Gazeta Esportiva: "De volta à elite, Juventude anuncia contratação de Edenilson"
-+ ATUALIZA  Edenilson → Juventude [assinado] Placar: "Juventude anuncia a contratação do veterano Edenilson"
-+ ATUALIZA  Gabigol → Santos [acerto] Lance!: "Cruzeiro muda postura e encaminha novo empréstimo de Gabigol ao Santos"
-+ ATUALIZA  David Neres → Palmeiras [negociação] Placar: "Palmeiras faz proposta por David Neres, do Napoli, diz jornal português"
+Filtro: 17 manchetes de mercado em fonte confiável. Fora: 761 antigas, 1518 já vistas, 29 de fonte não confiável, 6 sem relação com negociação.
+✗ SAI DO SITE  Gabriel Batista → Athletico-PR: desmentido/recuo em UmDois Esportes. "Athletico desiste de Gabriel Batista e segue em busca de goleiro"
++ ATUALIZA  João Klauss → Grêmio [assinado] Placar: "Grêmio anuncia contratação de centroavante João Klauss"
++ ATUALIZA  Barletta → São Paulo [negociação] Bolavip: "São Paulo tenta contratar Barletta, mas Sport encaminha venda para os Estados Unidos"
 … AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
 5 manchetes de mercado ficaram de fora por falta de dado:
-   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Fluminense fecha acordo com Grupo Gazin e anuncia novo patrocínio para 2027"
+   (não identifiquei o jogador) O Tempo: "Sem Macris, Praia Clube anuncia contratação de levantadora da Seleção"
+   (sem clube de destino) ESPN: "Botafogo negocia com defensor vice-campeão da Libertadores com o Estudiantes para disputa da Série B, afirma André Hernan"
+   (não identifiquei o jogador) Mixvale: "Fábio Mahseredjian deixa o Inter após anúncio e negocia com Bahia"
    (sem clube de origem) Metrópoles: "De volta à Série A, Juventude anuncia contratação de Edenílson, ex-Botafogo"
-   (não identifiquei o jogador) ge: "Campeão brasileiro por Corinthians e Cruzeiro acerta com o América-MG"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR aparece em mercado travado com um reforço confirmado para 2027"
-   (assunto de técnico, dirigente ou fora de campo) Jogada10: "Fluminense anuncia novo patrocinador para uniforme"
+   (não identifiquei o jogador) NetVasco: "Cláusula garante retorno imediato de Spinelli caso o Vasco receba proposta de compra"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), brasileirao.com.br (3), esportenewsmundo.com.br (3), reporterpb.com.br (1), msn.com (1), abcdoabc.com.br (1), tribunadosertao.com.br (1), bnews.com.br (1), meuvozao.com (1), saopaulo.blog (1), esporte.ig.com.br (1), rede98.com.br (1), portalhortolandia.com.br (1), paranahoje.com.br (1), tufutbolero.com (1), opopular.com.br (1), itirucuonline.com (1), instagram.com (1), jbfilhoreporter.com.br (1), fogaonet.com (1), noticiasaominuto.com.br (1)
-· cotação do Banco Central fora do ar (fetch failed); tento de novo na próxima rodada.
+Fontes fora da lista de confiáveis (ignoradas): abcmais.com (2), jornalopiniao.net (2), br.paipee.com (1), perrenguematogrosso.com (1), santaportal.com.br (1), brasileirao.com.br (1), interiordabahia.com.br (1), arqtricolor.com (1), obairrista.news (1), portalterradaluz.com.br (1), zonamista.com.br (1), ofutebolero.com.br (1), agendadopoder.com.br (1), netflu.com.br (1), meuvitoria.com.br (1), portaldopalestra.com.br (1), guaiba.com.br (1), opopular.com.br (1), rapidonoar.com.br (1), gremioavalanche.net (1), portalgurupi.com.br (1), spacemoney.com.br (1), rcwtv.com.br (1), redeutv.com.br (1), omatogrossense.com (1)
 
-Resultado: 0 negociações novas, 4 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 1 retiradas, 4 aguardando.
