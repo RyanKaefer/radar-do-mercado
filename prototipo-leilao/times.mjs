@@ -57,14 +57,22 @@ export async function rostoDe(buf) {
   let pronta = S(await s.png().toBuffer()); if (claro < 84) { const e = Math.max(.5, (claro / 100) ** .75), {data, info} = await pronta.removeAlpha().raw().toBuffer({resolveWithObject: true}); for (let i = 0; i < data.length; i++) data[i] = 255 * (data[i] / 255) ** e; pronta = S(data, {raw: info}); }
   return {buf: await pronta.jpeg({quality: 86, progressive: true}).toBuffer(), lado};
 }
-const TOM = [205, 184, 163, 141, 120, 99, 80, 62], lum = p => .3 * p[0] + .59 * p[1] + .11 * p[2];
-/** Tom de pele e cor do cabelo do boneco 3D, com a mesma conta de rostos.py. */
+const lum = p => .3 * p[0] + .59 * p[1] + .11 * p[2], linear = v => (v /= 255) > .04045 ? ((v + .055) / 1.055) ** 2.4 : v / 12.92;
+// conta tirada dos 505 retratos conferidos no olho em 29/12/2026: rosto, brilho, fundo, olhos e cabelo da foto > tom de 0 a 7
+const PESO = [-1.6593, .3172, 2.2491, -1.3151, -.8997, -2.5696, -.0493, -.0323, -.2436, .0582, .0066, -.095, -.0152, -.0286], BASE = .3732;
+/**
+ * [tom, cor do cabelo, rosto] do boneco 3D. A luz do estúdio engana a conta, então na dúvida o tom é médio e o rosto é o de homem negro:
+ * jogador negro nunca pode ganhar boneco branco. Quem entra por aqui fica em conferir-pele.txt até alguém olhar a foto.
+ */
 export async function tons(buf) {
-  const d = await sharp()(buf).resize(96, 96).removeAlpha().raw().toBuffer(), px = (x, y) => [d[(y * 96 + x) * 3], d[(y * 96 + x) * 3 + 1], d[(y * 96 + x) * 3 + 2]], area = (x0, x1, y0, y1) => { const l = []; for (let x = x0; x < x1; x++) for (let y = y0; y < y1; y++) l.push(px(x, y)); return l.sort((a, b) => lum(a) - lum(b)); };
-  const r = area(38, 58, 30, 50), L = lum(r[Math.floor(r.length * .72)]), pele = TOM.map((t, i) => [Math.abs(L - t), i]).sort((a, b) => a[0] - b[0])[0][1];
-  const fundo = px(4, 6); let topo = 12; for (let y = 2; y < 40; y++) if (px(48, y).reduce((s, v, k) => s + Math.abs(v - fundo[k]), 0) > 60) { topo = y; break; }
-  const c = area(42, 55, topo + 2, topo + 7), h = c[c.length >> 1], l = lum(h), mx = Math.max(...h), sat = mx ? (mx - Math.min(...h)) / mx : 0;
-  return [pele, l > L * .86 && l > 70 ? (sat < .16 ? '#d9d4ca' : l > L * 1.12 ? '#cfae72' : '') : l < 52 ? '#17120f' : l < 92 ? '#33231a' : '#5e4027'];
+  const d = await sharp()(buf).resize(96, 96).removeAlpha().raw().toBuffer(), px = (x, y) => [d[(y * 96 + x) * 3], d[(y * 96 + x) * 3 + 1], d[(y * 96 + x) * 3 + 2]], area = (x0, x1, y0, y1) => { const l = []; for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) l.push(px(x, y)); return l; };
+  const mede = (x0, x1, y0, y1, de, ate) => { const l = area(x0, x1, y0, y1).map(p => p.map(linear)).sort((a, b) => lum(a) - lum(b)), p = l.slice(Math.floor(l.length * de), Math.floor(l.length * ate)), [r, g, b] = [0, 1, 2].map(k => Math.log(p.reduce((s, v) => s + v[k], 0) / p.length + .004)); return [lum([r, g, b]), r - g, g - b]; };
+  const cara = mede(37, 59, 30, 52, .45, .85), fundo = mede(1, 9, 2, 14, .2, .8), X = [...cara, ...mede(37, 59, 30, 52, .93, 1), ...fundo, mede(36, 60, 36, 46, 0, .08)[0], mede(40, 56, 10, 20, 0, .3)[0], cara[0] ** 2, fundo[0] ** 2, cara[0] * fundo[0]];
+  const nota = X.reduce((s, v, k) => s + v * PESO[k], BASE), tom = nota < 1.7 ? Math.max(1, Math.round(nota)) : nota < 3.2 ? 3 : Math.min(6, Math.round(nota + .2));
+  const r = area(38, 58, 30, 50).sort((a, b) => lum(a) - lum(b)), L = lum(r[Math.floor(r.length * .72)]), f = px(4, 6); let topo = 12; for (let y = 2; y < 40; y++) if (px(48, y).reduce((s, v, k) => s + Math.abs(v - f[k]), 0) > 60) { topo = y; break; }
+  const c = area(42, 55, topo + 2, topo + 7).sort((a, b) => lum(a) - lum(b)), h = c[c.length >> 1], l = lum(h), mx = Math.max(...h), sat = mx ? (mx - Math.min(...h)) / mx : 0;
+  const cor = l > L * .86 && l > 70 ? (sat < .16 ? '#d9d4ca' : l > L * 1.12 ? '#cfae72' : '') : l < 52 ? '#17120f' : l < 92 ? '#33231a' : '#5e4027', claro = cor === '#d9d4ca' || cor === '#cfae72';
+  return [tom, cor, tom >= 3 ? (claro ? 7 : 3) : cor === '#cfae72' ? 4 : claro ? 5 : cor === '#17120f' ? 6 : 0];
 }
 const lerSe = f => fs.existsSync(f) ? fs.readFileSync(f) : null;
 async function retrato(k, url) {
@@ -87,7 +95,7 @@ export async function times({R, serieA, nomeClube, dicas, mede, fora}) {
     if (ja.length) { if (ja.length === 1 && ja[0].c === r.fr) mudou.push(muda(D, F, ja[0], r, true)); continue; }
     const buf = await retrato(r.k, x.retrato); if (!buf) { espera.push(`${r.p} (${r.to}): sem foto de rosto`); continue; }
     const i = Math.max(...D.JOGADORES.map(j => j.i), ...D.SAIRAM.map(j => j.i)) + 1, {q, o} = mede({...x, s});
-    D.JOGADORES.push({i, n: r.p, c: r.to, s, p: x.pos, a: x.a, e: x.e, o, f: [0], k: await tons(buf)}); F.push({i, de: null, foto: r.k, q, ...(x.prov && {prov: 1}), neg: {k: r.k, fr: null, to: r.to}}); fs.writeFileSync(foto(i), buf);
+    D.JOGADORES.push({i, n: r.p, c: r.to, s, p: x.pos, a: x.a, e: x.e, o, f: [0], k: await tons(buf)}); F.push({i, de: null, foto: r.k, q, pele: 0, ...(x.prov && {prov: 1}), neg: {k: r.k, fr: null, to: r.to}}); fs.writeFileSync(foto(i), buf);
     mudou.push(`${r.p}: chega ao ${r.to}, nota ${o}${x.prov ? ' (provisória)' : ''}`);
   }
   // nota provisória: quatro vezes por dia, tenta de novo as fontes completas
@@ -105,5 +113,7 @@ export async function times({R, serieA, nomeClube, dicas, mede, fora}) {
     for (const m of falou) console.log('::notice::Leilão: ' + m);
   }
   fs.writeFileSync(path.join(AQUI, 'espera.txt'), espera.sort().join('\n') + '\n');
+  // `pele: 0` em fontes.json: tom e rosto do boneco saíram da conta e ainda não foram conferidos com a foto. Conferiu, acerte `k` em dados.js e apague a marca.
+  fs.writeFileSync(path.join(AQUI, 'conferir-pele.txt'), F.filter(f => f.pele === 0).map(f => { const j = [...D.JOGADORES, ...D.SAIRAM].find(j => j.i === f.i); return j ? `${j.i} ${j.n} (${j.c}): tom ${j.k[0]}, rosto ${j.k[2]}, foto img/p${j.i}.jpg\n` : ''; }).join(''));
   return {mudou, espera};
 }

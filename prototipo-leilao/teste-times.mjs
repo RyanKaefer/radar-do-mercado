@@ -2,9 +2,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {aplica, achaJogador} from './times.mjs';
+import {aplica, achaJogador, tons} from './times.mjs';
 import {escolhe, linhas, daLista} from './ficha.mjs';
-import {lerDados, texto, confere, foto, IMG} from './arquivo.mjs';
+import {lerDados, texto, confere, foto, IMG, NEGROS} from './arquivo.mjs';
 
 const SA = ['gre', 'bah', 'mir', 'nov', 'fla'], j = (i, n, c, s = 'D', a = 25) => ({i, n, c, s, a}), neg = (k, p, fr, to, st = 3, pos = 'Zagueiro', m = 100) => ({k, p, fr, to, st, pos, src: [{st, m}]});
 const mundo = () => ({D: {JOGADORES: [j(0, 'Wagner Leonardo', 'gre'), j(1, 'Eduardo', 'mir', 'M', 37), j(2, 'Giorgian de Arrascaeta', 'fla', 'M')], SAIRAM: []}, F: [0, 1, 2].map(i => ({i, de: 'x'}))});
@@ -45,4 +45,10 @@ test('elenco no ar está inteiro', () => {
   for (const [c, C] of Object.entries(D.CLUBES)) { const l = [...D.JOGADORES, ...D.SAIRAM].filter(x => x.c === c); assert.ok(fs.existsSync(`${IMG}/${C.r}.jpg`), c); assert.equal(C.nf, l.length); assert.deepEqual(l.map(x => x.f[0]).sort((a, b) => a - b), l.map((_, i) => i)); }
   const F = JSON.parse(fs.readFileSync(new URL('./fontes.json', import.meta.url), 'utf8')); assert.equal(new Set(F.map(f => f.i)).size, D.JOGADORES.length + D.SAIRAM.length); assert.equal(fs.readdirSync(IMG).filter(f => /^p/.test(f)).length, F.length); assert.ok(F.every(f => fs.statSync(foto(f.i)).size > 2000));
   assert.throws(() => confere({...D, JOGADORES: D.JOGADORES.slice(0, 300)})); assert.throws(() => confere({...D, JOGADORES: [...D.JOGADORES, {...D.JOGADORES[0], i: 99999}]}));
+});
+// Regra do Ryan (29/12/2026): jogador negro nunca pode ter boneco branco.
+test('jogador negro nunca ganha boneco branco', async () => {
+  const D = lerDados(), escuros = D.JOGADORES.filter(j => j.k[0] >= 4); assert.ok(escuros.length > 100); assert.ok([...D.JOGADORES, ...D.SAIRAM].every(j => j.k[0] < 4 || NEGROS.includes(j.k[2])));
+  assert.throws(() => confere({...D, JOGADORES: D.JOGADORES.map(j => j === escuros[0] ? {...j, k: [j.k[0], j.k[1], 0]} : j)}), /recusado/);
+  for (const j of escuros) assert.ok(NEGROS.includes((await tons(fs.readFileSync(foto(j.i))))[2]), `${j.n}: a conta de reforço novo daria rosto branco`);
 });

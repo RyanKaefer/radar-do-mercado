@@ -35,12 +35,14 @@ export async function tiras(D) {
   return feitas;
 }
 
+/** Rostos de homem negro no 3D. Jogador negro (tom 4 em diante) nunca entra no jogo com outro. */
+export const NEGROS = [1, 2, 3, 7];
 /** Não deixa ir ao ar um elenco quebrado. */
 export function confere(D) {
   const todos = [...D.JOGADORES, ...D.SAIRAM], erro = m => { throw new Error('Elenco do Leilão recusado: ' + m); };
   if (new Set(todos.map(j => j.i)).size !== todos.length) erro('número de jogador repetido');
   if (Object.keys(D.CLUBES).length !== 20) erro('não são 20 clubes');
-  for (const j of todos) if (!Number.isInteger(j.i) || !j.n || !D.CLUBES[j.c] || !'GDMA'.includes(j.s) || !j.p || !(j.a > 14 && j.a < 50) || !(j.o >= 50 && j.o <= 95) || !(j.k?.length === 2) || !fs.existsSync(foto(j.i))) erro('jogador incompleto: ' + JSON.stringify(j));
+  for (const j of todos) if (!Number.isInteger(j.i) || !j.n || !D.CLUBES[j.c] || !'GDMA'.includes(j.s) || !j.p || !(j.a > 14 && j.a < 50) || !(j.o >= 50 && j.o <= 95) || !(j.k?.length === 3 && j.k[0] >= 0 && j.k[0] < 8 && j.k[2] >= 0 && j.k[2] < 8 && (j.k[0] < 4 || NEGROS.includes(j.k[2]))) || !fs.existsSync(foto(j.i))) erro('jogador incompleto: ' + JSON.stringify(j));
   const n = s => D.JOGADORES.filter(j => j.s === s).length; if (n('G') < 25 || n('D') < 110 || n('M') < 110 || n('A') < 90) erro('faltam jogadores em algum setor');
   for (const c in D.CLUBES) if (D.JOGADORES.filter(j => j.c === c).length < 12) erro('poucos jogadores no ' + c);
 }

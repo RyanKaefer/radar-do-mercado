@@ -151,7 +151,7 @@ export function criaCampo(el, casa, fora) {
   // cada jogador: corpo e cabeça no mesmo esqueleto
   const N = todos.length, L_ = TOQUE ? 'L' : '', TEC = l => { const c = cor3(l.costas || l.b); return c.r * .3 + c.g * .59 + c.b * .11 > .3; }, mats = [], esqs = [];
   todos.forEach(p => {
-    const pe = pessoa(PELE[p.j.k?.[0] ?? 3], p.j.k?.[1], p.j.i), claro = TEC(p.k), esq = novoEsqueleto(); esqs.push(esq); p.esq = esq; p.gente = pe;
+    const pe = pessoa(PELE[p.j.k?.[0] ?? 3], p.j.k?.[1], p.j.i, p.j.k?.[2]), claro = TEC(p.k), esq = novoEsqueleto(); esqs.push(esq); p.esq = esq; p.gente = pe;
     const mc = matCorpo({clube: p.k.clube, kit: p.k, pele: pe.pele, bota: ['#23252d', '#ffffff', '#ff6a32', '#d8ff3e', '#4fc3ff'][p.j.i % 5], num: p.num, numCor: claro ? '#15161b' : '#f6f6f6', numBorda: claro ? '#f6f6f6' : '#15161b', goleiro: p.s === 'G', relevo: !TOQUE}), mk = matCabeca(pe); mats.push(mc, mk);
     p.malhas = [[MOD.malha['corpo' + L_], mc], [MOD.malha['cab' + pe.forma + L_], mk]].map(([g, m]) => { const o = new THREE.SkinnedMesh(g, m); o.bindMode = 'detached'; o.bind(esq, new THREE.Matrix4()); o.frustumCulled = false; o.castShadow = R.shadowMap.enabled; o.receiveShadow = false; o.visible = false; quando(m.map, () => (o.visible = true)); cena.add(o); return o; });
   });

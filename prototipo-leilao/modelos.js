@@ -64,12 +64,12 @@ export function veste(esq, pose, raiz) {
 }
 
 // ---------- pele: cada rosto tem o seu tom, e braços e pernas usam exatamente o mesmo
-// cor do rosto medida em cada textura (0 e 6: cabelo curto; 1: dread; 2: barba e black; 3: crespo curto; 4 e 5: liso, loiro e castanho)
-const TOM = [[.515, .235, .138], [.296, .122, .055], [.105, .048, .025], [.082, .036, .019], [.558, .296, .188], [.558, .296, .188], [.515, .235, .138]], FORMA = [0, 1, 2, 3, 4, 4, 0], lum = c => c.r * .3 + c.g * .55 + c.b * .15;
-export function pessoa(pele, cabelo, n) {
-  const alvo = new THREE.Color(pele), loiro = !!cabelo && lum(new THREE.Color(cabelo)) > .13;
-  const nota = i => abs(Math.log(lum(alvo) / lum(new THREE.Color(...TOM[i])))) + (loiro === (i === 4) ? 0 : i === 4 ? 2 : .3) + ((n * 7 + i * 11) % 8) * .11 + (i === 1 ? .25 : 0);
-  const c = TOM.map((_, i) => i).sort((a, b) => nota(a) - nota(b))[0], t = new THREE.Color(...TOM[c]), k = lim(lum(alvo) / lum(t), .5, 2.1), m = x => lim(1 + (x - 1) * .5, .8, 1.2);
+// cor do rosto medida em cada textura (0 e 6: cabelo curto; 1: dread; 2: barba e black; 3: crespo curto; 4 e 5: liso, loiro e castanho; 7: o 3 com cabelo descolorido)
+const TOM = [[.515, .235, .138], [.296, .122, .055], [.175, .08, .041], [.096, .042, .022], [.558, .296, .188], [.558, .296, .188], [.515, .235, .138], [.096, .042, .022]], FORMA = [0, 1, 2, 3, 4, 4, 0, 3], lum = c => c.r * .3 + c.g * .55 + c.b * .15;
+/** `rosto` (0 a 7) vem conferido com a foto em dados.js. Sem ele: pele escura sempre com rosto de homem negro, clara com os outros. */
+export function pessoa(pele, cabelo, n, rosto) {
+  const alvo = new THREE.Color(pele), loiro = !!cabelo && lum(new THREE.Color(cabelo)) > .13, escura = lum(alvo) < .27;
+  const c = rosto ?? (escura ? (loiro ? 7 : 3) : loiro ? 4 : n % 2 ? 0 : 6), t = new THREE.Color(...TOM[c]), k = lim(lum(alvo) / lum(t), .1, 9), m = x => lim(1 + (x - 1) * .5, .8, 1.2);
   const f = new THREE.Color(k * m(alvo.r / t.r / k), k * m(alvo.g / t.g / k), k * m(alvo.b / t.b / k));
   return {cab: c, forma: FORMA[c], filtro: f, pele: t.multiply(f)};
 }
