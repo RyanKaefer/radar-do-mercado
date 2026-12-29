@@ -1,18 +1,16 @@
-Rodada de 29/12/2026, 00:05:26
+Rodada de 29/12/2026, 01:05:20
 
-Coleta: 61 de 61 feeds responderam, 2339 itens.
+Coleta: 61 de 61 feeds responderam, 2330 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 753 antigas, 1553 já vistas, 14 de fonte não confiável, 5 sem relação com negociação.
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 767 antigas, 1548 já vistas, 6 de fonte não confiável, 2 sem relação com negociação.
++ ATUALIZA  Hélio Borges → Santa Cruz [assinado] ge: "Santa Cruz oficializa contratação do atacante Hélio Borges para 2027"
 … AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Alejandro García: Athletico-PR → Ceará: só opovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
+1 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Terra: "Santos encaminha acordo de dois anos com campeão da Eurocopa"
-   (sem clube de destino) Jogada10: "Fluminense tenta negociar Soteldo e Lima para reduzir a folha"
-   (não identifiquei o jogador) Terra: "Cuca autoriza e Santos quer buscar reforço no São Paulo"
-   (sem clube de destino) É o Time do Povo: "Gui Negão tem proposta da Turquia, mas Corinthians resiste a liberar atacante - É o Time do Povo"
 
-Fontes fora da lista de confiáveis (ignoradas): tnsul.com (1), noticias.lide.com.br (1), zonamista.com.br (1), esportenewsmundo.com.br (1), nossoflu.com.br (1), blogdodina.com (1), gaz.com.br (1), sociedadeon.com (1), ohoje.com (1), rcwtv.com.br (1), ogol.com.br (1), netflu.com.br (1), vavel.com (1), esporte.ig.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (1), esbrasil.com.br (1), vavel.com (1), brasileirao.com.br (1), ogol.com.br (1), saopaulo.blog (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
