@@ -1,23 +1,15 @@
-Rodada de 29/12/2026, 10:05:39
+Rodada de 29/12/2026, 11:05:19
 
-Coleta: 61 de 61 feeds responderam, 2358 itens.
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 43 de 61 feeds responderam, 1245 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 15 manchetes de mercado em fonte confiável. Fora: 760 antigas, 1526 já vistas, 27 de fonte não confiável, 17 sem relação com negociação.
-… AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Moisés: Santos → Internacional: só br.bolavip.com noticiou; espero uma segunda fonte.
-… AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 759 antigas, 467 já vistas, 7 de fonte não confiável, 9 sem relação com negociação.
+· a manchete fala em troca por Martinelli, mas não achei o outro jogador em fonte confiável.
 
-9 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Ex-São Paulo, Hudson é anunciado como diretor de futebol do Athletic"
-   (sem clube de origem) Gazeta Esportiva: "Juventude anuncia Vitor Bueno, ex-Santos e São Paulo, para a temporada 2027"
-   (não identifiquei o jogador) NetVasco: "Vasco negocia com zagueiro argentino, diz jornalista"
-   (não identifiquei o jogador) UmDois Esportes: "Coritiba mira a contratação de promessa que estava nos Estados Unidos"
-   (sem clube de destino) NetVasco: "Brenner não deseja deixar o Vasco"
-   (não identifiquei o jogador) ge: "Cruzeiro-PB anuncia a contratação de zagueiro campeão paraibano pelo Treze em 2023"
-   (não identifiquei o jogador) Correio Braziliense: "São Paulo encaminha saída de lateral e mira reforço no rival"
-   (sem clube de destino) Correio Braziliense: "Jonathan Jesus desperta interesse do exterior e Cruzeiro faz jogo duro"
-   (não identifiquei o jogador) Bolavip: "Sem R$ 128 milhões da Betano, Flamengo negocia receitas e pagamentos"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Lance!: "Corinthians terá retorno de emprestados e monitora mercado por propostas"
+   (sem verbo de mercado sobre esta negociação) Bolavip: "Fluminense exige R$ 90 milhões para vender Martinelli ao Palmeiras"
 
-Fontes fora da lista de confiáveis (ignoradas): dm.com.br (2), tufutbolero.com (2), jornalopiniao.net (2), glp4.com (2), somosfanaticos.fans (1), ocafezinho.com (1), cm7brasil.com (1), osaogoncalo.com.br (1), gremioavalanche.net (1), esporte.ig.com.br (1), tribunadejundiai.com.br (1), esportenewsmundo.com.br (1), supervasco.com (1), portalgoleada.com.br (1), portaltanosite.com (1), revistaoeste.com (1), n3news.com.br (1), bh24horas.com.br (1), maisqueumjogo.com.br (1), juventude.com.br (1), palmeirasonline.com (1), surgiu.com.br (1), gcmais.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): maisqueumjogo.com.br (1), faroldabahia.com.br (1), novodianoticias.com.br (1), esportegoiano.com.br (1), pensarpiaui.com (1), brasileirao.com.br (1), noataque.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
