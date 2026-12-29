@@ -1,30 +1,25 @@
-Rodada de 29/12/2026, 13:05:19
+Rodada de 29/12/2026, 14:05:26
 
-Coleta: 61 de 61 feeds responderam, 2343 itens.
+Coleta: 61 de 61 feeds responderam, 2335 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 21 manchetes de mercado em fonte confiável. Fora: 756 antigas, 1506 já vistas, 23 de fonte não confiável, 23 sem relação com negociação.
-+ ATUALIZA  Edenilson → Juventude [assinado] Jogada10: "Juventude anuncia Edenilson, ex-Botafogo"
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Juventude contrata Edenilson e Vitor Bueno para 2027"
-+ ATUALIZA  Gabigol → Santos [negociação] Goal: "Santos avança por Gabigol após nova proposta e mudança de postura do Cruzeiro"
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 743 antigas, 1517 já vistas, 34 de fonte não confiável, 17 sem relação com negociação.
+✗ SAI DO SITE  Danilo → Palmeiras: desmentido/recuo em ESPN. "Santos esfria interesse em Danilo, do Botafogo, e Palmeiras tem caminho livre no Brasil pelo meio-campista"
++ ATUALIZA  Lucas Rodrigues → Vasco [negociação] Vasco Notícias: "Goiás não espera o Vasco e negocia Lucas Rodrigues com o Bragantino"
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 
-14 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Gazeta Esportiva: "Cruzeiro oficializa saída de Viña, que retorna ao Flamengo"
-   (não identifiquei o jogador) Gazeta Esportiva: "Nova gestão do São Paulo anuncia três novos nomes e completa Conselho de Administração"
+9 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Freitas revela que tenta imitar Pedro nos treinos do Flamengo: "Tenho aprendido muito""
+   (não identifiquei o jogador) Jogada10: "Fluminense encaminha saída de joia de Xerém para o Coritiba"
+   (não identifiquei o jogador) ge: "Sem Macris, Praia Clube anuncia contratação da levantadora Heloíse"
+   (sem clube de destino) ge: "Ceará anuncia contratação de lateral-direito Kauê Leonardo"
    (sem clube de origem) Terra: "Coritiba encaminha contratação de João Loiola, zagueiro do Fluminense"
+   (sem clube de origem) ge: "Atlético-PI contrata lateral Katielle, ex-Santos e Grêmio, e anuncia mais três renovações"
    (não identifiquei o jogador) Terra: "Fluminense encaminha saída de joia de Xerém para o Coritiba"
-   (não identifiquei o jogador) ge: "Guarani anuncia mais duas contratações para 2027"
-   (não identifiquei o jogador) ge: "Coritiba avança na contratação de zagueiro do Fluminense que estava nos Estados Unidos"
-   (não identifiquei o jogador) Terra: "Juventude anuncia a contratação de meia ex-São Paulo e Santos"
-   (sem clube de destino) ge: "Tiago Volpi aceita proposta do Oriente Médio e deixa o Bragantino"
-   (não identifiquei o jogador) Rádio Itatiaia: "Ex-São Paulo e Santos é anunciado como reforço de clube recém promovido à Série A"
-   (sem clube de destino) SouGremio: "Grêmio pode receber oferta de até € 5 milhões por Krovinović da Rússia"
-   (sem clube de origem) Estadão: "Cruzeiro anuncia saída do lateral Viña, e torcedores cobram diretoria: ‘Contratação que é bom, nada’"
-   (não identifiquei o jogador) Terra: "Presidente do Corinthians anuncia venda recorde e revela busca por acordo"
-   (sem clube de origem) UmDois Esportes: "Ex-Athletico é anunciado por rival da Série A do Brasileirão"
-   (não identifiquei o jogador) GZH: "Ex-goleiro do Grêmio deixa Bragantino após proposta do Oriente Médio"
+   (não identifiquei o jogador) GZH: "Juventude anuncia a contratação de meia ex-Remo, São Paulo e Santos até o fim de 2027"
+   (não identifiquei o jogador) Rádio Itatiaia: "Titular de clube da Série A aceita oferta do Oriente Médio e tem saída confirmada"
 
-Fontes fora da lista de confiáveis (ignoradas): esportegoiano.com.br (2), portalgoleada.com.br (2), netflu.com.br (2), torcidaflamengo.com.br (2), football-addict.com (1), conectapiaui.com.br (1), gazetanit.com.br (1), instagram.com (1), m.dongqiudi.com (1), opiniaoce.com.br (1), noticiasaominuto.com.br (1), revistaoeste.com (1), amazonas1.com.br (1), supervasco.com (1), somosfanaticos.fans (1), prensamercosur.org (1), diadejogo.pt (1), paraibaonline.com.br (1), ecbahia.com (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), diariodorio.com (2), tribunadosertao.com.br (2), instagram.com (2), tribunadejundiai.com.br (1), 4oito.com.br (1), brasileirao.com.br (1), portalmorada.com.br (1), msn.com (1), brasilemfolhas.com.br (1), esportenewsmundo.com.br (1), esportegoiano.com.br (1), jornalopiniao.net (1), glorioso1904.pt (1), opopular.com.br (1), trbn.com.br (1), cartacapital.com.br (1), bahiaeconomica.com.br (1), meuvitoria.com.br (1), m.supervasco.com (1), tribunadoplanalto.com.br (1), torcidaflamengo.com.br (1), pm.ce.gov.br (1), 93noticias.com.br (1), opiniaoce.com.br (1)
+Cotação do Banco Central de 2026-12-29: € 6.0546 · US$ 5.6797 · £ 7.257
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 1 retiradas, 2 aguardando.

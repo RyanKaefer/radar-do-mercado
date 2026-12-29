@@ -1,5 +1,5 @@
 {
- "now": 1798560319273,
+ "now": 1798563926164,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1609,13 +1609,6 @@
      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnF0VURPTkpPaFhBRFFlN3lERGg3QVBJZFQ3elRqYXQ4WEtoZk5RQ1BtYXkyRV83dFlBQ2xUU09ZTS04VjJYS0p0cGtYSl9jZ1RLUlF1MmdRZlE1TS1vclY0TXNYa2luQzVEUnZTX012Zmh6eDJUZURxcm4ydjZBREpFWlhwQzYxT3J2emc4SWVlOUZvdnZNNnZRYkN1UHI0YUE?oc=5"
     },
     {
-     "h": "br.bolavip.com",
-     "d": 1797007135000,
-     "st": 2,
-     "t": "Vasco encaminha o acerto com Lucas Rodrigues, do Goiás.",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hVEktVVllUTBJX0d2ZmlkVE42cXR0MkNJcV9HY2E4NmQ2OGFUYUVIYVdIamRfYU4xNDRZdzBOQzBfVDA3UXNUMk5FLUZYYmgweDZWTmdhYXpNNkkzcktZdVBzaU5PeUU?oc=5"
-    },
-    {
      "h": "jogada10.com.br",
      "d": 1797527254000,
      "st": 1,
@@ -1664,6 +1657,13 @@
      "st": 1,
      "t": "Vasco negocia a contratação de Lucas Rodrigues, do Goiás.",
      "u": "https://br.bolavip.com/vasco/lucas-rodrigues-distante-vasco-bragantino-avanca"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1798558061000,
+     "st": 1,
+     "t": "Vasco negocia a contratação de Lucas Rodrigues, do Goiás.",
+     "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX240TWNwNjNFMVJmdk1DcWR2dGVNOXhfbHdnZmdYS1NjU1BaVV9VQmNXSWwtZjJYZTNJUjNJOURpSjdMb2c5X21IS2p6dUZkWlhxTHZENVJaVkp5RnVLZVM4bElnUFVFYTRFX0FSUGV6Nkg1Smh3bVk1cjNRMVA4QlBpUExBN2JYblRRVmFDUXhBVVNNZnFDUlBMVElLbXFIWFcwQTY1dEZjQdIBrwFBVV95cUxONGtrWE5VNGNXZTZkQllEVVBjQ210UkdiTEJKeF8wbTN4NXBGNzN5WnZPNGlTTjFteDFtd04za3R2Ny1IN2NxejdmemUxb3I3WnRFbE9nWlppXy1xR0tWOW5qV2JGbnBvWjlkdlFsSjVCbEdTZ255cVpsUEdYNGluY0tJd3pOckt6b0tpM1k0bUpUUU9sVUUwNEhqdXB2b2lfTmJSaFpHTmtISy1JRnRZ?oc=5"
     }
    ]
   },
@@ -5926,6 +5926,12 @@
    "h": "umdoisesportes.com.br",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZExoQkFfLTJaYnpWSkY3OERaMDVLSzZVa0E0QVo2V2t6ZndCYUM2cHJFeGRseWZpVUQyRHN1aGJxWktwNjhpenJfR3F4akNBVG56VTdRaUNVcXZyMjVGYWhsT29MV0lWc1hTQk5hZnNnNU1xTVU4Zy1yZUVjU1hVV2NGTEZqQkVKZ2ZvbDRHamswaUFrRjJtVW5YZjNKUzhTN19XMWlHbTIzc25jbFE?oc=5",
    "p": "Gabriel Batista"
+  },
+  "dan>pal": {
+   "d": 1798525980000,
+   "h": "espn.com.br",
+   "u": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
+   "p": "Danilo"
   }
  },
  "fotos": {
@@ -6650,6 +6656,11 @@
    6.0529,
    5.6691,
    7.2451
+  ],
+  "2026-12-29": [
+   6.0546,
+   5.6797,
+   7.257
   ]
  },
  "trava": {
