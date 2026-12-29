@@ -1,15 +1,37 @@
-Rodada de 29/12/2026, 11:05:19
+Rodada de 29/12/2026, 12:05:17
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 43 de 61 feeds responderam, 1245 itens.
+Coleta: 61 de 61 feeds responderam, 2360 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 759 antigas, 467 já vistas, 7 de fonte não confiável, 9 sem relação com negociação.
-· a manchete fala em troca por Martinelli, mas não achei o outro jogador em fonte confiável.
+Filtro: 27 manchetes de mercado em fonte confiável. Fora: 760 antigas, 1501 já vistas, 39 de fonte não confiável, 20 sem relação com negociação.
++ ATUALIZA  Lucas Rodrigues → Vasco [negociação] Bolavip: "Lucas Rodrigues fica mais distante do Vasco e Bragantino avança"
++ ATUALIZA  Martinelli → Palmeiras [acerto] Bolavip: "Palmeiras se decide sobre comprar Martinelli após pedida de R$ 90 milhões do Fluminense"
++ ATUALIZA  Yuri Alberto → Flamengo [negociação] Super Rádio Tupi: "Vídeo: Flamengo considera Yuri Alberto caro e não fez proposta, diz Marcos Coelho no Giro Esportivo"
+… AGUARDA  Joaquín Freitas: Flamengo → River Plate: só nsctotal.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Isidro Pitta: Bragantino → Botafogo: só br.bolavip.com noticiou; espero uma segunda fonte.
+… AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Lance!: "Corinthians terá retorno de emprestados e monitora mercado por propostas"
-   (sem verbo de mercado sobre esta negociação) Bolavip: "Fluminense exige R$ 90 milhões para vender Martinelli ao Palmeiras"
+19 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Coritiba avança na contratação de zagueiro do Fluminense que estava nos Estados Unidos"
+   (sem clube de destino) ge: "Lucas Freitas, do Vasco, desperta interesse do Ludogorets, da Bulgária"
+   (jogador e destino em partes diferentes da manchete) ge: "Cruzeiro oficializa saída de Matías Viña; Flamengo avalia futuro de lateral"
+   (não identifiquei o jogador) Terra: "Juventude anuncia a contratação de meia ex-São Paulo e Santos"
+   (sem clube de destino) Gazeta Esportiva: "Zé Ricardo é apresentado e fala em continuar bom trabalho começado por Ceni"
+   (não identifiquei o jogador) Correio Braziliense: "Kevin Viveros pode assinar com novo clube a qualquer momento"
+   (não identifiquei o jogador) NetVasco: "Vasco negocia com zagueiro argentino, diz jornalista"
+   (não identifiquei o jogador) UmDois Esportes: "Coritiba mira a contratação de promessa que estava nos Estados Unidos"
+   (sem clube de origem) Gazeta Esportiva: "Juventude anuncia Vitor Bueno, ex-Santos e São Paulo, para a temporada 2027"
+   (não identifiquei o jogador) Lance!: "Athletic anuncia ex-Cruzeiro, São Paulo e Fluminense, como diretor de futebol"
+   (sem clube de destino) Terra: "Time da Europa faz sondagem pela contratação de Gonzalo Plata, do Flamengo"
+   (não identifiquei o jogador) Furacao.com: "Odair teria recusado oferta russa para deixar o Athletico-PR"
+   (sem clube de destino) NetVasco: "Lucas Freitas desperta interesse do Ludogorets-BUL"
+   (não identifiquei o jogador) O Dia: "Clube uruguaio tem interesse na contratação de atacante do Fluminense"
+   (não identifiquei o jogador) Jogada10: "Juventude anuncia a contratação de meia ex-São Paulo e Santos"
+   (não identifiquei o jogador) Terra: "Santos encaminha Luisão à Ferroviária e promete reforço para a zaga"
+   (não identifiquei o jogador) Jogada10: "Santos encaminha Luisão à Ferroviária e promete reforço para a zaga"
+   (não identifiquei o jogador) Lance!: "Cruzeiro oficializa saída de tricampeão da Libertadores para o Flamengo"
+   (sem clube de origem) UOL: "Cruzeiro anuncia saída do lateral Viña e torcida cobra diretoria: 'Contratação que é bom, nada'"
 
-Fontes fora da lista de confiáveis (ignoradas): maisqueumjogo.com.br (1), faroldabahia.com.br (1), novodianoticias.com.br (1), esportegoiano.com.br (1), pensarpiaui.com (1), brasileirao.com.br (1), noataque.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): futebolinterior.com.br (2), boca.com.br (2), jornalopiniao.net (2), ofluminense.com.br (2), diariodegoias.com.br (1), folhadematogrosso.com.br (1), soufortaleza.com (1), brasileirao.com.br (1), livemarketing.com.br (1), netflu.com.br (1), esporte.ig.com.br (1), anoticiadoceara.com.br (1), arteris.com.br (1), noticiafm.com (1), ohoje.com (1), abcdjornal.com.br (1), frissononline.com.br (1), tribunadosertao.com.br (1), ofutebolero.com.br (1), ogol.com.br (1), lorena.ig.com.br (1), campeaoprovincias.pt (1), bh24horas.com.br (1), soutimao.com.br (1), mznoticia.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 4 aguardando.
