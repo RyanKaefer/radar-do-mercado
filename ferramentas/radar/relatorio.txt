@@ -1,34 +1,30 @@
-Rodada de 29/12/2026, 15:05:24
+Rodada de 29/12/2026, 16:05:23
 
-Coleta: 61 de 61 feeds responderam, 2318 itens.
+Coleta: 61 de 61 feeds responderam, 2328 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 25 manchetes de mercado em fonte confiável. Fora: 755 antigas, 1478 já vistas, 38 de fonte não confiável, 17 sem relação com negociação.
-· a manchete fala em troca por Gabigol, mas não achei o outro jogador em fonte confiável.
+Filtro: 21 manchetes de mercado em fonte confiável. Fora: 755 antigas, 1499 já vistas, 30 de fonte não confiável, 17 sem relação com negociação.
++ ATUALIZA  Patrick → São Paulo [acerto] Terra: "São Paulo hoje: reunião por renovação de Lucas Moura, possível saída de Arboleda, acerto de R$ 6,6 milhões por Patrick, tentativa por Barletta, pedida de R$ 10 milhões ..."
++ ATUALIZA  Jemmes → São Paulo [sondagem] Terra: "Fluminense hoje: condições para vender Martinelli e Hércules, Marcão fala sobre polêmica entre Cano e Thiago Silva, interesse do São Paulo em Jemmes, impasse por Lezcano, R$ 20 milhões com ex-jogadores e renovação de Sochor"
++ ATUALIZA  Tiago Volpi → Vasco [sondagem] Vasco Notícias: "Alvo do Vasco, Tiago Volpi acerta com clube do Oriente Médio"
++ ATUALIZA  André → Napoli [acerto] Metrópoles: "Napoli acerta a contratação de André do Corinthians, diz jornalista"
 … AGUARDA  Pulgar: Flamengo → River Plate: só br.bolavip.com noticiou; espero uma segunda fonte.
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
-18 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "‘Continuar acreditando’, pede Pochettino para sequência do United"
-   (não identifiquei o jogador) R7: "Corinthians terá retorno de emprestados e monitora mercado por propostas"
-   (sem clube de origem) Terra: "Juventude anuncia Vitor Bueno e chega a três reforços para Série A 2027"
-   (sem clube de destino) Terra: "Atlético-MG hoje: possível compra de Castaño por 28 Mi, interesse em Vitinho, saída de Júnior Santos, chegada de Cadu Santoro, golaço de Gabriel Veneno e 4 jogadores ..."
-   (sem verbo de mercado sobre esta negociação) Terra: "Cruzeiro hoje: exigência para liberar Gabigol ao Santos, decisão de Pedrinho sobre reforços, interesse em Maicon, Peñarol de olho em Lucho Rodríguez, prêmio de Matheus ..."
-   (sem clube de destino) NetVasco: "Lucas Freitas desperta interesse do Ludogorets-BUL"
-   (sem clube de origem) Estadão: "Cruzeiro anuncia saída do lateral Viña, e torcedores cobram diretoria: ‘Contratação que é bom, nada’"
-   (não identifiquei o jogador) Jogada10: "Fluminense encaminha saída de joia de Xerém para o Coritiba"
-   (não identifiquei o jogador) GZH: "Após oito temporadas nos Emirados Árabes, meia formado pelo Juventude acerta retorno ao Brasil"
-   (sem clube de destino) UOL: "Corinthians muda operação e negocia venda de Gui Negão por R$ 22 milhões"
-   (sem clube de origem) ge: "Novorizontino encaminha a contratação do atacante Vinícius, ex-Náutico"
-   (sem clube de destino) Band: "Tiago Volpi deixa o Red Bull Bragantino e acerta com clube saudita"
-   (não identifiquei o jogador) Terra: "São Paulo acerta mais uma saída e aumenta necessidade de contratação para 2027"
-   (não identifiquei o jogador) Terra: "São Paulo avança em duas negociações com rival do clube no Brasileirão"
-   (sem clube de destino) Terra: "Atlético-MG hoje: possível compra de Castaño por R$ 28 milhões, interesse em Vitinho, saída de Júnior Santos, chegada de Cadu Santoro, golaço de Gabriel Veneno e 4 jogadores premiados"
-   (não identifiquei o jogador) Meu Timão: "Clube turco prepara nova proposta por atacante do Corinthians"
-   (sem clube de origem) Jogada10: "Clube russo prepara investida por Krovinovic, meia do Grêmio"
+11 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) Rádio Caxias: "Juventude anuncia a contratação de meio-campista Vitor Bueno"
    (não identifiquei o jogador) Rádio Itatiaia: "Vasco é comunicado pelo Goiás, e RB Bragantino fica perto de contratar volante"
+   (não identifiquei o jogador) UmDois Esportes: "Fora do Athletico e procurado pelo Vasco, goleiro Santos negocia com clube da Série B"
+   (sem clube de origem) Terra: "Athletico-PR mira Sergio Rochet, mas histórico médico preocupa"
+   (o destino aparece só como ex-clube) ge: "Sport encaminha contratação do lateral-esquerdo Patryck Lanza, ex-Juventude e São Paulo"
+   (sem clube de origem) Mais Goiás: "Goiás anuncia Patrick de Paula, ex-Palmeiras e Botafogo, para 2027"
+   (não identifiquei o jogador) Correio Braziliense: "Tiquinho Soares deixa o Botafogo, e clube da Série A avalia contratação do atacante"
+   (sem clube de origem) UOL: "Cruzeiro anuncia saída do lateral Viña e torcida cobra diretoria: 'Contratação que é bom, nada'"
+   (sem clube de origem) Terra: "Juventude anuncia Vitor Bueno e chega a três reforços para Série A 2027"
+   (sem clube de origem) NSC Total: "Após reviravolta em pedido de rescisão na Justiça, Corinthians acerta venda do volante André para o futebol europeu"
+   (assunto de técnico, dirigente ou fora de campo) Diário do Nordeste: "Fortaleza faz propostas por seis reforços e Executivo de Futebol revela planejamento do elenco"
 
-Fontes fora da lista de confiáveis (ignoradas): paponacolina.com.br (4), futebolinterior.com.br (3), sports.sbt.com.br (2), msn.com (1), revistaoeste.com (1), cidadesnanet.com (1), fogaonet.com (1), dgabc.com.br (1), brusque.portaldacidade.com (1), portalgo.com.br (1), sampi.net.br (1), vavel.com (1), deolhonacidade.net (1), portal.gremio.net (1), trbn.com.br (1), portaltanosite.com (1), agazetarm.com.br (1), rtiesporte.com.br (1), esporte.ig.com.br (1), portalmorada.com.br (1), tribunadoagreste.com.br (1), netflu.com.br (1), osul.com.br (1), portaldogremista.com.br (1), opopular.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), noticiasaominuto.com.br (2), jornalopiniao.net (2), juventude.com.br (1), revistaoeste.com (1), portaldogremista.com.br (1), obairrista.news (1), mancheteesportiva.com.br (1), flashscore.pt (1), ogol.com.br (1), osaogoncalo.com.br (1), portaldopalestra.com.br (1), cm7brasil.com (1), esportegoiano.com.br (1), netfla.com.br (1), jornalimperatriz.com.br (1), ohoje.com (1), alagoas24horas.com.br (1), instagram.com (1), identidadecorinthiana.com (1), anoticiadoceara.com.br (1), gazetadelimeira.com.br (1), arede.info (1), vascaino.net (1), diariodopara.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 4 atualizações, 0 retiradas, 4 aguardando.
