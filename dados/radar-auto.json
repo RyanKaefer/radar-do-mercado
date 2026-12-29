@@ -1,5 +1,5 @@
 {
- "now": 1798538719086,
+ "now": 1798542321107,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5835,6 +5835,33 @@
      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd1VhazhTRDRBVDliY3VUUllEN29OZ3ZfYUhuQWdjcFVGMjUwRm5ObXdnXzU3dll6UVVZd1ZwWjB3eF9MR2NkamxhZTdPb2NTV2M0LUZOeGNNaksyTEQyRzM1VVgyaFlmSi1SSktaOFA1M1BVVzRCZFYyRU1nbGtFWDI5ZkVSdjVYN2kxdXhnTldrYnh3a2NVcktzQ0M0MjBKTF9FeGdGbjhzLTR0TkIzOXNRNUl6OW1FWG9rODBTQ3hpVTY0clNmLWdmcHFIaW9UWnFWcjQyUWJ2UdIB6AFBVV95cUxOZ2ptbENnSFNRZDBEN2F1cE1qN0lYLWllRHF0TEYyV0dxeWpXZmVCRFpQZG1jQmlEUld0anRRMllZOXZhQjdqM05GT01feWVRRGFvMklmeU1HdUczTkNrcEROSC1pa0FSakZ2RW5iU3hHcDJoMURGSlplZUYwTGFha3pveWNhaksxRnFWMFhVU04tV1FSa1R5TnVxQUZnLVZmU3E3WDNNbGZOZGJTemdVYTlaZUFLOXpneEdZV1U3MkdXTmFXMXg3SDFzN3Y4b2c1QXJNd09WSUpWZ2ZaNjNGaUhrWkZlb3pi?oc=5"
     }
    ]
+  },
+  {
+   "id": "gar>Ceará",
+   "k": "gar",
+   "to": "Ceará",
+   "novo": {
+    "p": "Alejandro García",
+    "pos": "Meia",
+    "fr": "cap",
+    "to": "Ceará"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798473220000,
+     "st": 3,
+     "t": "Alejandro García é confirmado como reforço do Ceará.",
+     "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzVWTzN5R3BGczRRaWFSWWwyWWY2eS1nRDA2YklHMlp4LWtUd0N4eXpLRlJVSzVvUVpCNHJOUUlHVVNwZlU5RDBCN2pjUlNLTU1PeVJGMW4tRHl0anREUmdIV0ZoOXBoNjdROUt1RWxWbmFhb0U3Q1F0c1BISTVRTzBuSzZKWW0wZklsOWpwMDNMeDgwRlFwaEdnZS05elR5MzI3SThSSm9KMzF3Tk5Ub1ExS0VHZTZ0cW5WcVFyYTFJSFFualhacm42ZlVyWlHSAd4BQVVfeXFMT0lXWE9lR2Z3VXdDYUQ3Tk04eE5oOUQ1czNRRWduaFlrQXk5Z0c2cXZvLTA4MTlMaS1PM0NlckRJRVVPNUxTVGg3YXZFaFdWcEZFME9mRlJEbEl3bTRtRUlBSkhGcnFNcG9jcFhpa0ZhU202dkZ3WlRuZ3FtZnlDTml2RkJQX2F1ci1Say1NQUVPVGduUm1NZTRETjRKRlBZbjI2UlY0UjRqOUFsWElocVVtYWdJNmc5ajlSTDhmWURPdXJTdWI5aDZTWm12a0pOU29JRnJJVk5ydDdCUkNR?oc=5"
+    },
+    {
+     "h": "opovo.com.br",
+     "d": 1798394943000,
+     "st": 2,
+     "t": "Ceará encaminha o acerto com Alejandro García, do Athletico-PR.",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeHM5dGVjYm9hMnRmTlNhVVg1X1BrMDNQMGpNaTRzMnNubWE3SkhObnRSS1NpREFQbC1tS0RORTJVaEpYSjdjMHVfeENJZWVoUElQZ2Fmek9rRlVyeXBRRGNfMXcyeEl6cnBJVmhhU25jQzZkUmJfLXF0VU1pTWJ6Sy04Z0hDRTctTWFrYkhhVl8zTkJpbmJTRmU4NFhUOEx6X25lOFJEQ3Y5bnctY3pFMF9JZGhVNVl5NjZUYlRTNUNpRjZHVTh2SXpzX2RpOW5PblBTXzA5eHk3UHNaMW83UmFHOA?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -6412,6 +6439,11 @@
    "Reprodução",
    "Terra",
    "https://www.terra.com.br/esportes/santos/entenda-os-motivos-que-levaram-o-santos-a-liberar-joao-paulo-para-o-bahia,1472901e23dbfa8635f7c741ce9bc503ywfqcbev.html"
+  ],
+  "gar": [
+   "Reprodução",
+   "O Povo",
+   "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/28/ceara-anuncia-acerto-com-alejandro-garcia-do-athletico-pr-para-2027.html"
   ]
  },
  "cots": {
@@ -6684,6 +6716,7 @@
   "ads>sao": "2026-12-27",
   "sil>cap": "2026-12-27",
   "lep>juv": "2026-12-28",
-  "joa>Santa Cruz": "2026-12-28"
+  "joa>Santa Cruz": "2026-12-28",
+  "gar>Ceará": "2026-12-27"
  }
 }
