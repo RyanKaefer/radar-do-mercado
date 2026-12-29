@@ -372,6 +372,22 @@ button{font:inherit;color:inherit}
 .jg.jgL{grid-column:1/-1}.jgL img{display:block;width:100%;height:100%;object-fit:cover}
 @media(min-width:641px){.jg.jgL{flex-direction:row}.jg.jgL .jga{flex:1.7;height:300px;border:0}.jg.jgL .jgb{flex:1;justify-content:center;padding:26px 30px}.jg.jgL .jgb h3{font-size:44px;line-height:1}.jg.jgL .jgo{margin-top:0}}
 @media(max-width:640px){.jg.jgL{flex-direction:column}.jg.jgL .jga{flex:none;min-height:0;aspect-ratio:12/6}}
+/* tela de jogos: os quatro lado a lado, do mesmo tamanho */
+.jgs4{padding-block:24px 56px}
+.jgtop{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.jgtop h1{font-size:clamp(32px,4vw,46px);font-weight:900}
+.jgtop .btn{flex:none}
+.jgg.jgg4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.jgg4 .jga{height:212px}
+.jgg4 .jgb{padding:16px 20px 18px}
+.jgg4 .jgb h3{font-size:27px}
+.jgg4 .jg.jgC .fig{top:16px;width:126px;margin-left:-63px}
+.jgK img{display:block;width:100%;height:100%;object-fit:cover;object-position:66% 50%}
+.jg.jgP .jga{background:radial-gradient(circle at 50% 42%,#7a5310,#1d1408 74%)}
+.jgP img{position:absolute;left:50%;top:15px;width:120px;height:auto;margin-left:-60px;transform:rotate(4deg);filter:drop-shadow(0 16px 18px #000a);transition:transform .35s cubic-bezier(.2,.8,.25,1)}
+.jg.jgP:hover img{transform:rotate(1deg) translateY(-4px)}
+@media(max-width:1000px){.jgg.jgg4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.jgs4{padding-block:20px 36px}.jgtop{margin-bottom:16px}.jgtop h1{font-size:28px}.jgg4 .jgm{display:none}.jgg.jgg4{grid-template-columns:minmax(0,1fr);gap:12px}.jgg4 .jg .jga{flex-basis:38%!important;min-height:176px!important}.jgg4 .jgb{padding:16px}.jgg4 .jgb h3{font-size:25px}.jgg4 .jgb p{margin-top:6px;font-size:14.5px;line-height:1.4}.jgg4 .jgo{padding-top:12px}.jgP img{width:104px;margin-left:-52px}.jgg4 .jg.jgC .fig{width:104px;margin-left:-52px;top:18px}}
 @media(prefers-reduced-motion:reduce){.jg *{transition:none!important}}
 .two{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:36px;align-items:start}
 .side{display:grid;gap:16px}
@@ -561,7 +577,6 @@ body{padding-bottom:68px}
 /* jogo: a figurinha do craque escondido + a ficha que vai sendo preenchida */
 .cq{--ok:#10893f;--near:#e0a100;--no:#a8152f;border-bottom:1px solid var(--line);background:radial-gradient(900px 520px at 12% 58%,color-mix(in srgb,var(--red) 20%,transparent),transparent 72%)}
 .cq .wrap{padding-block:32px 44px}
-.cq .gsw{margin-bottom:26px}
 .cqs{display:grid;grid-template-columns:312px minmax(0,1fr) auto;grid-template-areas:"card head seg" "card play play";grid-template-rows:auto 1fr;column-gap:40px;align-items:start}
 .cqh{grid-area:head}
 .cqh h1{font-size:clamp(38px,5vw,64px);font-weight:900;text-wrap:balance}
@@ -700,7 +715,6 @@ body{padding-bottom:68px}
 }
 @media(max-width:700px){
 .cq .wrap{padding-block:18px 28px}
-.cq .gsw{margin-bottom:18px}
 .cqs{grid-template-columns:104px minmax(0,1fr);grid-template-areas:"card head" "seg seg" "play play";grid-template-rows:none;column-gap:18px}
 .cqh{align-self:center}
 .cqh p{font-size:15px}
@@ -771,14 +785,12 @@ body{padding-bottom:68px}
 .xf .mid{max-width:min(42vw,340px)}
 @media (max-width:640px){.xf{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.xf .mid{max-width:none}.xf .mid strong{font-size:15px;line-height:1.15}.xf b{font-size:16px;line-height:1.05;overflow-wrap:anywhere}}
 /* diretor de futebol */
-.gsw{display:flex;gap:8px;margin-bottom:20px;overflow-x:auto;scrollbar-width:none}
-.gsw a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;color:var(--mut);font:800 15px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
-.gsw a:hover{color:var(--ink);border-color:var(--mut)}
-.gsw a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.jgv{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:-10px 0 10px;color:var(--mut);font:800 17px/1 "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;text-decoration:none}
+.jgv svg{width:18px;height:18px}
+.jgv:hover{color:var(--ink)}
 .djph h1{font-size:clamp(32px,4vw,46px)}
 .djph .wrap{padding-top:22px}
 .djph .lbl{display:none}
-.djph .gsw{margin-bottom:14px}
 .dj{--hc:#b00d27;--ac:#d4143a;display:grid;gap:18px;padding-block:28px 56px}
 .dj .lbl{display:block;margin-bottom:8px;font:800 16px "Sofia Sans Extra Condensed",sans-serif;text-transform:uppercase;letter-spacing:.05em;color:var(--rink)}
 .djp{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;max-width:920px;padding:28px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,color-mix(in srgb,var(--hc) 34%,transparent),transparent 62%),var(--card)}
@@ -1268,7 +1280,7 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="Radar do Brasileirão, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644.65 126.24" aria-hidden="true" focusable="false"><path fill="#ffffff" d="M14.05 26.24L33.05 26.24L19 126.24L0 126.24ZM32.45 26.24L46.65 26.24L43.98 45.24L29.78 45.24ZM26.69 67.24L40.89 67.24L38.22 86.24L24.02 86.24ZM46.05 26.24C62.62 26.24 74.17 39.67 71.84 56.24C69.51 72.81 54.19 86.24 37.62 86.24L40.29 67.24C46.37 67.24 51.98 62.32 52.84 56.24C53.69 50.17 49.46 45.24 43.38 45.24ZM28.51 76.74L49.41 76.74L62 126.24L41.48 126.24ZM79.98 55.24C82.23 39.23 97.04 26.24 113.05 26.24C129.07 26.24 140.23 39.23 137.98 55.24L118.98 55.24C119.75 49.72 115.91 45.24 110.38 45.24C104.86 45.24 99.75 49.72 98.98 55.24ZM80.06 54.64L99.06 54.64L89 126.24L70 126.24ZM119.06 54.64L138.06 54.64L128 126.24L109 126.24ZM94.44 83.24L115.64 83.24L113.45 98.82L92.25 98.82ZM150.05 26.24L169.05 26.24L155 126.24L136 126.24ZM168.45 26.24L180.65 26.24L177.98 45.24L165.78 45.24ZM157.07 107.24L169.27 107.24L166.6 126.24L154.4 126.24ZM180.05 26.24C196.62 26.24 208.17 39.67 205.84 56.24L186.84 56.24C187.69 50.17 183.46 45.24 177.38 45.24ZM186.92 55.64L205.92 55.64L200.13 96.84L181.13 96.84ZM200.22 96.24C197.89 112.81 182.57 126.24 166 126.24L168.67 107.24C174.75 107.24 180.36 102.32 181.22 96.24ZM213.98 55.24C216.23 39.23 231.04 26.24 247.05 26.24C263.07 26.24 274.23 39.23 271.98 55.24L252.98 55.24C253.75 49.72 249.91 45.24 244.38 45.24C238.86 45.24 233.75 49.72 232.98 55.24ZM214.06 54.64L233.06 54.64L223 126.24L204 126.24ZM253.06 54.64L272.06 54.64L262 126.24L243 126.24ZM228.44 83.24L249.64 83.24L247.45 98.82L226.25 98.82ZM284.05 26.24L303.05 26.24L289 126.24L270 126.24ZM302.45 26.24L316.65 26.24L313.98 45.24L299.78 45.24ZM296.69 67.24L310.89 67.24L308.22 86.24L294.02 86.24ZM316.05 26.24C332.62 26.24 344.17 39.67 341.84 56.24C339.51 72.81 324.19 86.24 307.62 86.24L310.29 67.24C316.37 67.24 321.98 62.32 322.84 56.24C323.69 50.17 319.46 45.24 313.38 45.24ZM298.51 76.74L319.41 76.74L332 126.24L311.48 126.24Z"/><path fill="#d4143a" d="M318.04 56.24C317.56 59.67 314.39 62.44 310.97 62.44C307.54 62.44 305.16 59.67 305.64 56.24C306.12 52.82 309.29 50.04 312.71 50.04C316.13 50.04 318.52 52.82 318.04 56.24ZM321.18 11.85C343.09 13.4 358.23 31.01 356.67 53.14L348.1 53.73C349.37 35.83 337.12 21.58 319.4 20.33ZM331.7 0C352.56 4.57 367.26 21 369.58 42.33L362.05 44.15C360.03 25.6 347.25 11.31 329.11 7.34Z"/><path fill="#d4143a" d="M381.85 26.24L644.65 26.24L630.59 126.24L367.79 126.24Z"/><path fill="#ffffff" d="M389.58 35.24L397.5 35.24L392.44 71.24L384.52 71.24ZM396.9 35.24L400.98 35.24L399.87 43.16L395.79 43.16ZM392.95 63.32L397.03 63.32L395.92 71.24L391.84 71.24ZM400.38 35.24C406.35 35.24 410.5 40.08 409.66 46.04L401.74 46.04C401.97 44.45 400.86 43.16 399.27 43.16ZM401.83 45.44L409.75 45.44L407.56 61.04L399.64 61.04ZM407.64 60.44C406.8 66.41 401.29 71.24 395.32 71.24L396.43 63.32C398.03 63.32 399.5 62.03 399.72 60.44ZM414.16 46.04C415 40.08 420.52 35.24 426.48 35.24C432.45 35.24 436.6 40.08 435.76 46.04L427.84 46.04C428.07 44.45 426.96 43.16 425.37 43.16C423.78 43.16 422.31 44.45 422.08 46.04ZM414.25 45.44L422.17 45.44L419.98 61.04L412.06 61.04ZM427.93 45.44L435.85 45.44L433.66 61.04L425.74 61.04ZM433.74 60.44C432.9 66.41 427.39 71.24 421.42 71.24C415.46 71.24 411.3 66.41 412.14 60.44L420.06 60.44C419.84 62.03 420.94 63.32 422.53 63.32C424.13 63.32 425.6 62.03 425.82 60.44Z"/><path fill="#ffffff" d="M383.12 81.24L391.04 81.24L385.98 117.24L378.06 117.24ZM390.44 81.24L394.47 81.24L393.6 87.42L389.57 87.42ZM388.93 91.99L392.96 91.99L392.09 98.16L388.06 98.16ZM393.87 81.24C398.54 81.24 401.79 85.03 401.14 89.7C400.48 94.38 396.16 98.16 391.49 98.16L392.36 91.99C393.62 91.99 394.78 90.96 394.96 89.7C395.14 88.44 394.26 87.42 393 87.42ZM386.25 111.07L387.78 111.07L386.91 117.24L385.38 117.24ZM389.86 91.99C396.83 91.99 401.69 97.64 400.71 104.61C399.73 111.59 393.28 117.24 386.31 117.24L387.18 111.07C390.74 111.07 394.03 108.18 394.53 104.61C395.03 101.05 392.55 98.16 388.99 98.16ZM408.5 81.24L416.42 81.24L411.36 117.24L403.44 117.24ZM415.82 81.24L420.26 81.24L419.14 89.16L414.7 89.16ZM413.99 94.2L418.43 94.2L417.32 102.12L412.88 102.12ZM419.66 81.24C425.42 81.24 429.44 85.92 428.63 91.68C427.82 97.45 422.49 102.12 416.72 102.12L417.83 94.2C419.23 94.2 420.51 93.08 420.71 91.68C420.9 90.29 419.94 89.16 418.54 89.16ZM412.92 98.16L421.63 98.16L425.04 117.24L416.48 117.24ZM433.13 91.68C433.94 85.92 439.27 81.24 445.04 81.24C450.8 81.24 454.82 85.92 454.01 91.68L446.09 91.68C446.28 90.29 445.32 89.16 443.92 89.16C442.53 89.16 441.24 90.29 441.05 91.68ZM433.21 91.08L441.13 91.08L437.46 117.24L429.54 117.24ZM446.17 91.08L454.09 91.08L450.42 117.24L442.5 117.24ZM439.03 101.76L445.27 101.76L444.36 108.26L438.12 108.26ZM467.87 103.2C462.42 103.2 458.36 99.21 458.33 93.81C458.29 88.42 462.3 83.27 467.74 81.7C473.18 80.14 478.41 82.64 480.02 87.58L472.37 90.93C471.92 89.55 470.46 88.86 468.95 89.29C467.43 89.73 466.31 91.16 466.32 92.67C466.33 94.17 467.46 95.28 468.98 95.28ZM468.98 95.28C474.43 95.28 478.5 99.28 478.53 104.67C478.56 110.06 474.55 115.22 469.11 116.78C463.67 118.35 458.45 115.84 456.84 110.9L464.48 107.56C464.93 108.93 466.39 109.63 467.91 109.19C469.42 108.76 470.54 107.32 470.53 105.82C470.52 104.32 469.39 103.2 467.87 103.2ZM486.44 81.24L494.36 81.24L489.3 117.24L481.38 117.24ZM498.86 81.24L506.78 81.24L501.72 117.24L493.8 117.24ZM494.91 109.32L511.47 109.32L510.36 117.24L493.8 117.24ZM519.92 81.24L527.84 81.24L522.78 117.24L514.86 117.24ZM519.92 81.24L537.92 81.24L536.8 89.16L518.8 89.16ZM517.9 95.6L533.38 95.6L532.35 102.89L516.87 102.89ZM515.97 109.32L533.97 109.32L532.86 117.24L514.86 117.24ZM542.42 81.24L550.34 81.24L545.28 117.24L537.36 117.24ZM554.84 81.24L562.76 81.24L557.7 117.24L549.78 117.24ZM562.16 81.24L566.6 81.24L565.48 89.16L561.04 89.16ZM560.33 94.2L564.77 94.2L563.66 102.12L559.22 102.12ZM566 81.24C571.76 81.24 575.78 85.92 574.97 91.68C574.16 97.45 568.83 102.12 563.06 102.12L564.17 94.2C565.57 94.2 566.85 93.08 567.05 91.68C567.24 90.29 566.28 89.16 564.88 89.16ZM559.26 98.16L567.97 98.16L571.38 117.24L562.82 117.24ZM579.47 91.68C580.28 85.92 585.61 81.24 591.38 81.24C597.14 81.24 601.16 85.92 600.35 91.68L592.43 91.68C592.62 90.29 591.66 89.16 590.26 89.16C588.87 89.16 587.58 90.29 587.39 91.68ZM579.55 91.08L587.47 91.08L583.8 117.24L575.88 117.24ZM592.51 91.08L600.43 91.08L596.76 117.24L588.84 117.24ZM585.37 101.76L591.61 101.76L590.7 108.26L584.46 108.26ZM582.16 69.75L583.03 69.21L583.99 68.64L585.06 68.1L586.24 67.63L587.52 67.31L588.86 67.19L590.17 67.31L591.36 67.63L592.41 68.1L593.32 68.64L594.13 69.21L594.84 69.75L595.48 70.23L596.04 70.62L596.5 70.9L596.86 71.06L597.11 71.13L597.28 71.15L597.46 71.13L597.73 71.06L598.14 70.9L598.68 70.62L599.35 70.23L600.12 69.75L603.07 75.09L602.2 75.63L601.24 76.19L600.17 76.73L598.99 77.2L597.71 77.53L596.37 77.64L595.07 77.53L593.87 77.2L592.83 76.73L591.91 76.19L591.11 75.63L590.39 75.09L589.76 74.6L589.2 74.21L588.73 73.93L588.37 73.77L588.12 73.7L587.95 73.68L587.77 73.7L587.5 73.77L587.1 73.93L586.55 74.21L585.89 74.6L585.11 75.09ZM604.8 92.04C605.64 86.08 611.15 81.24 617.12 81.24C623.08 81.24 627.24 86.08 626.4 92.04L618.48 92.04C618.7 90.45 617.59 89.16 616 89.16C614.41 89.16 612.94 90.45 612.72 92.04ZM604.88 91.44L612.8 91.44L610.61 107.04L602.69 107.04ZM618.56 91.44L626.48 91.44L624.29 107.04L616.37 107.04ZM624.37 106.44C623.54 112.41 618.02 117.24 612.06 117.24C606.09 117.24 601.94 112.41 602.77 106.44L610.69 106.44C610.47 108.03 611.58 109.32 613.17 109.32C614.76 109.32 616.23 108.03 616.45 106.44Z"/></svg></a>
     <nav class="nav" aria-label="Principal">
-      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#jogo" data-v="jogo">Jogos</a><a href="figurinhas/">Figurinhas</a><a href="socio/" data-socio hidden>Sócio</a>
+      <a href="#inicio" data-v="inicio">Início</a><a href="#mercado" data-v="mercado">Mercado</a><a href="#clubes" data-v="clubes">Clubes</a><a href="#tabela" data-v="tabela">Tabela</a><a href="#simulador" data-v="simulador">Simulador</a><a href="#jogos" data-v="jogo">Jogos</a><a href="figurinhas/">Figurinhas</a><a href="socio/" data-socio hidden>Sócio</a>
     </nav>
     <label class="srch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><input id="q" type="search" placeholder="Buscar jogador, clube ou jornalista" aria-label="Buscar" autocomplete="off"></label>
     <button class="mybtn" id="mybtn"></button>
@@ -1281,7 +1293,7 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
 <footer class="foot">
   <div class="wrap">
     <div><h4>Radar do Brasileirão</h4><p>O Radar do Brasileirão acompanha as contratações dos 20 clubes da Série A 2027, do primeiro boato até o anúncio oficial, com as fontes e uma nota de confiança em cada negociação.</p><p>Site independente, sem ligação com a CBF nem com os clubes.</p></div>
-    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="leilao/">Leilão do Brasileirão</a><a href="figurinhas/">Figurinhas</a><a href="negociacao/">Lista de negociações</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Uso</a></div>
+    <div><h4>Navegação</h4><a href="#inicio">Início</a><a href="#mercado">Mercado</a><a href="#clubes">Clubes</a><a href="#tabela">Classificação</a><a href="#simulador">Simulador</a><a href="#projecao">Projeção 2027</a><a href="#jogos">Todos os jogos</a><a href="#jogo">Chute o Craque</a><a href="#diretor">Diretor de Futebol</a><a href="leilao/">Leilão do Brasileirão</a><a href="figurinhas/">Figurinhas</a><a href="negociacao/">Lista de negociações</a><a href="socio/" data-socio hidden>Sócio do Radar</a><a href="privacidade.html">Política de Privacidade</a><a href="termos.html">Termos de Uso</a></div>
     <div><h4>Temperatura</h4><a href="#mercado" data-setf="0">Quentes, 75% ou mais</a><a href="#mercado" data-setf="1">Mornas, de 50% a 74%</a><a href="#mercado" data-setf="2">Frias, abaixo de 50%</a><a href="#mercado" data-setf="3">Confirmadas</a></div>
   </div>
 </footer>
@@ -1290,7 +1302,7 @@ button.pj-row:hover,button.pj-row[aria-expanded=true]{background:#18181c}
   <a href="#mercado" data-v="mercado"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9z"/></svg>Mercado</a>
   <a href="#clubes" data-v="clubes"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v7c0 5-3 8-7 10-4-2-7-5-7-10z"/></svg>Clubes</a>
   <a href="#tabela" data-v="tabela"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM4 10h16M4 15h16M9 5v14"/></svg>Tabela</a>
-  <a href="#jogo" data-v="jogo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" fill="currentColor"/></svg>Jogos</a>
+  <a href="#jogos" data-v="jogo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" fill="currentColor"/></svg>Jogos</a>
 </nav>
 <div class="ov" id="ov" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ovt">
@@ -1653,14 +1665,10 @@ function heroInit(){
   hxIO=new IntersectionObserver(([x])=>el.classList.toggle('off',!x.isIntersecting),{threshold:.2});hxIO.observe(el);
 }
 /* ---------- Tela inicial: simulador e jogos, com o estado real de cada um ---------- */
-function jgHome(){
+const jgCard=(k,h,art,t,p,s,go)=>`<a class="jg ${k}" href="${h.endsWith('/')?h:'#'+h}"><div class="jga" aria-hidden="true">${art}</div><div class="jgb"><h3>${t}</h3><p>${p}</p>${s?`<span class="jgs">${s}</span>`:''}<span class="jgo">${go}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>`;
+const JGL='<img src="marca/leilao.jpg" alt="" width="1200" height="500" loading="lazy">';
+function jgPecas(){
   gInit();
-  // simulador: sem palpites, a próxima rodada em branco; com palpites, a ponta da tabela simulada
-  const X=SS(),pal=FX.some(f=>!RO[f.k]&&hasSc(S.ss[f.k])),all=pal?FX.filter(f=>hasSc(X[f.k])).length:0,rd=firstOpen(),st=standings(X);
-  const isF=f=>f.h===S.fav||f.a===S.fav,G=[...rdGames(rd)].sort((a,b)=>isF(b)-isF(a)).slice(0,4);
-  const fi=st.findIndex(r=>r.id===S.fav),L5=st.map((r,i)=>[r,i]).filter(([,i])=>i<(fi>4?4:5)||i===fi);
-  const sim=all?`<div class="jgt"><div class="jgh"><b>Sua classificação</b><span>Pts</span></div>${L5.map(([r,i])=>`<div class="jgr${r.id===S.fav?' me':''}" style="--z:${zone(i)}"><i>${i+1}</i>${crest(CM[r.id],26)}<span>${CM[r.id].n}</span><b>${r.p}</b></div>`).join('')}</div>`
-    :`<div class="jgt"><div class="jgh"><b>Rodada ${rd}</b><span>${DR[rd-1]}</span></div>${G.map(f=>`<div class="jgf${isF(f)?' me':''}"><span class="h">${CM[f.h].n}</span>${crest(CM[f.h],26)}<i></i><em>×</em><i></i>${crest(CM[f.a],26)}<span>${CM[f.a].n}</span></div>`).join('')}</div>`;
   // Chute o Craque: sempre o desafio do dia, mesmo que o último modo aberto tenha sido o treino
   const d=S.g.d,n=d.gs.length,won=d.gs.includes(dailyAns(d.k)),g=GPL[dailyAns(d.k)],seq=S.g.st.last===d.k||S.g.st.last===dkey(dnum(d.k)-1)?S.g.st.cur:0;
   const gk=won?g.cl.reduce((b,c)=>gSea(g,c)>gSea(g,b)?c:b,g.cl[0]):'';
@@ -1669,12 +1677,30 @@ function jgHome(){
   // Diretor de Futebol: a mesa do cargo em andamento ou a de estreia
   const run=S.dj.run,on=run&&!run.end,c=CM[on?run.club:djClub()],m=on?run.m:[50,50,50,50];
   const dir=`<div class="jgd" style="--hc:${c.hc};--ac:${c.ac}"><div class="jgdc"><header>${crest(c,34)}<div><b>${c.n}</b><small>Dia ${on?run.day:1} de ${DJN}</small></div></header><p>${on?'Tem decisão esperando na sua mesa.':'O presidente quer falar com você.'}</p></div><div class="jgm">${m.map((v,i)=>`<div class="${v<=20?'lo':''}">${djIco(DJMI[i],17)}<span><i style="width:${v}%"></i></span></div>`).join('')}</div></div>`;
-  const card=(k,h,art,t,p,s,go)=>`<a class="jg ${k}" href="${h.endsWith('/')?h:'#'+h}"><div class="jga" aria-hidden="true">${art}</div><div class="jgb"><h3>${t}</h3><p>${p}</p>${s?`<span class="jgs">${s}</span>`:''}<span class="jgo">${go}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>`;
+  return {
+    craque:jgCard('jgC','jogo',fig,'Chute o Craque','Um jogador da história do Brasileirão por dia, para adivinhar pelas pistas.',cst,won?'Ver resultado':n?'Continuar':'Jogar agora'),
+    diretor:jgCard('jgD','diretor',dir,'Diretor de Futebol','30 dias de janela, uma decisão por dia e um presidente impaciente.',on?`Você está no dia ${run.day} de ${DJN}`:S.dj.bd?`Seu recorde: ${plural(S.dj.bd,'dia','dias')} no cargo`:'',on?'Voltar ao cargo':'Assumir o cargo')};
+}
+// Tela de jogos: só a escolha. Cada jogo abre na própria tela, com a volta para cá no topo
+function vJogos(){
+  const {craque,diretor}=jgPecas();
+  return `<section class="wrap jgs4"><div class="jgtop"><h1>Escolha o seu jogo</h1>${API?'<a class="btn" href="#ranking">Ver ranking</a>':''}</div><div class="jgg jgg4">${
+    jgCard('jgK','leilao/',JGL,'Leilão do Brasileirão','Monte um time de 11 no leilão e dispute o campeonato em 3D, com amigos ou contra bots.','','Jogar agora')}${craque}${
+    jgCard('jgP','figurinhas/','<img src="marca/figurinhas-pacote.webp" alt="" width="400" height="600">','Figurinhas','Abra pacotes, cole no álbum e troque as repetidas com outros torcedores.','','Abrir pacotes')}${diretor}</div></section>`;
+}
+const jgVolta='<a class="jgv" href="#jogos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Todos os jogos</a>';
+function jgHome(){
+  gInit();
+  // simulador: sem palpites, a próxima rodada em branco; com palpites, a ponta da tabela simulada
+  const X=SS(),pal=FX.some(f=>!RO[f.k]&&hasSc(S.ss[f.k])),all=pal?FX.filter(f=>hasSc(X[f.k])).length:0,rd=firstOpen(),st=standings(X);
+  const isF=f=>f.h===S.fav||f.a===S.fav,G=[...rdGames(rd)].sort((a,b)=>isF(b)-isF(a)).slice(0,4);
+  const fi=st.findIndex(r=>r.id===S.fav),L5=st.map((r,i)=>[r,i]).filter(([,i])=>i<(fi>4?4:5)||i===fi);
+  const sim=all?`<div class="jgt"><div class="jgh"><b>Sua classificação</b><span>Pts</span></div>${L5.map(([r,i])=>`<div class="jgr${r.id===S.fav?' me':''}" style="--z:${zone(i)}"><i>${i+1}</i>${crest(CM[r.id],26)}<span>${CM[r.id].n}</span><b>${r.p}</b></div>`).join('')}</div>`
+    :`<div class="jgt"><div class="jgh"><b>Rodada ${rd}</b><span>${DR[rd-1]}</span></div>${G.map(f=>`<div class="jgf${isF(f)?' me':''}"><span class="h">${CM[f.h].n}</span>${crest(CM[f.h],26)}<i></i><em>×</em><i></i>${crest(CM[f.a],26)}<span>${CM[f.a].n}</span></div>`).join('')}</div>`;
+  const {craque,diretor}=jgPecas();
   return `<section class="sec" style="padding-top:0"><div class="wrap">${secH('03','Agora é com você','Monte o seu time no leilão, chute os placares de 2027, descubra o craque do dia ou assuma o seu clube.',`<a class="btn blk" href="#ranking">Ver ranking ↗</a>`)}<div class="jgg">${
-    card('jgL','leilao/','<img src="marca/leilao.jpg" alt="" width="1200" height="500" loading="lazy">','Leilão do Brasileirão','Procure uma partida, chame os amigos ou jogue contra bots. Monte um time de 11 no leilão, troque com os rivais na janela e dispute o campeonato em 3D.','Novo no Radar','Jogar agora')}${
-    card('jgS','simulador',sim,'Simulador 2027','Dê os placares das 38 rodadas e veja a classificação da Série A mudar na hora.',all?`${all} de 380 jogos com placar`:'',all?(all<380?'Continuar simulação':'Ver minha tabela'):'Abrir simulador')}${
-    card('jgC','jogo',fig,'Chute o Craque','Um jogador da história do Brasileirão por dia, para adivinhar pelas pistas.',cst,won?'Ver resultado':n?'Continuar':'Jogar agora')}${
-    card('jgD','diretor',dir,'Diretor de Futebol','30 dias de janela, uma decisão por dia e um presidente impaciente.',on?`Você está no dia ${run.day} de ${DJN}`:S.dj.bd?`Seu recorde: ${plural(S.dj.bd,'dia','dias')} no cargo`:'',on?'Voltar ao cargo':'Assumir o cargo')}</div></div></section>`;
+    jgCard('jgL','leilao/',JGL,'Leilão do Brasileirão','Procure uma partida, chame os amigos ou jogue contra bots. Monte um time de 11 no leilão, troque com os rivais na janela e dispute o campeonato em 3D.','Novo no Radar','Jogar agora')}${
+    jgCard('jgS','simulador',sim,'Simulador 2027','Dê os placares das 38 rodadas e veja a classificação da Série A mudar na hora.',all?`${all} de 380 jogos com placar`:'',all?(all<380?'Continuar simulação':'Ver minha tabela'):'Abrir simulador')}${craque}${diretor}</div></div></section>`;
 }
 function vHome(){
   const tops=heroPick(),top=tops[0];
@@ -1911,7 +1937,7 @@ function gFig(){
 }
 function vJogo(){
   gInit();const t=S.g.m==='t';
-  return `<section class="cq"><div class="wrap">${gSwitch('jogo')}<div class="cqs" id="gtop"><div class="fig" id="gfig"></div>
+  return `<section class="cq"><div class="wrap">${jgVolta}<div class="cqs" id="gtop"><div class="fig" id="gfig"></div>
 <div class="cqh"><h1>Chute o Craque</h1><p>Descubra qual jogador da história da Série A está nesta figurinha.</p></div>
 <div class="cqm" role="group" aria-label="Modo de jogo"><button data-gm="d" aria-pressed="${!t}">Desafio do dia</button><button data-gm="t" aria-pressed="${t}">Modo treino</button></div>
 <div class="cqp"><div id="gres"></div><div id="gfch"></div>
@@ -2535,11 +2561,10 @@ const DJMI=['tor','fin','cap','pres'];
 S.dj={club:null,run:null,n:0,w:0,bd:0,bn:0,rec:[],...(S.dj&&typeof S.dj==='object'?S.dj:{})};if(!Array.isArray(S.dj.rec))S.dj.rec=[];
 if(S.dj.run&&(!CM[S.dj.run.club]||!Array.isArray(S.dj.run.m)||!Array.isArray(S.dj.run.deck)))S.dj.run=null;
 const djClub=()=>CM[S.dj.club]?S.dj.club:(S.fav||'fla');
-const gSwitch=k=>`<nav class="gsw" aria-label="Jogos do Radar"><a href="#jogo"${k==='jogo'?' aria-current="page"':''}>Chute o Craque</a><a href="leilao/">Leilão do Brasileirão</a><a href="figurinhas/">Figurinhas</a><a href="#diretor"${k==='diretor'?' aria-current="page"':''}>Diretor de Futebol</a>${API?`<a href="#ranking"${k==='ranking'?' aria-current="page"':''}>Ranking</a>`:''}${SOCIO?'<a href="socio/">Arquibancada</a>':''}</nav>`;
 let djBusy=false,djFresh=false,djPrev=null;
 function vDiretor(){
   const run=S.dj.run,on=run&&!run.end;
-  return `<section class="ph${on?' djph':''}"><div class="wrap" style="padding-bottom:26px">${gSwitch('diretor')}<span class="lbl">Jogo · bastidores do mercado</span><h1>Diretor de Futebol</h1>${on?'':'<p class="lede">Você assume o futebol do seu clube nos 30 dias da janela de transferências. Todo dia cai um problema na sua mesa, e você decide para que lado vai. Cuide da torcida, do caixa, do elenco e da diretoria: se um deles zerar, é demissão.</p>'}</div></section>
+  return `<section class="ph${on?' djph':''}"><div class="wrap" style="padding-bottom:26px">${jgVolta}<span class="lbl">Jogo · bastidores do mercado</span><h1>Diretor de Futebol</h1>${on?'':'<p class="lede">Você assume o futebol do seu clube nos 30 dias da janela de transferências. Todo dia cai um problema na sua mesa, e você decide para que lado vai. Cuide da torcida, do caixa, do elenco e da diretoria: se um deles zerar, é demissão.</p>'}</div></section>
 <div class="wrap sec dj" id="dj"></div>`;
 }
 const djMeters=(m,dl)=>`<div class="djm">${m.map((v,i)=>`<div class="djmt${v<=20?' lo':''}${dl&&dl[i]>0?' up':dl&&dl[i]<0?' dn':''}"><div class="djmh"><span class="djmi">${djIco(DJMI[i],18)}</span><b>${DJM[i]}</b><i class="djdot"></i></div><div class="djmb" role="meter" aria-label="${DJM[i]}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}"><i style="width:${v}%"></i></div></div>`).join('')}</div>`;
@@ -2746,7 +2771,7 @@ document.addEventListener('click',e=>{
   const r=e.target.closest('button.pj-row[data-pjid]');if(r){const id=r.dataset.pjid;PJ.aberto.has(id)?PJ.aberto.delete(id):PJ.aberto.add(id);const d=document.getElementById('pjd-'+id);if(d)d.hidden=!PJ.aberto.has(id);r.setAttribute('aria-expanded',PJ.aberto.has(id))}
 });
 // O nome da aba, do favorito e do histórico acompanha a tela aberta
-const TITS={mercado:'Mercado da Série A 2027',clubes:'Os 20 clubes',tabela:'Classificação 2027',simulador:'Simulador 2027',projecao:'Projeção 2027',jogo:'Chute o Craque',diretor:'Diretor de Futebol',conta:'Sua conta',ranking:'Ranking'};
+const TITS={mercado:'Mercado da Série A 2027',clubes:'Os 20 clubes',tabela:'Classificação 2027',simulador:'Simulador 2027',projecao:'Projeção 2027',jogos:'Jogos',jogo:'Chute o Craque',diretor:'Diretor de Futebol',conta:'Sua conta',ranking:'Ranking'};
 const titDe=(h,p)=>{const r=p[0]==='noticia'&&R.find(x=>x.id===h.slice(8)),t=r?hl(r):p[0]==='clube'&&CM[p[1]]?CM[p[1]].n+' no mercado':TITS[h];return t?t+' · Radar do Brasileirão':TIT0};
 const TIT0=document.title;
 function route(){
@@ -2758,6 +2783,7 @@ function route(){
   else if(h==='tabela'){v='tabela';html=vTabela(false)}
   else if(h==='simulador'){v='simulador';html=vTabela(true)}
   else if(h==='projecao'){v='tabela';html=vProjecao()}
+  else if(h==='jogos'){v='jogo';html=vJogos()}
   else if(h==='jogo'){v='jogo';html=vJogo()}
   else if(h==='diretor'){v='jogo';html=vDiretor()}
   else if(h==='conta'){v='conta';html=vConta()}
@@ -3084,7 +3110,7 @@ ${u.email&&!u.emailVerificado?acConfirmar(u):''}<div class="acbox"><h3>Nome no r
 }
 var acRk=null;
 function vRanking(){
-  return `<section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl">Jogos · ranking dos torcedores</span><h1>Ranking</h1><p class="lede">Os melhores no Chute o Craque e no Diretor de Futebol, com o progresso salvo na conta de cada torcedor.</p>${CNT?'':'<div class="sbt" style="margin-top:18px"><button class="btn pri" data-ac="criar">Criar conta e entrar no ranking</button><button class="btn" data-ac="entrar">Já tenho conta</button></div>'}</div></section>
+  return `<section class="ph"><div class="wrap">${jgVolta}<span class="lbl">Jogos · ranking dos torcedores</span><h1>Ranking</h1><p class="lede">Os melhores no Chute o Craque e no Diretor de Futebol, com o progresso salvo na conta de cada torcedor.</p>${CNT?'':'<div class="sbt" style="margin-top:18px"><button class="btn pri" data-ac="criar">Criar conta e entrar no ranking</button><button class="btn" data-ac="entrar">Já tenho conta</button></div>'}</div></section>
 <div class="wrap sec" id="rk"><p class="note">Carregando o ranking…</p></div>`;
 }
 async function desenharRanking(){
@@ -3102,12 +3128,12 @@ ${d.cs.length?`<div class="rkw"><table class="tbl rkt"><thead><tr><th>#</th><th>
 ${d.dj.length?`<div class="rkw"><table class="tbl rkt"><thead><tr><th>#</th><th>Torcedor</th><th>Nota</th><th title="Recorde de dias no cargo">Dias</th><th title="Janelas fechadas sem demissão">Fechadas</th></tr></thead><tbody>${d.dj.map((r,i)=>lin(r,i,`<td><b>${r.nota?djFmt(r.nota):'–'}</b></td><td>${r.dias}</td><td>${r.vitorias}</td>`)).join('')}</tbody></table></div>`:vazio('Ninguém no ranking ainda. Jogue o <a href="#diretor">Diretor de Futebol</a> e seja o primeiro.')}</div>
 </div><p class="note">Para contar, jogue com a sua conta aberta e com internet: quem soma os resultados é o servidor do Radar. Mostra os 50 primeiros de cada jogo.</p>`;
 }
-function vTorcedor(n){return `<div id="tcd"><section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><h1>${escH(n)}</h1></div></section><div class="wrap sec"><p class="note">Carregando…</p></div></div>`}
+function vTorcedor(n){return `<div id="tcd"><section class="ph"><div class="wrap">${jgVolta}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><h1>${escH(n)}</h1></div></section><div class="wrap sec"><p class="note">Carregando…</p></div></div>`}
 async function desenharTorcedor(n){
   let d;try{d=await acApi('GET','/torcedor/'+encodeURIComponent(n))}catch(e){const el=$('#tcd');if(el)el.querySelector('.sec').innerHTML=`<p class="note">${escH(e.message)}</p><a class="btn" href="#ranking">Ver o ranking</a>`;return}
   const el=$('#tcd');if(!el)return;const c=CM[d.fav],dt=new Date(d.desde),pos=p=>p?`${p}º no ranking`:'Fora do ranking';
   const mes=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][dt.getMonth()];
-  el.innerHTML=`<section class="ph"><div class="wrap">${gSwitch('ranking')}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><div class="acph">${uav(d.nome,d.fav,64)}<div><h1>${escH(d.nome)}</h1><p class="lede">${c?`${crest(c,22)} Torce para o ${c.n} · `:''}No Radar desde ${mes}/${dt.getFullYear()}</p></div></div></div></section>
+  el.innerHTML=`<section class="ph"><div class="wrap">${jgVolta}<span class="lbl"><a href="#ranking">Ranking</a> · torcedor</span><div class="acph">${uav(d.nome,d.fav,64)}<div><h1>${escH(d.nome)}</h1><p class="lede">${c?`${crest(c,22)} Torce para o ${c.n} · `:''}No Radar desde ${mes}/${dt.getFullYear()}</p></div></div></div></section>
 <div class="wrap sec acp"><div class="rkg">
 <div class="acbox"><h3>Chute o Craque</h3><p class="note">${pos(d.cs.posicao)}</p><div class="kp"><div><b>${d.cs.max}</b><span>Maior sequência</span></div><div><b>${d.cs.vitorias}</b><span>Vitórias</span></div><div><b>${d.cs.media==null?'–':String(d.cs.media).replace('.',',')}</b><span>Chutes por vitória</span></div></div></div>
 <div class="acbox"><h3>Diretor de Futebol</h3><p class="note">${pos(d.dj.posicao)}</p><div class="kp"><div><b>${d.dj.nota?djFmt(d.dj.nota):'–'}</b><span>Melhor nota</span></div><div><b>${d.dj.dias}</b><span>Recorde de dias</span></div><div><b>${d.dj.vitorias}</b><span>Janelas fechadas</span></div><div><b>${d.dj.partidas}</b><span>Janelas jogadas</span></div></div></div>

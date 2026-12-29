@@ -54,7 +54,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <link rel="stylesheet" href="/paginas.css">
 </head>
 <body>
-<header class="topo"><div><a class="logo" href="/"><img src="/marca-brasileirao/radar-logo-horizontal.svg" alt="${NOME}, início" height="30"></a><nav aria-label="Principal"><a href="/#mercado">Mercado</a><a href="/#clubes">Clubes</a><a href="/#jogo">Jogos</a></nav></div></header>
+<header class="topo"><div><a class="logo" href="/"><img src="/marca-brasileirao/radar-logo-horizontal.svg" alt="${NOME}, início" height="30"></a><nav aria-label="Principal"><a href="/#mercado">Mercado</a><a href="/#clubes">Clubes</a><a href="/#jogos">Jogos</a></nav></div></header>
 <main>
 ${corpo}
 </main>
