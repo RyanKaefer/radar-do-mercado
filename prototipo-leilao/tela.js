@@ -1,5 +1,5 @@
 // Leilão do Brasileirão: as telas. Só lê a visão do técnico (motor.visao) e manda ações (motor.agir).
-import {criar, agir, andar, visao, premios, entrosamento, forca, tabela, escala, largura, previsao, TATICAS, FUNCAO, TEMPO, SETOR, REGRAS, MISSOES, HABS} from './motor.js';
+import {criar, agir, andar, visao, premios, entrosamento, forca, tabela, escala, largura, previsao, TATICAS, FUNCAO, TEMPO, SETOR, REGRAS, MISSOES, HABS, barra, qualidade} from './motor.js';
 import {TURMA, ZOAS, criarBots, pensar} from './bots.js';
 import {TEM, abreSala, entraSala, procuraSala, conecta, espelho, acerta, ligaDe} from './online.js';
 import {JOGADORES, CLUBES, JOG, versao} from './elenco.js';
@@ -268,7 +268,7 @@ function garanteCampo(chave, A, B) {
   if (sem3d) { if (!el.classList.contains('sem')) { el.classList.add('sem'); el.insertAdjacentHTML('beforeend', '<p>O campo em 3D não abriu neste navegador. Acompanhe pela narração.</p>'); } return; }
   if (!M3) return;
   largaCampo();
-  try { campo = M3.criaCampo(el, A, B); campo.chave = chave; preparaChute(); campo.aoBater = bateBola; campo.el = el.querySelector('canvas'); } catch (e) { console.warn(e); sem3d = true; }
+  try { campo = M3.criaCampo(el, A, B); campo.chave = chave; preparaChute(); campo.aoBater = bateBola; campo.aoTrave = () => toca('trave'); campo.el = el.querySelector('canvas'); if (S?.camp?.final && chave !== 'pen') setTimeout(() => M3.carregaPerto().catch(() => {}), 9000); /* final pode ir para os pênaltis: já deixa os modelos de perto baixados */ } catch (e) { console.warn(e); sem3d = true; }
 }
 // Velocidade só vale com a bola rolando
 const ritmo = () => (S.fase === 'jogo' || S.fase === 'penalti' || location.hash === '#teste' ? vel : 1);
@@ -278,13 +278,13 @@ function pinta(n) {
   if (campo && !['camp', 'pen'].includes(telaAtual)) largaCampo();
   if (!campo || !S?.camp || dlg.open) return;
   const g = S.camp.jogos.find(g => g.a === 0 || g.b === 0) || S.camp.jogos[0], qts = Math.ceil(dt * ritmo() / .1) || 1; let q;
-  for (let i = 1; i <= qts; i++) q = campo.quadro(dt * ritmo() / qts, {g, fase: S.fase, pen: telaAtual === 'pen' ? S.pen : null, posturas: [S.t[g.a].postura, S.t[g.b].postura], so: i < qts}); // em 4x, aparelho lento anda em mais passos
+  for (let i = 1; i <= qts; i++) q = campo.quadro(dt * ritmo() / qts, {g, fase: S.fase, pen: telaAtual === 'pen' ? S.pen : null, pego: S.pen?.pega === 0, rel: S.pen?.res && S.fase === 'penalti' ? (TEMPO.penalti - S.ate + S.agora) / 1000 : null, posturas: [S.t[g.a].postura, S.t[g.b].postura], so: i < qts}); // em 4x, aparelho lento anda em mais passos
   const ids = [g.a, g.b], tag = $('#tag3'), T = q.tag;
   if (tag) { tag.hidden = !T; if (T) { const h = `<b>${esc(curto(T.j.n))}</b>`; if (tag._h !== h + T.l) { tag._h = h + T.l; tag.innerHTML = h; tag.style.setProperty('--c', campo.kits[T.l].b); } tag.style.transform = `translate(${T.x.toFixed(1)}px,${T.y.toFixed(1)}px) translate(-50%,-100%)`; } }
   const te = $('#terco'), L = q.lance, k = L ? L.j.i + '-' + S.camp.jogos.indexOf(g) : ''; if (te && te._k !== k) { te._k = k; te.innerHTML = L ? `<div style="--c:${doClube(ids[L.l])}">${foto(L.j)}<span>${L.jog ? iconeH(L.jog) + HABS[L.jog].n + '!' : ids[L.l] === 0 ? 'Chance do seu time' : 'Chance de ' + esc(S.t[ids[L.l]].nome)}</span><b>${esc(L.j.n)}</b></div>` : ''; }
   $('#gram')?.classList.toggle('rep', !!q.replay);
   if (q.corte) { const c = $('#corta'); if (c) { c.className = ''; void c.offsetWidth; c.className = 'vai'; } }
-  if (telaAtual === 'pen') { const l = campo.alvos(); document.querySelectorAll('#alvos button').forEach((b, i) => { const a = l[i]; Object.assign(b.style, {left: a.x + 'px', top: a.y + 'px', width: a.w + 'px', height: a.h + 'px'}); }); }
+  if (telaAtual === 'pen') { const l = campo.alvos(), bs = [...document.querySelectorAll('#alvos button')]; campo.marca(bs.length ? bs.map(b => ({txt: b.textContent, on: b.className === 'on', foco: b.matches(':hover, :focus-visible')})) : null); bs.forEach((b, i) => { const a = l[i]; Object.assign(b.style, {left: a.x + 'px', top: a.y + 'px', width: a.w + 'px', height: a.h + 'px'}); }); andaBarra(); }
 }
 requestAnimationFrame(pinta);
 const uni = l => campo ? `<i class="uni" style="background:linear-gradient(90deg,${campo.kits[l].b} 60%,${campo.kits[l].c[0]} 0)" title="Cor da camisa"></i>` : '';
@@ -310,19 +310,46 @@ function tCamp(V) {
 }
 
 // ---------- pênaltis
-const bate0 = P => P.bate === P.a;
+const bate0 = P => P.bate === P.a, CANTOS = ['na esquerda', 'no meio', 'na direita'];
+// Quem bate escolhe o canto e depois segura a barra de força; só então a cobrança vai para o motor. {l: canto, ch: cobrança, t0: começo do ponteiro, f: onde parou}
+let mira = null;
+const chegaBola = q => (q === 'fraco' ? 860 : 640); // milissegundos entre o pé e o gol, com folga
+const chavePen = P => P.ca.length + P.cb.length - (P.res ? 1 : 0) + '-' + P.bate; // a mesma antes e depois do chute
+const ponteiro = () => { const b = barra(S.pen), x = (performance.now() - mira.t0) / b.ms % 2; return x > 1 ? 2 - x : x; };
+function andaBarra() {
+  const P = S.pen, el = $('#forca'); if (!el || !mira || mira.f != null || !P || P.res || mira.ch !== chavePen(P)) return;
+  const x = ponteiro(); el.style.setProperty('--x', x); if (S.ate - S.agora < 350) chuta(x); // o tempo acabou com o ponteiro andando: vale onde ele está
+}
+function chuta(x) {
+  const P = S?.pen; if (!mira || mira.f != null || !P || P.res || P.bate !== 0 || mira.ch !== chavePen(P)) return;
+  mira.f = x ?? ponteiro(); mira.q = qualidade(P, mira.f); $('#forca')?.style.setProperty('--x', mira.f); toca('trava'); faz({tipo: 'penalti', l: mira.l, f: mira.f}); desenha();
+}
+function escolheCanto(l) {
+  const P = S?.pen; if (!P || P.res) return;
+  if (P.pega === 0) return faz({tipo: 'penalti', l});
+  if (P.bate === 0 && P.canto == null && !(mira?.ch === chavePen(P) && mira.f != null)) { mira = {l, ch: chavePen(P), t0: performance.now()}; toca('lance'); desenha(); }
+}
+const NOTA = {perfeito: 'Na medida!', bom: 'Boa batida', fraco: 'Saiu fraco', forte: 'Forte demais'};
+const claro = h => { const [r, g, b] = [1, 3, 5].map(i => (parseInt(h.slice(i, i + 2), 16) / 255) ** 2.2); return .2126 * r + .7152 * g + .0722 * b > .32; }; // cor clara pede letra escura
+/** Faixa de transmissão com o resultado da cobrança: quem decidiu, na cor do clube dele. */
+function avisoPen(V, P, res) {
+  const pega = res === 'defendeu', t = pega ? (P.bate === P.a ? P.b : P.a) : P.bate, j = pega ? V.t[t].time.find(x => x.j.s === 'G')?.j || P.j : P.j, tx = {gol: 'Gol!', defendeu: 'Defendeu!', fora: 'Para fora!', trave: 'Na trave!'}[res], bom = res === 'gol' || pega;
+  return `<div class="pr ${bom ? (claro(doClube(t)) ? 'claro' : '') : 'ruim'}" style="--c:${doClube(t)}" role="status" aria-label="${tx} ${esc(j.n)}"><div class="pr-f">${foto(j, 'g')}</div><div class="pr-t" aria-hidden="true"><strong>${[...tx].map((l, i) => `<i style="--i:${i}">${l === ' ' ? '&nbsp;' : l}</i>`).join('')}</strong><span>${esc(j.n)}</span></div><div class="pr-e" aria-hidden="true">${escudo(V.t[t].esc, 80)}</div></div>`;
+}
 function tPen(V) {
-  const P = V.pen, A = V.t[P.a], Bt = V.t[P.b], bato = P.bate === 0, pego = P.pega === 0, feito = bato ? P.canto : pego ? P.pulo : 1;
-  const saiu = P.res && V.resta < 1250 || S.fase === 'fim', res = saiu ? P.res : null; // o placar espera a bola chegar
+  const P = V.pen, A = V.t[P.a], Bt = V.t[P.b], bato = P.bate === 0, pego = P.pega === 0, minha = bato && mira?.ch === chavePen(P) ? mira : null;
+  const saiu = P.res && V.resta < TEMPO.penalti - TEMPO.corre - chegaBola(P.q) || S.fase === 'fim', res = saiu ? P.res : null; // o placar espera a bola chegar
   const ca = P.res && !saiu && bate0(P) ? P.ca.slice(0, -1) : P.ca, cb = P.res && !saiu && !bate0(P) ? P.cb.slice(0, -1) : P.cb, soma = c => c.reduce((a, b) => a + b, 0);
   tela('pen', `<section class="pn"><div id="ppl"></div><div id="gr"></div><div id="pac"></div></section>`);
-  poe('gr', CAMPO.replace('<div id="avs">', '<div id="alvos"></div><div id="avs">')); garanteCampo('pen', A, Bt);
-  const bol = (c, n) => Array.from({length: Math.max(5, n)}, (_, i) => `<i class="${c[i] == null ? '' : c[i] ? 'g' : 'e'}"></i>`).join('');
-  const m = Math.max(ca.length, cb.length);
-  poe('ppl', `<h1>Pênaltis</h1><div class="ppl"><span>${escudo(A.esc, 40)}<b>${esc(A.nome)}</b><em>${bol(ca, m)}</em></span><strong>${soma(ca)} x ${soma(cb)}</strong><span>${escudo(Bt.esc, 40)}<b>${esc(Bt.nome)}</b><em>${bol(cb, m)}</em></span></div>`);
-  poe('alvos', !P.res && feito == null ? ['Esquerda', 'Meio', 'Direita'].map((n, i) => `<button data-r="pen" data-v="${i}">${n}</button>`).join('') : '');
-  poe('avs', res ? `<div class="carimbo ${res === 'gol' ? 'eu' : ''}">${{gol: 'Gol', defendeu: 'Defendeu', fora: 'Para fora'}[res]}</div>` : '');
-  poe('pac', `<p class="esp">${foto(P.j)}<span><b>${esc(P.j.n)}</b> bate pelo ${bato ? 'seu time' : 'time de ' + esc(quem(P.bate))}.<br>${P.res ? '&nbsp;' : bato ? (P.canto == null ? 'Toque no canto onde quer chutar.' : 'Chutou. Esperando o goleiro.') : pego ? (P.pulo == null ? 'Toque no canto para onde vai pular.' : 'Pulou. Esperando a batida.') : 'Só olhando.'}</span></p>`);
+  poe('gr', CAMPO.replace('<div id="avs">', '<div id="alvos"></div><div id="bfor"></div><div id="avs">')); garanteCampo('pen', A, Bt);
+  const bol = (c, n, novo) => Array.from({length: Math.max(5, n)}, (_, i) => `<i class="${c[i] == null ? '' : c[i] ? 'g' : 'e'}${novo && i === c.length - 1 ? ' novo' : ''}"></i>`).join('');
+  const m = Math.max(ca.length, cb.length), escolhe = !P.res && (bato ? P.canto == null && !minha : pego && P.pulo == null), mede = !P.res && minha && minha.f == null && P.canto == null;
+  poe('ppl', `<h1>Pênaltis</h1><div class="ppl"><span>${escudo(A.esc, 40)}<b>${esc(A.nome)}</b><em>${bol(ca, m, res && bate0(P))}</em></span><strong>${soma(ca)} x ${soma(cb)}</strong><span>${escudo(Bt.esc, 40)}<b>${esc(Bt.nome)}</b><em>${bol(cb, m, res && !bate0(P))}</em></span></div>`);
+  // de trás do gol, a esquerda da tela é a direita de quem bate
+  poe('alvos', escolhe || mede ? [0, 1, 2].map(i => `<button data-r="pen" data-v="${i}" class="${mede && minha.l === i ? 'on' : ''}">${['Esquerda', 'Meio', 'Direita'][pego ? 2 - i : i]}</button>`).join('') : '');
+  if (mede || (minha?.f != null && !saiu)) { const b = barra(P), pc = x => (x * 100).toFixed(1) + '%'; poe('bfor', `<div id="forca" class="${minha.f != null ? 'parou ' + minha.q : ''}" style="--x:${minha.f ?? 0}"><b>${minha.f != null ? NOTA[minha.q] : 'Força'}</b><div><u style="left:${pc(b.c - b.a)};width:${pc(b.a * 2)}"></u><s style="left:${pc(b.c - b.v)};width:${pc(b.v * 2)}"></s><i></i></div></div>${mede ? '<button class="b1" data-r="forca">Chutar</button>' : ''}`); } else poe('bfor', '');
+  poe('avs', res ? avisoPen(V, P, res) : ''); $('#avs .pr')?.classList.toggle('sai', V.resta < 260 && S.fase === 'penalti'); // sai antes do corte para a próxima cobrança
+  poe('pac', `<p class="esp">${foto(P.j)}<span><b>${esc(P.j.n)}</b> bate pelo ${bato ? 'seu time' : 'time de ' + esc(quem(P.bate))}.<br>${P.res ? '&nbsp;' : bato ? (mede ? 'Pare o ponteiro no verde. Antes sai fraco, depois sobe demais.' : escolhe ? 'Escolha o canto.' : 'Pronto. Esperando o goleiro.') : pego ? (P.pulo == null ? 'Escolha o canto para onde vai pular.' : 'Pronto. Esperando a batida.') : 'Só olhando.'}</span></p>`);
 }
 
 // ---------- fim
@@ -398,7 +425,7 @@ function eventos() {
     else if (e.tipo === 'var') { toca('var'); aviso(`<div class="vr"><b>VAR</b><span>Possível impedimento<em>${esc(e.p.n)}</em></span></div>`, 1e6); }
     else if (e.tipo === 'anulado') { toca('anulado'); aviso(`<div class="vr nao"><b>VAR</b><span>Gol anulado<em>${esc(e.p.n)}: ${e.cm} cm impedido</em></span></div>`, 2000); }
     else if (e.tipo === 'quase') { toca('quase'); if (e.heroi) aviso(`<div class="gl hb3" style="--c:${doClube(e.contra)}">${foto(e.heroi)}<b>${e.res === 'corte' ? 'Carrinho!' : 'Paredão!'}</b><span>${esc(e.heroi.n)}</span></div>`, 1500); }
-    else if (e.tipo === 'cobranca') setTimeout(() => toca(e.res === 'gol' ? 'gol' : 'sofri'), 950 / ritmo());
+    else if (e.tipo === 'cobranca') setTimeout(() => toca(e.t === 0 || !(S?.pen?.pega === 0) ? (e.res === 'gol' ? 'gol' : 'sofri') : e.res === 'gol' ? 'sofri' : 'gol'), (TEMPO.corre + chegaBola(e.q) - 60) / ritmo());
     else if (e.tipo === 'campeao') toca('apito');
   }
 }
@@ -440,7 +467,7 @@ function desenha() {
   else if (f === 'missoes') tMissoes(V);
   else if (['pre', 'jogo', 'pos'].includes(f)) tCamp(V);
   else if (f === 'penalti') tPen(V);
-  else if (f === 'fim') { fimEm ||= performance.now(); if (['camp', 'pen'].includes(telaAtual) && performance.now() - fimEm < (S.pen ? 1200 : 2600)) S.pen ? tPen(V) : tCamp(V); else tFim(V); }
+  else if (f === 'fim') { fimEm ||= performance.now(); if (['camp', 'pen'].includes(telaAtual) && performance.now() - fimEm < (S.pen ? 2400 : 2600)) S.pen ? tPen(V) : tCamp(V); else tFim(V); }
   else tLeilao(V);
   anota(); topo();
 }
@@ -462,7 +489,7 @@ setInterval(() => {
 function faz(a) { if (!S) return; if (ON) { ON.manda(S.lote ? {...a, n: S.lote.n} : a); return true; } rel = Math.max(rel, S.agora); if (agir(S, 0, a)) { eventos(); desenha(); return true; } }
 const RAPIDO = {
   lance: v => faz({tipo: 'lance', v: S.lote.lance + +v}), passar: () => faz({tipo: 'passar'}), pega: () => faz({tipo: 'pega'}), chapeu: () => faz({tipo: 'chapeu'}),
-  envelope: () => faz({tipo: 'envelope', v: valor}), feira: v => faz({tipo: 'feira', j: +v}), postura: p => faz({tipo: 'postura', p}), pen: l => faz({tipo: 'penalti', l: +l}),
+  envelope: () => faz({tipo: 'envelope', v: valor}), feira: v => faz({tipo: 'feira', j: +v}), postura: p => faz({tipo: 'postura', p}), pen: l => escolheCanto(+l), forca: () => chuta(),
   aceita: n => faz({tipo: 'aceitar', n: +n}), recusa: n => faz({tipo: 'recusar', n: +n}), vende: j => { faz({tipo: 'vitrine', j: j === '' ? null : +j}); TR.da = null; desenha(); },
   trDin: d => { const max = S.t[0].grana, min = -S.t[TR.rival].grana; TR.din = Math.max(min, Math.min(max, TR.din + +d)); desenha(); },
   propoe: () => faz({tipo: 'propor', para: TR.rival, da: TR.da, quer: TR.quer, din: TR.din}),
@@ -501,7 +528,8 @@ function regras() {
   <dt>Habilidades</dt><dd>Na hora da compra, na sorte: ${Math.round(REGRAS.habil * 100)}% dos jogadores vêm com uma. Ela aparece depois do martelo e vai junto se alguém der o chapéu.<div class="habs">${Object.entries(HABS).map(([k, h]) => `<div>${seloH(k)}<span><b>${h.n}</b>${h.d}</span></div>`).join('')}</div></dd>
   <dt>Entrosamento</dt><dd>Cada colega do mesmo clube vale +${REGRAS.entrosa} na nota do jogador, até +${REGRAS.entrosaMax}.</dd>
   <dt>Lote surpresa</dt><dd><b>Às cegas:</b> cada um escreve quanto paga, sem ver o dos outros. <b>Preço caindo:</b> o primeiro que apertar leva.</dd>
-  <dt>Campeonato</dt><dd>Todos contra todos, e os dois primeiros fazem a final. No intervalo, os times trocam de lado. <b>Segurar</b> esfria o jogo, bom para quem está ganhando. <b>Para cima</b> abre o jogo para os dois lados, bom para quem precisa do gol.</dd></dl>`);
+  <dt>Campeonato</dt><dd>Todos contra todos, e os dois primeiros fazem a final. No intervalo, os times trocam de lado. <b>Segurar</b> esfria o jogo, bom para quem está ganhando. <b>Para cima</b> abre o jogo para os dois lados, bom para quem precisa do gol.</dd>
+  <dt>Pênaltis</dt><dd>Final empatada vai para os pênaltis. Para bater, escolha o canto e pare o ponteiro no verde da barra de força: antes a bola sai fraca, depois sobe demais. Jogador de nota alta tem o verde maior. Para defender, escolha o canto do pulo.</dd></dl>`);
 }
 const iconeSom = () => { const b = $('#bsom'), l = somLigado(); b.setAttribute('aria-label', l ? 'Desligar o som' : 'Ligar o som'); b.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/>${l ? '<path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/>' : '<path d="m16 9.500 5 5m0-5-5 5"/>'}</svg>`; };
 
@@ -517,6 +545,10 @@ document.addEventListener('click', e => {
 document.addEventListener('input', e => { if (e.target.id === 'rval') mudaValor(+e.target.value); });
 document.addEventListener('submit', e => { e.preventDefault(); acorda(); leNome(); guarda('conf', conf); const v = e.submitter?.dataset.vai || (convite() ? 'entra' : TEM ? 'busca' : 'bots'); v !== 'bots' ? vaiSala(v, e.submitter) : comecar(); });
 document.addEventListener('keydown', e => {
+  if (S?.fase === 'penalti' && !dlg.open && !e.repeat && !e.ctrlKey && !e.metaKey && !e.altKey) { // setas escolhem o canto, espaço para a barra
+    const i = ['ArrowLeft', 'ArrowUp', 'ArrowRight'].indexOf(e.key), v = i < 0 && e.key === 'ArrowDown' ? 1 : i;
+    if (v >= 0 && document.querySelector('#alvos button')) { e.preventDefault(); escolheCanto(S.pen.pega === 0 ? 2 - v : v); } else if (e.key === ' ' && document.querySelector('[data-r=forca]')) { e.preventDefault(); chuta(); } return;
+  }
   if (!S || dlg.open || e.repeat || e.ctrlKey || e.metaKey || e.altKey || !S.lote) return;
   const k = e.key.toLowerCase(), L = S.lote;
   if (S.fase === 'lance' && L.tipo === 'normal' && '123'.includes(k)) RAPIDO.lance([1, 5, 10][k - 1]);

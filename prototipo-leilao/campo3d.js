@@ -4,7 +4,8 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.m
 import {TEMPO, FUNCAO, escala, largura} from './motor.js';
 import {CLUBES, PELE} from './dados.js';
 import {MOD, pronto, textura, quando, novaPose, amostra, mistura, BRACOS, novoEsqueleto, veste, pessoa, matCorpo, matCabeca} from './modelos.js';
-export {pronto};
+import {carregaPerto, reflexo, jogadorPerto, gramado, marcas, carimba} from './perto.js';
+export {pronto, carregaPerto};
 
 const {PI, sin, cos, min, max, abs, hypot, random, sign, atan2, floor} = Math;
 const mix = (a, b, t) => a + (b - a) * t, lim = (v, a, b) => max(a, min(b, v)), sorte = (a, b) => a + random() * (b - a), suave = t => t * t * (3 - 2 * t);
@@ -53,7 +54,7 @@ const tela2d = (w, h, f) => { const c = document.createElement('canvas'); c.widt
 let R3 = null; // um desenhista só para a página inteira
 function desenhista() {
   if (R3) return R3;
-  R3 = new THREE.WebGLRenderer({antialias: true, powerPreference: 'high-performance'});
+  R3 = new THREE.WebGLRenderer({antialias: true, stencil: true, powerPreference: 'high-performance'});
   R3.outputColorSpace = THREE.SRGBColorSpace; R3.toneMapping = THREE.ACESFilmicToneMapping; R3.toneMappingExposure = 1.12;
   R3.shadowMap.enabled = !TOQUE; R3.shadowMap.type = THREE.PCFShadowMap; R3.pr = min(devicePixelRatio || 1, TOQUE ? 1.6 : 1.75);
   R3.domElement.className = 'tela3d'; R3.domElement.setAttribute('aria-hidden', 'true');
@@ -67,7 +68,7 @@ export function criaCampo(el, casa, fora) {
   el.prepend(R.domElement);
   const guarda = o => (lixo.push(o), o), mat = (o) => guarda(new THREE.MeshStandardMaterial({roughness: .78, metalness: 0, ...o}));
   cena.background = new THREE.Color('#0a0c12'); cena.fog = new THREE.Fog('#0a0c12', 95, 190);
-  cena.add(new THREE.HemisphereLight('#dbe6ff', '#2c4a33', 1.5));
+  const ceu = new THREE.HemisphereLight('#dbe6ff', '#2c4a33', 1.5); cena.add(ceu);
   const sol = new THREE.DirectionalLight('#fff4e0', 2.5); sol.position.set(-22, 46, 30); cena.add(sol, sol.target);
   const contra = new THREE.DirectionalLight('#9fc0ff', 1.1); contra.position.set(26, 30, -40); cena.add(contra);
   if (R.shadowMap.enabled) { sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048); const s = sol.shadow.camera; s.left = -HL - 6; s.right = HL + 6; s.top = HW + 14; s.bottom = -HW - 14; s.near = 5; s.far = 120; sol.shadow.bias = -.0006; sol.shadow.normalBias = .03; }
@@ -89,23 +90,27 @@ export function criaCampo(el, casa, fora) {
   // placas de publicidade
   const placa = guarda(tela2d(2048, 64, (x, w) => { const l = ['LEILÃO DO BRASILEIRÃO', 'RADAR DO BRASILEIRÃO', CLUBES[casa.esc].n.toUpperCase() + ' x ' + CLUBES[fora.esc].n.toUpperCase()]; l.forEach((t, i) => { const a = w / 3; x.fillStyle = ['#d4143a', '#15161b', '#f2f2f2'][i]; x.fillRect(a * i, 0, a, 64); x.fillStyle = i === 2 ? '#111' : '#fff'; x.font = '900 44px "Sofia Sans Extra Condensed", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, a * (i + .5), 35, a - 40); }); }));
   placa.wrapS = THREE.RepeatWrapping;
-  const poePlaca = (w, x, z, r, rep) => { const t = guarda(placa.clone()); t.repeat.x = rep; const m = new THREE.Mesh(guarda(new THREE.PlaneGeometry(w, 1.5)), guarda(new THREE.MeshBasicMaterial({map: t, side: THREE.DoubleSide, toneMapped: false, color: '#c8c8c8'}))); m.position.set(x, .75, z); m.rotation.y = r; cena.add(m); };
-  poePlaca(HL * 2 + 8, 0, -HW - 4.4, 0, 1); for (const s of [-1, 1]) for (const l of [-1, 1]) poePlaca(HW - GW - 2, s * (HL + 6.6), l * (HW + GW + 2) / 2, -s * PI / 2, .34);
+  const poePlaca = (w, x, z, r, rep) => { const t = guarda(placa.clone()); t.repeat.x = rep; const m = new THREE.Mesh(guarda(new THREE.PlaneGeometry(w, 1.5)), guarda(new THREE.MeshBasicMaterial({map: t, side: THREE.DoubleSide, toneMapped: false, color: '#c8c8c8'}))); m.position.set(x, .75, z); m.rotation.y = r; cena.add(m); return m; };
+  const placasGol = [];
+  poePlaca(HL * 2 + 8, 0, -HW - 4.4, 0, 1); for (const s of [-1, 1]) for (const l of [-1, 1]) placasGol[s > 0 ? 'unshift' : 'push'](poePlaca(HW - GW - 2, s * (HL + 6.6), l * (HW + GW + 2) / 2, -s * PI / 2, .34));
 
   // gols e rede
-  const {est} = MOD, branco = mat({color: '#ffffff', roughness: .35, emissive: '#444444'}), fio = guarda(tela2d(64, 64, x => { x.clearRect(0, 0, 64, 64); x.strokeStyle = '#ffffff'; x.lineWidth = 7; x.strokeRect(0, 0, 64, 64); })), redes = {};
+  const bojo = new THREE.Vector4(0, 0, 0, 0), {est} = MOD, branco = mat({color: '#ffffff', roughness: .35, emissive: '#444444'}), fio = guarda(tela2d(64, 64, x => { x.clearRect(0, 0, 64, 64); x.strokeStyle = '#ffffff'; x.lineWidth = 7; x.strokeRect(0, 0, 64, 64); })), redes = {}, traves = {};
   fio.wrapS = fio.wrapT = THREE.RepeatWrapping; fio.anisotropy = 8;
   for (const s of [-1, 1]) {
     const g = new THREE.Group(), trave = new THREE.Mesh(est.gol, branco), rede = new THREE.Mesh(est.rede, guarda(new THREE.MeshBasicMaterial({map: fio, color: '#dfe5ea', transparent: true, opacity: .62, side: THREE.DoubleSide, depthWrite: false})));
-    trave.castShadow = true; g.add(trave, rede); redes[s] = rede; g.position.x = s * HL; if (s < 0) g.rotation.y = PI; cena.add(g);
+    if (s > 0) rede.material.onBeforeCompile = h => { h.uniforms.uBojo = {value: bojo}; h.vertexShader = 'uniform vec4 uBojo;\n' + h.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n{ vec3 dB=position-uBojo.xyz; transformed.x+=uBojo.w*exp(-dot(dB.yz,dB.yz)*.55)*smoothstep(-.2,1.2,position.x); }'); };
+    trave.castShadow = true; g.add(trave, rede); redes[s] = rede; traves[s] = trave; g.position.x = s * HL; if (s < 0) g.rotation.y = PI; cena.add(g);
   }
 
   // estádio: luz calculada no Blender e guardada em cada ponto
   const tempo = {value: 0}, festa = {value: new THREE.Vector2(.12, .12)}, conc = textura('concreto', {cor: false, rep: true}), cor3 = h => new THREE.Color(h);
+  // o lado da câmera de TV não tem arquibancada; quando se olha de trás do gol, a do outro lado aparece espelhada ali
+  const outroLado = new THREE.Group(); outroLado.scale.z = -1; outroLado.visible = false; cena.add(outroLado);
   const obra = (nome, cor, degraus) => {
     const m = guarda(new THREE.MeshBasicMaterial({color: cor, side: THREE.DoubleSide}));
     m.onBeforeCompile = s => { s.uniforms.uCo = {value: conc}; s.uniforms.uAs = {value: cor3(CLUBES[casa.esc].cor).lerp(cor3('#20232c'), .45)}; s.vertexShader = 'attribute float luz; varying float vL; varying vec2 vO; varying float vN;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\nvL=luz; vO=uv; vN=abs(normal.y);'); s.fragmentShader = 'uniform sampler2D uCo; uniform vec3 uAs; varying float vL; varying vec2 vO; varying float vN;\n' + s.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>\nfloat cg=texture2D(uCo,vO*.13).r; diffuseColor.rgb*=(.55+cg*.9)*vL; ${degraus ? 'if(vN<.5){ float as=abs(fract(vO.x/.82)-.5); diffuseColor.rgb=mix(diffuseColor.rgb,uAs*vL*(.75+cg*.5),1.-smoothstep(.38,.44,as)); }' : ''}`); };
-    m.customProgramCacheKey = () => 'obra' + !!degraus; const o = new THREE.Mesh(est[nome], m); cena.add(o); return o;
+    m.customProgramCacheKey = () => 'obra' + !!degraus; const o = new THREE.Mesh(est[nome], m); cena.add(o); outroLado.add(new THREE.Mesh(est[nome], m)); return o;
   };
   obra('baixo', '#6d717c', 1); obra('cima', '#5b5f6b', 1); obra('teto1', '#3b3e48'); obra('cobertura', '#565a66'); obra('trelica', '#23262e');
   const fita = guarda(placa.clone()); fita.repeat.set(1 / 74, 1 / 2.4); cena.add(new THREE.Mesh(est.testeira, guarda(new THREE.MeshBasicMaterial({map: fita, side: THREE.DoubleSide, color: '#b9b9b9'}))), new THREE.Mesh(est.luz, guarda(new THREE.MeshBasicMaterial({color: '#ffffff', side: THREE.DoubleSide, toneMapped: false, fog: false}))));
@@ -113,13 +118,15 @@ export function criaCampo(el, casa, fora) {
   const cam_ = MOD.caminho, comp = [0]; for (let i = 1; i < cam_.length; i++) comp.push(comp[i - 1] + hypot(cam_[i][0] - cam_[i - 1][0], cam_[i][1] - cam_[i - 1][1]));
   const lugares = [[], []], D = TOQUE ? 1.32 : .92; let trecho = 0;
   MOD.filas.forEach(([s, y], f) => { if (TOQUE && f > 20) return; const tot = comp.at(-1); trecho = 0; for (let a = 1 + (f % 2) * D / 2; a < tot - 1;) { while (comp[trecho + 1] < a) trecho++; const [x0, z0, nx, nz] = cam_[trecho], q = cam_[trecho + 1], u = (a - comp[trecho]) / (comp[trecho + 1] - comp[trecho]), mx = mix(nx, q[2], u), mz = mix(nz, q[3], u), curva = 1 + s * hypot(q[2] - nx, q[3] - nz) / (comp[trecho + 1] - comp[trecho]); a += D / curva; if (random() < .06 || (a % 26) < 1.5) continue; const x = mix(x0, q[0], u) + mx * s; lugares[x < 0 ? 0 : 1].push([x, y, mix(z0, q[1], u) + mz * s, atan2(-mx, -mz), f]); } });
+  const desfoca = {value: 0}; // nos pênaltis a torcida fica um pouco fora de foco, como numa lente de verdade
   const quadro_ = guarda(new THREE.PlaneGeometry(1.62, 3.24)); quadro_.translate(0, 1.5, 0); const povos = [];
   [casa, fora].forEach((T, l) => {
     const n = lugares[l].length, g = guarda(quadro_.clone()), at = new Float32Array(n * 4), t = textura('t-' + T.esc), O = new THREE.Object3D(), m = guarda(new THREE.MeshBasicMaterial({map: t, alphaTest: .42, side: THREE.DoubleSide}));
     const I = new THREE.InstancedMesh(g, m, n); lugares[l].forEach(([x, y, z, r, f], i) => { O.position.set(x, y, z); O.rotation.set(0, r + sorte(-.15, .15), 0); const e = sorte(.92, 1.06); O.scale.set(random() < .5 ? e : -e, e, e); O.updateMatrix(); I.setMatrixAt(i, O.matrix); at.set([floor(random() * 10), random(), f < 14 ? sorte(.62, .86) - (f > 11 ? .12 : 0) : sorte(.42, .62), random()], i * 4); });
     g.setAttribute('gente', new THREE.InstancedBufferAttribute(at, 4)); I.frustumCulled = false; I.visible = false; quando(t, () => (I.visible = true));
-    m.onBeforeCompile = s => { s.uniforms.uT = tempo; s.uniforms.uF = festa; s.vertexShader = 'uniform float uT; uniform vec2 uF; attribute vec4 gente; varying float vB;\n' + s.vertexShader.replace('#include <uv_vertex>', `#include <uv_vertex>\nfloat am=uF.${l ? 'y' : 'x'}; float oq=step(fract(gente.y*7.+floor(uT*.7+gente.w*3.)*.37),am*.62); vMapUv=vec2((gente.x+uv.x)/10.,uv.y*.5+.5-oq*.5); vB=gente.z*(1.+min(am,1.)*.25);`).replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed.y+=abs(sin(uT*(5.+gente.y*2.)+gente.w*6.28))*min(am,1.2)*.42*(.25+oq); transformed.x+=sin(uT*.9+gente.w*6.28)*.03*position.y;'); s.fragmentShader = 'varying float vB;\n' + s.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\ndiffuseColor.rgb*=vB;'); };
+    m.onBeforeCompile = s => { s.uniforms.uT = tempo; s.uniforms.uF = festa; s.uniforms.uDf = desfoca; s.vertexShader = 'uniform float uT; uniform vec2 uF; attribute vec4 gente; varying float vB;\n' + s.vertexShader.replace('#include <uv_vertex>', `#include <uv_vertex>\nfloat am=uF.${l ? 'y' : 'x'}; float oq=step(fract(gente.y*7.+floor(uT*.7+gente.w*3.)*.37),am*.62); vMapUv=vec2((gente.x+uv.x)/10.,uv.y*.5+.5-oq*.5); vB=gente.z*(1.+min(am,1.)*.25);`).replace('#include <begin_vertex>', '#include <begin_vertex>\ntransformed.y+=abs(sin(uT*(5.+gente.y*2.)+gente.w*6.28))*min(am,1.2)*.42*(.25+oq); transformed.x+=sin(uT*.9+gente.w*6.28)*.03*position.y;'); s.fragmentShader = 'uniform float uDf; varying float vB;\n' + s.fragmentShader.replace('#include <map_fragment>', 'vec4 gt=texture2D(map,vMapUv,uDf*1.7*(1.-smoothstep(26.,44.,1./gl_FragCoord.w))); diffuseColor*=gt; diffuseColor.rgb*=vB*(1.-uDf*.28);'); };
     m.customProgramCacheKey = () => 'povo' + l; cena.add(I); povos.push(I);
+    const E = new THREE.InstancedMesh(g, m, n); E.instanceMatrix = I.instanceMatrix; E.frustumCulled = false; E.visible = false; quando(t, () => (E.visible = true)); outroLado.add(E); povos.push(E);
   });
   // brilho dos refletores
   const halo = guarda(tela2d(128, 128, x => { const g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, '#fffdf2ff'); g.addColorStop(.12, '#fff6dcaa'); g.addColorStop(.4, '#cfe0ff2a'); g.addColorStop(1, '#00000000'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); })), matHalo = guarda(new THREE.SpriteMaterial({map: halo, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .75, fog: false, toneMapped: false}));
@@ -172,7 +179,7 @@ export function criaCampo(el, casa, fora) {
   const linhas = ['#2f8dff', '#ff3b3b'].map(c => { const m = guarda(new THREE.MeshBasicMaterial({color: c, toneMapped: false, transparent: true, opacity: .95})), ch = new THREE.Mesh(guarda(new THREE.PlaneGeometry(.085, HW * 2).rotateX(-PI / 2)), m), pr = new THREE.Mesh(guarda(new THREE.CylinderGeometry(.022, .022, 1, 6).translate(0, .5, 0)), m), po = new THREE.Mesh(guarda(new THREE.SphereGeometry(.075, 12, 8)), m); ch.position.y = .05; const g = new THREE.Group(); g.add(ch, pr, po); g.visible = false; g.renderOrder = 3; cena.add(g); return {g, ch, pr, po}; });
 
   // ---------- estado da encenação
-  const b = {x: 0, y: RB, z: 0, dono: null, voo: null}; let L = null, visto = 0, pausa = 0, tPasse = .6, saida = null, modo = 'espera', T0 = 0, foco = {x: 0, z: 0}, camPos = new THREE.Vector3(0, 30, HW + 40), camAlvo = new THREE.Vector3(), corte = true, festeiro = null, onda = [.12, .12];
+  const b = {x: 0, y: RB, z: 0, dono: null, voo: null}; let deGoleiro = false, L = null, visto = 0, pausa = 0, tPasse = .6, saida = null, modo = 'espera', T0 = 0, foco = {x: 0, z: 0}, camPos = new THREE.Vector3(0, 30, HW + 40), camAlvo = new THREE.Vector3(), corte = true, festeiro = null, onda = [.12, .12];
   const time = l => todos.filter(p => p.l === l), gol = l => todos.find(p => p.l === l && p.s === 'G'), lado = id => (id === casa.id ? 0 : 1), acha = j => todos.find(p => p.j.i === j.i);
   const dist = (p, x, z) => hypot(p.x - x, p.z - z), perto = (l, x, z, f = () => 1) => todos.filter(p => p.l === l && f(p)).sort((p, q) => dist(p, x, z) - dist(q, x, z))[0];
   // impedimento: o atacante não pode estar à frente da bola, do meio do campo e do penúltimo defensor ao mesmo tempo
@@ -332,25 +339,107 @@ export function criaCampo(el, casa, fora) {
   }
 
   // ---------- pênaltis
-  let pen = null;
-  function preparaPenalti(P) {
-    const l = lado(P.bate), p = acha(P.j), g = gol(1 - l); pen = {P, chave: P.ca.length + '-' + P.cb.length + '-' + P.bate, p, g, t: 0, foi: false}; modo = 'penalti'; L = null; saida = null; rastro.visible = false; b.voo = null; b.dono = null;
-    let n = 0; for (const q of todos) { q.dir = q.l === l ? 1 : -1; q.festa = q.mergulho = q.y = q.vx = q.vz = 0; q.pulo = q.livre = q.golpe = null; if (q === p) { q.x = HL - 13.6; q.z = -1.1; } else if (q === g) { q.x = HL - .5; q.z = 0; } else { q.x = -3 - (n % 2) * 1.6; q.z = (n / max(1, N - 3) - .5) * HW * 1.3; n++; } q.rot = q === g ? -PI / 2 : PI / 2; }
-    b.x = HL - 9.6; b.z = 0; b.y = RB; corte = true;
+  // Batedor e goleiro usam movimentos com o deslocamento gravado junto (clipe.r): o pé que apoia fica parado no chão e a bola sai do pé.
+  let pen = null; const MARCA = HL - HL * .29 * .7;
+  // ---------- de perto: nos pênaltis só dois jogadores importam, então eles, o gramado, a luz e as placas são outros
+  let lupa = null;
+  function abrePerto() {
+    if (lupa) return; lupa = {M: null, alvos: marcas(cena, {HL, GW, GH})}; lixo.push(...lupa.alvos.lixo);
+    ceu.intensity = .7; sol.intensity = 2.75; contra.intensity = 1.5; matGrama.color.setRGB(1.22, .72, .74); R.reflexo ||= reflexo(R);
+    sol.position.set(HL - 9 - 18, 34, 22); sol.target.position.set(HL - 9, 0, 0); sol.target.updateMatrixWorld(); if (sol.castShadow) { const s = sol.shadow.camera; s.left = -17; s.right = 17; s.top = 15; s.bottom = -15; s.near = 8; s.far = 80; s.updateProjectionMatrix(); sol.shadow.bias = -.0004; sol.shadow.normalBias = .018; sol.shadow.radius = 2.2; }
+    // a área em definição alta
+    const area = [HL - 21, HL + 6.4, -17.5, 17.5], K = TOQUE ? 40 : 66, tex = guarda(tela2d((area[1] - area[0]) * K, (area[3] - area[2]) * K, (x, w, h) => {
+      const X = v => (v - area[0]) * K, Y = v => (v - area[2]) * K, f = HL / 6; x.fillStyle = '#3f6733'; x.fillRect(0, 0, w, h);
+      for (let i = 0; i < 6; i++) { x.fillStyle = i % 2 ? '#4a7138' : '#3b6230'; x.fillRect(X(i * f), 0, f * K + 1, h); }
+      for (let i = 0; i < 70; i++) { const r = sorte(50, 190), a = sorte(r, w - r), c = sorte(r, h - r), g = x.createRadialGradient(a, c, 0, a, c, r); g.addColorStop(0, random() < .5 ? '#d8e08a12' : '#00000018'); g.addColorStop(1, '#00000000'); x.fillStyle = g; x.fillRect(a - r, c - r, r * 2, r * 2); }
+      for (const [cx, cz, r] of [[MARCA, 0, 1.5], [HL - .7, 0, 2.3], [HL - .7, -1.8, 1.6], [HL - .7, 1.8, 1.6]]) for (let i = 0; i < 26; i++) { const a = random() * 7, d = random() * r, q = sorte(.1, .5) * K, u = X(cx + cos(a) * d * .55), v = Y(cz + sin(a) * d), g = x.createRadialGradient(u, v, 0, u, v, q); g.addColorStop(0, '#7a6a3a30'); g.addColorStop(1, '#7a6a3a00'); x.fillStyle = g; x.fillRect(u - q, v - q, q * 2, q * 2); } // gasto onde se pisa mais
+      x.strokeStyle = '#ffffffe6'; x.lineWidth = .17 * K; const q = (a, l) => x.strokeRect(X(a), Y(-l), (HL - a) * K, l * 2 * K); q(HL - HL * .29, HW * .6); q(HL - HL * .11, HW * .32); x.beginPath(); x.moveTo(X(HL), 0); x.lineTo(X(HL), h); x.stroke(); x.fillStyle = '#fff'; x.beginPath(); x.arc(X(MARCA), Y(0), .2 * K, 0, 7); x.fill();
+    })); tex.anisotropy = 8;
+    const m = mat({map: tex, roughness: .95, transparent: true}); m.onBeforeCompile = s => { s.uniforms.uFio = {value: textura('grama', {cor: false, rep: true})}; s.fragmentShader = 'uniform sampler2D uFio;\n' + s.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\nfloat fg=texture2D(uFio,vMapUv*vec2(9.,11.5)).r*.6+texture2D(uFio,vMapUv.yx*vec2(3.1,2.2)).r*.4; diffuseColor.rgb*=.5+fg*.95; vec2 bo=min(vMapUv,1.-vMapUv); diffuseColor.a=smoothstep(0.,.2,vMapUv.x)*smoothstep(0.,.1,bo.y);'); }; m.customProgramCacheKey = () => 'gramaP';
+    lixo.push(...gramado(cena, {tex, area, material: m, fios: [HL - 18.5, HL + 2.4, -10, 10], linha: (x, z) => abs(x - HL) < .13 || abs(x - HL * .71) < .13 || (x > HL * .89 - .1 && (abs(abs(z) - HW * .32) < .13 || (abs(x - HL * .89) < .13 && abs(z) < HW * .32)))}));
+    // uma placa só atrás do gol, de ponta a ponta
+    placasGol.slice(0, 2).forEach(o => (o.visible = false)); const pl = guarda(tela2d(4096, 128, (x, w) => { const l = [['LEILÃO DO BRASILEIRÃO', '#b80f2b', '#ffffff'], ['RADAR DO BRASILEIRÃO', '#e4e6ea', '#15161b'], ['LEILÃO DO BRASILEIRÃO', '#b80f2b', '#ffffff'], ['RADAR DO BRASILEIRÃO', '#e4e6ea', '#15161b'], ['LEILÃO DO BRASILEIRÃO', '#b80f2b', '#ffffff']], a = w / 5; l.forEach(([t, f, c], i) => { x.fillStyle = f; x.fillRect(a * i, 0, a + 1, 128); x.fillStyle = c; x.font = '900 96px "Sofia Sans Extra Condensed", sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, a * (i + .5), 70, a - 60); }); })); pl.anisotropy = 8;
+    const o = new THREE.Mesh(guarda(new THREE.PlaneGeometry(56, 1.75)), guarda(new THREE.MeshBasicMaterial({map: pl, color: '#9c9c9c', side: THREE.DoubleSide}))); o.position.set(HL + 6.6, .875, 0); o.rotation.y = -PI / 2; cena.add(o); lupa.placa = o;
+    desfoca.value = 1; povos.forEach(p => { p.material.alphaToCoverage = true; p.material.needsUpdate = true; }); carimba(bola.material); bola.geometry = guarda(new THREE.SphereGeometry(RB, 48, 32));
+    carregaPerto().then(M => (lupa.M = M)).catch(e => console.warn('perto', e));
   }
+  function trocaPerto() { // o modelo de perto entra quando tudo dele chegou; enquanto isso fica o de longe
+    if (!lupa || !pen) return;
+    if (lupa.pen !== pen) { // só quem bate, quem defende e a bola ficam na frente das marcas dos cantos
+      lupa.pen = pen; for (const q of todos) { const eu = q === pen.p || q === pen.g; q.malhas.forEach(o => { carimba(o.material); o.material.stencilWrite = eu; }); if (!eu && q.perto?.on) { q.perto.on = false; q.perto.malhas.forEach(o => (o.visible = false)); q.malhas.forEach(o => (o.visible = true)); } }
+    }
+    if (!lupa.M) return;
+    for (const p of [pen.p, pen.g]) {
+      if (!p.perto) { const c = TEC(p.k); p.perto = jogadorPerto(lupa.M, p, {clube: p.k.clube, kit: p.k, bota: ['#23252d', '#ffffff', '#ff6a32', '#d8ff3e', '#4fc3ff'][p.j.i % 5], num: p.num, nome: p.j.n.split(' ').at(-1), numCor: c ? '#15161b' : '#f6f6f6', numBorda: c ? '#f6f6f6' : '#15161b', goleiro: p.s === 'G', env: R.reflexo.texture}); mats.push(...p.perto.mats); p.perto.malhas.forEach(o => cena.add(o)); }
+      if (p.perto.ok && !p.perto.vez) { // manda para a placa de vídeo aos poucos, sem travar a tela
+        p.perto.vez = 1; const q = p.perto, ts = q.mats.flatMap(m => [m.map, m.normalMap]).filter(Boolean);
+        (async () => { for (const t of ts) { R.initTexture(t); await new Promise(r => setTimeout(r, 40)); } await Promise.all(q.malhas.map(o => R.compileAsync(o, cam, cena))); q.vez = 2; })().catch(() => (q.vez = 2));
+      }
+      if (p.perto.vez === 2 && !p.perto.on) { p.perto.on = true; p.perto.malhas.forEach(o => (o.visible = true)); p.malhas.forEach(o => (o.visible = false)); }
+    }
+  }
+  const passo_ = (c, t) => { if (!c.r) return [0, 0]; const f = c.ciclo ? ((t * c.fps) % c.n + c.n) % c.n : lim(t * c.fps, 0, c.n - 1), i = floor(f), k = c.ciclo ? (i + 1) % c.n : min(i + 1, c.n - 1), u = f - i; return [mix(c.r[i][0], c.r[k][0], u), mix(c.r[i][1], c.r[k][1], u)]; };
+  /** Põe p no movimento c, com a origem do movimento em (x, z). A pose e o lugar de antes se misturam em `funde` segundos. */
+  function encena(p, c, x, z, rot, {t = 0, v = 1, funde = .2} = {}) { const de = novaPose(); de.q.set(p.pose.q); de.h = p.pose.h; p.cena = {c, x, z, rot, t, v, de, x0: p.x, z0: p.z, r0: p.rot, funde, k: funde ? 0 : 1}; p.golpe = p.livre = p.pulo = null; p.mergulho = p.y = p.festa = 0; p.vx = p.vz = 0; }
+  const noCampo = (p, e, t) => { const [a, f] = passo_(e.c, t), s = sin(e.rot), c = cos(e.rot); return [e.x + (a * c + f * s) * p.larg, e.z + (f * c - a * s) * p.larg]; };
+  function posaCena(p, dt) {
+    const e = p.cena; e.t += dt * e.v; amostra(e.c, e.t, p.pose); let [x, z] = noCampo(p, e, e.t), r = e.rot;
+    if (e.k < 1) { e.k = min(1, e.k + dt / e.funde); const u = suave(e.k), dr = atan2(sin(e.rot - e.r0), cos(e.rot - e.r0)); mistura(p.pose, e.de, 1 - u); x = mix(e.x0, x, u); z = mix(e.z0, z, u); r = e.r0 + dr * u; }
+    p.x = x; p.z = z; p.rot = r; p.vis = 0;
+  }
+  /** Onde ficam os ossos `l` de p no instante t do movimento c, com a origem em (0, 0). */
+  function ossosEm(p, c, t, rot, l) { amostra(c, t, PR); const [x, z] = noCampo(p, {c, x: 0, z: 0, rot}, t); p.raiz.compose(PV.set(x, 0, z), QT.setFromEuler(EU.set(0, rot, 0)), EV.set(p.larg, p.alt, p.larg)); veste(p.esq, PR, p.raiz); return l.map(o => { const m = p.esq.bones[o].matrixWorld.elements; return {x: m[12], y: m[13], z: m[14]}; }); }
+  const meioDe = l => ({x: (l[0].x + l[1].x) / 2, y: (l[0].y + l[1].y) / 2, z: (l[0].z + l[1].z) / 2}), VOO = {perfeito: .46, bom: .54, fraco: .78, forte: .42};
+  const maos = p => meioDe([9, 13].map(o => { const m = p.esq.bones[o].matrixWorld.elements; return {x: m[12], y: m[13], z: m[14]}; }));
+  function preparaPenalti(P) {
+    const l = lado(P.bate), p = acha(P.j), g = gol(1 - l), C = P.j.i % 2 ? CL.cobra2 : CL.cobra; pen = {P, C, chave: P.ca.length + '-' + P.cb.length + '-' + P.bate, p, g, t: 0, r: 0, passo: 0}; modo = 'penalti'; L = null; saida = null; rastro.visible = false; b.voo = null; b.dono = null; festeiro = null; bojo.w = 0; abrePerto();
+    // os outros esperam abraçados na linha do meio; o goleiro de quem bate fica fora da área
+    let n = [0, 0]; for (const q of todos) { q.dir = q.l === l ? 1 : -1; q.festa = q.mergulho = q.y = q.vx = q.vz = 0; q.pulo = q.livre = q.golpe = q.cena = null; q.frente = PI / 2; q.ergue = 0; if (q !== p && q !== g) { if (q.s === 'G') { q.x = HL - 11; q.z = HW * .6 + 2; } else { q.x = -.6; q.z = (q.l === l ? -1 : 1) * (3.4 + n[q.l]++ * 1.28); } } q.rot = PI / 2; }
+    b.x = MARCA; b.z = 0; b.y = RB; g.x = HL - .45; g.z = 0; g.rot = -PI / 2; g.pose.h = .8;
+    // de onde ele tem de sair para o peito do pé chegar certinho atrás da bola
+    const [pe] = ossosEm(p, C, C.toque, PI / 2, [21]); pen.o = {x: MARCA - RB * .8 - pe.x, z: -pe.z}; const [x, z] = noCampo(p, {c: C, ...pen.o, rot: PI / 2}, 0); pen.ini = {x, z};
+    p.x = x - 3.4; p.z = z - 1.1; p.rot = PI / 2; p.livre = {x, z, t: 1.35}; encena(g, CL.danca, g.x, 0, -PI / 2, {t: random() * CL.danca.dur, funde: 0}); corte = true;
+  }
+  /** Escolhe o pulo e o caminho da bola quando a cobrança já está decidida. */
+  function ensaia(P) {
+    const {g} = pen, c = P.canto - 1, q = P.q || 'bom', voo = VOO[q], pega = P.res === 'defendeu', s = pega ? c : P.pulo - 1; let alta = random() < .5, A, y;
+    if (P.res === 'gol' && s === c) alta = q !== 'perfeito'; // bola no alto passa por cima de quem caiu; rasteira passa por baixo de quem voou
+    if (q === 'fraco') alta = false; const clipe = CL[s ? (alta ? 'pula' : 'cai') + (s > 0 ? 'E' : 'D') : pega ? 'fica' : 'espalma'];
+    if (pega) { const m = meioDe(ossosEm(g, clipe, clipe.toque, -PI / 2, [9, 13])); A = {x: HL - .45 + m.x - (c ? .25 : .5), y: max(RB, m.y), z: m.z + s * .3}; }
+    else if (P.res === 'gol') { y = q === 'perfeito' ? (s === c || random() < .6 ? GH - .62 : .42) : s === c ? (alta ? .4 : c ? 1.9 : GH - .5) : sorte(.4, 1.7); A = {x: HL + .1, y, z: c * GW * (q === 'perfeito' ? .87 : s === c ? .88 : sorte(.6, .76)) + (c ? 0 : s ? sorte(-.7, .7) : .9)}; }
+    else if (P.res === 'trave') A = c ? {x: HL - .2, y: sorte(.9, 2.3), z: c * GW} : {x: HL - .2, y: GH, z: sorte(-1.6, 1.6)};
+    else A = c && random() < .5 ? {x: HL + 6.2, y: sorte(.5, 1.3), z: c * (GW + 2.6)} : {x: HL + 9, y: GH + 4.2, z: c * GW * .9 + .6};
+    Object.assign(pen, {c, q, s, voo, pega, A, clipe, chega: pen.C.toque + voo * (P.res === 'fora' ? 1.5 : 1)}); pen.pula = pen.C.toque + voo - clipe.toque;
+  }
+  const CENA_FIM = 1.05; // segundos entre a bola chegar e a câmera ir para o rosto de quem decidiu
   function andaPenalti(dt, P) {
     const ch = P.ca.length + '-' + P.cb.length + '-' + P.bate; if (!pen || (!P.res && pen.chave !== ch) || pen.p.j.i !== P.j.i) preparaPenalti(P);
-    const {p, g} = pen; pen.t += dt;
-    if (!P.res) { g.z = sin(pen.t * 2.1) * .7; return; }
-    pen.r = (pen.r ?? 0) + dt;
-    if (pen.r < .62) golpeia(p, 'chute', .62 - pen.r, PI / 2);
-    if (pen.r < .62) p.livre = {x: HL - 10.2, z: -.25, t: max(.05, .62 - pen.r)};
-    else if (!pen.foi) {
-      pen.foi = true; aoBater?.(1); const c = P.canto - 1, s = P.pulo - 1;
-      const f = {gol: [HL + 1.7, sorte(.6, 2.1), c * GW * .72 + (c ? 0 : (s ? 0 : .9))], defendeu: [HL - .7, 1.2, c * GW * .58], fora: c ? [HL + 6, sorte(.8, 2), c * (GW + 1.7)] : [HL + 6, GH + 1.6, .6]}[P.res]; rastro.visible = true;
-      g.pulo = {t: 0, dur: .42, z: s * GW * .58, y: s ? 1.15 : .3}; g.lado = s; g.mz = g.z;
-      lanca(...f, .42, .2, () => { rastro.visible = false; if (P.res === 'gol') { redes[1].userData.t = 1; lanca(HL + 1.2, RB, f[2] * .95, .5, 0); p.festa = 1; onda[p.l] = 1.4; } else { if (P.res === 'defendeu') lanca(HL - 6, RB, c * (GW + 4) + (c ? 0 : 5), .6, 1); g.festaDepois = 1; onda[g.l] = 1.3; } });
+    const {p, g} = pen; pen.t += dt; if (!P.res) { if (pen.t > 1.4 && !p.cena) encena(p, CL.mira, pen.ini.x, pen.ini.z, PI / 2, {funde: .6}); return; } const C = pen.C;
+    if (!pen.clipe) { ensaia(P); encena(p, C, pen.o.x, pen.o.z, PI / 2, {funde: .28}); }
+    pen.r += dt; const r = pen.r;
+    if (pen.passo === 0 && r >= pen.pula) { pen.passo = 1; encena(g, pen.clipe, g.x, 0, -PI / 2, {t: r - pen.pula, funde: .12}); }
+    if (!pen.foi && r >= C.toque) {
+      pen.foi = true; aoBater?.(pen.q === 'fraco' ? .6 : 1); rastro.visible = pen.q !== 'fraco'; const A = pen.A, reta = pen.chega - C.toque;
+      lanca(A.x, A.y, A.z, reta, A.y > 1.2 ? .25 : pen.q === 'fraco' ? 0 : .12, () => chegou(P)); b.voo.t = r - C.toque;
     }
+    if (pen.segura) { const m = maos(g); Object.assign(b, {x: m.x - .2, y: m.y, z: m.z}); }
+    if (!pen.close && r > pen.chega + CENA_FIM) fecha(P);
+  }
+  function chegou(P) {
+    const {A, c, g, p} = pen; rastro.visible = false;
+    if (P.res === 'gol') { onda[p.l] = 1.5; bojo.set(1.6, A.y, A.z * 1.02, pen.q === 'fraco' ? .5 : 1.25); lanca(HL + 1.75, max(RB, A.y * .82), A.z * 1.02, .09, 0, () => lanca(HL + 1.15, RB, A.z * .94, .2 + A.y * .16, .1, () => lanca(HL + .9, RB, A.z * .86, .5, .12))); }
+    else if (pen.pega) { onda[g.l] = 1.4; aoBater?.(.35); if (!c) pen.segura = true; else lanca(HL - sorte(1.5, 3), RB, c * (GW + sorte(3, 5)), .55, A.y > 1 ? 1.1 : .5, () => lanca(HL - 4, RB, c * (GW + 8), .9, .35)); }
+    else if (P.res === 'trave') { onda[g.l] = 1.2; aoTrave?.(); tremor = 1; lanca(HL - sorte(5, 7), RB, c ? c * (GW - sorte(3, 6)) : sorte(-4, 4), .6, c ? .7 : 1.3, () => lanca(HL - 11, RB, b.z * 1.6, .9, .5)); }
+    else { onda[g.l] = 1.2; if (A.y > GH + 1) lanca(HL + 19, A.y + 1.2, A.z * 1.25, .4, .4, () => { b.y = -9; }); else lanca(HL + 3.6, RB, A.z * 1.12, .55, .35, () => lanca(HL + 2.4, RB, A.z * 1.16, .8, .15)); } // some na torcida ou bate na placa e volta
+  }
+  let tremor = 0, aoTrave = null;
+  /** Fecha no rosto de quem decidiu: o batedor comemorando ou de mãos na cabeça, ou o goleiro que pegou. */
+  function fecha(P) {
+    const {p, g, c} = pen; corte = true; api.corte = true; pen.segura = false;
+    if (P.res === 'gol') { encena(p, CL['comemora' + (1 + (p.j.i + P.ca.length) % 3)], HL - 11, -1, PI / 2, {t: .1, funde: 0}); pen.close = p; }
+    else if (pen.pega) { encena(g, CL['comemora' + (2 + (g.j.i + P.ca.length) % 2)], HL - 2.6, c * 1.5, -PI / 2, {t: .1, funde: 0}); pen.close = g; g.frente = -PI / 2; p.cena = null; p.x = HL - 24; b.x = HL - 4; b.z = (c || 1) * 9; b.y = RB; b.voo = null; }
+    else { encena(p, CL.lamenta, HL - 9.4, -.4, PI / 2, {t: .28, funde: 0}); pen.close = p; }
+    for (const q of todos) if (q !== p && q !== g && q.s !== 'G' && q.l === (P.res === 'gol' ? p.l : g.l)) q.festa = 1;
   }
 
   // ---------- movimento e corpo
@@ -374,7 +463,8 @@ export function criaCampo(el, casa, fora) {
   }
   const ANDAR = [[1, CL.anda, .03, 1.2], [3, CL.trote, .52, 2.35], [5.9, CL.corre, .11, 3.5]]; // velocidade natural (m/s), fase do pé direito e metros por passada
   function corpo(p, dt, i) {
-    const vel = hypot(p.vx, p.vz) / ESC, g = p.golpe, gol_ = p.s === 'G', olha = g ? p.gira : vel > .8 && !(gol_ && vel < 2.6) ? atan2(p.vx, p.vz) : p.festa ? 0 : atan2(b.x - p.x, b.z - p.z);
+    if (p.cena) { posaCena(p, dt); p.raiz.compose(PV.set(p.x, 0, p.z), QT.setFromEuler(EU.set(0, p.rot, 0)), EV.set(p.larg, p.alt, p.larg)); veste(p.esq, p.pose, p.raiz); if (sombras) sombras.setMatrixAt(i, M.makeScale(1, 1, 1).setPosition(p.x, .03, p.z)); return; }
+    const vel = hypot(p.vx, p.vz) / ESC, g = p.golpe, gol_ = p.s === 'G', olha = g ? p.gira : vel > .8 && !(gol_ && vel < 2.6) ? atan2(p.vx, p.vz) : p.frente ?? (p.festa ? 0 : atan2(b.x - p.x, b.z - p.z));
     let dr = olha - p.rot; dr = atan2(sin(dr), cos(dr)); p.rot += dr * min(1, dt * (g ? 14 : 8)); p.solto += dt; p.vis = mix(p.vis ?? vel, vel, min(1, dt * 9)); const v = p.vis;
     // parado, andando, trotando e correndo, misturados pela velocidade
     amostra(gol_ ? CL.guarda : p.num % 2 ? CL.parado : CL.parado2, p.solto, p.pose);
@@ -416,7 +506,13 @@ export function criaCampo(el, casa, fora) {
 
   function camera(dt, fase) {
     const w = cam.aspect, largo = lim(1.9 / w, 1, 1.7); let P, A, s = 2.2;
-    if (modo === 'penalti') { P = [HL - 26, 6.2, -5.6]; A = [HL - 1, 1, -.4]; if (largo > 1.15) P[0] -= 2 * (largo - 1); s = 9; }
+    let F = 32;
+    if (modo === 'penalti') {
+      const u = pen.foi ? suave(lim((pen.r - pen.C.toque) / .7, 0, 1)) : 0, corre = pen.clipe ? suave(lim(pen.r / pen.C.toque, 0, 1)) : 0, alto = largo > 1.15;
+      if (pen.close) { const p = pen.close, d = p === pen.g ? -1 : 1; pen.tc = (pen.tc ?? 0) + dt; const perde = p.cena?.c === CL.lamenta; P = [p.x + d * 6.6, 2.35, p.z + 1.9]; A = [p.x, perde ? 1.95 : 1.98, p.z]; F = (perde ? (alto ? 36 : 29) : alto ? 42 : 35) - pen.tc * 1.2; s = 5; }
+      else if (deGoleiro) { P = [HL + mix(20, 19, corre), 3.35, -2.6]; A = [HL, mix(alto ? 3 : 1.9, 1.7, u), mix(-.1, pen.foi ? lim(pen.A.z, -GW, GW) * .22 : 0, u)]; F = (alto ? 25.5 : 18.5) - u * 2; s = 6; } // de longe, com lente fechada, o batedor aparece grande atrás do goleiro; o que fica entre a câmera e o gol é cortado
+      else { P = [HL - mix(27, 25, corre), 4.7, .55]; A = [HL, mix(-.35, .75, u), mix(0, pen.foi ? lim(pen.A.z, -GW, GW) * .22 : 0, u)]; F = (alto ? 21 : 18.5) - u * (alto ? 2.5 : 3); s = 6; }
+    }
     else if (fase === 'pre') { const a = T0 * .1; P = [sin(a) * HL * .7, 13, HW + 22]; A = [sin(a) * 6, 2, -4]; }
     else if (naTelaVar()) { // lateral, bem na linha; abre no lance e fecha na hora do passe
       const [A0, A1] = rep.pts, X = (A0.x + A1.x) / 2, zc = (A0.z + A1.z) / 2, u = suave(lim(rep.k * 1.15 - .15, 0, 1)); P = [mix(X - rep.d * 7, X, u), mix(8.5, 3.9, u), zc + mix(24, 15.5, u) * largo ** .5]; A = [mix(X - rep.d * 4, X - rep.d * .3, u), 1.25, zc - .4]; s = 9; }
@@ -425,20 +521,21 @@ export function criaCampo(el, casa, fora) {
     else if (L?.alto && L.t > 1.95) { const c = L.chute; P = [c.x - L.d * 8.5, 3.3, c.z + 9.5 * largo ** .5]; A = [c.x + L.d * 1.8, 2.5, c.z * .8]; s = 5.5; }
     else if (L && L.t > .8) { const u = suave(lim((L.t - .8) / 1.6, 0, 1)), c = L.chute.x; P = [mix(b.x * .92, c - L.d * 10, u), mix(23, 11.5, u) * largo ** .4, mix(HW + 25, 27, u) * largo ** .5]; A = [mix(b.x, L.d * (HL - 5), u), mix(0, 1.2, u), mix(b.z * .3, b.z * .35, u)]; s = 3.4; }
     else { P = [b.x * .8, 25 * largo ** .3, HW + 27 * largo ** .3]; A = [b.x * .92, 0, b.z * .22 - 2]; }
-    const k = corte ? 1 : 1 - Math.exp(-dt * s); corte = false; camPos.lerp(v3.set(...P), k); camAlvo.lerp(v3.set(...A), k); cam.position.copy(camPos); cam.lookAt(camAlvo); cam.fov = mix(cam.fov, naTelaVar() ? 27 : band ? 34 : festeiro ? 30 : modo === 'penalti' ? (largo > 1.15 ? 30 : 23) : 32, k); cam.updateProjectionMatrix();
+    const k = corte ? 1 : 1 - Math.exp(-dt * s); corte = false; camPos.lerp(v3.set(...P), k); camAlvo.lerp(v3.set(...A), k); { const v = modo === 'penalti' && deGoleiro && !pen.close; cam.near = v ? camPos.x - HL - 6.4 : .5; outroLado.visible = v; if (lupa?.placa) lupa.placa.visible = !v; } cam.position.copy(camPos); cam.lookAt(camAlvo); cam.fov = mix(cam.fov, naTelaVar() ? 27 : band ? 34 : festeiro ? 30 : modo === 'penalti' ? F : 32, k); cam.updateProjectionMatrix();
   }
 
   function tamanho() { const w = el.clientWidth, h = el.clientHeight; if (!w || !h || (w === R.lw && h === R.lh && R.dono === cena && R.lp === R.pr)) return; R.lw = w; R.lh = h; R.lp = R.pr; R.dono = cena; R.setPixelRatio(R.pr); R.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
   let calmoL = null, perdeu = 0, lentos = 0, quadros = 0, antes = 0;
   formacao(0);
   const api = {
-    kits, cena, todos, b, auxs, linha, get rep() { return rep; }, set aoBater(f) { aoBater = f; }, get lance() { return L; },
+    kits, cena, todos, b, auxs, linha, get rep() { return rep; }, set aoBater(f) { aoBater = f; }, set aoTrave(f) { aoTrave = f; }, get lance() { return L; },
     /** Um quadro. dt em segundos já com a velocidade; g = jogo do motor; fase = fase do motor. */
-    quadro(dt, {g, fase, posturas = [], pen: P, so}) {
-      tamanho(); dt = min(dt, .12); if (L?.jog === 'bici' && L.t > 2.35 && L.t < 2.98) dt *= .4; // câmera lenta na bicicleta
+    quadro(dt, {g, fase, posturas = [], pen: P, pego, rel, so}) {
+      deGoleiro = !!pego; if (redes[1].material.opacity !== (pego && modo === 'penalti' && !pen?.close ? .2 : .62)) redes[1].material.opacity = pego && modo === 'penalti' && !pen?.close ? .2 : .62;
+      tamanho(); dt = min(dt, .12); if (rel != null && pen?.clipe && P?.res && abs(rel - pen.r) > .05) dt = lim(rel - pen.r, dt * .3, max(dt * 2.5, .1)); /* a cobrança anda junto com o relógio do jogo */ if (L?.jog === 'bici' && L.t > 2.35 && L.t < 2.98) dt *= .4; // câmera lenta na bicicleta
       T0 += dt; tempo.value = T0;
       const agora = performance.now(); if (antes && ++quadros > 40) { if (agora - antes > 30 && agora - antes < 400) lentos++; if (quadros > 160) { if (lentos > 70 && R.pr > .9) { R.pr = max(.9, R.pr * .75); if (R.pr < 1.2) sol.castShadow = false; } quadros = lentos = 0; } } antes = agora;
-      if (fase === 'penalti' || P?.res) andaPenalti(dt, P);
+      if (fase === 'penalti' || P?.res) { andaPenalti(dt, P); trocaPerto(); }
       else if (g) {
         modo = 'jogo'; if ((g.tempo === 2 ? -1 : 1) !== sen) { L = rep = band = saida = falta = null; linhas.forEach(o => (o.g.visible = false)); rastro.visible = false; pausa = calmo = 0; auxs.concat(todos).forEach(p => { p.ergue = 0; p.pulo = null; }); viraLado(); formacao(lado(g.posse)); corte = true; this.corte = true; }
         calmo = max(0, calmo - dt); const posse = falta ? falta.l : calmo && calmoL != null ? calmoL : lado(g.posse); calmoL = calmo || falta ? posse : null;
@@ -463,10 +560,11 @@ export function criaCampo(el, casa, fora) {
         }
       }
       const vendo = naTelaVar(), pressao = !L && !saida && !falta && !g?.pausa && b.dono && modo === 'jogo' ? perto(1 - b.dono.l, b.x, b.z, p => p.s !== 'G') : null, posseAgora = L ? L.la : g ? lado(g.posse) : 2;
-      if (!TOQUE || N < 12) for (let i = 0; i < N; i++) for (let k = i + 1; k < N; k++) { const p = todos[i], q = todos[k], dx = q.x - p.x, dz = q.z - p.z, d = hypot(dx, dz) || .01; if (d < 1.5) { const f = (1.5 - d) * .5 * min(1, dt * 8) / d; p.x -= dx * f; p.z -= dz * f; q.x += dx * f; q.z += dz * f; } }
+      if (!TOQUE || N < 12) for (let i = 0; i < N; i++) for (let k = i + 1; k < N; k++) { const p = todos[i], q = todos[k], dx = q.x - p.x, dz = q.z - p.z, d = hypot(dx, dz) || .01; if (d < 1.5 && modo !== 'penalti') { const f = (1.5 - d) * .5 * min(1, dt * 8) / d; p.x -= dx * f; p.z -= dz * f; q.x += dx * f; q.z += dz * f; } }
       if (vendo) pintaReplay(); else todos.forEach((p, i) => {
         if (p.preso) p.preso = false;
-        else if (modo === 'penalti') { if (p.livre) move(p, dt); else p.vx = p.vz = 0; }
+        else if (p.cena) { /* o movimento gravado já leva o corpo */ }
+        else if (modo === 'penalti') { if (p.livre) move(p, dt); else { p.vx *= .8; p.vz *= .8; } }
         else if (p.pulo || p.mergulho) { /* no ar */ }
         else if (fase === 'pre') { p.vx *= .8; p.vz *= .8; }
         else if (g?.pausa && !L && !saida) move(p, dt, [(p.l ? 5 : -5) + (p.num % 4 - 1.5) * 1.5, -HW + 1 + (p.num % 3) * 1.5, 4.2]); // intervalo: vão para o vestiário
@@ -479,16 +577,18 @@ export function criaCampo(el, casa, fora) {
       });
       andaAux(dt); if (!vendo) { bolaAnda(dt); if (sombras) sombras.setMatrixAt(N, M.makeScale(.34, 1, .34).setPosition(b.x, .035, b.z)); } if (sombras) sombras.instanceMatrix.needsUpdate = true;
       if (L?.var && L.passo === 0 && L.t > .9 && !(L.t - L.quadros.at(-1)?.t < .025)) fotografa();
-      const heroi = vendo || band || g?.pausa && !L && !saida ? null : modo === 'penalti' ? pen.p : L ? (L.passo ? L.p : L.q) : festeiro || falta?.q || b.dono || (b.voo && !saida && !pausa ? b.para : null); anel.visible = !!heroi && !festeiro; if (heroi) { anel.position.set(heroi.x, .045, heroi.z); COR.set(L && (L.jog && heroi === L.p || L.gar && heroi === L.q) ? '#ffd23f' : CLUBES[heroi.l ? fora.esc : casa.esc].cor); anel.material.color.copy(COR); }
+      const heroi = vendo || band || g?.pausa && !L && !saida ? null : modo === 'penalti' ? null : L ? (L.passo ? L.p : L.q) : festeiro || falta?.q || b.dono || (b.voo && !saida && !pausa ? b.para : null); anel.visible = !!heroi && !festeiro; if (heroi) { anel.position.set(heroi.x, .045, heroi.z); COR.set(L && (L.jog && heroi === L.p || L.gar && heroi === L.q) ? '#ffd23f' : CLUBES[heroi.l ? fora.esc : casa.esc].cor); anel.material.color.copy(COR); }
       for (const s of [-1, 1]) { const u = redes[s].userData; if (u.t > 0) { u.t = max(0, u.t - dt * 1.6); redes[s].scale.x = 1 + sin(u.t * 14) * .16 * u.t; } }
+      if (bojo.w) bojo.w = abs(bojo.w) < .02 ? 0 : bojo.w * Math.exp(-dt * 2.6);
+      if (tremor) { tremor = max(0, tremor - dt * 1.8); traves[1].position.x = sin(tremor * 60) * .05 * tremor; }
       onda = onda.map(v => mix(v, .12, min(1, dt * .55))); fita.offset.x = T0 * .012; festa.value.set(CALMO ? .05 : onda[0], CALMO ? .05 : onda[1]);
-      if (chao.material.roughness) sol.target.position.set(0, 0, 0);
       camera(dt, fase); if (this.livre) { cam.position.set(...this.livre[0]); cam.lookAt(...this.livre[1]); cam.fov = this.livre[2]; cam.updateProjectionMatrix(); } if (so) return null; R.render(cena, cam);
       let tag = null; if (heroi && modo !== 'penalti') { v3.set(heroi.x, ESC * 2.18 + heroi.y, heroi.z).project(cam); tag = {j: heroi.j, l: heroi.l, x: (v3.x + 1) / 2 * R.lw, y: (1 - v3.y) / 2 * R.lh}; }
       return {tag, lance: L && L.t > 1.2 ? {j: L.p.j, l: L.la, jog: L.jog} : null, replay: vendo, corte: this.corte && !(this.corte = false)};
     },
     /** Onde ficam os três cantos do gol na tela (para o toque do pênalti). */
-    alvos() { const P = (z, y) => { v3.set(HL, y, z).project(cam); return [(v3.x + 1) / 2 * R.lw, (1 - v3.y) / 2 * R.lh]; }; return [0, 1, 2].map(i => { const a = P(-GW + i * GW * 2 / 3, GH), c = P(-GW + (i + 1) * GW * 2 / 3, 0); return {x: a[0], y: min(a[1], c[1]), w: c[0] - a[0], h: abs(c[1] - a[1])}; }); },
+    marca(lista) { lupa?.alvos.mostra(lista, deGoleiro); },
+    alvos() { const P = (z, y) => { v3.set(HL, y, z).project(cam); return [(v3.x + 1) / 2 * R.lw, (1 - v3.y) / 2 * R.lh]; }; return [0, 1, 2].map(i => { const a = P(-GW + i * GW * 2 / 3, GH), c = P(-GW + (i + 1) * GW * 2 / 3, 0); return {x: min(a[0], c[0]), y: min(a[1], c[1]), w: abs(c[0] - a[0]), h: abs(c[1] - a[1])}; }); },
     apaga() { R.domElement.remove(); if (R.dono === cena) R.dono = null; mats.forEach(m => m.dispose()); esqs.forEach(e => e.dispose()); povos.forEach(p => p.dispose()); sombras?.dispose(); lixo.forEach(o => o.dispose?.()); sol.shadow?.map?.dispose(); }
   };
   return api;

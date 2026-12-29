@@ -4,13 +4,13 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.185.0/build/three.m
 const P = new URL('modelos/', import.meta.url).href, {min, max, abs, floor, hypot, sin} = Math;
 const lim = (v, a, b) => max(a, min(b, v));
 
-async function pacote(f) { // cabeçalho em JSON e, depois, os números
+export async function pacote(f) { // cabeçalho em JSON e, depois, os números
   let b; for (let i = 0; !b; i++) try { const r = await fetch(P + f); if (!r.ok) throw Error(f + ' ' + r.status); b = await r.arrayBuffer(); } catch (e) { if (i > 3) throw e; await new Promise(k => setTimeout(k, 600 * (i + 1))); }
   const n = new DataView(b).getUint32(0, true);
   return {h: JSON.parse(new TextDecoder().decode(new Uint8Array(b, 4, n))), le: (T, [i, q]) => new T(b, 4 + n + i, q)};
 }
 export let MOD = null;
-export const pronto = Promise.all([pacote('jogador.bin'), pacote('estadio.bin')]).then(([j, e]) => {
+export const pronto = Promise.all([pacote('jogador.bin?v=8'), pacote('estadio.bin')]).then(([j, e]) => {
   const malha = {}, est = {}, clipe = {};
   for (const [n, m] of Object.entries(j.h.malhas)) {
     const g = new THREE.BufferGeometry(), p = j.le(Int16Array, m.p), q = new Float32Array(p.length); for (let i = 0; i < p.length; i++) q[i] = p[i] / 32767 * 2;

@@ -54,7 +54,7 @@ export function retrato(S, B) {
     jan: N ? {vit: {...N.vit}, ref: N.ref.map(ji), trocas: N.trocas.map(t => ({...t})), comecou: !!N.fila, k: N.k} : null,
     camp: C ? {r: C.r, rod: C.rod, final: C.final, campeao: C.campeao, vice: C.vice ?? null, art: S.fase === 'fim' ? {...C.art} : {},
       jogos: C.jogos.map(g => ({a: g.a, b: g.b, m: g.m, ga: g.ga, gb: g.gb, bola: n2(g.bola), posse: g.posse, fim: g.fim, tempo: g.tempo, pausa: !!g.pausa, ev: g.ev.slice(), lance: lanceDe(g.lance)}))} : null,
-    pen: P ? {a: P.a, b: P.b, na: P.na, nb: P.nb, ca: P.ca.slice(), cb: P.cb.slice(), j: ji(P.j), bate: P.bate, pega: P.pega, res: P.res, canto: P.res ? P.canto : null, pulo: P.res ? P.pulo : null} : null,
+    pen: P ? {a: P.a, b: P.b, na: P.na, nb: P.nb, ca: P.ca.slice(), cb: P.cb.slice(), j: ji(P.j), bate: P.bate, pega: P.pega, res: P.res, canto: P.res ? P.canto : null, pulo: P.res ? P.pulo : null, f: P.res ? n2(P.f) : null, q: P.res ? P.q : null} : null,
     hist: S.fase === 'fim' ? S.hist.map(h => ({...h, j: ji(h.j)})) : [],
     falas: B.falas.slice(-5)
   };

@@ -1,6 +1,6 @@
 // Os amigos de mentira: cada um tem um jeito de gastar e uma língua solta.
 // Eles usam as mesmas portas do motor que uma pessoa usa, sem ver o segredo de ninguém.
-import {agir, ajuda, podeFeira, cabe, faltam, maximo, abertas, entrosamento, andamento, quemSai, SETOR, TAM} from './motor.js';
+import {agir, ajuda, podeFeira, cabe, faltam, maximo, abertas, entrosamento, andamento, quemSai, forcaBot, SETOR, TAM, TEMPO} from './motor.js';
 
 // mao: quanto paga perto do preço justo · pulo: chance de subir o lance de 5 ou 10 · zoa: sobe lance só para encarecer
 // tat: a tática preferida · clube: quanto a mais paga pelo time do coração · chap: vontade de dar o chapéu · calma: demora para responder
@@ -143,7 +143,7 @@ export function pensar(S, B) {
   }
   if (S.fase === 'penalti' && !S.pen.res) for (const [id, k] of [[S.pen.bate, 'canto'], [S.pen.pega, 'pulo']]) {
     if (!(S.t[id].bot || S.t[id].auto) || S.pen[k] != null) continue;
-    const x = S.r(); if (S.ate - S.agora < 7600) agir(S, id, {tipo: 'penalti', l: x < .42 ? 0 : x < .58 ? 1 : 2});
+    const x = S.r(); if (S.ate - S.agora < TEMPO.escolha - 1700) agir(S, id, {tipo: 'penalti', ...(k === 'canto' && {f: forcaBot(S, S.pen)}), l: x < .42 ? 0 : x < .58 ? 1 : 2});
   }
 
   // Provocações

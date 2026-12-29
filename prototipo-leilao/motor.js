@@ -434,7 +434,7 @@ export function agir(S, id, a) {
     case 'penalti': {
       const P = S.pen;
       if (S.fase !== 'penalti' || !P || P.res || ![0, 1, 2].includes(a.l)) return false;
-      if (id === P.bate && P.canto == null) P.canto = a.l; else if (id === P.pega && P.pulo == null) P.pulo = a.l; else return false;
+      if (id === P.bate && P.canto == null) { P.canto = a.l; if (Number.isFinite(a.f)) P.f = Math.max(0, Math.min(1, a.f)); } else if (id === P.pega && P.pulo == null) P.pulo = a.l; else return false;
       if (P.canto != null && P.pulo != null) cobra(S);
       return true;
     }
@@ -535,7 +535,7 @@ const NARRA = {
 };
 // O jogo da tela para o relógio quando sai uma chance: a jogada acontece inteira (g.lance) e só no fim dela o placar muda.
 // Nos outros jogos da rodada a chance se resolve na hora.
-export const TEMPO = {minuto: 230, lance: 3700, festa: 2700, folga: 700, impedido: 2700, bandeira: 2300, var: 3500, anulado: 2200, confirmado: 3900, bici: 5650, intervalo: 5600};
+export const TEMPO = {escolha: 12000, corre: 1600, penalti: 4600, minuto: 230, lance: 3700, festa: 2700, folga: 700, impedido: 2700, bandeira: 2300, var: 3500, anulado: 2200, confirmado: 3900, bici: 5650, intervalo: 5600};
 // Impedimento: vem além das chances normais, então não tira gol de ninguém. A cada chance esperada, IMP viram bandeira na hora
 // e ANULA viram gol que o VAR anula. VARGOL é a parte dos gols legais que também passa pela checagem.
 const IMP = .5, ANULA = .13, VARGOL = .13;
@@ -656,21 +656,33 @@ function comecaPenaltis(S, g) {
 }
 function proximoPenalti(S) {
   const P = S.pen, eA = P.ca.length === P.cb.length;
-  Object.assign(P, {bate: eA ? P.a : P.b, pega: eA ? P.b : P.a, canto: null, pulo: null, res: null});
+  Object.assign(P, {bate: eA ? P.a : P.b, pega: eA ? P.b : P.a, canto: null, pulo: null, f: null, q: null, res: null});
   const o = eA ? P.oa : P.ob; P.j = o[(eA ? P.ca : P.cb).length % o.length];
-  S.ate = S.agora + 9000;
+  S.ate = S.agora + TEMPO.escolha;
 }
+/** A barra de força desta cobrança: c = ponto certo (0 a 1), v e a = meia largura do verde e do amarelo, ms = tempo de uma ida.
+ *  Batedor de nota alta tem o verde maior; a cada cobrança o ponteiro corre mais e, da quinta em diante, o verde aperta. */
+export function barra(P) {
+  const n = (P.bate === P.a ? P.ca : P.cb).length - (P.res ? 1 : 0), v = Math.max(.028, Math.min(.052, .028 + (P.j.o - 64) * .0011)) * (n > 3 ? .8 : 1);
+  return {c: [.72, .64, .78, .68, .74][(n + P.j.i) % 5], v, a: v + .085, ms: Math.max(680, 940 - n * 45)};
+}
+/** Força de quem não segura a barra (bot ou quem caiu da sala): erra mais ou menos conforme a nota. */
+export function forcaBot(S, P) { const b = barra(P), g = Math.sqrt(-2 * Math.log(1 - S.r())) * Math.cos(2 * Math.PI * S.r()); return Math.max(0, Math.min(1, b.c + g * Math.max(.055, .1 - (P.j.o - 64) * .0014))); }
+export function qualidade(P, f = P.f) { const b = barra(P), d = f - b.c; return Math.abs(d) <= b.v ? 'perfeito' : Math.abs(d) <= b.a ? 'bom' : d < 0 ? 'fraco' : 'forte'; }
 function cobra(S) {
-  const P = S.pen, x = S.r(), igual = P.canto === P.pulo;
-  P.res = igual ? (x < (quemTem(S.t[P.pega], 'paredao').length ? .94 : .78) ? 'defendeu' : 'gol') : x < .94 ? 'gol' : 'fora';
+  const P = S.pen; P.f ??= forcaBot(S, P); const q = P.q = qualidade(P), x = S.r(), y = S.r(), igual = P.canto === P.pulo, muro = quemTem(S.t[P.pega], 'paredao').length;
+  if (q === 'forte') P.res = x < .75 ? (y < .3 ? 'trave' : 'fora') : igual && y < .5 ? 'defendeu' : 'gol';
+  else if (q === 'fraco') P.res = igual ? (x < .97 ? 'defendeu' : 'gol') : P.pulo === 1 && x < .75 ? 'defendeu' : 'gol'; // o goleiro que esperou no meio ainda chega na bola fraca
+  else if (igual) P.res = x < (q === 'bom' ? (muro ? .92 : .76) : muro ? .6 : .36) ? 'defendeu' : 'gol';
+  else P.res = q === 'bom' && x > .95 ? 'trave' : 'gol';
   const eA = P.bate === P.a; (eA ? P.ca : P.cb).push(P.res === 'gol' ? 1 : 0);
   if (P.res === 'gol') eA ? P.na++ : P.nb++;
-  S.ate = S.agora + 2300;
-  evento(S, 'cobranca', {res: P.res, t: P.bate});
+  S.ate = S.agora + TEMPO.penalti;
+  evento(S, 'cobranca', {res: P.res, t: P.bate, q});
 }
 function andaPenalti(S) {
   const P = S.pen;
-  if (!P.res) { P.canto ??= Math.floor(S.r() * 3); P.pulo ??= Math.floor(S.r() * 3); return cobra(S); }
+  if (!P.res) { if (P.canto == null) { P.canto = Math.floor(S.r() * 3); P.f = S.r(); } P.pulo ??= Math.floor(S.r() * 3); return cobra(S); } // o tempo acabou: sai de qualquer jeito
   const ra = Math.max(0, 5 - P.ca.length), rb = Math.max(0, 5 - P.cb.length);
   const acabou = P.ca.length < 5 || P.cb.length < 5 ? P.na > P.nb + rb || P.nb > P.na + ra : P.ca.length === P.cb.length && P.na !== P.nb;
   if (acabou) return campeao(S, P.na > P.nb ? P.a : P.b);
@@ -702,6 +714,6 @@ export function visao(S, id) {
       jan: L.jan, foi: L.foi, sai: L.jan && L.jan.de !== id ? quemSai(S.t[id], L.j.s) : null, cabe: L.jan ? L.jan.de !== id : cabe(S, S.t[id], L.j), max: maximo(S, S.t[id]), ent: S.t[id].time.filter(x => x.j !== L.j && x.j.c === L.j.c).length, ajuda: ajuda(S, S.t[id], L.j)},
     feira: S.feira && {vez: S.feira.vez, setor: S.feira.setor, op: S.feira.op, precos: S.feira.precos},
     jan: J && {vit: J.vit, ref: J.ref, trocas: J.trocas, comecou: !!J.fila, k: J.k, props: J.props.filter(p => p.de === id || p.para === id)},
-    camp: S.camp, pen: S.pen && {...S.pen, canto: S.pen.res || S.pen.bate === id ? S.pen.canto : null, pulo: S.pen.res || S.pen.pega === id ? S.pen.pulo : null}
+    camp: S.camp, pen: S.pen && {...S.pen, canto: S.pen.res || S.pen.bate === id ? S.pen.canto : null, pulo: S.pen.res || S.pen.pega === id ? S.pen.pulo : null, f: S.pen.res || S.pen.bate === id ? S.pen.f : null}
   };
 }

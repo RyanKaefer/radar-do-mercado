@@ -2,7 +2,7 @@
 // node prototipo-leilao/teste.mjs simular 150 [0 a 2]   (equilíbrio: leilões inteiros só com bots; o número roda um caso só, para abrir vários ao mesmo tempo)
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {criar, agir, andar, visao, faltam, maximo, abertas, custoChapeu, forca, entrosamento, premios, andamento, naTela, previsao, efeito, HABS, podeTatica, TATICAS, TAM, escala, REGRAS, FUNCAO, quemSai, trocaVale, tabela} from './motor.js';
+import {criar, agir, andar, visao, faltam, maximo, abertas, custoChapeu, forca, entrosamento, premios, andamento, naTela, previsao, efeito, HABS, barra, qualidade, forcaBot, TEMPO, podeTatica, TATICAS, TAM, escala, REGRAS, FUNCAO, quemSai, trocaVale, tabela} from './motor.js';
 import {TURMA, criarBots, pensar, melhora} from './bots.js';
 import {JOGADORES} from './dados.js';
 
@@ -237,3 +237,22 @@ if (process.argv[2] === 'parado') { // quem fica parado o leilão inteiro não p
   for (let i = 0; i < N; i++) { const S = nova(4, 5000 + i, true); agir(S, 0, {tipo: 'missao', id: S.t[0].opcoes[0]}); roda(S, {ate: 'missoes'}); pos += S.t.slice().sort((a, b) => b.f.total - a.f.total).findIndex(t => t.id === 0) + 1; roda(S); if (S.camp.campeao === 0) tit++; }
   console.log(`parado: campeão em ${(tit / N * 100).toFixed(0)}%, posição média do time ${(pos / N).toFixed(1)} de 4`);
 }
+
+// ---------- pênaltis
+function naFinal(sem = 5, humano = false) { // final empatada aos 90, pronta para os pênaltis
+  const S = roda(nova(4, sem), {ate: 'pre'}), C = S.camp; C.final = true; C.jogos = [{a: 0, b: 1, m: 90, ga: 1, gb: 1, ev: [], fim: true, acabou: true, bola: 0, posse: 0, lance: null, xa: 0, xb: 0, tempo: 2}];
+  if (humano) S.t[0].bot = null; S.fase = 'jogo'; S.ate = S.agora; andar(S, S.agora); assert.equal(S.fase, 'penalti'); return S;
+}
+test('pênalti: a barra premia quem para no verde e pune o resto', () => {
+  const taxa = f => { let g = 0; const n = 1500, S = naFinal(9, true), P = S.pen; for (let i = 0; i < n; i++) { Object.assign(P, {bate: 0, pega: 1, ca: [], cb: [], na: 0, nb: 0, canto: null, pulo: null, f: null, q: null, res: null, j: P.oa[i % P.oa.length]}); const b = barra(P); agir(S, 1, {tipo: 'penalti', l: i % 3}); assert.ok(agir(S, 0, {tipo: 'penalti', l: Math.floor(S.r() * 3), f: f(b, S, P)})); if (P.res === 'gol') g++; } return g / n; };
+  const verde = taxa(b => b.c), amarelo = taxa(b => b.c - b.v - .03), fraco = taxa(b => b.c - b.a - .1), forte = taxa(b => b.c + b.a + .05), bot = taxa((b, S, P) => forcaBot(S, P));
+  console.log('gols por pênalti: verde', verde.toFixed(2), 'amarelo', amarelo.toFixed(2), 'fraco', fraco.toFixed(2), 'forte', forte.toFixed(2), 'bot', bot.toFixed(2));
+  assert.ok(verde > .82 && amarelo > .6 && amarelo < verde - .06 && fraco < .55 && forte < .35 && bot > .6 && bot < .82);
+});
+test('pênalti: craque tem o verde maior, a pressão aperta e ninguém vê o canto antes', () => {
+  const S = naFinal(7, true), P = S.pen, b = (o, n) => barra({...P, bate: P.a, res: null, ca: Array(n).fill(1), j: {i: 1, o}});
+  assert.ok(b(85, 0).v > b(68, 0).v && b(80, 4).v < b(80, 3).v && b(80, 3).ms < b(80, 0).ms); for (const o of [50, 70, 95]) for (let n = 0; n < 12; n++) { const x = b(o, n); assert.ok(x.c - x.a > .3 && x.c + x.a < .97); }
+  assert.equal(agir(S, 0, {tipo: 'penalti', l: 5, f: .5}), false); assert.ok(agir(S, 0, {tipo: 'penalti', l: 2, f: 7})); assert.equal(S.pen.f, 1); assert.equal(agir(S, 0, {tipo: 'penalti', l: 1, f: .7}), false, 'não muda depois de chutar');
+  const v = visao(S, 1).pen; assert.equal(v.canto, null); assert.equal(v.f, null); assert.equal(visao(S, 0).pen.canto, 2);
+});
+test('pênalti: disputa termina mesmo com quem não toca em nada', () => { for (let i = 1; i < 12; i++) { const S = naFinal(i, true); roda(S); assert.equal(S.fase, 'fim'); assert.notEqual(S.pen.na, S.pen.nb); assert.equal(S.camp.campeao, S.pen.na > S.pen.nb ? S.pen.a : S.pen.b); } });
