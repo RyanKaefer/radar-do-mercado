@@ -1,16 +1,16 @@
-Rodada de 30/12/2026, 08:05:16
+Rodada de 30/12/2026, 09:05:19
 
-Coleta: 61 de 61 feeds responderam, 2288 itens.
+Coleta: 61 de 61 feeds responderam, 2278 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 740 antigas, 1524 já vistas, 8 de fonte não confiável, 7 sem relação com negociação.
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 738 antigas, 1502 já vistas, 19 de fonte não confiável, 13 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
 3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Lance!: "Negociações na janela rendem valor milionário ao Corinthians"
-   (não identifiquei o jogador) Meu Timão: "Últimas do Corinthians: investida turca, fim de empréstimo de volante e insatisfação de demitidos"
-   (não identifiquei o jogador) Lance!: "Presidente do Nacional revela interesse em atacante do Fluminense"
+   (não identifiquei o jogador) Meu Timão: "Fortaleza anuncia retorno de volante que estava emprestado ao Corinthians"
+   (não identifiquei o jogador) SouGremio: "Ex-Grêmio, Volpi deixa Bragantino após proposta do Oriente Médio"
+   (sem clube de origem) Correio Braziliense: "Atlético-MG sonda Vitinho e Inter toma decisão sobre futuro do atacante"
 
-Fontes fora da lista de confiáveis (ignoradas): exame.com (1), canalflunews.com.br (1), atribuna.com.br (1), piauihoje.com (1), teclemidia.com (1), noticiasaominuto.com.br (1), instagram.com (1), galaticosonline.com (1)
+Fontes fora da lista de confiáveis (ignoradas): bra1.com.br (2), boca.com.br (2), bnews.com.br (1), mancheteesportiva.com.br (1), spacemoney.com.br (1), correiodalavoura.com (1), netflu.com.br (1), revistaoeste.com (1), noticiasaominuto.com.br (1), soufortaleza.com (1), saiunamidia.com.br (1), opopular.com.br (1), atleticomg.net (1), jadwallive.com (1), portalhortolandia.com.br (1), 4oito.com.br (1), simnoticias.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
