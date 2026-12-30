@@ -1,26 +1,22 @@
-Rodada de 30/12/2026, 15:05:18
+Rodada de 30/12/2026, 16:05:20
 
-Coleta: 61 de 61 feeds responderam, 2247 itens.
+Coleta: 61 de 61 feeds responderam, 2241 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 17 manchetes de mercado em fonte confiável. Fora: 739 antigas, 1435 já vistas, 33 de fonte não confiável, 16 sem relação com negociação.
-+ ATUALIZA  Caio Paulista → Grêmio [negociação] Bolavip: "Grêmio pode repetir acordo com Palmeiras para contratar Caio Paulista de graça"
-  estágio baixou para 2: "contrata" sem confirmação no texto. "Napoli fecha contratação do meio-campista André Luiz, do Corinthians"
+Filtro: 13 manchetes de mercado em fonte confiável. Fora: 742 antigas, 1439 já vistas, 29 de fonte não confiável, 14 sem relação com negociação.
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
-10 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Atual campeã da São Silvestre, Sisilia Panga mira o bi na 101ª edição: “Vou para ganhar”"
-   (não identifiquei o jogador) R7: "Corinthians fatura milhões com vendas, mas segue impedido de contratar"
-   (não identifiquei o jogador) O Dia: "Botafogo tem interesse na contratação de meia de clube da Série B"
-   (sem clube de destino) NetVasco: "Em recesso, Al-Ahli não recebeu propostas oficiais por Matheus Gonçalves"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR vê antigo alvo encaminhar acerto com rival da Série A"
-   (não identifiquei o jogador) Terra: "São Paulo encaminha contratação de ex-Corinthians para 2027"
-   (sem clube de origem) GZH: "Melk tem rescisão com Ceará publicada no BID e está perto de reforçar o Grêmio"
-   (não identifiquei o jogador) UmDois Esportes: "Paraná Clube anuncia reforço às vésperas da estreia no Paranaense 2027"
-   (não identifiquei o jogador) Rádio Itatiaia: "Algoz do Palmeiras, Mamelodi Sundowns anuncia volante campeão pelo São Paulo"
-   (sem clube de origem) NetVasco: "Vasco tem interesse na contratação de Vitinho, atacante do Internacional"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Boa Informação: "Abha contrata Ibrahima Diaby emprestado do Al-Ahli para evitar rebaixamento"
+   (sem clube de destino) Correio do Povo: "Inter encaminha contratação de Vitinho, destaque do Fortaleza"
+   (sem clube de origem) Terra: "Clube russo prepara investida por Krovinovic, meia do Grêmio"
+   (não identifiquei o jogador) Lance!: "River Plate, Benfica e Sporting demonstram interesse em Montoro, do Botafogo"
+   (não identifiquei o jogador) Futebol Baiano: "Vitória monitora destaque do CRB na Série B e tem concorrência do Botafogo"
+   (não identifiquei o jogador) Furacao.com: "Alvo do Athletico-PR falta à reapresentação e é punido"
+   (manchete ambígua (recusa/impasse)) Terra: "River Plate mira Agustín Canobbio, mas esbarra em exigência do Fluminense"
+   (não identifiquei o jogador) Band: "PALMEIRAS NEGOCIA RETORNO DO VOLANTE DANILO"
 
-Fontes fora da lista de confiáveis (ignoradas): futebolinterior.com.br (2), galaticosonline.com (2), supervasco.com (1), ogol.com.br (1), soufortaleza.com (1), pensarpiaui.com (1), thefootball.com.br (1), ofutebolero.com.br (1), ecbahia.com (1), pleno.news (1), ocafezinho.com (1), blogbraga.com.br (1), istoedinheiro.com.br (1), jornalopiniao.net (1), avantemeutricolor.com.br (1), dm.com.br (1), vgnoticias.com.br (1), tribunadoplanalto.com.br (1), atlaspublico.com.br (1), jornaldafronteira.com.br (1), programadorubao.com.br (1), abcdoabc.com.br (1), imparcial.com.br (1), ptd.verdao.net (1), acritica.net (1)
+Fontes fora da lista de confiáveis (ignoradas): bahianoticias.com.br (2), tufutbolero.com (2), trbn.com.br (2), netflu.com.br (2), sports.sbt.com.br (1), diariodocentrodomundo.com.br (1), temporealrj.com (1), bolanarede.pt (1), ofutebolero.com.br (1), jornalopiniao.net (1), opopular.com.br (1), canaanoticias.com.br (1), ofluminense.com.br (1), boqnews.com (1), vitorianews.com.br (1), rtiesporte.com.br (1), pbesportes.net (1), folhavitoria.com.br (1), abcdoabc.com.br (1), instagram.com (1), vozdabahia.com.br (1), t.co (1), portalbrazuca.com.br (1), bahiaeconomica.com.br (1), jornalfolhadoestado.com (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
