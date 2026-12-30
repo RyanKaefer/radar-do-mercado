@@ -1,9 +1,14 @@
-Rodada de 30/12/2026, 03:05:16
+Rodada de 30/12/2026, 04:05:16
 
-Coleta: 61 de 61 feeds responderam, 2269 itens.
+Coleta: 61 de 61 feeds responderam, 2266 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 743 antigas, 1523 já vistas, 0 de fonte não confiável, 1 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 745 antigas, 1509 já vistas, 6 de fonte não confiável, 3 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
+
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Botafogo negocia a contratação de Túlio Eduardo, atacante da Chapecoense"
+
+Fontes fora da lista de confiáveis (ignoradas): prensamercosur.org (1), esporte.ig.com.br (1), avantemeutricolor.com.br (1), relatabahia.com.br (1), m.dongqiudi.com (1), saopaulo.blog (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
