@@ -1,16 +1,16 @@
-Rodada de 30/12/2026, 09:05:19
+Rodada de 30/12/2026, 10:05:19
 
-Coleta: 61 de 61 feeds responderam, 2278 itens.
+Coleta: 61 de 61 feeds responderam, 2272 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 738 antigas, 1502 já vistas, 19 de fonte não confiável, 13 sem relação com negociação.
+Filtro: 7 manchetes de mercado em fonte confiável. Fora: 741 antigas, 1484 já vistas, 27 de fonte não confiável, 10 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
 3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Meu Timão: "Fortaleza anuncia retorno de volante que estava emprestado ao Corinthians"
-   (não identifiquei o jogador) SouGremio: "Ex-Grêmio, Volpi deixa Bragantino após proposta do Oriente Médio"
-   (sem clube de origem) Correio Braziliense: "Atlético-MG sonda Vitinho e Inter toma decisão sobre futuro do atacante"
+   (não identifiquei o jogador) Gazeta Esportiva: "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro"
+   (sem clube de destino) Gazeta Esportiva: "Santos lamenta morte do goleiro Diógenes e decreta luto oficial de três dias"
+   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Corinthians anuncia novo patrocinador para a camisa até 2029"
 
-Fontes fora da lista de confiáveis (ignoradas): bra1.com.br (2), boca.com.br (2), bnews.com.br (1), mancheteesportiva.com.br (1), spacemoney.com.br (1), correiodalavoura.com (1), netflu.com.br (1), revistaoeste.com (1), noticiasaominuto.com.br (1), soufortaleza.com (1), saiunamidia.com.br (1), opopular.com.br (1), atleticomg.net (1), jadwallive.com (1), portalhortolandia.com.br (1), 4oito.com.br (1), simnoticias.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), gremioavalanche.net (2), tribunadejundiai.com.br (1), abola.pt (1), cbnparaiba.com.br (1), jornalopiniao.net (1), meuvozao.com (1), zeiro.com.br (1), supervasco.com (1), bahiaeconomica.com.br (1), jornalmassa.com.br (1), portalceara.jor.br (1), gp1.com.br (1), portalgurupi.com.br (1), netflu.com.br (1), mznoticia.com.br (1), tribunaonline.com.br (1), opiniaoce.com.br (1), atleticomg.net (1), araraquaranews.com.br (1), bahianoticias.com.br (1), folhadematogrosso.com.br (1), nossoflu.com.br (1), jornaldafronteira.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
