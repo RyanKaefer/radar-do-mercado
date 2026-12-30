@@ -1,16 +1,19 @@
-Rodada de 30/12/2026, 10:05:19
+Rodada de 30/12/2026, 11:05:16
 
-Coleta: 61 de 61 feeds responderam, 2272 itens.
+Coleta: 61 de 61 feeds responderam, 2253 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 741 antigas, 1484 já vistas, 27 de fonte não confiável, 10 sem relação com negociação.
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 732 antigas, 1469 já vistas, 32 de fonte não confiável, 8 sem relação com negociação.
++ ATUALIZA  Igor Cariús → Goiás [assinado] Mais Goiás: "Apresentado no Goiás, Igor Cariús brinca sobre posição em campo e projeta temporada de conquistas"
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Jaissle comenta a possibilidade de o Newcastle não contratar ninguém em janeiro"
-   (sem clube de destino) Gazeta Esportiva: "Santos lamenta morte do goleiro Diógenes e decreta luto oficial de três dias"
-   (assunto de técnico, dirigente ou fora de campo) Gazeta Esportiva: "Corinthians anuncia novo patrocinador para a camisa até 2029"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) ge: "Fluminense encaminha venda de Riquelme ao Bragantino"
+   (não identifiquei o jogador) TNH1: "Bahia toca Raça Negra e provoca ao anunciar ex-capitão do Vitória: "Você jogou fora o amor que te dei""
+   (não identifiquei o jogador) Band: "STF deve analisar proposta que evitaria guerra de liminares na Corte"
+   (sem clube de destino) ge: "Ypiranga anuncia Coca como primeiro reforço para o Amapazão 2027"
+   (sem clube de origem) Correio Braziliense: "Atlético-MG sonda Vitinho e Inter toma decisão sobre futuro do atacante"
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), gremioavalanche.net (2), tribunadejundiai.com.br (1), abola.pt (1), cbnparaiba.com.br (1), jornalopiniao.net (1), meuvozao.com (1), zeiro.com.br (1), supervasco.com (1), bahiaeconomica.com.br (1), jornalmassa.com.br (1), portalceara.jor.br (1), gp1.com.br (1), portalgurupi.com.br (1), netflu.com.br (1), mznoticia.com.br (1), tribunaonline.com.br (1), opiniaoce.com.br (1), atleticomg.net (1), araraquaranews.com.br (1), bahianoticias.com.br (1), folhadematogrosso.com.br (1), nossoflu.com.br (1), jornaldafronteira.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): msn.com (2), mthoje.com.br (2), spfc.net (1), cn1.com.br (1), bahianoticias.com.br (1), tropicalfm99.com.br (1), radiominuano.com.br (1), gp1.com.br (1), galaticosonline.com (1), gov.br (1), muitainformacao.com.br (1), esporte.ig.com.br (1), portaldocase.com.br (1), dm.com.br (1), remistas.com.br (1), torcidabahia.com (1), abcmais.com (1), diariogoianiense.com.br (1), trbn.com.br (1), n1n.com.br (1), jornalopiniao.net (1), radio93.com.br (1), folhavitoria.com.br (1), instagram.com (1), guimaraesdigital.pt (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
