@@ -15,7 +15,18 @@ concurrency:
   group: figurinhas
   cancel-in-progress: false
 jobs:
+  # Parada até a véspera da rodada 1 de 2027 (27/01/2027), a pedido do Ryan; depois volta sozinha.
+  # O botão "Run workflow" roda mesmo durante a pausa.
+  pausa:
+    runs-on: ubuntu-latest
+    outputs:
+      ligada: ${{ steps.data.outputs.ligada }}
+    steps:
+      - id: data
+        run: if [ "$(date -u +%Y%m%d)" -ge 20270126 ]; then echo "ligada=sim" >> "$GITHUB_OUTPUT"; else echo "Em pausa até 26/01/2027."; fi
   figurinhas:
+    needs: pausa
+    if: needs.pausa.outputs.ligada == 'sim' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     defaults:
