@@ -1,35 +1,30 @@
-Rodada de 30/12/2026, 17:05:40
+Rodada de 30/12/2026, 18:05:18
 
-Coleta: 61 de 61 feeds responderam, 2242 itens.
+Coleta: 61 de 61 feeds responderam, 2235 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 25 manchetes de mercado em fonte confiável. Fora: 745 antigas, 1401 já vistas, 43 de fonte não confiável, 13 sem relação com negociação.
-+ ATUALIZA  André → Napoli [assinado] Terra: "Napoli fecha contratação do meio-campista André Luiz, do Corinthians"
-+ ATUALIZA  Júnior Santos → Juventude [acerto] Lance!: "Atlético-MG encaminha empréstimo de Júnior Santos ao Juventude"
+Filtro: 20 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1418 já vistas, 33 de fonte não confiável, 10 sem relação com negociação.
++ ATUALIZA  Yuri Alberto → Flamengo [negociação] Coluna do Fla: "Alvo do Flamengo, Yuri Alberto negocia com Sevilla após saída do Corinthians"
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Matías Viña: Cruzeiro → Flamengo: só tupi.fm noticiou; espero uma segunda fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-17 manchetes de mercado ficaram de fora por falta de dado:
+13 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Millán sonha com título no Fluminense e elege Fla-Flu como clássico favorito"
+   (não identifiquei o jogador) Super Rádio Tupi: "Botafogo oficializa a contratação do uruguaio Mateo Peralta para 2027"
+   (sem clube de origem) O Tempo: "Ex-Fluminense é anunciado como reforço do Maracanã para 2027"
+   (não identifiquei o jogador) A Tarde: "Vitória anuncia a saída de sete atletas do elenco"
+   (sem clube de origem) O Globo: "Botafogo anuncia a contratação de Jair, ex-Vasco"
+   (não identifiquei o jogador) Rádio Itatiaia: "Vasco destrava conversa com RB Bragantino e aguarda chegada de reforço"
+   (sem clube de origem) NetVasco: "Botafogo anuncia a contratação de Jair, ex-Vasco"
    (sem clube de destino) Lance!: "Botafogo acerta contratação de reforço para disputa da Série B"
    (sem clube de destino) Super Rádio Tupi: "Botafogo oficializa contratação do volante Jair, primeiro reforço para 2027"
    (sem clube de origem) O Dia: "Botafogo anuncia contratação de Jair, ex-Vasco"
-   (sem clube de origem) O Globo: "Botafogo anuncia a contratação de Jair, ex-Vasco"
-   (sem clube de destino) O Tempo: "Atlético-MG encaminha empréstimo de Júnior Santos a clube da Série A"
-   (não identifiquei o jogador) Rádio Itatiaia: "Vasco destrava conversa com RB Bragantino e aguarda chegada de reforço"
-   (não identifiquei o jogador) Terra: "Campeão pelo São Paulo, atacante é anunciado por novo clube"
-   (sem clube de destino) O Dia: "Yuri Alberto negocia com clube espanhol"
-   (sem clube de destino) A Tarde: "Yuri Alberto negocia ida ao futebol espanhol"
-   (sem clube de destino) Correio do Povo: "Inter encaminha contratação de Vitinho, destaque do Fortaleza"
-   (sem clube de destino) Correio Braziliense: "Ex-Santos é anunciado por clube que volta à Série A em 2027"
-   (sem clube de origem) ge: "Botafogo anuncia a contratação do volante Jair, ex-Vasco"
-   (não identifiquei o jogador) Bem Paraná: "Tricampeão da Libertadores quer atacante de 21 anos que brilhou no Coritiba"
-   (sem clube de origem) NetVasco: "Botafogo anuncia a contratação de Jair, ex-Vasco"
-   (sem clube de origem) Rádio Itatiaia: "Botafogo anuncia Jair, ex-Vasco e Atlético, como primeiro reforço para 2027"
-   (não identifiquei o jogador) Terra: "Melk rescinde com o Ceará e fica a um passo de reforçar o Grêmio"
-   (sem clube de origem) Terra: "Botafogo anuncia a contratação do volante Jair, ex-Vasco"
+   (sem clube de origem) CNN Brasil: "Botafogo anuncia contratação do volante Jair, ex-Vasco"
+   (não identifiquei o jogador) GZH: "Grêmio anuncia a contratação de meia-atacante destaque da Série B"
+   (sem clube de origem) Rádio Itatiaia: "Grêmio anuncia o jovem meia-atacante Melk, contratado do Ceará"
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (3), ogol.com.br (3), obairrista.news (2), saopaulo.blog (2), supervasco.com (2), revistaoeste.com (1), clicportela.com.br (1), jornalfolhadoestado.com (1), temporealrj.com (1), fogaonet.com (1), pensarpiaui.com (1), football-addict.com (1), internacional.com.br (1), omaringa.com.br (1), aguasdorio.com.br (1), paranahoje.com.br (1), gaz.com.br (1), galaticosonline.com (1), ceisc.com.br (1), conexao424.com.br (1), esporte.ig.com.br (1), rtiesporte.com.br (1), oestenoticias.com.br (1), soumaispop.com.br (1), brasileirao.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), jornalopiniao.net (3), msn.com (1), spacemoney.com.br (1), gaz.com.br (1), auonline.com.br (1), oestadoce.com.br (1), tnsul.com (1), santistas.net (1), bnews.com.br (1), galaticosonline.com (1), onefootball.com (1), ncnews.com.br (1), diariodepernambuco.com.br (1), meubotafogo.com.br (1), tufutbolero.com (1), fogaonet.com (1), esporte.ig.com.br (1), diariogoianiense.com.br (1), atleticomg.net (1), portaldogremista.com.br (1), vamosadiante.com.br (1), vascaino.net (1), netflu.com.br (1), nossoflu.com.br (1)
 
-Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 5 aguardando.
