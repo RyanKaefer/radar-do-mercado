@@ -1,14 +1,17 @@
-Rodada de 30/12/2026, 00:05:19
+Rodada de 30/12/2026, 01:05:15
 
-Coleta: 61 de 61 feeds responderam, 2258 itens.
+Coleta: 61 de 61 feeds responderam, 2239 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 750 antigas, 1493 já vistas, 7 de fonte não confiável, 4 sem relação com negociação.
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 746 antigas, 1479 já vistas, 7 de fonte não confiável, 0 sem relação com negociação.
++ ATUALIZA  Gabigol → Santos [negociação] O Globo: "Santos negocia permanência de Gabigol para a próxima temporada"
 … AGUARDA  Matías Viña: Cruzeiro → Flamengo: só tupi.fm noticiou; espero uma segunda fonte.
+… AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Jogada10: "Botafogo investe R$ 8 milhões e contrata joia da Chapecoense"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) ge: "Na mira do Krasnodar, Carrascal diz que continua no Flamengo: "Até agora sim""
+   (sem verbo de mercado sobre esta negociação) Terra: "Flamengo hoje: Yuri Alberto, interesse em Rossi e Plata, futuro de De la Cruz e Luiz Araújo, volta de Rodrigo Caio, renovações e ingressos de R$ 1,5 mil"
 
-Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (2), msn.com (1), paranahoje.com.br (1), barbacenaonline.com.br (1), futebolinterior.com.br (1), m.dongqiudi.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (1), canalflunews.com.br (1), somosfanaticos.fans (1), midiabahia.com.br (1), spfc.net (1), omatogrossense.com (1), netfla.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
