@@ -1,11 +1,12 @@
-Rodada de 30/12/2026, 06:05:20
+Rodada de 30/12/2026, 07:05:17
 
-Coleta: 61 de 61 feeds responderam, 2286 itens.
+Coleta: 61 de 61 feeds responderam, 2290 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 740 antigas, 1538 já vistas, 4 de fonte não confiável, 1 sem relação com negociação.
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 738 antigas, 1532 já vistas, 8 de fonte não confiável, 8 sem relação com negociação.
++ ATUALIZA  Jacy → Santos [sondagem] ge: "Alvo do Santos, Jacy é o zagueiro que mais desarmou no Brasileirão"
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 
-Fontes fora da lista de confiáveis (ignoradas): galaticosonline.com (1), revistaoeste.com (1), ciberjornal.com.br (1), tufutbolero.com (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (1), m.supervasco.com (1), tufutbolero.com (1), flamengo.com.br (1), rtiesporte.com.br (1), nossofla.com.br (1), ptd.verdao.net (1), anoticiadoceara.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 2 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 2 aguardando.
