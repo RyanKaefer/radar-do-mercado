@@ -1,5 +1,5 @@
 {
- "now": 1798643119349,
+ "now": 1798646735434,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1410,6 +1410,13 @@
      "st": 1,
      "t": "Pedro Morisco, do Coritiba, está próximo de ser negociado com o Napoli.",
      "u": "https://www.umdoisesportes.com.br/coritiba/morisco-coloca-coritiba-no-top-7-de-elencos-mais-caros-da-sul-americana-vasco-lidera/"
+    },
+    {
+     "h": "bandab.com.br",
+     "d": 1798540200000,
+     "st": 2,
+     "t": "Napoli encaminha o acerto com Pedro Morisco, do Coritiba.",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0JJVUdiT1pUOWdUQWRDN1Q1NW9tMU5teTM0ejBSaFhFZmZIWFRMazg1dDNLRDNoeWRfNEpTVWFnWXFJTGtoUFFhUklmd05vTUpOQnJlbHpPLU8yUkNRLVdhRUJIRlBLRFJiamtmbVpoc0NuVGtvTnJjeGczdzNCemhxazRrRldaRmI4cmViVmdMNzN4TXRPZ2pUbFMyNkljTksxdFlqUUZubnJrSmfSAbMBQVVfeXFMTUg1UGtZRm56LVpxSV8wU2xUR2lVTmJOTTlhTjBMc3VaQWxKQm02U1Zwb01mQTRiU1pvOTJkRmZnYzdYT0RVeEYtWDRZTTFsNHB2RkFVLTRQNE51MmsxQkFwbTM0VlhHazYtOGNibXVUNDBaVVJfRTFVZE9VYTNRQW9HTGFpUTRMOUNLY3cyU1AyOEZQTXJGUkpBT2dERERyOTFodWw2U1hRZDlyX3B0V1NPUUU?oc=5"
     }
    ]
   },
@@ -5754,6 +5761,13 @@
      "st": 2,
      "t": "Bragantino encaminha o acerto com Riquelme Felipe, do Fluminense.",
      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHJfcDFBMW8xOVpxVVBIQmRIQUxjT3hfbkVKRlJRTWhGZU0yWjZJdUNrUVk1Y2Z5WVJ2ekpvbkt3Qk5ZTVFtUnB4ZnFLc28yMHdoOVpOZGhyVjNuRTlTZkRTVGJBMWFwVzF3Q3NhcmR3VHhWRV9sVzdKRm9vY0pPbWxHZzBfejlJdnVIZnh0X1pGM1dhQ0liVTU3LWV0Sjc3ckYxZlNNclE3LWJiN3d1Tk10NFBEQkRRSXhod256d2hnWTdj0gHKAUFVX3lxTFBOQTVteEIyMFotQXgyblRsYUpuQlFXZHVaYkVqcEo1bjZRR08tM3hNWVp0MTdDaTFRQlREZHRaOHBxSzR5bG53Z3ZYaXkzS2JxOFJ3cjQxVkJ1SVRXZ2V3TmFIWGcxODI1RVV5YkRHamw1cXg0N2pIOFg5Q2tqVERPN05kT0dnWVM5aXAwdXFFZUh2TVpKTVlNMWdkVURiVTIwaDFkRWtkd05vOUphVWRIT2I3aVNFRlo5TTlmX2ViazlqSWR4ZHFZNGc?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1798643771000,
+     "st": 2,
+     "t": "Bragantino encaminha o acerto com Riquelme Felipe, do Fluminense.",
+     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUU1wdGhHWEp4cU5mSnc5amJXX29wbUpZM3VPazFra3UzY3ZzZVh4QmNBYm9nUjd6TmFTUmxtc29WbXRIVThKTmlmQW9Ibl9qR1JSVGdyWVZlUHBDbTFQQmFZaEtpdUp4NUNGejhscU1oM0syYWk4MkhzN2k1MzJ2clRPcERrMTR6MjJGaWRoONIBlAFBVV95cUxORWV6N1JjNlpjNHp1LVpXWTVIQ3dSdVRTVllWZ2FTM3ROREN4aEFDWFFRS292X3E5NUNQQXVHd2NZb2dpNWwyQnNJaWpIUHpCWFN2bUU1S0lIR1h4WGxkVjQtLUhEUGgyeG5iTlk1cm5CMDhuemItVjRLVGl5SGpxVWw2dDZPcjB4cF9zeFk0VTI0eWNl?oc=5"
     }
    ]
   },
@@ -6724,6 +6738,11 @@
    6.0546,
    5.6797,
    7.257
+  ],
+  "2026-12-30": [
+   6.0288,
+   5.6768,
+   7.2294
   ]
  },
  "trava": {
@@ -6750,6 +6769,7 @@
   "edr>vno": "2026-12-04",
   "cma>vno": "2026-12-04",
   "poc>for": "2026-12-02",
+  "mor>Napoli (ITA)": "2026-12-29",
   "cla>san": "2026-12-24",
   "ter>vit": "2026-12-12",
   "edu>nov": "2026-12-14",
