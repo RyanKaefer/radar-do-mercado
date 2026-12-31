@@ -1,23 +1,21 @@
-Rodada de 31/12/2026, 18:05:38
+Rodada de 31/12/2026, 19:05:17
 
-Coleta: 61 de 61 feeds responderam, 2230 itens.
+Coleta: 61 de 61 feeds responderam, 2233 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 18 manchetes de mercado em fonte confiável. Fora: 734 antigas, 1427 já vistas, 33 de fonte não confiável, 14 sem relação com negociação.
-+ ATUALIZA  Igor Julio → Cruzeiro [negociação] Bolavip: "Burnley pede R$ 27 milhões para negociar Igor Julio, alvo do Cruzeiro"
+Filtro: 12 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1428 já vistas, 24 de fonte não confiável, 12 sem relação com negociação.
++ ATUALIZA  André → Napoli [assinado] Super Rádio Tupi: "Napoli oficializa contratação de André e Corinthians receberá mais de R$ 33 milhões"
 
-10 manchetes de mercado ficaram de fora por falta de dado:
-   (sem verbo de mercado sobre esta negociação) Correio Braziliense: "Ele disse isso, confirmado! Nino responde Vasco após proposta do clube"
+9 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Terra: "Mirassol anuncia centroavante que estava no Vasco"
    (não identifiquei o jogador) Terra: "Red Bull Bragantino encaminha reforço de promessa do Fluminense"
-   (não identifiquei o jogador) Lance!: "Grêmio assina termo e define prazo para demolição do Olímpico"
+   (não identifiquei o jogador) Lance!: "Negociações na janela rendem valor milionário ao Corinthians"
+   (assunto de técnico, dirigente ou fora de campo) Terra: "Corinthians anuncia nova patrocinadora para 2027"
    (sem clube de destino) ge: "Botafogo anuncia a contratação do meia Mateo Peralta"
    (não identifiquei o jogador) É o Time do Povo: "Corinthians anuncia contratação em nota oficial"
-   (sem clube de destino) ge: "Avaí anuncia a contratação de Emerson Galego, artilheiro do Figueirense em 2026"
    (sem clube de destino) ge: "Avaí anuncia a contratação do atacante Kayon, do Náutico"
    (não identifiquei o jogador) Banda B: "Coritiba encaminha chegada de zagueiro revelação da base do Fluminense"
-   (sem clube de destino) Lance!: "Inter acerta contratação de comentarista para a temporada de 2027"
+   (sem clube de destino) Mixvale: "Fluminense tem até 31 de dezembro para negociar Soteldo"
 
-Fontes fora da lista de confiáveis (ignoradas): brasileirao.com.br (3), tribunadosertao.com.br (2), antenadosnofutebol.com.br (2), instagram.com (2), clicportela.com.br (1), msn.com (1), diariodorio.com (1), somosfanaticos.fans (1), brasilemfolhas.com.br (1), vavel.com (1), mancheteesportiva.com.br (1), tmc.com.br (1), folhape.com.br (1), livemarketing.com.br (1), onefootball.com (1), vamosadiante.com.br (1), noataque.com.br (1), record.pt (1), portalterradaluz.com.br (1), cartacapital.com.br (1), ecbahia.com (1), jornalopiniao.net (1), soufortaleza.com (1), diarioceleste.com.br (1), esportenewsmundo.com.br (1)
-· cotação do Banco Central fora do ar (Unexpected token '<', "<html><hea"... is not valid JSON); tento de novo na próxima rodada.
+Fontes fora da lista de confiáveis (ignoradas): zeiro.com.br (2), vascaino.net (2), diariodoestadogo.com.br (2), esmeraldino.com (1), brasileirao.com.br (1), m.dongqiudi.com (1), onefootball.com (1), folhape.com.br (1), record.pt (1), agoralitoral.com.br (1), meubotafogo.com.br (1), spacemoney.com.br (1), netflu.com.br (1), noataque.com.br (1), bahiapravoce.com.br (1), esporte.ig.com.br (1), saopaulo.blog (1), bahiaeconomica.com.br (1), tufutbolero.com (1), supervasco.com (1), antenadosnofutebol.com.br (1)
 
 Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
