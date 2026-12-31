@@ -1,16 +1,12 @@
-Rodada de 31/12/2026, 01:05:13
+Rodada de 31/12/2026, 02:05:18
 
-Coleta: 61 de 61 feeds responderam, 2217 itens.
+Coleta: 61 de 61 feeds responderam, 2221 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 750 antigas, 1445 já vistas, 13 de fonte não confiável, 4 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 740 antigas, 1469 já vistas, 4 de fonte não confiável, 5 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) NetVasco: "Netvasco - 23/07 - 14:13 - VASCO CONTRATA ATACANTE RÉGIS, EX-PONTE"
-   (não identifiquei o jogador) SouGremio: "Grêmio anuncia destaque da Série B por quatro temporadas"
-
-Fontes fora da lista de confiáveis (ignoradas): diariodegoias.com.br (1), meuvozao.com (1), diariodaregiao.com.br (1), m.noticiasaominuto.com (1), bahiacomenta.com.br (1), ogol.com.br (1), rtiesporte.com.br (1), abcdjornal.com.br (1), onefootball.com (1), zmnoticias.com.br (1), ptd.verdao.net (1), netflu.com.br (1), sobralonline.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): zonamista.com.br (1), zerozero.pt (1), onefootball.com (1), t.co (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
