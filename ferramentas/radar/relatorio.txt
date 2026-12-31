@@ -1,27 +1,16 @@
-Rodada de 31/12/2026, 13:05:17
+Rodada de 31/12/2026, 14:05:18
 
-Coleta: 61 de 61 feeds responderam, 2255 itens.
+Coleta: 61 de 61 feeds responderam, 2259 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 18 manchetes de mercado em fonte confiável. Fora: 753 antigas, 1411 já vistas, 52 de fonte não confiável, 18 sem relação com negociação.
-+ ATUALIZA  Adson → São Paulo [acerto] Jogada10: "São Paulo acerta empréstimo de Adson e define valores para 2027"
-+ ATUALIZA  Spinelli → Mirassol [assinado] Vasco Notícias: "Vasco oficializa empréstimo de Spinelli ao Mirassol até dezembro de 2027"
-+ ATUALIZA  Spinelli → Mirassol [assinado] Jogada10: "Vasco oficializa empréstimo de Spinelli ao Mirassol"
-+ ATUALIZA  André → Napoli [assinado] Lance!: "Napoli anuncia contratação de André, do Corinthians"
-· a manchete fala em troca por Yuri Alberto, mas não achei o outro jogador em fonte confiável.
-… AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
-… AGUARDA  Igor Julio: Burnley → Cruzeiro: só otempo.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Ignacio Rodríguez: Racing → Fortaleza: só opovo.com.br noticiou; espero uma segunda fonte.
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 751 antigas, 1485 já vistas, 10 de fonte não confiável, 5 sem relação com negociação.
++ ATUALIZA  Spinelli → Mirassol [assinado] Metrópoles: "Vasco oficializa empréstimo de Spinelli ao Mirassol até o fim de 2027"
 
-7 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Correio Braziliense: "Reforço para o ataque! Inter negocia empréstimo de ponta de 12 gols para 2027"
-   (não identifiquei o jogador) Portal Salvador FM: "Feira Forte anuncia contratação do “Jogador Dublê” para disputa do Campeonato Baiano"
-   (sem clube de origem) Lance!: "Vasco anuncia empréstimo de Spinelli para time da Série A"
-   (não identifiquei o jogador) Rádio Itatiaia: "Vasco oficializa empréstimo de atacante argentino para clube da Série A"
-   (não identifiquei o jogador) Lance!: "Flamengo anuncia ex-Corinthians como reforço para o NBB em 2027"
-   (não identifiquei o jogador) Lance!: "Joias do Atlético-MG: quatro jovens para ficar de olho em 2027"
-   (sem clube de origem) Lance!: "São Paulo avança em tratativas para rescindir contrato com Arboleda"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Polícia mantém São Januário sem clássicos e avalia veto também a Vasco x Botafogo"
+   (não identifiquei o jogador) Banda B: "Coritiba encaminha chegada de zagueiro revelação da base do Fluminense"
+   (sem clube de destino) Jogada10: "Sevilla sonda Yuri Alberto, mas salário pode dificultar acerto"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (5), fogaonet.com (3), agoralitoral.com.br (3), tufutbolero.com (2), nossoflu.com.br (2), opopular.com.br (2), bahiaeconomica.com.br (1), futebolinterior.com.br (1), gazetaweb.com (1), manchetepopular.com.br (1), noticiasaominuto.com (1), jornalopiniao.net (1), faroldabahia.com.br (1), abcmais.com (1), cartacapital.com.br (1), defesaemfoco.com.br (1), inmagazine.ig.com.br (1), rede98.com.br (1), santistas.net (1), deusmedibre.com.br (1), vtvnews.com.br (1), instagram.com (1), torcidaflamengo.com.br (1), bomdiasorocaba.com.br (1), rtiesporte.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): agoralitoral.com.br (2), radiopampa.com.br (1), torcidabahia.com (1), netflu.com.br (1), galaticosonline.com (1), record.pt (1), tribunadosertao.com.br (1), esportenewsmundo.com.br (1), ecbahia.com (1)
+· cotação do Banco Central fora do ar (fetch failed); tento de novo na próxima rodada.
 
-Resultado: 0 negociações novas, 4 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
