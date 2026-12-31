@@ -1,21 +1,25 @@
-Rodada de 31/12/2026, 10:05:20
+Rodada de 31/12/2026, 11:05:17
 
-Coleta: 61 de 61 feeds responderam, 2225 itens.
+Coleta: 61 de 61 feeds responderam, 2226 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 742 antigas, 1431 já vistas, 25 de fonte não confiável, 17 sem relação com negociação.
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1422 já vistas, 22 de fonte não confiável, 10 sem relação com negociação.
++ ATUALIZA  Luiz Araújo → Grêmio [negociação] Coluna do Fla: "Grêmio oferece salário de R$ 1 milhão para contratar Luiz Araújo, do Flamengo"
++ ATUALIZA  Kaio César → Vasco [negociação] Mixvale: "Atacante Kaio César negocia com o Vasco após saída do Corinthians"
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Ignacio Rodríguez: Racing → Fortaleza: só opovo.com.br noticiou; espero uma segunda fonte.
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (manchete ambígua (recusa/impasse)) Terra: "Santos hoje: renovação de Neymar e futuro de Coutinho e Arthur, impasse por Gabigol, acerto encaminhado com Emerson Palmieri, dívida de R$ 1,29 bilhão, interesse do Inter em João Schmidt e novidade para Cuca"
-   (sem clube de origem) Jogada10: "Botafogo anuncia a contratação do volante Jair, ex-Vasco"
-   (não identifiquei o jogador) Correio Braziliense: "Reforço para o ataque! Inter negocia empréstimo de ponta de 12 gols para 2027"
-   (não identifiquei o jogador) Correio Braziliense: "Vasco muda a estratégia e prepara proposta de compra por meia do Inter Miami"
-   (sem clube de destino) ge: "Volta Redonda negocia saída definitiva de Gabriel Pinheiro ao Juventude"
-   (sem clube de destino) Jogada10: "Torcida do Flu pede impeachment de presidente pela venda de Riquelme Felipe"
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "Arsenal anuncia primeiro contrato profissional de Max Dowman, de 17 anos"
+   (não identifiquei o jogador) Gazeta Esportiva: "Grêmio anuncia contratação de jovem destaque do Ceará"
+   (sem clube de destino) Rádio Itatiaia: "Botafogo fecha contratação de atacante destaque da Chapecoense"
+   (não identifiquei o jogador) Rádio Caxias: "Juventude está próximo de anunciar lateral e meio-campista"
+   (sem clube de origem) Terra: "Vasco tenta superar oferta europeia por Matheus Gonçalves"
+   (não identifiquei o jogador) Correio Braziliense: "R$ 900 mil por mês: atacante do Grêmio recebe proposta para sair"
+   (assunto de técnico, dirigente ou fora de campo) NetVasco: "Dirigente do Goiás se irrita com Lucas Rodrigues por não aceitar proposta do Red Bull Bragantino"
+   (assunto de técnico, dirigente ou fora de campo) O Tempo: "Atlético negocia permanência de zagueiro e fica próximo de promessa da base do Juventude"
 
-Fontes fora da lista de confiáveis (ignoradas): osul.com.br (1), ofutebolero.com.br (1), msn.com (1), ojogo.pt (1), galaticosonline.com (1), publico.pt (1), gazetadelimeira.com.br (1), instagram.com (1), bahiaeconomica.com.br (1), echoboomer.pt (1), diariodegoias.com.br (1), portaldogremista.com.br (1), jurua24horas.com (1), saopaulo.blog (1), netflu.com.br (1), mthoje.com.br (1), supervasco.com (1), jornalopiniao.net (1), grupochiru.com (1), atleticomg.net (1), gp1.com.br (1), arqtricolor.com (1), vitorianews.com.br (1), santistas.net (1), tvfoco.uai.com.br (1)
-Cotação do Banco Central de 2026-12-31: € 6.0106 · US$ 5.6768 · £ 7.2192
+Fontes fora da lista de confiáveis (ignoradas): galaticosonline.com (2), soutigrao.com (1), jornalopiniao.net (1), guairanews.com (1), catve.com (1), vitorianews.com.br (1), agoralitoral.com.br (1), netflu.com.br (1), instagram.com (1), gcmais.com.br (1), aquinoticias.com (1), ohoje.com (1), portalcanaa.com.br (1), independente.com.br (1), netfla.com.br (1), esportegoiano.com.br (1), atleticomg.net (1), tribunaonline.com.br (1), futebolinterior.com.br (1), diariodoestadogo.com.br (1), mznoticia.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 4 aguardando.
