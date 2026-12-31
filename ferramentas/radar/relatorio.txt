@@ -1,23 +1,16 @@
-Rodada de 30/12/2026, 21:03:45
+Rodada de 30/12/2026, 21:05:16
 
-Coleta: 61 de 61 feeds responderam, 2221 itens.
+Coleta: 61 de 61 feeds responderam, 2225 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 12 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1428 já vistas, 23 de fonte não confiável, 6 sem relação com negociação.
-  foto de Matías Viña: foto em campo, legenda cita o jogador, https://esportes.r7.com/lance/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo-29122026/
-★ NOVA      Matías Viña: Cruzeiro → Flamengo [assinado] 2 fontes: "Cruzeiro oficializa saída de Matías Viña, que retorna ao Flamengo"
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1465 já vistas, 5 de fonte não confiável, 1 sem relação com negociação.
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) UOL: "Mercado: Atlético-MG quer zagueiro, reforços no Botafogo e futuro de Suárez"
+1 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Terra: "Atlético-MG encontra obstáculo milionário para contratar zagueiro do Ajax"
-   (não identifiquei o jogador) ge: "Rescisão de Vinícius com o Náutico é publicada no BID, e atacante fica livre no mercado"
-   (não identifiquei o jogador) A Tarde: "Carnaval da Bahia 2027 entra na pauta do Ministério do Turismo"
-   (não identifiquei o jogador) UOL: "Atlético-MG tem interesse em Gastón Ávila, zagueiro do Ajax"
-   (não identifiquei o jogador) Lance!: "Atacante do Vasco entra no radar de clubes da MLS; clube avalia negociação"
 
-Fontes fora da lista de confiáveis (ignoradas): galaticosonline.com (3), bnews.com.br (2), antenadosnofutebol.com.br (2), brasilemfolhas.com.br (1), flashscore.pt (1), sapo.pt (1), jornalmassa.com.br (1), doentesporfutebol.com.br (1), tvbrasil.ebc.com.br (1), bahiaco.com (1), tufutbolero.com (1), serranoticiario.com.br (1), clubedoremo.com.br (1), tmc.com.br (1), ver-o-fato.com.br (1), t.co (1), centraldatoca.com.br (1), 4oito.com.br (1), portalterradaluz.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): esportenewsmundo.com.br (1), galaticosonline.com (1), tribunaonline.com.br (1), bahianoticias.com.br (1), bnews.com.br (1)
 
-Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
