@@ -1,6 +1,6 @@
 // Leitura da matéria: a manchete só entra no site se o texto confirmar jogador, clube, data e estágio.
 // Regras puras, sem IA de terceiros. O resultado só derruba ou baixa a notícia, nunca aumenta o estágio.
-import { nrm, formasDoNome } from './motor.mjs';
+import { nrm, formasDoNome, clubeNoComeco } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 import { texto } from './rss.mjs';
 
@@ -13,14 +13,14 @@ export function lerMateria(html) {
   const sem = limpo.replace(/<(script|style|nav|footer|aside|header)\b[\s\S]*?<\/\1>/gi, ' ');
   const pars = [...sem.matchAll(/<(p|h1|h2|li)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(m => texto(m[2])).filter(x => x.length > 25);
   const tudo = texto(corpo).length > 300 ? [...pars.slice(0, 2), texto(corpo)] : pars;
-  const frases = tudo.flatMap(p => p.split(/(?<=[.!?])\s+(?=[A-ZÀ-Ö"“])/)).map(f => f.trim()).filter(Boolean);
+  const frases = tudo.flatMap(p => p.split(/(?<=[.!?])(?<!\b(?:St|Sr|Jr|Dr|F\.C|S\.C)\.)\s+(?=[A-ZÀ-Ö"“])/)).map(f => f.trim()).filter(Boolean);
   const d = limpo.match(/(?:"datePublished"\s*:\s*"|article:published_time["'][^>]*content=["']|content=["'](?=[^"']+["'][^>]*article:published_time))([0-9T:.+\-Z ]{10,35})/);
   const data = d ? Date.parse(d[1]) : NaN;
   return { data: Number.isFinite(data) ? data : null, frases, completa: frases.join(' ').length > 500 };
 }
 
 const temForma = (f, formas) => formas.some(x => new RegExp(`(^|[^a-z])${nrm(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z])`).test(f));
-export const formasDoClube = (id, nome) => [...(APELIDOS[id] || []), nome, String(id).replace(/ \(.*\)$/, '')].filter(Boolean);
+export const formasDoClube = (id, nome) => [...(APELIDOS[id] || []), nome, String(id).replace(/ \(.*\)$/, ''), /^Internacional( \(|$)/.test(id) && 'Inter'].filter(Boolean);
 
 const R_VINCULO = [
   'que (?:estava|esta) (?:no |na )', 'que (?:atuava|jogava) (?:no |na |pelo |pela )', 'que defendia (?:o |a )', 'que pertenc\\w+ (?:ao |a )', 'pertencente (?:ao |a )',
@@ -58,6 +58,7 @@ export function origemNaMateria(m, { jogador, to, clubes }) {
     if (!cita && !segue || vistas.has(f)) return;
     if ((f.match(/\b(?:19|20)\d\d\b/g) || []).some(a => +a < anoMin)) return;
     vistas.add(f);
+    const conhecidos = votos.size;
     for (const [id, formas] of clubes) {
       if (id === to) continue;
       const c = '(?:' + formas.map(x => nrm(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z-])';
@@ -66,8 +67,35 @@ export function origemNaMateria(m, { jogador, to, clubes }) {
       const forte = regras.some(r => { const k = new RegExp('\\b' + r).exec(f); return k && doJogador(m.frases[i], f, k.index, k.index + k[0].length); });
       if (forte) votos.set(id, true);
     }
+    // clube que o site ainda não conhece, na mesma posição da frase: "que estava no St. Louis City"
+    if (votos.size === conhecidos) for (const r of R_VINCULO) {
+      const k = new RegExp('\\b' + r).exec(f);
+      if (!k || !doJogador(m.frases[i], f, k.index, k.index + k[0].length)) continue;
+      const c = clubeNoComeco(m.frases[i].slice(k.index + k[0].length));
+      if (c && !nomes.some(n => nrm(c).includes(nrm(n))) && !clubes.some(([, fs]) => fs.some(x => nrm(c) === nrm(x) || nrm(c).startsWith(nrm(x) + '-')))) { votos.set(c, true); break; }
+    }
   });
   return votos.size === 1 ? [...votos.keys()][0] : null;
+}
+
+/** A matéria trata de futebol feminino, base ou outro esporte. */
+export const outroEsporte = m => (m?.frases || []).slice(0, 25).some(f => /\b(basquete|nbb|volei|futsal|futebol feminino|time feminino|elenco feminino|jogadora|zagueira|goleira|brabas|sereias|cabulosas|palestrinas)\b/.test(nrm(f)));
+
+/** Quem a matéria apresenta é jogador de futebol masculino profissional? Técnico, dirigente, patrocinador, base e outros esportes: não. */
+export function ehJogador(m, jogador) {
+  if (!m?.completa) return false;
+  const n = nrm(jogador).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), F = m.frases.slice(0, 25).map(nrm), dele = F.filter(f => temForma(f, formasDoNome(jogador))).slice(0, 5);
+  if (!dele.length || F.slice(0, 5).some(f => /\b(basquete|nbb|volei|futsal|feminin[oa]|jogadora|zagueira|goleira|sub-?\d\d|f1|formula \d|(?:para|reforcar) as categorias de base|de 1[3-6] anos)\b/.test(f))) return false;
+  const cargo = '(?:tecnico|treinador|auxiliar|diretor|executivo|coordenador|preparador|gerente|gestor|ceo|presidente|dirigente|patrocinador|empresa|banco|grupo|empresario)';
+  if (dele.some(f => new RegExp(`\\b${cargo}(?: (?:de|do|da|e|executivo|futebol|tecnico|esportivo|uruguaio|argentino|portugues|interino))* ${n}\\b|\\b${n},? (?:e |como |sera |para ser )?(?:o |um )?(?:novo |ex-)?${cargo}\\b`).test(f))) return false;
+  const pos = '(?:goleiro|zagueiro|lateral|lateral-direito|lateral-esquerdo|defensor|volante|meia|meia-atacante|meio-campista|meio-campo|atacante|centroavante|ponta|jogador|atleta)';
+  return dele.some(f => new RegExp(`\\b${pos}\\b[^.;]{0,40}\\b${n}\\b|\\b${n}\\b[^.;]{0,60}\\b${pos}\\b`).test(f)) || F.some((f, i) => i > 0 && dele.includes(F[i - 1]) && new RegExp(`^(?:o|aos \\d+ anos,? o) ${pos}\\b`).test(f));
+}
+/** A matéria diz que ele está sem contrato? */
+export function estaSemClube(m, jogador) {
+  if (!m?.completa) return false;
+  const F = m.frases.map(nrm), nomes = formasDoNome(jogador);
+  return F.some((f, i) => (temForma(f, nomes) || i > 0 && temForma(F[i - 1], nomes)) && /\b(sem clube|livre no mercado|(?:estava|esta) livre|agente livre|jogador livre|sem contrato)\b/.test(f));
 }
 
 const R_OFICIAL = /\b(anunci(?:ou|a|ado|ada)|oficializ\w+|assinou|assinado|assinada|assina contrato|apresentado|apresentou|confirmou (?:a|o)|comunicado|nota oficial|contrato (?:ate|valido|por))\b/;

@@ -226,6 +226,36 @@ ok('destino: vale o clube depois de "anunciado pelo"', () => { assert.equal(dest
 
 ok('grafia: acento diferente do site é a mesma pessoa', () => { const { acertarGrafia } = motorTodo; assert.equal(acertarGrafia('Lateral-direito Maílton é anunciado pelo Vila Nova', ['Mailton']), 'Lateral-direito Mailton é anunciado pelo Vila Nova'); assert.equal(acertarGrafia('Juventude anuncia Edenílson', ['Edenilson']), 'Juventude anuncia Edenilson'); assert.equal(acertarGrafia('Vitória vence', ['Vitoria']), 'Vitória vence'); assert.equal(acertarGrafia('Grêmio anuncia Melk', ['Mailton']), 'Grêmio anuncia Melk'); });
 
+// --- jogador de qualquer clube, de qualquer liga ou sem clube ---
+{
+  const { lerNegocio, exNoTitulo, clubeNoComeco, foraDeCampo, redigir: red, SEM_CLUBE, NAO_INFORMADO, semOrigemReal } = motorTodo;
+  const { ehJogador, estaSemClube, outroEsporte } = await import('./materia.mjs'), { homonimo } = await import('./foto.mjs');
+  const elencos = { cam: [['Paulo Vitor', 'M']], juv: [['Gabriel Pinheiro', 'D']], sao: [['Bobadilla', 'M']], cor: [['Gui Negão', 'A']], vas: [['Jair', 'M']] };
+  const externos = ['Botafogo (Série B)', 'Fortaleza (Série B)', 'Internacional (Série B)', 'Sport', 'Ceará', 'América-MG'];
+  const ler = t => lerNegocio(t, { elencos, externos });
+  const negocio = (t, nome, to, fr) => ok('negócio: ' + t, () => { const x = ler(t); assert.deepEqual([x.nome, x.to, x.fr || null], [nome, to, fr]); });
+  negocio('Grêmio anuncia contratação de Melk', 'Melk', 'gre', null);
+  negocio('Vila Nova encaminha a contratação do lateral Rafael Santos, do St. Louis City', 'Rafael Santos', 'vno', 'St. Louis City');
+  negocio('Vasco negocia com o atacante Juan Pérez, do Deportivo Rionegro', 'Juan Pérez', 'vas', 'Deportivo Rionegro');
+  negocio('Vasco prepara proposta para comprar Telasco Segovia, do Inter Miami', 'Telasco Segovia', 'vas', 'Inter Miami');
+  negocio('Krasnodar apresenta proposta por Bobadilla, do São Paulo', 'Bobadilla', 'Krasnodar', 'sao');
+  negocio('Grêmio negocia transferência de Ronald para o Santos', 'Ronald', 'san', 'gre');
+  negocio('Vila Nova acerta com lateral-direito Ewerthon, que estava no Atlético-GO', 'Ewerthon', 'vno', 'Atlético-GO');
+  ok('negócio: nacionalidade entre a posição e o nome', () => { assert.equal(jogadorDesconhecido('Botafogo anuncia a contratação do meia uruguaio Mateo Peralta, ex-Danubio'), 'Mateo Peralta'); assert.equal(jogadorDesconhecido('Botafogo anuncia jovem Mateo Peralta como reforço'), 'Mateo Peralta'); });
+  ok('negócio: "ex-Vasco" não é o destino', () => assert.notEqual(ler('Botafogo anuncia Jair, ex-Vasco, como primeiro reforço').to, 'vas'));
+  ok('negócio: "Revelação do" não é nome', () => assert.notEqual(jogadorDesconhecido('Revelação do Coritiba negocia com novo clube na Europa'), 'Revelação do Coritiba'));
+  ok('negócio: o rival do clube citado não é o clube citado', () => assert.ok(avaliar('Vitor Bueno fecha com adversário do Athletico-PR na Série A', { jogador: 'Vitor Bueno', fr: 'Remo', to: 'cap', nome: x => x }, { estrito: true }).ignorar));
+  ok('ex-clube: só quando é um', () => { assert.equal(exNoTitulo('Novorizontino encaminha a contratação do atacante Vinícius, ex-Náutico', 'Vinícius'), 'Náutico'); assert.equal(exNoTitulo('Juventude anuncia Vitor Bueno, ex-Santos e São Paulo', 'Vitor Bueno'), null); });
+  ok('clube que o site não conhece', () => { assert.equal(clubeNoComeco('St. Louis City-EUA, da MLS'), 'St. Louis City'); assert.equal(clubeNoComeco('Deportivo Rionegro, da Colômbia'), 'Deportivo Rionegro'); assert.equal(clubeNoComeco('Brasil no ano que vem'), null); });
+  ok('origem na matéria: clube desconhecido', () => assert.equal(origemNaMateria(pg(['O Vila Nova anunciou o lateral Rafael Santos, que estava no St. Louis City.'], '2026-12-29T12:00:00Z'), { jogador: 'Rafael Santos', to: 'vno', clubes: CO }), 'St. Louis City'));
+  ok('sem clube', () => { assert.ok(estaSemClube(pg(['O Vasco negocia com o atacante João Teste.', 'O jogador está livre no mercado desde julho.']), 'João Teste')); assert.ok(!estaSemClube(pg(['O Vasco negocia com o atacante João Teste.']), 'João Teste')); assert.ok(semOrigemReal(SEM_CLUBE) && semOrigemReal(NAO_INFORMADO)); });
+  ok('texto sem origem não inventa clube', () => { const a = { st: 1, jogador: 'João Teste', para: 'Vasco', titulo: 'Vasco negocia com João Teste' }; assert.ok(!/informado/i.test(red({ ...a, de: NAO_INFORMADO }))); assert.ok(/sem clube/.test(red({ ...a, de: SEM_CLUBE }))); });
+  ok('é jogador: técnico, base e feminino não', () => { assert.ok(ehJogador(pg(['O Vasco anunciou o atacante João Teste.']), 'João Teste')); assert.ok(!ehJogador(pg(['O Vasco anunciou o técnico João Teste.']), 'João Teste')); assert.ok(!ehJogador(pg(['O Vasco anunciou o goleiro João Teste, de 16 anos.']), 'João Teste')); assert.ok(outroEsporte(pg(['O Vasco reforça o time feminino com a atacante Maria Teste.']))); });
+  ok('fora de campo: a posição na manchete vale mais que "base"', () => { assert.ok(foraDeCampo('Fluminense assina contrato com novo patrocinador para o uniforme')); assert.ok(!foraDeCampo('Coritiba encaminha chegada de zagueiro da base do Fluminense')); assert.ok(foraDeCampo('Vasco anuncia técnico ex-zagueiro')); });
+  ok('estágio: rescisão no BID não é assinatura', () => { assert.equal(estagio('Melk tem rescisão com Ceará publicada no BID e está perto de reforçar o Grêmio').st, 2); assert.equal(estagio('Melk aparece no BID e é novo jogador do Grêmio').st, 3); });
+  ok('foto: homônimo de outro clube não serve', () => { assert.ok(homonimo('Inter encaminha contratação de Vitinho, destaque do Fortaleza', 'Vitinho', 'Internacional')); assert.ok(!homonimo('Vitinho marca e Inter vence', 'Vitinho', 'Internacional')); assert.ok(homonimo('Vitinho marca no Botafogo', 'Vitinho', 'Internacional')); assert.ok(!homonimo('Jair treina no Atlético-MG', 'Jair', 'Atlético-MG')); assert.ok(!homonimo('Bruno Rodrigues treina', 'Bruno Rodrigues', 'Cruzeiro')); });
+}
+
 // --- troca de jogadores ---
 const EL = [['Pedro Gabriel', 'D'], ['Marlon', 'D'], ['Caio Paulista', 'D'], ['Amuzu', 'A']];
 const tr = f => acharTroca(f, { jogador: 'Luiz Araújo', elenco: EL });

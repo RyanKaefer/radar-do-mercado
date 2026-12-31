@@ -5,7 +5,7 @@
 //  2. fotoDoClube: retrato do jogador com a camisa do clube, pelo cadastro do TheSportsDB.
 //  3. fotoDaWikipedia: retrato da página do jogador.
 // O motor não reconhece rosto nem camisa: quem diz quem está na foto é a legenda da matéria.
-import { nrm } from './motor.mjs';
+import { nrm, origemNoTitulo } from './motor.mjs';
 
 const q = encodeURIComponent;
 const SDB = 'https://www.thesportsdb.com/api/v1/json/' + (process.env.SPORTSDB_KEY || '123');   // 123 = chave pública de uso livre
@@ -58,6 +58,16 @@ export function escolherMaterias(itens, nome, fonteDe, hostDe) {
   return L.sort((a, b) => b.data - a.data);
 }
 
+/**
+ * Nome de uma palavra só (Vitinho, Jair, Ronald) serve a vários jogadores: a matéria da foto tem de citar o clube de onde ele vem
+ * e não pode ligar o nome a outro clube ("Vitinho, destaque do Fortaleza" não é o Vitinho do Inter).
+ */
+export function homonimo(titulo, nome, origem) {
+  if (nome.trim().includes(' ') || !origem) return false;
+  const de = origemNoTitulo(titulo, nome);
+  return !!de && !mesmoClube(de, origem) && !nrm(origem).startsWith(nrm(de)) || !(' ' + limpo(titulo) + ' ').includes(' ' + limpo(origem) + ' ') && !(/^internacional/.test(nrm(origem)) && /\binter\b/.test(nrm(titulo)));
+}
+
 /** Matérias recentes sobre o jogador (Bing Notícias), já filtradas e ordenadas. baixar/lerFeed vêm do rss.mjs. */
 export async function materiasSobre(nome, clubes, fonteDe, hostDe, { baixar, lerFeed }) {
   const itens = [];
@@ -102,12 +112,13 @@ export function legendaConfirma(legendas, nome) {
  * Passa primeiro só as fotos cuja legenda cita o jogador; depois, as sem legenda nenhuma.
  * Foto fechada só no rosto não é escolhida enquanto houver outra; se só houver dela, vem com fechada: true,
  * e quem chama tenta os retratos antes de usá-la.
+ * soLegenda = só aceita foto com legenda que cita o jogador (usado quando a busca sai da lista de fontes confiáveis).
  * Devolve {pronto: Buffer JPEG, fonte, link, como, fechada} ou null.
  */
-export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias = [], evitar = '') {
+export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias = [], evitar = '', soLegenda = false) {
   const { enquadrar } = await import('./rosto.mjs');
   const paginas = [];
-  const candidatas = [...proprias, ...(await materiasSobre(nome, clubes, fonteDe, hostDe, rss)).filter(m => !proprias.some(p => p.link === m.link) && !(evitar && citaJogador(m.titulo, evitar)))];
+  const candidatas = [...proprias, ...(await materiasSobre(nome, clubes, fonteDe, hostDe, rss)).filter(m => !proprias.some(p => p.link === m.link) && !(evitar && citaJogador(m.titulo, evitar)) && !homonimo(m.titulo, nome, clubes[0]))];
   for (const m of candidatas) {
     let f = { img: '', legendas: [] };
     try { f = fotoDaPagina(await rss.baixar(m.link, { ms: 15000 })); } catch { /* matéria fora do ar: fico com a imagem que veio no feed, se veio */ }
@@ -129,7 +140,7 @@ export async function fotoEmCampo(nome, clubes, fonteDe, hostDe, rss, proprias =
       if (!f.fechada) return achada;
       reserva ||= { ...achada, como: como + ', fechada no rosto' };
     }
-    if (reserva) break;   // melhor close que com certeza é dele do que foto aberta sem legenda, que pode ser de outro
+    if (reserva || soLegenda) break;   // melhor close que com certeza é dele do que foto aberta sem legenda, que pode ser de outro
   }
   return reserva;
 }

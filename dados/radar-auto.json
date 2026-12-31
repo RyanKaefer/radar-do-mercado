@@ -1,5 +1,5 @@
 {
- "now": 1798733117146,
+ "now": 1798734771489,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -648,6 +648,15 @@
    "net": "Portal",
    "url": "https://goal.com/",
    "c": "#475569"
+  },
+  "radiocaxias.com.br": {
+   "h": "radiocaxias.com.br",
+   "n": "Rádio Caxias",
+   "w": 26,
+   "role": "Rádio de Caxias do Sul",
+   "net": "Rádio",
+   "c": "#15803d",
+   "url": "https://www.radiocaxias.com.br/"
   }
  },
  "neg": [
@@ -5255,6 +5264,13 @@
      "st": 1,
      "t": "Vila Nova negocia a contratação de Mailton, do São Paulo. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdWpURzZIX3RPRXVoc1ZOSmdlaFE0Q3dsdklHdWpCdERGdTVFLUZSeUZ0WVp3RVZhNUE0UFdaLVFsalBTS3R2UlAxNXM3UU84UGYtLTc2cjdMOU0yU3RISzdDN3BicXlUaHBLOXVwYnp6cW5rTFEtWTV5eldaeXRZbHN3XzNpNHozeXRXZ1FhSWt1ZENGN2trTQ?oc=5"
+    },
+    {
+     "h": "maisgoias.com.br",
+     "d": 1798687080000,
+     "st": 3,
+     "t": "Mailton é confirmado como reforço do Vila Nova.",
+     "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/artilheiro-do-fortaleza-em-2026-lateral-direito-mailton-e-anunciado-pelo-vila-nova/"
     }
    ]
   },
@@ -6020,6 +6036,13 @@
      "st": 3,
      "t": "Matías Viña é confirmado como reforço do Flamengo.",
      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNEQyQlY3YkFtaVp3VEJHeUlMX3RtNFB0dzQ4NERvVEstNUYteENXLUIyOFAwQTZybk1jcHphMlJmRjN3NkNXaVJnN3dJVmViRk1FRVlaR21XR1d1dmxaOG04V1d2SWdfa3laTDRZNnU2LUlTejFkQndhOG5JblpCaEJfQUxBNXVST2JWMGJvMldDQllDUFk5c0NR?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798554448000,
+     "st": 3,
+     "t": "Matías Viña é confirmado como reforço do Flamengo.",
+     "u": "https://ge.globo.com/mg/futebol/noticia/2026/12/29/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo.ghtml"
     }
    ]
   },
@@ -6054,6 +6077,55 @@
      "st": 3,
      "t": "O Grêmio anunciou a contratação de Melk, de 20 anos, com contrato por quatro temporadas.",
      "u": "https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-contratacao-melk-destaque-ceara/"
+    },
+    {
+     "h": "gauchazh.clicrbs.com.br",
+     "d": 1798650729000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQNkNKY0xpZ2ZPZUV5MmN3R1BDenBzdGlJc3U4akpKN19IWTBUelJ3ekswSnhyMHAyXzh5Z19kRFVMUW4xNlJsSFFhaGF0S1hDUjR4aDltLTZYempGVUVYUU9PdlFLUEoxVjY2X1lxVnBZSk5oaEltbG9aLXRWT045b2llZF91QnhVelRNTDJFdkxxVUlySlB2dDR5czVCNUhNSFZjbllScGxpV2Y3LTNiVnpLdWxvRndoZlJyaXBaSzhVQ3BFSy1FVVpnR2FBSGNPSERzZTJ3eDgxNTRaT3Voa3pQWnVJZ0JIeG1LczRGX2ZjcEhkN2ZRU1ctZ1FXZkw1Z2pN?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798664263000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWg0ZExEVmhoQ1lYa0hKVWhIalhhSl8zY0RDdWVhUGJnMGhjNnIyT2tjZ1g4T291amhmcGpBdXFEMEZ5TEs5QlRmWkgwRmhsZXZXTTFlZzRFR0s4dW42bzB1Y3FXTGxCdmc0aW1OUzRYU3R0d0tKSzYwendENWVSS0N1RVBjdVpRa3Q0bWx1eGgyZWRISHI5dUZ1Q0ZkTTZMS3lUN0ZkcWJNb0V3SnFpRnpEeTNTZ9IBxAFBVV95cUxQaVhaR3Z1cTZHQUozS1A3MEpDejFlSTZ1LWh6dFA0MUxENHF5dGllMVNfR0JrYUxuLTZURnJpQTVWOXZOR3dYaTNRMGJqZGwzSHN5cXRwQWV3ZVZYNkdiWURfa1ZZRXhUYzhFVkxIUTlINjlUU2tXRlNPYU1PQWNlNmRvM0F3cUpnN1dYZm1sTktEZm9nODJFUUs5U1luTWg5dXMyTFlXaTFHV2hfN29sMlcxN25UY0tiSzhPbGR3ZkphTGRV?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798664604000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSlgzd28tZElhbDFLYXdoT0pNTjlvSjNIVEdaTW81RmF4d2ZBOFQzS0tQTXd1bzhKcDBxTEZDUXpEcHpjRWtCbVpaaFlWbkJHM0dJV2NTRndGRjg3Q0xiODREYnhoNDZlZmRCcGFoN0kwSzFKYkRUSTZYWkJuNDdxMnJMYWdaNXN2R1FySHBNYzNqcjJYTWdvZ2JJR1pEZzAxbldmd3lFanZDdW1naWJYaFhEenZnV202MFNXYzBvcTBNM2NYSzMyYUVPdUNnZm5Jc2RqY1FPb0xBQmxzZVZZ?oc=5"
+    },
+    {
+     "h": "correiodopovo.com.br",
+     "d": 1798665139000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ3IzT0xXMER6RjVha2FIZ2NvNEJyaVF6RE9aZ3RKS25iYU9IbE1lUmVGazhNc1NTWHNXUWoyazFiejk5VWsxU0ZpVThGYVFGZVdwdVhBbHRPWWJ4UkZpcV9hNDBHdTB1dmV2TFpNZ0pMdUZfRFBCTzJOZm9QUC1PNy1tUVlHaERId0N6bDFJcmlXMFA5LV9pbGFXQ1pYLUhZY2c?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798667783000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcnFaLW9QNGtOaFI1eHVQV3F0RDR0d19IeGVGQUJIdjdNTUJUTmZ1LXNYeGR2emJOVjB3MFpBbU9PTERvMlBUTWdTeVpEZXFPcUFCd043UWs5TFdHUHRqZGVRSWJoWXVjTVNuWTFFOXRtSy1HZl9xVm1WN3pOSlFvcUVENEN3ZXhiZXVXNlhtRXBXbW1weW5Jcm9QVjdtMFp0bjFiZA?oc=5"
+    },
+    {
+     "h": "diariodonordeste.verdesmares.com.br",
+     "d": 1798669245000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdEFJWVlsclZESF9TdFUtRkU3YUhLTE1LVVpQWjRvbnd4LWRnRWE4bHV3aG1nY3hLVl9acTcxbVJISkRySE1ZSF9yazlKVGQ2dXh3TXN5RElLNERHZ0lnNi1KcUtFOTdWVXd6U2NmaVl1RWo4Mk00UmItb1BzV0VmdVZUNnE1RDNXV2pKaTNpR2E4d2Frb2RhTWU3RGxaazFCczdaWmplWkVyd2t5a0xMRUt5UlJEY0Y0eFp4VV9DTWlOWVFPejFJYUhTdmd2VnU5T1E?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798725589000,
+     "st": 3,
+     "t": "Melk é confirmado como reforço do Grêmio.",
+     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQl91dGxKUWlsZWY4Zm12QkVHQjNjZHNadmY0SGFMaGUzWDAwZlRqTURCRk0tUUt5YTVpTXZVQkdEOV9hd3JKcmMySmdSSE4wcFpaemExMUVMU09IMnpQeEpiaXRTcE1ndHRtWnB1RGtDWTZhaWc?oc=5"
     }
    ]
   },
@@ -6101,6 +6173,346 @@
      "st": 3,
      "t": "Rafael Santos deixa o St. Louis City, dos Estados Unidos, e é o novo reforço do Vila Nova.",
      "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-centro-oeste/vila-nova/lateral-ex-cruzeiro-deixa-mls-e-e-anunciado-como-reforco-de-clube-da-serie-a/"
+    }
+   ]
+  },
+  {
+   "id": "pvi>Criciúma",
+   "k": "pvi",
+   "to": "Criciúma",
+   "novo": {
+    "p": "Paulo Vitor",
+    "pos": "Volante",
+    "fr": "cam",
+    "to": "Criciúma"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798473331000,
+     "st": 3,
+     "t": "Paulo Vitor é confirmado como reforço do Criciúma. O negócio é por empréstimo.",
+     "u": "https://ge.globo.com/sc/futebol/times/criciuma/noticia/2026/12/28/criciuma-anuncia-retorno-de-paulo-vitor-por-emprestimo-junto-ao-atletico-mg.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "loi>cfc",
+   "k": "loi",
+   "to": "cfc",
+   "novo": {
+    "p": "João Loiola",
+    "pos": "Zagueiro",
+    "fr": "flu",
+    "to": "cfc"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798530240000,
+     "st": 2,
+     "t": "Coritiba encaminha o acerto com João Loiola, do Fluminense.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/coritiba-encaminha-contratacao-de-joao-loiola-zagueiro-do-fluminense,ecc248725f0169c5fe1fde5f707c3902vb2tqwte.html"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798553512000,
+     "st": 1,
+     "t": "Coritiba negocia a contratação de João Loiola, do Fluminense.",
+     "u": "https://ge.globo.com/pr/futebol/noticia/2026/12/29/coritiba-avanca-na-contratacao-de-zagueiro-do-fluminense-que-estava-nos-estados-unidos.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "vvi>nov",
+   "k": "vvi",
+   "to": "nov",
+   "novo": {
+    "p": "Vinícius",
+    "pos": "Atacante",
+    "fr": "Náutico",
+    "to": "nov"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798564423000,
+     "st": 2,
+     "t": "Novorizontino encaminha o acerto com Vinícius, do Náutico.",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXN6ZHFPV2hvY1N5SHY3bWZVbFI4RDkyU2pza3JVVWo3Z00yZ01tTlIwTUZBWTd5b29hTVJkS0xLUzdSUV9seXQxdi1jcVdkdDJlSXhUd3ltU2R1RmJCZHVKQTBBdm0tSEdRVlIxQ2M5M3REWnZhdzJsM0tqSXFGTmlPN0JTZXhDMEljekpHM2JBVTU3YjlKT1lEckZWNFlKV09Vb2dVV0tCeWVXWWxkNEhiMGlpVVhMT3dYRGE2MUlLNWNKM2RiQ0x4M1dvUGdmdUt3UNIB4wFBVV95cUxOLVpUWk1CdUE0YVNDOFdlQjgzcDZUY3Y2UXpWOFZZYXJaYWJQQXRjVC1DS1dMT2hMVWN2cG4yZTlRRFljSUtnd0lRemdhTFJuclpuZEN6RXJrZ0t2REhwRlpnYjVOYThzMV90NmJpdjJMbkd6RDIxakJWV0pEQ1NrLXI0ODlia00zNkwtZ0pqczFJXzJFS1c1U3FPME9oaWVteVQ0U0daUG1mMEllN290MllPZENBLXU3M2J6ZGt1THIyeDEwMnVaYkdwMzIxanJ4eHNCRzhySlJVMWVJRHdfNEpOQQ?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798555320000,
+     "st": 3,
+     "t": "Vinícius é confirmado como reforço do Novorizontino.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-paulista/novorizontino/novorizontino-anuncia-contratacao-de-cria-do-palmeiras-oitavo-reforco-para-2027/"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798588812000,
+     "st": 2,
+     "t": "Novorizontino encaminha o acerto com Vinícius, do Náutico.",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnd4eUhtU01pVWxra2lDb25PQWw2c3BXaU14M1VwaFc2RGFnTDBfckhFU2lwWmdRb2pvR09FZVpvbGJsVm9QM3BhdWRPQk9QQnBMVUlEZlU0SWtLZW80LXhhblI5c3UxX1dJcHRqeGxZMThPSTJpNXd6c1hKZDlJaWRlZ29KV2wyNkZtYXNBSl85YVU2VmRRTXpn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "jir>Botafogo (Série B)",
+   "k": "jir",
+   "to": "Botafogo (Série B)",
+   "novo": {
+    "p": "Jair",
+    "pos": "Volante",
+    "fr": "vas",
+    "to": "Botafogo (Série B)"
+   },
+   "src": [
+    {
+     "h": "globo.com",
+     "d": 1798629000000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-de-jair-ex-vasco.ghtml"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798657836000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUXlicnVVdFpMUWlZdWVhUlZmakR4UW9KTEFMd2NCVDVkM3Y5ZmFtRXYyNkFVUWxjWnBnWmFKV1BQSlk0T25sU1ZLanppbGZKbGVqdnUwc1R5TnpSWV9paXhpNnRBcllfUlZoRVlXOEJGWTdJOWNKcXREQm9IRmRhN1FxbzNZNkE2MTNUeS1ZMjNzcWJRdkRranJ5UFZ6UHBENzFhLUw3LTc4WVHSAboBQVVfeXFMT0twMy1hV0tGQS1qZTkwX1lkWWNWc2dhUUtqcEhUVlJuVWFYejdCTkRDN25IcWpNWjVLVTV3M3VpZDNjTDNmcDZhUGNQdnJSTVNZUFBXLWhpTkdzWnp6RTZxYmd4MThZck5RckhYS2xDXzNrR3ctb0FWaTcycWlLUEhFZ3VQMTRncllESGlBcEZiUFJBRTFINTBTX2NkN2RlWklkMFB0V2ptV0Y4d3o4UWlPejRCdnRxWGN3?oc=5"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1798659900000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWnd0SUZUQVJIUF8wS2pRcEtVR3JiQVZ4d19ncDdVU1RIeWtUcE1aWnBaNDZ3RTNjWllhM19vRnZ1cW9yRTVrbmVGTVhZcmE3dVVzU1c2dmt3dEZoT1NoNUo1Q2xiSUlYTG5Pb1dsRWtqZnJNYkhEMms1TUxxOXpuWjA5X2RzYkgxbEVEc2ljVEVueS1pcF9XdGdhQXh1RW1aZWROSHV5WFFuX3ZTV2xwVXIwdkdGTDF6SEhsMHhNWjZ5eDE4UDB2Z3ZzbXZSV3dWSlBKTGpMVDYzaHRx?oc=5"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798663505000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0FhOF9QWXRQZFR6MFZYQ2NuMmlnUWVNWk14M0ZIbW1RVERUNGpOdGJQTmNBc0djbzFacEZ5b3dUSng4eU1aRkg0aW9TU2l5Rl9mb2M5M2NUbXdBWDR2aWRrR2NPNGhzdlV5dXFiZjczZWd2MVRyLTlsX3VPQzhlcGE2THVtbFZQNWRsbUZYLW5jblFkZ2NOUkVOLVdxNENnamR5dGVrSEd3MWp2bVE?oc=5"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1798620180000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://odia.ig.com.br/esporte/botafogo/2026/12/7335990-botafogo-anuncia-contratacao-de-jair-ex-vasco.html"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798658905000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOTgtdENfSGZheFloUTFqdlhUREF0b3JodUNrdkFpZVBKUzFmU2dQVWMxaGppYkQyV05GcnhaTVRwN281R0VNSjh1MkxqVjYxbmduekRtQkIwNk9VZ3RCZnNzQm9UNlZvRUpMdjJEOTlaMXYtMFM1akhnRFZQTmJPSUtYSlVqSkYzZ2FHQXRGYzd5b0czV0ZDRS1ZdkpkN2doTjFab1I2d0x4NTlZcm1NTVlaVjU0MjJtSWhUVXQtcldwMUJ5d0gxMDN5NV9ndTctQk9jWm9RWHAyaGxXNlBrTXlyejRjaVEyN1dxUjRsZmxxZkk?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1798659960000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdl9QNEFhbUd1SWtqNUdLZ1lWVVZpZTl1NzUzdDZlcHRXVkhDRFI2a3V3bUQwWHdXYnRJeEJKaTJCeEtQR3lYdW16a2RGSmN3Vk9nQjBvTk1zQVg3Z2pxcHBXSnR0RlgtZUJrMWRiamR3am9kcFpNM1p5T1p5TThFUnJZSWNxWmPSAYwBQVVfeXFMTThqeGpUelBsSk4yUjlIV0EtNnBIeVBEV1hGaEtUWUxyTW41RVpDTTVhaGhPa3hGZVlZc1p2dHFGUkh2cnRKeWt4WDFjc2ZZcHRMazV0djZpb0FnZ2thY24wbW4wLTBNdTItYmJ6cmZDSW1hYnNKNTh2X05ZakRWaGJfZlZvd2ZPeDl1ano?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798665826000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdENvRWlCQXpZMDlSVXBRelZlcWR2dk9PeTlIdjlmbmtaR2phc0dKa05TLWE5LXkza2o2TXhEbmhMbVhBSmh3OVBHdVFTd2dNNXYwVUg5X0hUalNoWlpTdlcyNkJwXzFORy1QYXJWWnlVdC1VVEg1VEtyUzhocTNlVQ?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1798658400000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0cySktqaVFEdDRkTm85dm5sc05ZeXFEOGtHZ1UxTkM5X3BVVWEtbEo5X09FbzUwSG1CcEt2WmZhQlFPSU5EV2NBMUdjNDhfdmhQYnpiVTRESHotU09rN3lVZGV0bF8zeWFYazAxYm4zVlluRDZ4dkdYd1o1a1I0RGRkY0I1NW1Z?oc=5"
+    },
+    {
+     "h": "mixvale.com.br",
+     "d": 1798716300000,
+     "st": 3,
+     "t": "Jair é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0l3RktDeUhkaDJ4SlBTV1NYQktXZTNfOVpYOG5rZ0Y0UVNMUGFySlpFOG1MdnVyVVhUUUEyZjVJVFZfT0xkTERoM1JIaFdqNmxKd1RuV1NWeGhkSk4tRFhZRDFvd1JmdFI2ZWZ6aFNLV1MzaEh1dTdFam1CUUp5bl9vaktJR09mXzF3TWtERVl6MWg4R0hsZi13?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "neg>Erzurumspor (TUR)",
+   "k": "neg",
+   "to": "Erzurumspor (TUR)",
+   "novo": {
+    "p": "Gui Negão",
+    "pos": "Atacante",
+    "fr": "cor",
+    "to": "Erzurumspor (TUR)",
+    "v": "R$ 22 mi",
+    "vs": 1
+   },
+   "src": [
+    {
+     "h": "uol.com.br",
+     "d": 1798563896000,
+     "st": 1,
+     "t": "Erzurumspor negocia a contratação de Gui Negão, do Corinthians. Valor citado: R$ 22 mi.",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd3pua2NOaURNVFNOVl9Gd0xQWGxhekhQWllKTTZBMW42d2lvcGFrZ2Npb2dFbGU1Yl9rTnZJVVJnUlIxR0tjTWlhS2xidnJFREdCaDVFcGtUeFdRVzJVOUVUSHdwcXZNRzA4OGRPTEVWOXVCOVZfa0xZeXBxVThKWnRiRm5lNUREbnZadkpfVHB1SWlwQXgxVFlWLWJPaS04N0FVSHcxcVhvQzg3WnB3VXJ4VWlIR2ZmcjJUNXNGMzQxdi1TSFd0cm01SjUtRHA3OG5OV2RhSERtdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ewe>vno",
+   "k": "ewe",
+   "to": "vno",
+   "novo": {
+    "p": "Ewerthon",
+    "pos": "Lateral-direito",
+    "fr": "Atlético-GO",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798566313000,
+     "st": 2,
+     "t": "Vila Nova encaminha o acerto com Ewerthon, do Atlético-GO.",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQmxnRmg0bTJ2MlMwS2F1cEV4OUtELTZfM0xRMXpKel9LZV9PeUNuNHdxdnU2MjhxdFhSZEpDWDJpcVhrZTFKN1MtQjVDZG1lRTVtYlRpcVAxVDY1UjEyZmYzb1Q4QVVKNVdVdFVxOWluaVZXOWJWVEV6UGVSOFRMMEJoUi1hbnpmc1ktN1IzQ2JtSUpIR2JyX0RVR01pdEJYNEtPVzBtVHduNzNkZy11aFJZeTJMUjBtaEl5SE4zX1BhX0VJd1dRNWhfNjFWWmdPbk1WWjFKSmotSW5D0gHrAUFVX3lxTE96TzlzbEI3YWl5WkpMd1daZEdoT3ZxNm82ZGFXOWlJYXlfRFhhTEluS2R1S21lS2hRelVhSUJ3Q0ZmcVhkRFZyZnFYeHpGU2tVWjVtTEZ1eEJZS3U1TkF2SXkxVWE0T01RN3dhWFJXZlVjSTRjZzFVeGRxYnU4a0hLcUl3QU5fS3ltY3VNN0JoZGFWUmI4OElWRzFRZXNmWXluY0xQNl8yNXFiRUZKNVVWMkp3SUhFYjBxT1dSVWduOUxuY1RsdkwyYlJUWmltQTRMVm1qOWRHR1NMUXJKYjI1T19OYWdadDJTR0k?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "lan>Sport",
+   "k": "lan",
+   "to": "Sport",
+   "novo": {
+    "p": "Patryck Lanza",
+    "pos": "Lateral-esquerdo",
+    "fr": "sao",
+    "to": "Sport"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798566420000,
+     "st": 2,
+     "t": "Sport encaminha o acerto com Patryck Lanza, do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeFotdm1RMjFKVzQ4QkV4SU00ZjM1eFVvVGNEdms5cFhLQ2hwc3pPeF9NT0RCR3RXamtiQnVFRko0R3BDYlR1MEloX0NNVDBud1dFT3doUGZhWm40el9MaHQyOHRsYWFBQlJGMGxlc1ZpXy1LQXB3OHQ2ZnRwMjF5QlhoNVQ5TjdLRWM1QlBsWmZxWTZGU1BYaW9IZEo1OGplc291aFFhSFZNQ25WTG9JNERXV2E2d1V3QkxJVGc1dVBrM3kxSHpQOXh0X3NGaFdIdGc0WGVaWTRKNFZhSm1uTWczaTBJcE9aRnhUSFBFRWprMnBKVk9QS3JTSjY?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "bob>Krasnodar (RUS)",
+   "k": "bob",
+   "to": "Krasnodar (RUS)",
+   "novo": {
+    "p": "Bobadilla",
+    "pos": "Meio-campista",
+    "fr": "sao",
+    "to": "Krasnodar (RUS)"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798579800000,
+     "st": 1,
+     "t": "Krasnodar fez proposta por Bobadilla, do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZXZ4TFhacTFPWDNNMVBtVVFzMEl1NHB6WWh4TVYwaE92dk1SR1ktX2s2M2RFRlowdFIxbnJ5SWNhcUpmdmFfSzV0MHpxRjJpWmpBOVRCTldVX2ZLZU5OZkZkWWowNTZiX2swVk9uV3VkVjdLQWJrMk5YV0xLOUIwMl9sdkJQckJkM2JGMWNHMTJoV3JKS3hiUFZpOWhhUllBUi1VLWxmUEtEbUhTT2Fha0wwaGtqVUVGWTAybzFOOGxTRXRLQnd4WlIzaktqU0EzR3paRFROM18wQVJzcFE?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "viv>vas",
+   "k": "viv",
+   "to": "vas",
+   "novo": {
+    "p": "Vitinho",
+    "pos": "Atacante",
+    "fr": "Internacional (Série B)",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "netvasco.com.br",
+     "d": 1798653420000,
+     "st": 0,
+     "t": "Vasco tem interesse em Vitinho, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOak9tOE1KaFFNUkRYdTFobHNtcnN1TU1XQ3h6TFJNYzhFcHlvbkhxYW4wSFhUVjN4bEppSVh1bDhoZFg2VzdCUG1KMzVfYVBJdlM0X3p4bk5QTk5Lc19yazVUQTZsakVic3BkY2Nra1g1WjVQQ1lmM1JRZEhBamhzWHExZEVEMGhsQzZEZXVnVUNoSFUzWXJSem1rcFZISjM5cXhQbVgwZnVheE5Qemc?oc=5"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1798656771000,
+     "st": 0,
+     "t": "Vasco tem interesse em Vitinho, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1pGWlBNSThsX3RsSnpXdHpBVlBqd2JNV1haMFcwalMzelZsZlJubWtrLWFkb1B0RW02Mk9nMk8yT3BSSkQ5c29MbEctWjVvcjdYRXZGMDh0NDZ1Q2c1X3kzSk01TUUzYWZTaE95aXh0M1FUeS1PVVRFY1dEa3JfY3czVG1ZNXZQR1daTXFZR1VvV1pXRU1BNlhud2g3RE90RkE40gGoAUFVX3lxTE1rUDJiU0wtcW5xR1BOTEt3U3pibzZzY1BfdF9HbWJ0TmxYbkVLZmptdmVxSjJnN0pGNFhFWnYtMkVmdUdvRUtoNmhvQzBMX2NDYzJWb2xsSnZkeUxjUkd3UkhJaWgtRGphWmtkak1IZm9rNFhHWnhMWlktUld1M2Etdk41T3FpOHN3OERkQ0dsclZaYXZxbmV6aDRQMWtRa0tqdkExaWI3UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ron>FCSB (ROM)",
+   "k": "ron",
+   "to": "FCSB (ROM)",
+   "novo": {
+    "p": "Ronald",
+    "pos": "Volante",
+    "fr": "gre",
+    "to": "FCSB (ROM)"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1798658903000,
+     "st": 2,
+     "t": "FCSB encaminha o acerto com Ronald, do Grêmio. Faltam os exames médicos na Romênia.",
+     "u": "https://br.bolavip.com/mercado-da-bola/saida-ronald-gremio-fcsb-romenia"
+    }
+   ]
+  },
+  {
+   "id": "seg>vas",
+   "k": "seg",
+   "to": "vas",
+   "novo": {
+    "p": "Telasco Segovia",
+    "pos": "Jogador",
+    "fr": "Inter Miami (EUA)",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "netvasco.com.br",
+     "d": 1798676520000,
+     "st": 1,
+     "t": "Vasco fez proposta por Telasco Segovia, do Inter Miami.",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ19HOC1XZXNVb0xmTFZJT29LaFZDOFFTcUZhOV9nZFFCdzFQUllVb0JIcHlROVhvUDY5MHRtQ3QyNTlBYWczOFA2V0dSYUR4U1BxTTMwTzVnWTJkWUxTVW1rRl84eVJjSl9WWFZOc2pmbXFCNWFwcUNuekIzcktUQTVPZlBFRnpaWWIydHR3VkJ3VVpvYmZQeVNIUGE3MC1idGY0TzdBS0hIcm5yaGtGNQ?oc=5"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1798711672000,
+     "st": 1,
+     "t": "Vasco fez proposta por Telasco Segovia, do Inter Miami.",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQckg1VUZvaTljRHV6M1h3SHBVNVllYi1TbFVyaHFDU1g5dWxvMjVrM1lTZndaX24xM3JCYUljV0NlN3BRaW55VGFIV3ZSSVRySkphcFFzcnlKWlh1a3kzRVp5MFVSbXkyQm9qNFlzaUhOYXJtc01lVjIwLWgyU0JSNmhDVnZIYlBwTkltdnhTS1U4WHN4dTBVRVNmMFd1eEE4OGxZZDFpY0PSAa4BQVVfeXFMUHNZdkF4bkVZOVQyV1c1OFhCNmNEVnVVSVI0M19xWEhQMlRsSEJuSGhEdjlVQkExVzVOYWlET3RKNF96S0lIVVE1WlRIcnkwWFRFQjRwQkppcGVJclpOdkh3Rnp1OEJ1QXQtWEtvekZBaUItYjZfdklXVG5kcFFUY2ZtLWhxUnhVMXRZX1hFVWJTTmhuZnFfN3MxR08tM3JmZHM3V1BVemVqc3haMkdR?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "pin>juv",
+   "k": "pin",
+   "to": "juv",
+   "novo": {
+    "p": "Gabriel Pinheiro",
+    "pos": "Zagueiro",
+    "fr": "Volta Redonda",
+    "to": "juv"
+   },
+   "src": [
+    {
+     "h": "radiocaxias.com.br",
+     "d": 1798500216000,
+     "st": 3,
+     "t": "Juventude anuncia a permanência de Gabriel Pinheiro, que era do Volta Redonda. Ele assinou contrato definitivo até 2028.",
+     "u": "https://www.radiocaxias.com.br/juventude-confirma-permanencia-do-zagueiro-gabriel-pinheiro"
     }
    ]
   }
@@ -6159,6 +6571,12 @@
    "h": "ge.globo.com",
    "u": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/29/goias-encerra-negociacao-com-vasco-para-venda-de-lucas-rodrigues.ghtml",
    "p": "Lucas Rodrigues"
+  },
+  "jir>cam": {
+   "d": 1798629000000,
+   "h": "globo.com",
+   "u": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-de-jair-ex-vasco.ghtml",
+   "p": "Jair"
   }
  },
  "fotos": {
@@ -6711,6 +7129,56 @@
    "Reprodução",
    "St. Louis City",
    "https://www.stlcitysc.com/news/st-louis-city-sc-transfers-brazilian-defender-rafael-santos-to-brazilian-side-vila-nova-fc"
+  ],
+  "pvi": [
+   "Reprodução",
+   "Futebol Interior",
+   "https://www.futebolinterior.com.br/criciuma-pode-ter-desfalque-do-volante-paulo-vitor-para-classico-com-avai/"
+  ],
+  "loi": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/pr/futebol/noticia/2026/12/29/coritiba-avanca-na-contratacao-de-zagueiro-do-fluminense-que-estava-nos-estados-unidos.ghtml"
+  ],
+  "vvi": [
+   "Reprodução",
+   "JC",
+   "https://jc.uol.com.br/blog-do-torcedor/2026/12/29/vinicius-tem-rescisao-publicada-no-bid-e-deixa-oficialmente-o-nautico.html"
+  ],
+  "ewe": [
+   "Reprodução",
+   "dragaogoiano.com",
+   "https://dragaogoiano.com/noticias-do-atletico-goianiense/ewerthon-atleti/"
+  ],
+  "lan": [
+   "Reprodução",
+   "TheSportsDB",
+   "https://www.thesportsdb.com/player/34222556"
+  ],
+  "bob": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/sao-paulo/bobadilla-recusa-paraguai-para-priorizar-recuperacao-no-sao-paulo"
+  ],
+  "viv": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/atletico-mineiro/vitinho-atletico-mg-conversas-inter"
+  ],
+  "ron": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/mercado-da-bola/saida-ronald-gremio-fcsb-romenia"
+  ],
+  "seg": [
+   "Reprodução",
+   "NetVasco",
+   "https://www.netvasco.com.br/nv/399152/vasco-vai-apresentar-ao-inter-miami-proposta-de-compra-de-telasco-segovia"
+  ],
+  "pin": [
+   "Reprodução",
+   "GZH",
+   "https://gauchazh.clicrbs.com.br/pioneiro/esportes/noticia/2026/11/gabriel-pinheiro-ou-titi-o-que-dizem-os-numeros-sobre-a-duvida-na-defesa-do-juventude-para-penultima-rodada-da-serie-b-cmw2e0mkt010u016065rmjlkx.html"
   ]
  },
  "cots": {
@@ -6996,13 +7464,21 @@
   "ccz>vit": "2026-12-09",
   "fbn>pal": "2026-12-16",
   "ade>Botafogo (Série B)": "2026-12-26",
-  "jir>cam": "2026-12-26",
   "ads>sao": "2026-12-27",
   "fel>rbb": "2026-12-30",
   "sil>cap": "2026-12-27",
   "lep>juv": "2026-12-28",
   "joa>Santa Cruz": "2026-12-28",
   "gar>Ceará": "2026-12-27",
-  "mat>fla": "2026-12-29"
+  "mat>fla": "2026-12-29",
+  "mel>gre": "2026-12-30",
+  "bue>juv": "2026-12-29",
+  "rfs>vno": "2026-12-28",
+  "pvi>Criciúma": "2026-12-28",
+  "loi>cfc": "2026-12-29",
+  "vvi>nov": "2026-12-29",
+  "jir>Botafogo (Série B)": "2026-12-30",
+  "ewe>vno": "2026-12-29",
+  "lan>Sport": "2026-12-29"
  }
 }

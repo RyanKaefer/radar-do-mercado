@@ -22,6 +22,7 @@ const R_CARGO = /\b(novo|nova|contrata|anuncia|apresenta|demite|busca|procura|ac
 
 /** "Proposta oficial" e "oficializa a oferta" são proposta: o "oficial" ali não anuncia ninguém. */
 const semOficial = t => t.replace(/\boficializ\w+ (a |o |uma |nova |sua )*(proposta|oferta|interesse|investida)/g, 'formaliza $2')
+  .replace(/\b(rescis\w+|desligamento|saida)\b([^,;:]*?) (?:no|do|pelo) bid\b/g, '$1$2')   // rescisão no BID não é contrato novo
   .replace(/\b(propostas?|ofertas?|notas?|comunicados?|site|perfil|canal|loja|jogos?|partidas?) (oficial|oficiais)\b/g, '$1');
 
 /**
@@ -65,10 +66,17 @@ export function clubesNoTitulo(titulo) {
   return achados.sort((x, y) => x.pos - y.pos).map(x => x.id);
 }
 
+/** Origem que não é um clube: jogador livre, ou matéria que não diz de onde ele vem. A negociação entra no site do mesmo jeito. */
+export const SEM_CLUBE = 'Sem clube', NAO_INFORMADO = 'Clube não informado';
+export const semOrigemReal = fr => fr === SEM_CLUBE || fr === NAO_INFORMADO;
+
 /** Clubes de fora da Série A conhecidos pelo site (chaves como "Napoli (ITA)"). */
 export function externoNoTitulo(titulo, externos) {
+  // "Inter" sozinho é o Internacional; Inter Miami e Inter de Milão são outros
+  if (/(^|[^A-Za-zÀ-ÿ-])Inter(?! (?:Miami|de |Mil))(?![A-Za-zÀ-ÿ-])/.test(titulo) && !/ex-Inter\b/.test(titulo)) { const i = externos.find(x => /^Internacional( \(|$)/.test(x)); if (i) return i; }
   for (const chave of externos) {
     const nome = chave.replace(/ \(.*\)$/, '');
+    if (nome === 'Sport' && /(?:^| )(?:[Oo]|[dnaD]o|[Pp]elo|com o) Sport(?! [A-ZÀ-Ö])(?![A-Za-zÀ-ÿ-])/.test(titulo)) return chave;   // "o Sport" é o do Recife
     if (/^(América|Nacional|Racing|Independiente|Guarani|Sport)$/.test(nome)) continue; // há vários clubes com esse nome
     if (nome.length >= 5 && temNome(titulo, nome)) return chave;
   }
@@ -101,10 +109,33 @@ function parteDeOutroNome(titulo, nome) {
   const depois = m[2] && !ehClube(m[2]);
   return !!(antes || depois);
 }
+// Palavras com maiúscula que não são nome de clube
+const NAO_CLUBE = /^(?:Brasil|S[ée]rie|Brasileir|Campeonato|Copa|Libertadores|Sul-Americana|Sele[çc]|Justi[çc]|Estados|Estado|Europa|MLS|Major|Liga|Premier|Mundial|BID|CBF|Fifa|Conmebol|CNRD|Rio Grande|Minas|Paran[áa]$|Bahia$|Goi[áa]s$|Nordeste|Sul|Norte|Oriente|M[ée]xico|Argentina|Uruguai|Paraguai|Chile|Col[ôo]mbia|Equador|Peru|Bol[íi]via|Venezuela|Portugal|Espanha|It[áa]lia|Fran[çc]a|Inglaterra|Alemanha|Turquia|R[úu]ssia|China|Jap[ãa]o|Coreia|Ar[áa]bia|Emirados|Catar|Gr[ée]cia|Ucr[âa]nia|Janeiro|Fevereiro|Dezembro|Paulist|Carioca|Mineiro$|Ga[úu]ch|Estadual|Instagram|Twitter|Natal|CT |Est[áa]dio|Arena|Uol|UOL|ESPN|Globo|Tim[ãa]o|Verd[ãa]o|Tricolor|Rubro|Colorado|Alvi|Raposa|Peixe|Galo|Leia|Veja|Confira|Clube)/;
+/** Lê o nome de um clube no começo do texto ("St. Louis City-EUA, da MLS" -> "St. Louis City"). null se não parece clube. */
+export function clubeNoComeco(txt) {
+  const m = txt.replace(/^Clube d[oe] /, '').match(/^(?:[A-ZÀ-Ö][A-Za-zÀ-ÿ'’]*\.?|[A-Z]{2,4})(?:[- ](?:(?:de|da|do|del|la|e) )?[A-ZÀ-Ö][A-Za-zÀ-ÿ'’]*)*/);
+  if (!m) return null;
+  const nome = m[0].replace(/-(?:[A-Z]{3}|AR|EUA)$/, '').replace(/[.'’-]+$/, '').trim();
+  return nome.length < 3 || nome.split(/[ -]/).length > 4 || NAO_CLUBE.test(nome) || NAO_NOME.has(nome) ? null : nome;
+}
+/** Destino que o site ainda não conhece: "Trabzonspor anuncia a contratação de Fulano", "Fulano é vendido ao Krasnodar". */
+export function clubeDesconhecido(titulo, jogador) {
+  const alvos = [/(?:anunciad|apresentad|contratad|oficializad)[oa] (?:como [a-zà-ÿ ]+ )?(?:pelo|pela|do|da|no|na) (.+)$/, /(?:assina|acerta|fecha|acordo|acertado) (?:contrato |pr[ée]-contrato )?com (?:o |a )?(.+)$/,
+    /(?:venda|vende|vendido|empr[ée]stimo|empresta|emprestado|cede|transfer[êe]ncia|ida|negocia|encaminha)\b.*? (?:ao|à|para o|para a) (.+)$/, /^(?:O |A )?(.+?)(?:, [^,]+,)? (?:anuncia|contrata|acerta|encaminha|oficializa|confirma|fecha|apresenta|compra|negocia)\b/];
+  for (const re of alvos) {
+    const m = titulo.match(re), c = m && clubeNoComeco(m[1]);
+    if (c && !formasDoNome(jogador).some(f => nrm(c).includes(nrm(f))) && !clubesNoTitulo('o ' + c).length && !ehClube(c)) return c;
+  }
+  return null;
+}
+
 /** Tira o que está entre aspas: nome citado numa fala não é o jogador da notícia. */
 export const semAspas = t => t.replace(/["“][^"”]*["”]/g, ' ').replace(/\s+/g, ' ').trim();
 /** Manchete sobre técnico, dirigente ou assunto fora de campo: não vira negociação nova. */
-export const foraDeCampo = t => /\b(tecnico|tecnica|treinador|treinadora|auxiliar|executivo|dirigente|cargo|patrocinador\w*|patrocinio|socio-torcedor|socio torcedor|estadio|arena|dividas?|eleicao|eleicoes|candidato|ingressos?|uniforme|saf|acoes|base|categorias)\b/.test(nrm(t));
+const R_FORA = /\b(tecnico|tecnica|treinador|treinadora|auxiliar|executivo|dirigente|cargo|patrocinador\w*|patrocinio|socio-torcedor|socio torcedor|estadio|arena|dividas?|eleicao|eleicoes|candidato|ingressos?|uniforme|saf|acoes|base|categorias)\b/;
+const R_POS_CAMPO = /\b(goleiro|zagueiro|lateral|volante|meia|meio-campista|atacante|centroavante|ponta)\b/;
+/** Com a posição do jogador na manchete, "base", "dirigente" ou "arena" são só contexto. */
+export const foraDeCampo = t => { const x = nrm(t); return R_FORA.test(x) && (R_CARGO.test(x) || !R_POS_CAMPO.test(x)); };
 
 export function jogadorDeElenco(titulo, elencos, contexto = [], noTitulo = contexto) {
   let melhor = null;
@@ -129,7 +160,8 @@ export function jogadorDeElenco(titulo, elencos, contexto = [], noTitulo = conte
   return melhor;
 }
 
-const NAO_NOME = new Set(['Série', 'Copa', 'Libertadores', 'Brasileirão', 'Brasileiro', 'Sul-Americana', 'Mundial', 'Mercado', 'Bola', 'Europa', 'Brasil', 'Seleção', 'Após', 'Sem', 'Com', 'Por', 'Para', 'Em', 'De', 'Da', 'Do', 'Na', 'No', 'Veja', 'Novo', 'Nova', 'Reforço', 'Clube', 'Diretoria', 'SAF', 'Ex', 'R$', 'US$', 'Atacante', 'Zagueiro', 'Meia', 'Volante', 'Lateral', 'Goleiro', 'Centroavante', 'Ponta', 'Meio-campista', 'Oficial', 'Exclusivo', 'Urgente', 'Agora', 'Jogador', 'Técnico']);
+const NAO_NOME = new Set(['Série', 'Copa', 'Libertadores', 'Brasileirão', 'Brasileiro', 'Sul-Americana', 'Mundial', 'Mercado', 'Bola', 'Europa', 'Brasil', 'Seleção', 'Após', 'Sem', 'Com', 'Por', 'Para', 'Em', 'De', 'Da', 'Do', 'Na', 'No', 'Veja', 'Novo', 'Nova', 'Reforço', 'Clube', 'Diretoria', 'SAF', 'Ex', 'R$', 'US$', 'Atacante', 'Zagueiro', 'Meia', 'Volante', 'Lateral', 'Goleiro', 'Centroavante', 'Ponta', 'Meio-campista', 'Oficial', 'Exclusivo', 'Urgente', 'Agora', 'Jogador', 'Técnico', 'Revelação', 'Destaque', 'Joia', 'Cria', 'Promessa', 'Artilheiro', 'Campeão', 'Capitão', 'Ídolo', 'Titular', 'Jovem', 'Multicampeão', 'Tricampeão', 'Bicampeão', 'Grupo', 'Banco', 'Acordo', 'Proposta', 'Rival', 'Alvo', 'Presidente', 'Diretor', 'CEO', 'Justiça', 'Alvinegro', 'Tricolor', 'Colorado', 'Rubro-Negro']);
+const PATRIA = '(?:(?:uruguaio|argentino|colombiano|paraguaio|chileno|equatoriano|venezuelano|peruano|boliviano|mexicano|português|espanhol|italiano|francês|angolano|nigeriano|senegalês|ganês|marfinense|camaronês|japonês|americano|norte-americano|brasileiro|jovem|experiente|veterano) )?';
 const NOMEP = `[A-ZÀ-Ö][${L}'’.-]+(?: (?:de |da |do |dos )?[A-ZÀ-Ö][${L}'’.-]+){0,2}`;
 
 /**
@@ -139,9 +171,9 @@ const NOMEP = `[A-ZÀ-Ö][${L}'’.-]+(?: (?:de |da |do |dos )?[A-ZÀ-Ö][${L}'�
 export function jogadorDesconhecido(titulo) {
   const sem = titulo.replace(/["“”‘’']/g, '');
   const padroes = [
-    new RegExp(`(?:goleiro|zagueiro|lateral(?:-direito|-esquerdo| direito| esquerdo)?|volante|meia(?:-atacante)?|meio-campista|atacante|centroavante|ponta) (${NOMEP})`),
-    new RegExp(`(?:contratação|chegada|compra|empréstimo|venda|saída|retorno|volta) (?:de|do) (${NOMEP})`),
-    new RegExp(`(?:por|com|contrata|contratar|anuncia|anunciar|oficializa|apresenta|sonda|monitora|mira|quer) (${NOMEP})`),
+    new RegExp(`(?:goleiro|zagueiro|lateral(?:-direito|-esquerdo| direito| esquerdo)?|volante|meia(?:-atacante)?|meio-campista|atacante|centroavante|ponta(?:-direita|-esquerda)?) ${PATRIA}(${NOMEP})`),
+    new RegExp(`(?:contratação|chegada|compra|empréstimo|venda|saída|retorno|volta|transferência|ida) (?:de|do) ${PATRIA}(${NOMEP})`),
+    new RegExp(`(?:por|com|comprar|contrata|contratar|anuncia|anunciar|oficializa|apresenta|sonda|monitora|mira|quer) (?:o )?${PATRIA}(${NOMEP})`),
     new RegExp(`(?:^|, )(${NOMEP}),? (?:assina|acerta|fecha|é anunciado|é apresentado|é oficializado|encaminha|negocia|aceita|fica perto)`),
   ];
   for (const re of padroes) {
@@ -168,7 +200,8 @@ export function origemNoTitulo(titulo, nome) {
 
 /** "é anunciado pelo Vila Nova", "assina com o Grêmio": o clube que vem depois do verbo é o destino, mesmo que outro apareça antes. */
 export function destinoNoTitulo(titulo) {
-  const m = /(?:anunciad|apresentad|oficializad|confirmad)[oa] (?:[a-zà-ÿ-]+ ){0,5}?(?:pelo|pela|do|da|no|na) (.+)$/.exec(titulo) || /(?:assina|fecha|acerta) (?:contrato )?com (?:o |a )?(.+)$/.exec(titulo);
+  const m = /(?:anunciad|apresentad|oficializad|confirmad)[oa] (?:[a-zà-ÿ-]+ ){0,5}?(?:pelo|pela|do|da|no|na) (.+)$/.exec(titulo) || /(?:assina|fecha|acerta) (?:contrato )?com (?:o |a )?(.+)$/.exec(titulo)
+    || /\b(?:saída|ida|venda|empréstimo|transferência|cessão)\b[^,;:]*? (?:ao|para o|para a|a) (.+)$/.exec(titulo) || /\b(?:de saída|rumo|a caminho|negociado|vendido|emprestado|cedido|para defender|para jogar|reforçar) (?:ao|para o|para a|do|no|o) (.+)$/.exec(titulo);
   if (!m) return null;
   const c = clubesNoTitulo('o ' + m[1]);
   return c.length && APELIDOS[c[0]].some(f => m[1].startsWith(f)) ? c[0] : null;
@@ -186,6 +219,45 @@ export function acertarGrafia(titulo, nomes) {
     if (m && semAc(n).length === n.length) { const i = m.index + m[1].length; t = t.slice(0, i) + n + t.slice(i + n.length); }
   }
   return t;
+}
+
+/**
+ * Lê um negócio inteiro numa frase (manchete ou texto da matéria): jogador, destino e, se estiver escrita, a origem.
+ * Não exige a origem: quem chama procura em outro lugar. Devolve {nome, fr, to, pos, elenco, novoClube}.
+ */
+export function lerNegocio(tit, { elencos, externos, ctx = [] }) {
+  // "Fulano, ex-Vasco": o Vasco é passado, nunca o destino
+  const todosClubes = clubesNoTitulo(tit), semEx = clubesNoTitulo(tit.replace(/\b[Ee]x-(?:[A-ZÀ-Ö][A-Za-zÀ-ÿ-]*(?: [A-ZÀ-Ö][A-Za-zÀ-ÿ-]*)?(?:, | e )?)+/g, ' '));
+  let dest = destinoNoTitulo(tit), jog = jogadorDeElenco(tit, elencos, [...todosClubes, ...ctx], todosClubes);
+  // "Volta Redonda negocia saída de Fulano ao Juventude": homônimo ou emprestado do elenco do próprio destino
+  if (jog && dest === jog.clube && / /.test(jog.nome)) jog = { ...jog, emprestado: true };
+  const clubes = semEx;
+  let nome, fr, to, pos = posicaoDoTitulo(tit), novoClube = false;
+  const fora = () => { const x = externoNoTitulo(tit, externos); if (x) return x; const d = clubeDesconhecido(tit, nome); if (d) novoClube = true; return d; };
+  if (jog) {
+    nome = jog.nome; fr = jog.clube; pos = pos || jog.pos;
+    if (jog.emprestado) { const x = clubes.find(c => c !== fr) || externoNoTitulo(tit, externos) || clubeDesconhecido(tit.replace(/ (?:ao|para o) .*$/, ''), nome); return x ? { nome, fr: x, to: dest, pos, elenco: null, novoClube: false } : { nome, fr, to: null, pos, elenco: jog.clube, novoClube: false }; }
+    to = (dest !== fr && dest) || clubes.find(x => x !== fr) || fora();
+  } else {
+    nome = jogadorDesconhecido(tit);
+    to = dest || clubes[0] || (nome && todosClubes.length ? fora() : null);
+    const o = nome && origemNoTitulo(tit, nome);
+    if (o) {
+      const idA = Object.entries(APELIDOS).find(([, f]) => f.some(x => nrm(x) === nrm(o)));
+      fr = idA ? idA[0] : externos.find(x => nrm(x.replace(/ \(.*\)$/, '')) === nrm(o)) || o;
+      if (fr === to) to = clubes.find(x => x !== fr) || fora();
+    } else if (dest && nome && /\b(?:transferência|venda|saída|empréstimo|ida|cessão)(?: \S+)? d[eo] /.test(tit)) {
+      // "Grêmio negocia transferência de Fulano para o Fortaleza": quem abre a manchete é quem vende
+      const x = clubes.find(c => c !== dest) || externoNoTitulo(tit, externos); if (x && x !== dest) fr = x;
+    }
+  }
+  return { nome, fr, to, pos, elenco: jog ? jog.clube : null, novoClube };
+}
+
+/** "Fulano, ex-Náutico" -> "Náutico". Com mais de um clube na lista não dá para saber qual é o último: null. */
+export function exNoTitulo(titulo, nome) {
+  const m = titulo.match(new RegExp(`${esc(nome)},? ex-([A-ZÀ-Ö][${L}'’-]+(?: [A-ZÀ-Ö][${L}'’-]+){0,2})(.*)$`));
+  return m && !/^(?:,? e |, )[A-ZÀ-Ö]/.test(m[2]) ? m[1] : null;
 }
 
 /** Negociação que já está no site: o jogador aparece e ao menos um dos dois clubes bate. */
@@ -248,7 +320,7 @@ function papeis(titulo, { jogador, fr, to, nome = x => x }) {
     // jogador com nome de clube ("Santos"): só vale com a posição colada ao nome
     x = x.replace(new RegExp(`(${R_POSICAO}) ${esc(jogador)}(?![${L}])`, 'gi'), '$1 jog_');
   } else x = marcar(x, formasDoNome(jogador), 'jog_');
-  const formas = id => APELIDOS[id] || [nome(id), String(id).replace(/ \(.*\)$/, '')];
+  const formas = id => APELIDOS[id] || [nome(id), String(id).replace(/ \(.*\)$/, ''), ...(/^Internacional( \(|$)/.test(id) ? ['Inter'] : [])];
   // "Douglas Santos", "Nuno Santos": sobrenome colado a outro nome não é o clube
   x = x.replace(new RegExp(`([A-ZÀ-Ö][a-zà-ÿ]+) (Santos|Vitória|Bahia|Fortaleza)(?! Laguna)(?![${L}])`, 'g'), (m, a, b, i) => i === 0 || ehClube(a) || NAO_NOME.has(a) ? m : a + 'sobrenome');
   x = x.replace(/Santos Laguna/g, to === 'Santos Laguna' || nome(to) === 'Santos Laguna' ? 'dest_' : 'outroclube');
@@ -290,6 +362,8 @@ export function avaliar(titulo, neg, { estrito = false } = {}) {
     || /\boutr_ (anuncia|anunciou|oficializa|oficializou|apresenta|apresentou) [^,;]{0,45}jog_/.test(bruto);
   if (outroLevou) return { desmente: true, forma: 'outro' };
   if (!/dest_/.test(bruto)) return { ignorar: 'o destino não está na manchete' };
+  // "fecha com adversário do Athletico-PR": o destino é o adversário, não o clube citado
+  if (/\b(adversari[oa]|rival|concorrente|vizinho)s? d[eo]s? (?:o )?dest_/.test(bruto) && !/dest_.*dest_/.test(bruto)) return { ignorar: 'a manchete fala do rival do clube citado' };
   if (new RegExp(`jog_,? (?:${R_POSICAO} |destaque |joia |cria )?(?:d[oa]|que (?:esta|estava|joga) n[oa]) dest_`).test(bruto) && !/dest_.*dest_/.test(bruto)) return { ignorar: 'o destino aparece como clube atual do jogador' };
   const semEx = bruto.replace(/\b(perto|proximo|a um passo) de (deixar|sair|rescindir|se despedir)( d?[oa])?\b/g, ' ').replace(/\b(ex-|ex |despede\w* d[eao]s? |deixa\w* (o |a )?|passagens? (por|pelo) |cria d[eao] |revelado (por|pelo) )(?:(?:orig_|outr_|dest_)(?:, | e )?)+/g, ' ');
   if (/dest_/.test(bruto) && !/dest_/.test(semEx)) return { ignorar: 'o destino aparece só como ex-clube' };
@@ -367,9 +441,11 @@ export function valor(titulo) {
 /** Texto do card, escrito pelo motor (não copia a manchete). */
 export function redigir({ st, desmente, jogador, de, para, titulo, forma, cautela }) {
   const t = nrm(titulo);
+  const livre = de === SEM_CLUBE;
+  if (semOrigemReal(de)) de = '';
   const v = valor(titulo);
   const emp = /\bemprestimo\b|\bemprestado\b/.test(t);
-  const origem = de ? `, do ${de}` : '';
+  const origem = de ? `, do ${de}` : livre ? ', que está sem clube' : '';
   let s;
   if (desmente) s = `A negociação de ${jogador} com o ${para} esfriou.`;
   else if (forma === 'oferecido' && st === 0) s = `${jogador}${origem ? origem + ',' : ''} foi oferecido ao ${para}.`;
