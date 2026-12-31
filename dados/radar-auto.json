@@ -1,5 +1,5 @@
 {
- "now": 1798671913616,
+ "now": 1798675425317,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5981,6 +5981,33 @@
      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeHM5dGVjYm9hMnRmTlNhVVg1X1BrMDNQMGpNaTRzMnNubWE3SkhObnRSS1NpREFQbC1tS0RORTJVaEpYSjdjMHVfeENJZWVoUElQZ2Fmek9rRlVyeXBRRGNfMXcyeEl6cnBJVmhhU25jQzZkUmJfLXF0VU1pTWJ6Sy04Z0hDRTctTWFrYkhhVl8zTkJpbmJTRmU4NFhUOEx6X25lOFJEQ3Y5bnctY3pFMF9JZGhVNVl5NjZUYlRTNUNpRjZHVTh2SXpzX2RpOW5PblBTXzA5eHk3UHNaMW83UmFHOA?oc=5"
     }
    ]
+  },
+  {
+   "id": "mat>fla",
+   "k": "mat",
+   "to": "fla",
+   "novo": {
+    "p": "Matías Viña",
+    "pos": "Defensor",
+    "fr": "cru",
+    "to": "fla"
+   },
+   "src": [
+    {
+     "h": "r7.com",
+     "d": 1798532700000,
+     "st": 2,
+     "t": "Flamengo encaminha o acerto com Matías Viña, do Cruzeiro.",
+     "u": "https://esportes.r7.com/lance/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo-29122026/"
+    },
+    {
+     "h": "tupi.fm",
+     "d": 1798572531000,
+     "st": 3,
+     "t": "Matías Viña é confirmado como reforço do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNEQyQlY3YkFtaVp3VEJHeUlMX3RtNFB0dzQ4NERvVEstNUYteENXLUIyOFAwQTZybk1jcHphMlJmRjN3NkNXaVJnN3dJVmViRk1FRVlaR21XR1d1dmxaOG04V1d2SWdfa3laTDRZNnU2LUlTejFkQndhOG5JblpCaEJfQUxBNXVST2JWMGJvMldDQllDUFk5c0NR?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -6569,6 +6596,11 @@
    "Reprodução",
    "O Povo",
    "https://www.opovo.com.br/esportes/futebol/times/ceara/2026/12/28/ceara-anuncia-acerto-com-alejandro-garcia-do-athletico-pr-para-2027.html"
+  ],
+  "mat": [
+   "Reprodução",
+   "R7",
+   "https://esportes.r7.com/lance/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo-29122026/"
   ]
  },
  "cots": {
@@ -6855,6 +6887,7 @@
   "sil>cap": "2026-12-27",
   "lep>juv": "2026-12-28",
   "joa>Santa Cruz": "2026-12-28",
-  "gar>Ceará": "2026-12-27"
+  "gar>Ceará": "2026-12-27",
+  "mat>fla": "2026-12-29"
  }
 }

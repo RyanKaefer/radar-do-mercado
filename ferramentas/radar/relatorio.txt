@@ -1,29 +1,23 @@
-Rodada de 30/12/2026, 20:05:13
+Rodada de 30/12/2026, 21:03:45
 
-Coleta: 61 de 61 feeds responderam, 2234 itens.
+Coleta: 61 de 61 feeds responderam, 2221 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 21 manchetes de mercado em fonte confiável. Fora: 742 antigas, 1430 já vistas, 25 de fonte não confiável, 12 sem relação com negociação.
+Filtro: 12 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1428 já vistas, 23 de fonte não confiável, 6 sem relação com negociação.
+  foto de Matías Viña: foto em campo, legenda cita o jogador, https://esportes.r7.com/lance/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo-29122026/
+★ NOVA      Matías Viña: Cruzeiro → Flamengo [assinado] 2 fontes: "Cruzeiro oficializa saída de Matías Viña, que retorna ao Flamengo"
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
-… AGUARDA  Matías Viña: Cruzeiro → Flamengo: só tupi.fm noticiou; espero uma segunda fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-13 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ESPN: "Delegado diz que condutor de lancha em acidente que vitimou Diógenes se desesperou e tentou fugir"
-   (não identifiquei o jogador) Terra: "Internacional avança no mercado da bola e encaminha mais uma contratação"
-   (não identifiquei o jogador) O Dia: "Depois de Jair, Botafogo anuncia jovem Mateo Peralta como reforço"
-   (sem clube de origem) NSC Total: "Ex-Vasco, volante Jair é anunciado em novo clube aos 32 anos"
-   (sem clube de origem) Bolavip: "Botafogo anuncia Jair, ex-Vasco, como primeiro reforço para 2027"
-   (sem clube de destino) O Globo: "Após Jair e Peralta, Botafogo anuncia a contratação de Túlio Eduardo"
-   (sem clube de origem) Terra: "Ex-Vila Nova e Atlético-GO, atacante acerta com Náutico"
-   (não identifiquei o jogador) GZH: "Novo Hamburgo anuncia atacante equatoriano para disputa do Gauchão"
-   (sem clube de origem) Terra: "Grêmio oficializa contratação do meia-atacante Melk"
-   (sem clube de origem) Diário do Nordeste: "Grêmio oficializa a contratação do meia-atacante Melk por quatro temporadas"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR tenta goleiro do Botafogo e tem oferta recusada"
-   (sem clube de destino) Lance!: "Botafogo anuncia Túlio Eduardo, ex-Chapecoense, como reforço para 2027"
-   (sem clube de origem) Placar: "Grêmio fecha com Melk, meia-atacante de 20 anos do Ceará"
+6 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) UOL: "Mercado: Atlético-MG quer zagueiro, reforços no Botafogo e futuro de Suárez"
+   (não identifiquei o jogador) Terra: "Atlético-MG encontra obstáculo milionário para contratar zagueiro do Ajax"
+   (não identifiquei o jogador) ge: "Rescisão de Vinícius com o Náutico é publicada no BID, e atacante fica livre no mercado"
+   (não identifiquei o jogador) A Tarde: "Carnaval da Bahia 2027 entra na pauta do Ministério do Turismo"
+   (não identifiquei o jogador) UOL: "Atlético-MG tem interesse em Gastón Ávila, zagueiro do Ajax"
+   (não identifiquei o jogador) Lance!: "Atacante do Vasco entra no radar de clubes da MLS; clube avalia negociação"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (2), bra1.com.br (2), instagram.com (2), fogaonet.com (1), msn.com (1), boca.com.br (1), bahianoticias.com.br (1), tmc.com.br (1), obairrista.news (1), antenadosnofutebol.com.br (1), diarioviseu.pt (1), tufutbolero.com (1), bolanarede.pt (1), metro1.com.br (1), paranahoje.com.br (1), diariodopara.com.br (1), arede.info (1), portal.gremio.net (1), zonamista.com.br (1), guaiba.com.br (1), vascaino.net (1), gaz.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): galaticosonline.com (3), bnews.com.br (2), antenadosnofutebol.com.br (2), brasilemfolhas.com.br (1), flashscore.pt (1), sapo.pt (1), jornalmassa.com.br (1), doentesporfutebol.com.br (1), tvbrasil.ebc.com.br (1), bahiaco.com (1), tufutbolero.com (1), serranoticiario.com.br (1), clubedoremo.com.br (1), tmc.com.br (1), ver-o-fato.com.br (1), t.co (1), centraldatoca.com.br (1), 4oito.com.br (1), portalterradaluz.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 5 aguardando.
+Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
