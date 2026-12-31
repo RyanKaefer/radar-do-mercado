@@ -1,5 +1,5 @@
 {
- "now": 1798725917735,
+ "now": 1798729541636,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -818,13 +818,6 @@
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObm1qbVViOHB1TzU2eklNc2ZDTTE5cmIyQ2M2aVFXeHRTUi1FMUhVa3g4S1JTZ3gzRGVrcDNkdWF3SVdxQ0dzdXI4MkNJOFRXX2V4U1ZrclBMdEc3LUtfY2tJRThvdzA2bVdvWUJqMVRfekVBb1JrVHVlNWRJZkVQMUFFeE1kOTBhSl90bS1tYkZxVm5peS1KZHlaM1pkT2Q4WTctbVhmdEVIS3p4WmkzNjFBV2o0dkVzOWtJcHVR?oc=5"
     },
     {
-     "h": "terra.com.br",
-     "d": 1798509005000,
-     "st": 2,
-     "t": "Napoli encaminha o acerto com André, do Corinthians.",
-     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOHJRaEVSbUg5SFpMclJlbF9QZ2xnM1l5YnBBU3lvTUtSemdmYUJ5QlZqTW1EdFFQOXVybUhISThEU3dGQjBZRVBoY1V0ME5yNm5UU1VJcG95bWp5M18wN1JBeWlFcE1iaWpiMzBNSFpYNUdwODZzcGtFNkk0NzctbE9EbmFLc2M4OS1IWmZRVWZqMWZIcldFa2JSeDhCVGRpSWdLMkVhbURVQVROeUxJMmE4RlRzaHBHSnk5Uko1NWpJb1RaWFIxZkNfVWo2X0xQbERELV94ZzlMVHJtM3pubkxqOEZSZ2dDbTdPcTRDRnp5RTQ?oc=5"
-    },
-    {
      "h": "metropoles.com",
      "d": 1798569300000,
      "st": 2,
@@ -837,6 +830,13 @@
      "st": 3,
      "t": "André é confirmado como reforço do Napoli.",
      "u": "https://www.terra.com.br/esportes/napoli-fecha-contratacao-do-meio-campista-andre-luiz-do-corinthians,4082a60ddf2f76b1aaea894490fa3f7f63ux0705.html"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798726384000,
+     "st": 3,
+     "t": "André é confirmado como reforço do Napoli. Valor citado: € 11 mi.",
+     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml"
     }
    ]
   },
@@ -2100,13 +2100,6 @@
    },
    "src": [
     {
-     "h": "espn.com.br",
-     "d": 1797778800000,
-     "st": 1,
-     "t": "Vasco e Mirassol negociam Spinelli, mas o atacante pediu tempo para pensar.",
-     "u": "https://www.espn.com.br/futebol/mercado-da-bola/artigo/_/id/17661119/vasco-negocia-spinelli-mirassol-atacante-pede-tempo-pensar"
-    },
-    {
      "h": "lance.com.br",
      "d": 1797778800000,
      "st": 1,
@@ -2168,6 +2161,13 @@
      "st": 2,
      "t": "Mirassol encaminha o acerto com Spinelli, do Vasco.",
      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRG52OERScUh0d2tmWDQwank5V3R3LUpneDM4Q3JSUHhVRVNjUDk1ZUpYelRxeHRrUHVqT1NlQ0gwREVzc1ZjYXRncVVEMFdDX0VqSjdkd0NBV2VBRGUyUG1BRkZmckRPZU80Mk9TTGdZbDF6UlJjYzJ5OENZTW9xMC1VbE5Md09kQWJsZVNtS3NXNkplZG1fWUhOUmpHNjNhVnBnUlc0ZVpfY2kzR25KVEhhLTM?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798727636000,
+     "st": 3,
+     "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
+     "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/31/vasco-anuncia-emprestimo-de-spinelli-ao-mirassol.ghtml"
     }
    ]
   },
