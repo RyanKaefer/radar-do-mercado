@@ -1,16 +1,19 @@
-Rodada de 31/12/2026, 06:10:31
+Rodada de 31/12/2026, 07:05:35
 
-Coleta: 61 de 61 feeds responderam, 2238 itens.
+Coleta: 61 de 61 feeds responderam, 2233 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 735 antigas, 1482 já vistas, 7 de fonte não confiável, 8 sem relação com negociação.
+Filtro: 8 manchetes de mercado em fonte confiável. Fora: 737 antigas, 1466 já vistas, 5 de fonte não confiável, 16 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Gazeta Esportiva: "Corinthians anuncia venda de Duda Sampaio por valor recorde"
-   (sem clube de destino) Bem Paraná: "Tcheco fica perto de Top 10 histórico do Paraná Clube"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "Coalizão árabe-israelense pede à Fifa punição para cânticos racistas"
+   (sem clube de origem) Estadão: "Santos negocia com o Botafogo e avança por contratação de Danilo, jogador da seleção brasileira"
+   (sem clube de origem) Gazeta Esportiva: "Santos tenta a contratação de Pablo Pérez"
+   (não identifiquei o jogador) A Tarde: "Destaque da Série B é anunciado como reforço de gigante da Série A"
+   (não identifiquei o jogador) Terra: "Mais um pode rescindir com o Palmeiras para assinar com o Grêmio"
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), supervasco.com (1), zeiro.com.br (1), ogol.com.br (1), nossofla.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): leouve.com.br (1), rtiesporte.com.br (1), esporte.ig.com.br (1), bnews.com.br (1), galaticosonline.com (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
