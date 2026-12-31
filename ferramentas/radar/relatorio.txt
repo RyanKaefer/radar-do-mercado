@@ -1,13 +1,24 @@
-Rodada de 31/12/2026, 08:05:18
+Rodada de 31/12/2026, 09:05:28
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 41 de 61 feeds responderam, 1120 itens.
+Coleta: 61 de 61 feeds responderam, 2222 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 1 manchetes de mercado em fonte confiável. Fora: 750 antigas, 360 já vistas, 1 de fonte não confiável, 8 sem relação com negociação.
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 735 antigas, 1420 já vistas, 34 de fonte não confiável, 16 sem relação com negociação.
+… AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
+… AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
+… AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) NetVasco: "Netvasco - 06/03 - 11:23 - Vasco pode contratar zagueiro João Carlos"
+10 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Metrópoles: "Com ex-Vasco, Botafogo anuncia pacote de reforços para a temporada"
+   (não identifiquei o jogador) Band: "Reformulação: Botafogo anuncia 3 reforços e confirma 5 saídas no mesmo dia"
+   (não identifiquei o jogador) Terra: "Internacional se acerta com atacante que pertencente a time do exterior"
+   (não identifiquei o jogador) Vasco Notícias: "Vasco prepara proposta para comprar Telasco Segovia, do Inter Miami"
+   (não identifiquei o jogador) Terra: "Vasco pode assinar com queridinho da torcida do Corinthians"
+   (não identifiquei o jogador) Terra: "Fluminense acerta saída de atacante para rival"
+   (sem clube de origem) Vasco Notícias: "Vasco tem reunião com o Al-Ahli para apresentar proposta por Matheus Gonçalves"
+   (não identifiquei o jogador) Furacao.com: "Athletico-PR monitora lateral do Bahia após passagem de destaque no São Paulo"
+   (não identifiquei o jogador) Mixvale: "Ex-Vasco, Jair é anunciado como novo reforço do Botafogo"
+   (não identifiquei o jogador) Lance!: "Botafogo anuncia barca com campeões da Libertadores e destaques de 2026"
 
-Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): galaticosonline.com (4), fatopaulista.com.br (2), rtiesporte.com.br (2), noticiasaominuto.com.br (2), boca.com.br (2), maisqueumjogo.com.br (1), pensarpiaui.com (1), clicportela.com.br (1), radiopampa.com.br (1), futebolnews.com.br (1), radiofestival.com.pt (1), politicaaoponto.com.br (1), ne9.com.br (1), folhavitoria.com.br (1), vamosadiante.com.br (1), bahianapolitica.com.br (1), esporte.ig.com.br (1), tufutbolero.com (1), m.dongqiudi.com (1), netlusa.com.br (1), atribuna.com.br (1), agenciasp.sp.gov.br (1), vitorianews.com.br (1), redeutv.com.br (1), studio.tv.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
