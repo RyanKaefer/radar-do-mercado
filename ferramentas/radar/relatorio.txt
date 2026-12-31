@@ -1,16 +1,16 @@
-Rodada de 31/12/2026, 04:05:32
+Rodada de 31/12/2026, 05:05:41
 
-Coleta: 61 de 61 feeds responderam, 2220 itens.
+· Google News limitou as consultas; sigo sem ele nesta rodada.
+Coleta: 55 de 61 feeds responderam, 1894 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 755 antigas, 1449 já vistas, 6 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 733 antigas, 1133 já vistas, 13 de fonte não confiável, 8 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
-… AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
-… AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) O Dia: "Nome de ídolo! Botafogo anuncia contratação do atacante Túlio Eduardo"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Jogada10: "Santos encaminha Luisão à Ferroviária e promete reforço para a zaga"
+   (sem clube de destino) Correio Braziliense: "Ex-Santos é anunciado por clube que volta à Série A em 2027"
+   (não identifiquei o jogador) Bem Paraná: "Um time inteiro: Paraná Clube anuncia o 11º reforço para 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), esporte.ig.com.br (2), playmakerbrasil.com.br (1)
-· cotação do Banco Central fora do ar (fetch failed); tento de novo na próxima rodada.
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (8), notisul.com.br (1), pensarpiaui.com (1), defato.com (1), ogol.com.br (1), esporte.ig.com.br (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 1 aguardando.
