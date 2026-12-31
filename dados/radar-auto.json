@@ -1,5 +1,5 @@
 {
- "now": 1798740317178,
+ "now": 1798743914148,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4663,6 +4663,13 @@
      "st": 2,
      "t": "Juventude encaminha o acerto com Júnior Santos, do Atlético-MG. O negócio é por empréstimo.",
      "u": "https://gauchazh.clicrbs.com.br/pioneiro/esportes/noticia/2026/12/juventude-avanca-por-emprestimo-de-junior-santos-e-inclui-dois-atletas-da-base-no-acordo-com-o-atletico-mg-cmyam1r17012m015rd9hwl2i0.html"
+    },
+    {
+     "h": "radiocaxias.com.br",
+     "d": 1798723800000,
+     "st": 0,
+     "t": "Juventude tem interesse em Júnior Santos, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXhfRlNTZThXNC04WU9ERnlFRFl2cTctM2tRZjdObHZyajR4VzFXVW1sQ3NJWjcyVVRtN2hrVjYybjRPNmZ0NlRROVN4OEg3Z0luVVhhZlU1YkNLUGZSVnZzZExkbGZkUkdjbVZ1X0IybHMtS3RuZTY4dVFIbGphNzhxMXA1T3B3YkRSLTdpVzlaN1lJYmpDenVHNElXM1kxSnNBWVFEZWNoR01G?oc=5"
     }
    ]
   },
@@ -5285,6 +5292,13 @@
      "st": 3,
      "t": "Mailton é confirmado como reforço do Vila Nova.",
      "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/31/vila-nova-oficializa-a-contratacao-de-mailton-do-sao-paulo.ghtml"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798740136000,
+     "st": 3,
+     "t": "Mailton é confirmado como reforço do Vila Nova.",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2RpOUR2VFNYNkVFMGxuZk5kX0xHTDNybnRKUWRMaXpYcUtEalA3MG5YOXkwQ2g5TXpKRWk3ZFVYS1RsN3dmRFdtY3NEY0E3a2pRV0lKSHprTTA1cmtxYXZHMVRraVFIMl9vc0ZZQkRhM19xSWlMcHAtQXNscl9fdnZwUFM2YmhyZnhQdWhJRmh0VHB0elF2WDFZYnNQaXA4ZXZFeVhhejdPclBiUlo2WHB0QW0?oc=5"
     }
    ]
   },
@@ -6671,6 +6685,26 @@
      "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV3ZLWHRfNldmc28ydkptWjk5X2tOcC1BWVprYzdtRzMwVWpzY0RGOVRPNlRKTFdOd25oMzUyRE5wZFR1RDB4ZGI3d2pvdjJscHVoN01KYmVYNmxqREd5SjBXTTN5dlNEZkdsUXV3eHM0ZmF0QU1tZHZyWjdoZDBvUGtYM3VFcS1rajA5dVZaelA3SWZNb3ZVRG5GeUJ1dDV1LVlDNmtEQjNKdlcwdnh1YlhfMzNNa2Y2T2xBaEhSMHpUMV9UZnpnbHRsRWxjVjBmR2Iw?oc=5"
     }
    ]
+  },
+  {
+   "id": "rab>cfc",
+   "k": "rab",
+   "to": "cfc",
+   "novo": {
+    "p": "Igor Rabello",
+    "pos": "Defensor",
+    "fr": "flu",
+    "to": "cfc"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798742705000,
+     "st": 1,
+     "t": "Coritiba fez proposta por Igor Rabello, do Fluminense.",
+     "u": "https://ge.globo.com/pr/futebol/noticia/2026/12/31/coritiba-tem-proposta-recusada-por-igor-rabello-do-fluminense.ghtml"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7365,6 +7399,11 @@
    "Reprodução",
    "ole.com.ar",
    "https://www.ole.com.ar/racing/racing-ignacio-rodriguez-banfield_0_c2cYhGgAV9.html"
+  ],
+  "rab": [
+   "Reprodução",
+   "Terra",
+   "https://www.terra.com.br/esportes/fluminense/igor-rabello-descarta-saida-para-o-coritiba-e-permanece-no-fluminense,41ce6dd0b303cb4c265c1e15899fdbaeu2saeuxz.html"
   ]
  },
  "cots": {

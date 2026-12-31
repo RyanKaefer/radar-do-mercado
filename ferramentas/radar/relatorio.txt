@@ -1,21 +1,21 @@
-Rodada de 31/12/2026, 15:05:17
+Rodada de 31/12/2026, 16:05:14
 
-Coleta: 61 de 61 feeds responderam, 2259 itens.
+Coleta: 61 de 61 feeds responderam, 2222 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 731 antigas, 1463 já vistas, 29 de fonte não confiável, 14 sem relação com negociação.
-+ ATUALIZA  Mailton → Vila Nova [assinado] ge: "Vila Nova oficializa a contratação de Mailton, do São Paulo"
-+ ATUALIZA  Amuzu → Vasco [acerto] Bolavip: "Amuzu no Vasco: atacante fica perto de acerto para 2027"
-+ ATUALIZA  Spinelli → Mirassol [assinado] Placar: "Vasco anuncia empréstimo de Claudio Spinelli ao Mirassol"
+Filtro: 14 manchetes de mercado em fonte confiável. Fora: 730 antigas, 1407 já vistas, 42 de fonte não confiável, 14 sem relação com negociação.
++ ATUALIZA  Júnior Santos → Juventude [sondagem] Rádio Caxias: "Negociação com Júnior Santos pode envolver dois atletas da base do Juventude"
++ ATUALIZA  Mailton → Vila Nova [assinado] Lance!: "Vila Nova anuncia Mailton, lateral do São Paulo, para 2027"
+· a manchete fala em troca por Júnior Santos, mas não achei o outro jogador em fonte confiável.
+  foto de Igor Rabello: foto em campo, legenda cita o jogador, https://www.terra.com.br/esportes/fluminense/igor-rabello-descarta-saida-para-o-coritiba-e-permanece-no-fluminense,41ce6dd0b303cb4c265c1e15899fdbaeu2saeuxz.html
+★ NOVA      Igor Rabello: Fluminense → Coritiba [negociação] 1 fonte: "Coritiba tem proposta recusada por Igor Rabello, do Fluminense"
 
-7 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Estadão: "Vasco anuncia a contratação de Bruno Duarte como reforço para o setor ofensivo: ‘Venho pronto’"
+5 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Banda B: "Coritiba encaminha chegada de zagueiro revelação da base do Fluminense"
-   (não identifiquei o jogador) Lance!: "Atacante pede para sair, e Corinthians busca venda para aliviar caixa"
+   (não identifiquei o jogador) Lance!: "Grêmio assina termo e define prazo para demolição do Olímpico"
+   (sem clube de destino) ge: "Botafogo anuncia a contratação do meia Mateo Peralta"
    (sem clube de destino) ge: "Avaí anuncia a contratação de Emerson Galego, artilheiro do Figueirense em 2026"
-   (sem clube de destino) Bolavip: "Arthur Cabral aceita deixar o Botafogo e aguarda oferta mexicana"
    (sem clube de destino) Lance!: "Inter acerta contratação de comentarista para a temporada de 2027"
-   (não identifiquei o jogador) Furacao.com: "Athletico-PR avalia goleiro estrangeiro e abre novo caminho no mercado"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (3), noataque.com.br (2), netflu.com.br (2), explosaotricolor.com.br (2), esporte.ig.com.br (1), diadejogo.pt (1), gazetanit.com.br (1), jornalopiniao.net (1), fogaonet.com (1), revistaoeste.com (1), paponacolina.com.br (1), saopaulo.blog (1), diariodaamazonia.com.br (1), vamosadiante.com.br (1), maisminas.com.br (1), portalhortolandia.com.br (1), vascaino.net (1), diariocarioca.com (1), nossoflu.com.br (1), instagram.com (1), antenadosnofutebol.com.br (1), futebolinterior.com.br (1), 180graus.com (1), opiniaoce.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): tufutbolero.com (3), boca.com.br (2), vavel.com (2), m.dongqiudi.com (2), futebolinterior.com.br (2), bahiaco.com (2), somosfanaticos.fans (2), noataque.com.br (2), antenadosnofutebol.com.br (2), spfc.net (1), simnoticias.com.br (1), 180graus.com (1), msn.com (1), esportenewsmundo.com.br (1), flashscore.pt (1), zeiro.com.br (1), tmc.com.br (1), revista.tempo.co.mz (1), carlosbatista.com.br (1), diariodegoias.com.br (1), netlusa.com.br (1), nossofla.com.br (1), rtiesporte.com.br (1), agoralitoral.com.br (1), futebolnews.com.br (1)
 
-Resultado: 0 negociações novas, 3 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 1 negociações novas, 2 atualizações, 0 retiradas, 0 aguardando.
