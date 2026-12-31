@@ -1,20 +1,16 @@
-Rodada de 31/12/2026, 00:05:22
+Rodada de 31/12/2026, 01:05:13
 
-Coleta: 61 de 61 feeds responderam, 2202 itens.
+Coleta: 61 de 61 feeds responderam, 2217 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 9 manchetes de mercado em fonte confiável. Fora: 736 antigas, 1439 já vistas, 12 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  Amuzu → Vasco [sondagem] NetVasco: "Proposta do Vasco a Amuzu é de R$ 900 mil mensais de salário mais luvas diluídas e bônus por metas"
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 750 antigas, 1445 já vistas, 13 de fonte não confiável, 4 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Placar: "Novorizontino acerta com atacante artilheiro do Náutico"
-   (sem clube de origem) Correio do Povo: "Grêmio anuncia contratação de Melk"
-   (sem clube de origem) Placar: "Grêmio fecha com Melk, meia-atacante de 20 anos do Ceará"
-   (não identifiquei o jogador) A Tarde: "Destaque da Série B é anunciado como reforço de gigante da Série A"
-   (sem clube de destino) ge: "Santa Cruz oficializa contratação do volante João Vitor, ex-Londrina"
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) NetVasco: "Netvasco - 23/07 - 14:13 - VASCO CONTRATA ATACANTE RÉGIS, EX-PONTE"
+   (não identifiquei o jogador) SouGremio: "Grêmio anuncia destaque da Série B por quatro temporadas"
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (3), maisregiao.com.br (1), vtvnews.com.br (1), clicportela.com.br (1), brasileirao.com.br (1), revistaoeste.com (1), rtiesporte.com.br (1), folhavitoria.com.br (1), supervasco.com (1), zonamista.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): diariodegoias.com.br (1), meuvozao.com (1), diariodaregiao.com.br (1), m.noticiasaominuto.com (1), bahiacomenta.com.br (1), ogol.com.br (1), rtiesporte.com.br (1), abcdjornal.com.br (1), onefootball.com (1), zmnoticias.com.br (1), ptd.verdao.net (1), netflu.com.br (1), sobralonline.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 3 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
