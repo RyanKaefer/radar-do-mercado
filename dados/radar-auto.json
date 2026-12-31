@@ -1,5 +1,5 @@
 {
- "now": 1798736718452,
+ "now": 1798740317178,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1278,6 +1278,13 @@
      "st": 0,
      "t": "Vasco tem interesse em Amuzu, do Grêmio. Valor citado: R$ 900 mil.",
      "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOamt6azRNZlM4UmlWQklMMlRtQXFCYzluRGZXN0NUSWdFZTNIOW9QU1NzZnNNWDBXcC1hSG1oa24wX1V0U1BVX04tb2lMZHdnSDlfRnBzTnRIbDFsb0g3cEhMWDhQUzNLNG96RWIyTjBCVjB4MFNxcVpWb3VKaTRsbURoTXp1ZTlucjdSaTVrMzJ0cl9BNUVvbm1qeW1SVkNCWFZxamdtbmhCbWx2OUpQV0ZlUlhrUWEwVWdxMFd1RmgtQ3ZmNDNQbUVIRFA2N0to?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798699500000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Amuzu, do Grêmio.",
+     "u": "https://br.bolavip.com/mercado-da-bola/amuzu-vasco-acerto-2027"
     }
    ]
   },
@@ -2109,13 +2116,6 @@
    },
    "src": [
     {
-     "h": "lance.com.br",
-     "d": 1797778800000,
-     "st": 1,
-     "t": "Vasco aceita a proposta do Mirassol por Spinelli. Falta a resposta do atacante.",
-     "u": "https://www.lance.com.br/vasco/vasco-aceita-proposta-do-mirassol-por-spinelli-mas-atacante-ainda-avalia-saida.html"
-    },
-    {
      "h": "boainformacao.com.br",
      "d": 1797813300000,
      "st": 1,
@@ -2177,6 +2177,13 @@
      "st": 3,
      "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTzV2RlZ5aklETkw4ZFZGLVU0REhvWjBjSjJGcDRWb0oxeHBGVG9zRGxyTmszLVhoVkg2bWtvX2ZnZlBVV3V4VE5QY2xnS3Q2WTRUbzUzR3ZINEVZNmNLQ3ppV1g4cWpoWU9RZmZZZXUyam9ZUGVzNDlhZHlZVUpuLXFlY0xVZVBPM25JaHpNdDhUSWJ0R0JQNHplZnFZZFQ2R2YwREVCV3E?oc=5"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798738247000,
+     "st": 3,
+     "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMUhSQzZvclRkYmFGRUY2T1Y3d29iMlNFaUZsUEFfOEdEWVZ2S3JiSW5qWGRGUVFodGlxVVg4NjZhcW05a1JqMnp4NEl0RDM3REx3VWNkRkkwZ1ExaWxtbWcxcUpWUkJ1bVlfZlB3UllkSUNLcktxZldMak85d0tNMjlfWGZDZ3dEZUNUZm9QVnlFTFE?oc=5"
     }
    ]
   },
@@ -5271,6 +5278,13 @@
      "st": 3,
      "t": "Mailton é confirmado como reforço do Vila Nova.",
      "u": "https://www.maisgoias.com.br/esportes/futebol/futebol-goiano/vila-nova/artilheiro-do-fortaleza-em-2026-lateral-direito-mailton-e-anunciado-pelo-vila-nova/"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798737086000,
+     "st": 3,
+     "t": "Mailton é confirmado como reforço do Vila Nova.",
+     "u": "https://ge.globo.com/go/futebol/times/vila-nova/noticia/2026/12/31/vila-nova-oficializa-a-contratacao-de-mailton-do-sao-paulo.ghtml"
     }
    ]
   },
@@ -7584,6 +7598,7 @@
   "edr>vno": "2026-12-04",
   "cma>vno": "2026-12-04",
   "poc>for": "2026-12-02",
+  "amu>vas": "2026-12-31",
   "mor>Napoli (ITA)": "2026-12-29",
   "cla>san": "2026-12-24",
   "ter>vit": "2026-12-12",
