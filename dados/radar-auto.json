@@ -1,5 +1,5 @@
 {
- "now": 1798729541636,
+ "now": 1798733117146,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -797,13 +797,6 @@
      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzZVaVlNZnB1SWwzZ0JBM0ZESmlPdTkwNVNrR0ZLdnMtZnRUYV90dXVSTDFFWjNuckxkWW93bkdRMkwtWHVHZzlZYWdtSlg3S0NwX1ptRjc1cExRT1dvQjZlU285Vk1wcmVnMHdMS1pLSHhkRFpuOHJTRDZndDQwUzRKbFJSbHJVVmZFRDF3YlFOYkZRakF3MXpuU3hCczA5ZXZkekxvOVRuSXZiRVJrUQ?oc=5"
     },
     {
-     "h": "ge.globo.com",
-     "d": 1798412476000,
-     "st": 2,
-     "t": "Napoli encaminha o acerto com André, do Corinthians. Valor citado: € 11 mi.",
-     "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/27/corinthians-encaminha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml"
-    },
-    {
      "h": "placar.com.br",
      "d": 1798414201000,
      "st": 1,
@@ -837,6 +830,13 @@
      "st": 3,
      "t": "André é confirmado como reforço do Napoli. Valor citado: € 11 mi.",
      "u": "https://ge.globo.com/futebol/times/corinthians/noticia/2026/12/31/corinthians-fecha-venda-de-andre-para-o-napoli-por-11-milhoes-de-euros.ghtml"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798732622000,
+     "st": 3,
+     "t": "André é confirmado como reforço do Napoli.",
+     "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSTJFdGUycmg0eWdEanlxakdNMHdwVXRZOTQ4WFdEX2g5TnZSWnhMSk5DRWJSOVBDOElNSjNNX01iR0h0QmUya1BfR2FFM21pcjlVbUlPbWlyWlJwTEZfbTgwS2FIMnBXSWY4T3dkVzZOaXFscEM0R0hPLWlTczFTUmVOY1g5OUVPRFZuZkU3Z3VfMWNYWXk0?oc=5"
     }
    ]
   },
@@ -2114,20 +2114,6 @@
      "u": "https://boainformacao.com.br/2026/12/mirassol-tem-aval-do-vasco-para-contratar-spinelli/"
     },
     {
-     "h": "vasconoticias.com.br",
-     "d": 1797785055000,
-     "st": 1,
-     "t": "Vasco aceita a proposta do Mirassol por Spinelli. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRDNLdldYc3d0NERhTGU1MU1OMF9ocU1yX0R1N2dmTkoxRDhTcF84ZmNyWFhaeGo4Nm5kcFlYdDNXcjdHVDlFUE9fSHNnMGRweG9rVDhsemFqM0VUNkZBaWV5dHFGRkxUYnVwcFRGZUpKVnBKS2NONkxmRWdLY1VQTi1yRFhkdWdRWkVpQ2pMdUxELUtzSXRXQzdnMjF2RzJHUUFRd2VuU0Nfb3VYTVHSAbMBQVVfeXFMTUNFaC1TNXIwd2xDSnBjakVlWXBWam9FaEpaMTBRX1MwbmVydi1FTktyeDFDeDFZbXItOFZtQ2tNQmh4Q2MtVU14bXhKNEwyb3FIQ1VnUUVmc00xV0pyZ1BBVno4WXFyTGxyYTlxdW9uLTJBYktBMzR4LW40S2Z2R0lLblpSNVBZQzhkWWZGOEktQi1ZLWJnMFJCSFQ5TThfT1V6YnAxUERzbUp1RjVRUzJWelk?oc=5"
-    },
-    {
-     "h": "ge.globo.com",
-     "d": 1797957178000,
-     "st": 2,
-     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco. O negócio é por empréstimo.",
-     "u": "https://ge.globo.com/futebol/times/vasco/noticia/2026/12/22/vasco-encaminha-emprestimo-de-spinelli-ao-mirassol.ghtml"
-    },
-    {
      "h": "otempo.com.br",
      "d": 1797799482000,
      "st": 1,
@@ -2168,6 +2154,20 @@
      "st": 3,
      "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
      "u": "https://ge.globo.com/sp/tem-esporte/futebol/noticia/2026/12/31/vasco-anuncia-emprestimo-de-spinelli-ao-mirassol.ghtml"
+    },
+    {
+     "h": "vasconoticias.com.br",
+     "d": 1798729073000,
+     "st": 3,
+     "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQVFTNjBWMEJ6dkRyR1pySUxaR24wR05qWnlDQ1FGWExoWFJ2bVVpRkVDbUJnNFBlUGtjaDM2eTZzdS1EOWZqekxRNzV0Yzd0SXZRTnpiQThBQkItWnhDUC1IX3BOTHpZaTVrelRmaHk3UHFidjdENGhfS0FHbURjOEdiNm9vd0Z6LTgwY3Nod1R2WlNUQ1JDMEM0Ry1mNU1ZWXd6Z2dYaDBxN0VKQTBGMdIBtgFBVV95cUxPMFFQSkpsVmlXak5QVjE3UUdrcVA2Z1hFQ280djlqem02dERyVjhuMFJOelZqb3F4dHNla25aLVFOU0JYUWFSTmVfZHBSRndFdUE4RDRpalRlMUkySW4yNzdiWXdyLWU1d1o1YUh2aDBaeWV0Z09CN3czQ1pqN1FuRUl4S2M2dk5vWXlXM2ZDVWQyN1FRR2ctWGhvRFVYWC1vSFVQTGxnOGZVMlJvSUY4a0x0WVMyUQ?oc=5"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1798731383000,
+     "st": 3,
+     "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRWZhSE84UHI5YXRzbG1mZGtZTnhYSGN1VjFMMjdXa2VCclJJY3kyWmlfaVJqb1EyRmU4MW1oRFNDOVM0dVkxRXR1M1hHTi1FSmFaMGY3LU9CcjRNejBYSFk2WklWOHVQTU5fd0VSb0g0SVRmUmpxcnluT2l0NlBvSDZB0gGHAUFVX3lxTE5ocUJiUTB2aldDRjA5cGdBTE01TExWbWRvSDZTX1NRS2JpbWt6a2dGNkJoMUdidlcwUk1HaWV3LU9IMWxqYmVvVm9OWHd3dGF1d0xmdVMzNXFGUW91RkxnZG4zcWlWMER4VE15TzN3NVY3UlNra2JKX0JONHFqclYwNXJtY2tVSQ?oc=5"
     }
    ]
   },
@@ -5701,13 +5701,6 @@
    },
    "src": [
     {
-     "h": "placar.com.br",
-     "d": 1798378830000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Adson, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEg1RExZd1JlWGRYVjJrN3pMVE5Ja1ZmcURPSmJlZVpIaVlMUXFrNnFleW1TNzRjTkxwLWRTSzZxck9SUzJPM29QWjFEeWptdGt2RXhKMzdHVjEtbjItTlB0bWk2MVktdWttRzU2RG1Ybjg4YlYyamNLRUF4NFdicEpwTDUtYUs0WmIzcldLSHVnVVpaZ0x6NHB4M3EzZ0tSZFRyT2Q5dmZBOVVM?oc=5"
-    },
-    {
      "h": "espn.com.br",
      "d": 1798384040000,
      "st": 2,
@@ -5769,6 +5762,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
      "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-encaminha-contratacao-adson-vasco/"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1798727055000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Adson, do Vasco. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcENBZ1JDOEV6aGxELUxnOXZHS05JME44bWIwOGl0Y0dCa29EOE9rdzJsc2tpMWhEeW4wRFF0NzdQU2xNbEVoTE41cHNDYk94UXhCT1JScE0xREJheFVkUHhBUGNib2hCVzlRS1VmVHoxUDFJV1g4Tmt1MzlvX0ViTGhFTXZXUUhUa2RxcEgzZDA5d9IBlwFBVV95cUxOcDVka3pGbEZPWk1OeHZabk9DN3NMQktuMUhhbmk1WGdXYk9aeEMzZFJiTFA0QWI3RVEtV1k0NXpBV0ptaW5LQVVKMUt0akRxcDF1UzV3RTB0ZnJ4RzB1VjZSV19namk0bXh1cWVFQ05iTkwteTA3YTlCOTA5bWNVR0llU3JFQmhJN2lCbUY5dXhTRFhOZjNZ?oc=5"
     }
    ]
   },
