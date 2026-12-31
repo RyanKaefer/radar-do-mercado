@@ -1,18 +1,16 @@
-Rodada de 31/12/2026, 03:05:19
+Rodada de 31/12/2026, 04:05:32
 
-Coleta: 61 de 61 feeds responderam, 2206 itens.
+Coleta: 61 de 61 feeds responderam, 2220 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 742 antigas, 1441 já vistas, 5 de fonte não confiável, 11 sem relação com negociação.
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 755 antigas, 1449 já vistas, 6 de fonte não confiável, 6 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) UmDois Esportes: "Paraná Clube anuncia reforço às vésperas da estreia no Paranaense 2027"
-   (não identifiquei o jogador) Jogada10: "Melk rescinde com o Ceará e fica a um passo de reforçar o Grêmio"
-   (não identifiquei o jogador) Metrópoles: "Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio"
-   (recuo de negociação que não está no site) NetVasco: "Lucas Rodrigues não quer ir para o Red Bull Bragantino"
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) O Dia: "Nome de ídolo! Botafogo anuncia contratação do atacante Túlio Eduardo"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (1), msn.com (1), canoticias.pt (1), onefootball.com (1), brasileirao.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): revistaoeste.com (3), esporte.ig.com.br (2), playmakerbrasil.com.br (1)
+· cotação do Banco Central fora do ar (fetch failed); tento de novo na próxima rodada.
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
