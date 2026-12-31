@@ -1,16 +1,20 @@
-Rodada de 30/12/2026, 21:05:16
+Rodada de 30/12/2026, 22:05:18
 
-Coleta: 61 de 61 feeds responderam, 2225 itens.
+Coleta: 61 de 61 feeds responderam, 2217 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 749 antigas, 1465 já vistas, 5 de fonte não confiável, 1 sem relação com negociação.
+Filtro: 9 manchetes de mercado em fonte confiável. Fora: 748 antigas, 1423 já vistas, 29 de fonte não confiável, 7 sem relação com negociação.
+· a manchete fala em troca por Júnior Santos, mas não achei o outro jogador em fonte confiável.
 … AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Terra: "Atlético-MG encontra obstáculo milionário para contratar zagueiro do Ajax"
+4 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de origem) Jogada10: "Grêmio oficializa contratação do meia-atacante Melk"
+   (sem clube de destino) ge: "Náutico confirma contratação do atacante Kleiton Pego, ex-Paysandu, para 2027"
+   (sem clube de origem) NetVasco: "Vasco vai apresentar ao Inter Miami proposta de compra de Telasco Segovia"
+   (sem clube de origem) NetVasco: "Vasco tem reunião marcada com o Al Ahli para fazer proposta por Matheus Gonçalves"
 
-Fontes fora da lista de confiáveis (ignoradas): esportenewsmundo.com.br (1), galaticosonline.com (1), tribunaonline.com.br (1), bahianoticias.com.br (1), bnews.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): antenadosnofutebol.com.br (3), ogol.com.br (2), ofluminense.com.br (1), spacemoney.com.br (1), portaldogremista.com.br (1), esporte.ig.com.br (1), tmc.com.br (1), msn.com (1), seligaalagoinhas.com.br (1), bahianoticias.com.br (1), igamingbrazil.com (1), opopular.com.br (1), soumaispop.com.br (1), folhape.com.br (1), galaticosonline.com (1), portalmarcossantos.com.br (1), saopaulo.blog (1), jornaldotocantins.com.br (1), instagram.com (1), agazetadoacre.com (1), onefootball.com (1), netflu.com.br (1), mznoticia.com.br (1), supervasco.com (1), portalgurupi.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
