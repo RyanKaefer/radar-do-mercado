@@ -9,9 +9,9 @@ import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
 import { buscarCotacoes, travas } from './cotacao.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
-import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome, recorte } from './motor.mjs';
+import { estagio, clubesNoTitulo, externoNoTitulo, jogadorDeElenco, jogadorDesconhecido, origemNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, posicaoDoTitulo, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome, recorte, destinoNoTitulo, acertarGrafia } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
-import { lerMateria, conferirMateria, formasDoClube } from './materia.mjs';
+import { lerMateria, conferirMateria, formasDoClube, origemNaMateria } from './materia.mjs';
 import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
 
 const SECO = process.argv.includes('--seco');
@@ -185,6 +185,7 @@ function estagioPermitido(st, fonte, t) {
 
 // ---------- rodada ----------
 const itens = await coletar();
+const nomesDoSite = [...new Set(todas.map(t => t.p))];
 const vistosTit = new Set();
 const alertas = [];      // fonte de fora da lista falando em troca: não entra no site, só faz o radar procurar
 const candidatos = [];   // {item, fonte, e, existente?} ou novo
@@ -202,11 +203,17 @@ for (const it of itens) {
   const fonte = fonteDe(it.host);
   if (!fonte && pareceTroca(it.titulo)) alertas.push(it);
   if (!fonte) { cont.fonte++; ignoradasFonte.set(it.host, (ignoradasFonte.get(it.host) || 0) + 1); estado.vistos[it.link] = agora; continue; }
+  it.titulo = acertarGrafia(it.titulo, nomesDoSite);
   const e = estagio(it.titulo);
   if (e.ignorar && !(/sem verbo|ambígua/.test(e.ignorar) && pareceTroca(it.titulo))) { cont.ruido++; estado.vistos[it.link] = agora; continue; }
   candidatos.push({ it, fonte, e });
 }
 diz(`Filtro: ${candidatos.length} manchetes de mercado em fonte confiável. Fora: ${cont.velho} antigas, ${cont.visto} já vistas, ${cont.fonte} de fonte não confiável, ${cont.ruido} sem relação com negociação.`);
+
+/** Clubes que podem ser a origem de um reforço: Série A e os de fora que o site já conhece. */
+const CLUBES_ORIGEM = [...Object.entries(APELIDOS), ...externos.filter(x => !/^(América|Nacional|Racing|Independiente|Guarani|Sport|Internacional)( \(|$)/.test(x)).map(x => [x, [x.replace(/ \(.*\)$/, '')]])];
+const origens = new Map();   // jogador>destino -> origem achada na matéria: serve às outras manchetes do mesmo negócio
+const semOrigem = [];        // acerto ou anúncio sem origem na manchete: tento de novo depois de ler as outras matérias
 
 const novas = new Map();   // chave -> {nome, to, fr, itens:[]}
 let nAtual = 0, nDesm = 0, nEspera = 0;
@@ -215,7 +222,10 @@ const suspeitar = (t, i) => { if (!site.ESC[t.to] || auto.fora[t.id] || t.src.so
 for (const it of alertas) { const t = negociacaoExistente(it.titulo, todas, nomeClube, it.clube ? [it.clube] : []); if (t) suspeitar(t, { it, fonte: null }); }
 const papelDe = t => ({ jogador: t.p, fr: t.fr, to: t.to, nome: nomeClube });
 
-for (const c of candidatos) {
+const fila = [...candidatos];
+for (let iFila = 0; iFila < fila.length || semOrigem.length; iFila++) {
+  if (iFila >= fila.length) { fila.push(...semOrigem.splice(0)); }
+  const c = fila[iFila];
   const { it, fonte, e } = c;
   const ctx = it.clube ? [it.clube] : [];
   const t = negociacaoExistente(it.titulo, todas, nomeClube, ctx);
@@ -271,16 +281,22 @@ for (const c of candidatos) {
   let nome, fr, to, pos = posicaoDoTitulo(tit);
   if (jog) {
     nome = jog.nome; fr = jog.clube; pos = pos || jog.pos;
-    to = clubes.find(x => x !== fr) || externoNoTitulo(tit, externos);
+    const dest = destinoNoTitulo(tit);
+    to = (dest !== fr && dest) || clubes.find(x => x !== fr) || externoNoTitulo(tit, externos);
   } else {
     nome = jogadorDesconhecido(tit);
-    to = clubes[0];
+    to = destinoNoTitulo(tit) || clubes[0];
     if (nome && to) {
       const o = origemNoTitulo(tit, nome);
       if (o) {
         const idA = Object.entries(APELIDOS).find(([, f]) => f.some(x => nrm(x) === nrm(o)));
         fr = idA ? idA[0] : externos.find(x => nrm(x.replace(/ \(.*\)$/, '')) === nrm(o)) || o;
         if (fr === to) to = clubes.find(x => x !== fr);
+      } else if (e.st >= 2) {
+        const ch = nrm(nome) + '>' + to;
+        if (!origens.has(ch)) { const o2 = origemNaMateria(await materia(it.link), { jogador: nome, to, clubes: CLUBES_ORIGEM }); if (o2) { origens.set(ch, o2); diz(`  origem de ${nome} lida na matéria: ${nomeClube(o2)} (${fonte.n})`); } }
+        fr = origens.get(ch);
+        if (!fr && !c.voltou) { c.voltou = true; semOrigem.push(c); continue; }
       }
     }
   }
@@ -366,7 +382,8 @@ for (const [ch, g] of novas) {
   const rot = `${g.nome}: ${nomeClube(g.fr)} → ${nomeClube(g.to)}`;
   if (!forte && hosts.size < 2) { nEspera++; diz(`… AGUARDA  ${rot}: só ${[...hosts].join(', ')} noticiou; espero uma segunda fonte.`); continue; } // links NÃO viram "vistos": tento de novo
   // jogador que já tem foto no site (outra negociação dele): reaproveito a mesma chave e a mesma foto
-  const jaTem = todas.find(x => (site.PH[x.k] || auto.fotos[x.k]) && (formasDoNome(x.p).some(f => nrm(f) === nrm(g.nome)) || formasDoNome(g.nome).some(f => nrm(f) === nrm(x.p))));
+  // nome de uma palavra só (Vitinho) pode ser outra pessoa: aí o clube atual também tem de ser o mesmo
+  const jaTem = todas.find(x => (site.PH[x.k] || auto.fotos[x.k]) && (/ /.test(g.nome) && / /.test(x.p) || x.fr === g.fr) && (formasDoNome(x.p).some(f => nrm(f) === nrm(g.nome)) || formasDoNome(g.nome).some(f => nrm(f) === nrm(x.p))));
   let k = jaTem ? jaTem.k : null, credito = null;
   if (jaTem) g.nome = jaTem.p;
   else {

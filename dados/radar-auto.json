@@ -6022,6 +6022,87 @@
      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNEQyQlY3YkFtaVp3VEJHeUlMX3RtNFB0dzQ4NERvVEstNUYteENXLUIyOFAwQTZybk1jcHphMlJmRjN3NkNXaVJnN3dJVmViRk1FRVlaR21XR1d1dmxaOG04V1d2SWdfa3laTDRZNnU2LUlTejFkQndhOG5JblpCaEJfQUxBNXVST2JWMGJvMldDQllDUFk5c0NR?oc=5"
     }
    ]
+  },
+  {
+   "id": "mel>gre",
+   "k": "mel",
+   "to": "gre",
+   "novo": {
+    "p": "Melk",
+    "pos": "Meia-atacante",
+    "fr": "Ceará",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798667666000,
+     "st": 3,
+     "t": "O Grêmio oficializou a contratação do meia-atacante Melk, destaque do Ceará em 2026, por quatro temporadas.",
+     "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/gremio-oficializa-contratacao-do-meia-atacante-melk,fdb94260559afc27b4ed9e11142834b7c2qxflxw.html"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798671431000,
+     "st": 3,
+     "t": "O Grêmio anunciou Melk, que assinou por quatro temporadas depois de conseguir na Justiça a rescisão com o Ceará.",
+     "u": "https://placar.com.br/brasil/gremio-anuncia-a-contratacao-de-melk-ex-ceara/"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798724515000,
+     "st": 3,
+     "t": "O Grêmio anunciou a contratação de Melk, de 20 anos, com contrato por quatro temporadas.",
+     "u": "https://www.gazetaesportiva.com/times/gremio/gremio-anuncia-contratacao-melk-destaque-ceara/"
+    }
+   ]
+  },
+  {
+   "id": "bue>juv",
+   "k": "bue",
+   "to": "juv",
+   "novo": {
+    "p": "Vitor Bueno",
+    "pos": "Meia",
+    "fr": "Remo (Série B)",
+    "to": "juv"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798535700000,
+     "st": 3,
+     "t": "O Juventude anunciou Vitor Bueno, que não renovou com o Remo e assinou até dezembro de 2027.",
+     "u": "https://www.terra.com.br/esportes/juventude/juventude-anuncia-vitor-bueno-e-chega-a-tres-reforcos-para-serie-a-2027,14d4e783dd0020ac7aca32a8c629954eyyfjsaui.html"
+    }
+   ]
+  },
+  {
+   "id": "rfs>vno",
+   "k": "rfs",
+   "to": "vno",
+   "novo": {
+    "p": "Rafael Santos",
+    "pos": "Lateral-esquerdo",
+    "fr": "St. Louis City (EUA)",
+    "to": "vno"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798464014000,
+     "st": 3,
+     "t": "O Vila Nova anunciou o lateral-esquerdo Rafael Santos, com contrato até o fim de 2027.",
+     "u": "https://www.terra.com.br/esportes/vila-nova/vila-nova-aposta-em-lateral-que-estava-na-mls,78bcf8f077cc4010ed2d1b52ca341982008cp0pl.html"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798471859000,
+     "st": 3,
+     "t": "Rafael Santos deixa o St. Louis City, dos Estados Unidos, e é o novo reforço do Vila Nova.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-do-centro-oeste/vila-nova/lateral-ex-cruzeiro-deixa-mls-e-e-anunciado-como-reforco-de-clube-da-serie-a/"
+    }
+   ]
   }
  ],
  "fora": {
@@ -6615,6 +6696,21 @@
    "Reprodução",
    "R7",
    "https://esportes.r7.com/lance/cruzeiro-oficializa-saida-de-matias-vina-que-retorna-ao-flamengo-29122026/"
+  ],
+  "mel": [
+   "Foto: Gabriel Silva/Ceará SC",
+   "Meu Vozão",
+   "https://meuvozao.com/noticias-do-ceara/ceara-descarta-dois-por-melk/"
+  ],
+  "bue": [
+   "Foto: Raul Martins/Ascom Remo",
+   "Rádio Caxias",
+   "https://www.radiocaxias.com.br/juventude-anuncia-a-contratacao-de-meio-campista-vitor-bueno/"
+  ],
+  "rfs": [
+   "Reprodução",
+   "St. Louis City",
+   "https://www.stlcitysc.com/news/st-louis-city-sc-transfers-brazilian-defender-rafael-santos-to-brazilian-side-vila-nova-fc"
   ]
  },
  "cots": {

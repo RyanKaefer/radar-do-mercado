@@ -141,8 +141,8 @@ export function jogadorDesconhecido(titulo) {
   const padroes = [
     new RegExp(`(?:goleiro|zagueiro|lateral(?:-direito|-esquerdo| direito| esquerdo)?|volante|meia(?:-atacante)?|meio-campista|atacante|centroavante|ponta) (${NOMEP})`),
     new RegExp(`(?:contratação|chegada|compra|empréstimo|venda|saída|retorno|volta) (?:de|do) (${NOMEP})`),
-    new RegExp(`(?:por|com|contrata|anuncia|apresenta|sonda|monitora|mira|quer) (${NOMEP})`),
-    new RegExp(`^(${NOMEP}),? (?:assina|acerta|fecha|é anunciado|é apresentado|encaminha|negocia|aceita|fica perto)`),
+    new RegExp(`(?:por|com|contrata|contratar|anuncia|anunciar|oficializa|apresenta|sonda|monitora|mira|quer) (${NOMEP})`),
+    new RegExp(`(?:^|, )(${NOMEP}),? (?:assina|acerta|fecha|é anunciado|é apresentado|é oficializado|encaminha|negocia|aceita|fica perto)`),
   ];
   for (const re of padroes) {
     const m = sem.match(re);
@@ -160,8 +160,32 @@ export function jogadorDesconhecido(titulo) {
 /** "Fulano, do Bragantino" / "junto ao Zenit": clube de origem escrito na manchete. */
 export function origemNoTitulo(titulo, nome) {
   const re = new RegExp(`${esc(nome)},? (?:do|da|ex-|que (?:está|estava|joga|atua|pertence) (?:no|na|ao|à)|atualmente no|hoje no) ([A-ZÀ-Ö][${L}'’.-]+(?: [A-ZÀ-Ö][${L}'’.-]+){0,2})`);
-  const m = titulo.match(re) || titulo.match(new RegExp(`junto (?:ao|à) ([A-ZÀ-Ö][${L}'’.-]+(?: [A-ZÀ-Ö][${L}'’.-]+){0,2})`));
+  // "ex-Ceará" sozinho não entra: pode ser clube antigo, e quem decide é a matéria. Valem "Fulano, destaque do Ceará", "Fulano, meia de 20 anos do Ceará", "Fulano, contratado do Ceará"
+  const ap = new RegExp(`${esc(nome)}, (?:destaque|joia|artilheiro|titular|contratado|vindo|${R_POSICAO}(?:-[a-z]+)?)(?: de \\d+ anos)?,? (?:do|da) ([A-ZÀ-Ö][${L}'’.-]+(?: [A-ZÀ-Ö][${L}'’.-]+){0,2})(?![${L}'’.-]| e |, [A-ZÀ-Ö])`);
+  const m = titulo.match(re) || titulo.match(ap) || titulo.match(new RegExp(`junto (?:ao|à) ([A-ZÀ-Ö][${L}'’.-]+(?: [A-ZÀ-Ö][${L}'’.-]+){0,2})`));
   return m ? m[1] : null;
+}
+
+/** "é anunciado pelo Vila Nova", "assina com o Grêmio": o clube que vem depois do verbo é o destino, mesmo que outro apareça antes. */
+export function destinoNoTitulo(titulo) {
+  const m = /(?:anunciad|apresentad|oficializad|confirmad)[oa] (?:[a-zà-ÿ-]+ ){0,5}?(?:pelo|pela|do|da|no|na) (.+)$/.exec(titulo) || /(?:assina|fecha|acerta) (?:contrato )?com (?:o |a )?(.+)$/.exec(titulo);
+  if (!m) return null;
+  const c = clubesNoTitulo('o ' + m[1]);
+  return c.length && APELIDOS[c[0]].some(f => m[1].startsWith(f)) ? c[0] : null;
+}
+
+/** "Maílton" na manchete e "Mailton" no site são a mesma pessoa: a manchete passa a usar a grafia do site. */
+export function acertarGrafia(titulo, nomes) {
+  const semAc = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const base = semAc(titulo);
+  if (base.length !== titulo.length) return titulo;
+  let t = titulo;
+  for (const n of nomes) {
+    if (n.length < 6 || t.includes(n) || nomeIgualClube(n)) continue;
+    const m = new RegExp(`(^|[^A-Za-z])${esc(semAc(n))}(?![A-Za-z])`).exec(base);
+    if (m && semAc(n).length === n.length) { const i = m.index + m[1].length; t = t.slice(0, i) + n + t.slice(i + n.length); }
+  }
+  return t;
 }
 
 /** Negociação que já está no site: o jogador aparece e ao menos um dos dois clubes bate. */

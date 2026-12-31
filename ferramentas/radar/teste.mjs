@@ -191,6 +191,41 @@ ok('matéria: acento em HTML e lista', () => { const m = lerMateria('<li>Contrat
 ok('matéria: bloqueada, vale a manchete, mas "contrata" cai para acerto', () => { assert.equal(cf({ completa: false }, 1).st, 1); assert.equal(cf({ completa: false }, 3, { fraco: true }).st, 2); });
 ok('texto: oferecido, aceite e cautela', () => { assert.equal(redigir({ st: 0, jogador: 'Yuri Alberto', de: 'Corinthians', para: 'Flamengo', titulo: '', forma: 'oferecido', cautela: true }), 'Yuri Alberto, do Corinthians, foi oferecido ao Flamengo. O clube trata o assunto com cautela.'); assert.equal(redigir({ st: 1, jogador: 'Spinelli', de: 'Vasco', para: 'Mirassol', titulo: '', forma: 'aceite' }), 'Vasco aceita a proposta do Mirassol por Spinelli.'); });
 
+// --- origem que não está na manchete (caso Melk, 30/12/2026: anúncio descartado porque o Ceará não está na Série A) ---
+const { origemNaMateria } = await import('./materia.mjs');
+const motorTodo = await import('./motor.mjs'), { destinoNoTitulo } = motorTodo;
+const CO = [['gre', ['Grêmio']], ['juv', ['Juventude']], ['san', ['Santos']], ['sao', ['São Paulo']], ['cor', ['Corinthians']], ['Ceará', ['Ceará']], ['Remo (Série B)', ['Remo']]];
+const or = (corpo, jogador, to) => origemNaMateria(pg(corpo, '2026-12-30T21:00:00Z'), { jogador, to, clubes: CO });
+for (const [t, esp] of [
+  ['Grêmio anuncia contratação de Melk', 'Melk'], ['Grêmio anuncia a contratação de Melk, ex-Ceará', 'Melk'], ['Grêmio oficializa contratação do meia-atacante Melk', 'Melk'],
+  ['Grêmio oficializa Melk, destaque do Ceará, e reforça ataque para 2027 com aposta jovem', 'Melk'], ['Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio', 'Melk'],
+  ['Grêmio supera três rivais e fica perto de contratar Melk em definitivo', 'Melk'], ['Vasco pode contratar Corinthians', null],
+]) ok('nome: ' + t, () => assert.equal(jogadorDesconhecido(t), esp));
+ok('origem: destaque, idade e contratado do clube', () => { for (const t of ['Grêmio anuncia contratação de Melk, destaque do Ceará em 2026', 'Grêmio fecha com Melk, meia-atacante de 20 anos do Ceará', 'Grêmio anuncia o jovem meia-atacante Melk, contratado do Ceará']) assert.equal(origemNoTitulo(t, 'Melk'), 'Ceará', t); });
+ok('origem: "ex-" e lista de clubes antigos não decidem', () => { assert.equal(origemNoTitulo('Juventude anuncia Vitor Bueno, ex-Santos e São Paulo, para a temporada 2027', 'Vitor Bueno'), null); assert.equal(origemNoTitulo('Grêmio anuncia Melk, destaque do Santos e São Paulo', 'Melk'), null); });
+ok('origem na matéria: vínculo recente', () => {
+  assert.equal(or(['O Grêmio anunciou, nesta quarta-feira, a contratação de Melk, de 20 anos, que estava no Ceará.'], 'Melk', 'gre'), 'Ceará');
+  assert.equal(or(['O Grêmio oficializou a contratação do meia-atacante Melk, destaque do Ceará na temporada de 2026.'], 'Melk', 'gre'), 'Ceará');
+  assert.equal(or(['Melk teve a rescisão contratual com o Ceará publicada no BID da CBF.'], 'Melk', 'gre'), 'Ceará');
+});
+ok('origem na matéria: o clube de outro jogador citado na mesma frase não passa para ele', () => {
+  const BA = [...CO, ['bah', ['Bahia']], ['Botafogo (Série B)', ['Botafogo']]];
+  const o2 = (corpo, jogador, to) => origemNaMateria(pg(corpo, '2026-12-30T21:00:00Z'), { jogador, to, clubes: BA });
+  assert.equal(o2(['Além de Jair, o Botafogo também já encaminhou as contratações do lateral argentino Benedetti, ex-Estudiantes, e do atacante Ademir, que estava no Bahia.'], 'Jair', 'Botafogo (Série B)'), null);
+  assert.equal(o2(['Vitor Bueno é o terceiro reforço.', 'O clube já tinha anunciado Edenilson, que estava no Botafogo.', 'Aos 32 anos, o jogador chega após não renovar seu contrato com o Remo.'], 'Vitor Bueno', 'juv'), null);
+  assert.equal(o2(['O Juventude anunciou a contratação de Vitor Bueno.', 'Aos 32 anos, o jogador chega ao clube gaúcho sem custos, após não renovar seu contrato com o Remo, e assinou até dezembro.'], 'Vitor Bueno', 'juv'), 'Remo (Série B)');
+  assert.equal(o2(['Vitor Bueno defendeu o Remo em 2026.'], 'Vitor Bueno', 'juv'), 'Remo (Série B)');
+});
+ok('origem na matéria: currículo, dúvida e texto fechado não valem', () => {
+  assert.equal(or(['O Juventude anunciou Vitor Bueno.', 'Vitor Bueno passou por Santos e São Paulo.', 'Em 2021, Vitor Bueno deixou o São Paulo.'], 'Vitor Bueno', 'juv'), null);
+  assert.equal(or(['Vitor Bueno, que estava no Santos, chega ao Juventude.', 'Vitor Bueno deixou o Remo.'], 'Vitor Bueno', 'juv'), null);
+  assert.equal(or(['Fulano, que estava no Santos, conversou com Melk.', 'O Grêmio anunciou Melk.'], 'Vitor Bueno', 'juv'), null);
+  assert.equal(origemNaMateria({ completa: false, frases: [] }, { jogador: 'Melk', to: 'gre', clubes: CO }), null);
+});
+ok('destino: vale o clube depois de "anunciado pelo"', () => { assert.equal(destinoNoTitulo('Artilheiro do Fortaleza em 2026, lateral-direito Maílton é anunciado pelo Vila Nova'), 'vno'); assert.equal(destinoNoTitulo('Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio'), 'gre'); assert.equal(destinoNoTitulo('Grêmio anuncia contratação de Melk'), null); assert.equal(destinoNoTitulo('Ex-Grêmio, Pavón é anunciado em novo clube'), null); });
+
+ok('grafia: acento diferente do site é a mesma pessoa', () => { const { acertarGrafia } = motorTodo; assert.equal(acertarGrafia('Lateral-direito Maílton é anunciado pelo Vila Nova', ['Mailton']), 'Lateral-direito Mailton é anunciado pelo Vila Nova'); assert.equal(acertarGrafia('Juventude anuncia Edenílson', ['Edenilson']), 'Juventude anuncia Edenilson'); assert.equal(acertarGrafia('Vitória vence', ['Vitoria']), 'Vitória vence'); assert.equal(acertarGrafia('Grêmio anuncia Melk', ['Mailton']), 'Grêmio anuncia Melk'); });
+
 // --- troca de jogadores ---
 const EL = [['Pedro Gabriel', 'D'], ['Marlon', 'D'], ['Caio Paulista', 'D'], ['Amuzu', 'A']];
 const tr = f => acharTroca(f, { jogador: 'Luiz Araújo', elenco: EL });

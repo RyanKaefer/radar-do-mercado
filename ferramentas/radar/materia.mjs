@@ -22,6 +22,54 @@ export function lerMateria(html) {
 const temForma = (f, formas) => formas.some(x => new RegExp(`(^|[^a-z])${nrm(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![a-z])`).test(f));
 export const formasDoClube = (id, nome) => [...(APELIDOS[id] || []), nome, String(id).replace(/ \(.*\)$/, '')].filter(Boolean);
 
+const R_VINCULO = [
+  'que (?:estava|esta) (?:no |na )', 'que (?:atuava|jogava) (?:no |na |pelo |pela )', 'que defendia (?:o |a )', 'que pertenc\\w+ (?:ao |a )', 'pertencente (?:ao |a )',
+  '(?:rescis\\w+|rescind\\w+|vinculo)(?: \\w+){0,3} com (?:o |a )', '(?:deixou|deixa|deixar) (?:o |a )', 'se despediu d[oa] ',
+  '(?:chega|vem|vindo|contratado|comprado|emprestado) d[oa] ', '(?:contratado|comprado|adquirido|emprestado)? ?junto (?:ao |a )',
+  '(?:renov|encerr)\\w+(?: \\w+){0,3} com (?:o |a )', 'rebaixad\\w+ (?:com|pel[oa]) (?:o |a )?',
+  '(?:ultima temporada|temporada passada|temporada de 20\\d\\d|em 20\\d\\d) (?:no |na |pelo |pela |com o )',
+];
+const R_DESTAQUE = '(?:destaque|artilheiro|titular) d[oa] ';   // só com a temporada escrita na mesma frase
+
+/**
+ * Clube de onde o jogador vem, quando a manchete não diz ("Grêmio anuncia contratação de Melk").
+ * Só vale vínculo atual ou recém-encerrado, escrito perto do nome dele: "destaque do Ceará na temporada", "que estava no Ceará",
+ * "rescisão com o Ceará". Clube antigo do currículo não conta. clubes = [[id, formas], ...]. Dois clubes diferentes: null.
+ */
+export function origemNaMateria(m, { jogador, to, clubes }) {
+  if (!m?.completa) return null;
+  // frase com ano de temporada passada é currículo, não o clube de onde ele vem agora
+  const anoMin = new Date((m.data || Date.now()) - 180 * DIA).getUTCFullYear();
+  const F = m.frases.map(nrm), nomes = formasDoNome(jogador), votos = new Map(), vistas = new Set();
+  // entre o nome dele e o trecho não pode haver outro nome próprio: "...Peralta, ex-Danubio, e Ademir, que estava no Bahia" fala do Ademir
+  const doJogador = (orig, f, ini, fim) => {
+    if (orig.length !== f.length) return false;
+    let entre = null;
+    for (const n of nomes.map(nrm)) for (let p = f.indexOf(n); p >= 0; p = f.indexOf(n, p + 1)) {
+      const t = p < ini ? orig.slice(p + n.length, ini) : orig.slice(fim, p);
+      if (entre === null || t.length < entre.length) entre = t;
+    }
+    if (entre === null) entre = orig.slice(0, ini).replace(/^\S+/, '');
+    return !/[A-ZÀ-Ö][a-zà-ÿ]/.test(entre);
+  };
+  F.forEach((f, i) => {
+    // a frase cita o jogador, ou continua a que o citou ("O atleta, que estava no Ceará, assina...")
+    const cita = temForma(f, nomes), segue = i > 0 && temForma(F[i - 1], nomes) && /^(?:aos \d+ anos,? )?(?:o|ele|com|na|no) (?:\w+ ){0,3}(?:atleta|jogador|atacante|meia|zagueiro|volante|lateral|goleiro|ponta|centroavante|estava|defendia)/.test(f);
+    if (!cita && !segue || vistas.has(f)) return;
+    if ((f.match(/\b(?:19|20)\d\d\b/g) || []).some(a => +a < anoMin)) return;
+    vistas.add(f);
+    for (const [id, formas] of clubes) {
+      if (id === to) continue;
+      const c = '(?:' + formas.map(x => nrm(x).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![a-z-])';
+      const regras = [...R_VINCULO.map(r => r + c), 'defendeu (?:o |a )' + c + ' (?:em 20\\d\\d|na ultima|nesta temporada)'];
+      if (/\b(?:temporada|serie [ab]|em 20\d\d|deste ano|neste ano)\b/.test(f)) regras.push(R_DESTAQUE + c);
+      const forte = regras.some(r => { const k = new RegExp('\\b' + r).exec(f); return k && doJogador(m.frases[i], f, k.index, k.index + k[0].length); });
+      if (forte) votos.set(id, true);
+    }
+  });
+  return votos.size === 1 ? [...votos.keys()][0] : null;
+}
+
 const R_OFICIAL = /\b(anunci(?:ou|a|ado|ada)|oficializ\w+|assinou|assinado|assinada|assina contrato|apresentado|apresentou|confirmou (?:a|o)|comunicado|nota oficial|contrato (?:ate|valido|por))\b/;
 const R_FALTA = /\b(ainda nao (?:foi )?(?:anunci|assin|oficial)\w*|(?:ainda )?falta\w* (?:apenas |so |somente )?(?:o anuncio|a assinatura|assinar|exames|(?:os )?(?:ultimos )?detalhes)|aguarda\w* (?:o |pelo )?anuncio|deve ser anunciad\w|deve assinar|sera anunciad\w|anuncio (?:oficial )?(?:deve|sera|esta previsto))/;
 const R_SEM_ACERTO = /\b(ainda nao (?:ha|houve) (?:um )?acordo|nao ha acordo|longe de um acordo|sem acordo|ainda (?:avalia|pensa|nao decidiu|nao respondeu|nao aceitou)|pediu (?:um )?tempo|pede tempo)\b/;
