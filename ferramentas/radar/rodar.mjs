@@ -9,7 +9,7 @@ import { CONFIAVEIS, CONTAS_X, CORES, feeds } from './fontes.mjs';
 import { coletarX } from './x.mjs';
 import { buscarCotacoes, travas } from './cotacao.mjs';
 import { fotoEmCampo, fotoDoClube, fotoDaWikipedia } from './foto.mjs';
-import { estagio, clubesNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome, recorte, acertarGrafia, lerNegocio, semOrigemReal, clubeNoComeco, exNoTitulo, SEM_CLUBE, NAO_INFORMADO } from './motor.mjs';
+import { estagio, clubesNoTitulo, externoNoTitulo, negociacaoExistente, avaliar, trazNovidade, POS_LETRA, abrirEspaco, valor, redigir, chave, nrm, semAspas, foraDeCampo, formasDoNome, recorte, acertarGrafia, lerNegocio, semOrigemReal, clubeNoComeco, exNoTitulo, SEM_CLUBE, NAO_INFORMADO } from './motor.mjs';
 import { APELIDOS } from './fontes.mjs';
 import { lerMateria, conferirMateria, formasDoClube, origemNaMateria, ehJogador, estaSemClube, outroEsporte } from './materia.mjs';
 import { pareceTroca, acharTroca, redigirTroca } from './troca.mjs';
@@ -394,6 +394,8 @@ for (let iC = 0; iC < filaC.length; iC++) {   // a lista cresce: manchete que fa
   if (lido.novoClube && !(await materia(it.link))?.completa && !(await buscarMaterias(`"${nome}" ${to}`, i => nrm(i.titulo).includes(nrm(nome)))).some(x => x.m.frases.some(f => nrm(f).includes(nrm(to))))) { c.motivo = 'destino desconhecido e matéria fechada'; continue; }
   if (!fr) {
     fr = await acharOrigem(nome, to, it, fonte, c.leitura);
+    // o site já conhece esse jogador e a manchete cita o clube dele
+    if (fr && semOrigemReal(fr)) { const x = todas.find(x => nrm(x.p) === nrm(nome) && x.fr !== to && !semOrigemReal(x.fr) && (clubesNoTitulo(it.titulo).includes(x.fr) || externoNoTitulo(it.titulo, [x.fr]) === x.fr)); if (x) fr = x.fr; }
     if (!fr) { c.motivo = 'não confirmei na matéria que é jogador'; if (iC < candidatos.length) filaC.push(c); continue; }
     if (!site.CM[to] && !site.CM[fr]) { c.motivo = 'nenhum clube da Série A no negócio'; continue; }
   }
@@ -410,6 +412,9 @@ for (let iC = 0; iC < filaC.length; iC++) {   // a lista cresce: manchete que fa
   if (a.invertido) { [fr, to] = [to, fr]; a = avaliar(frase, papelDe({ p: nome, fr, to }), { estrito: true }); if (a.invertido) { c.motivo = a.ignorar; continue; } }
   if (mesmo.some(x => x.to === to)) { c.motivo = 'jogador já tem essa negociação no site (manchete não bateu com ela)'; continue; }
   if (a.ignorar || a.desmente) { c.motivo = a.ignorar || 'recuo de negociação que não está no site'; continue; }
+  // notícia mais velha que o acerto dele com outro clube: esse interesse já passou
+  const fechou = mesmo.find(x => x.to !== to && (x.fr === fr || semOrigemReal(fr)) && !auto.fora[x.id] && x.src.some(s => s.st >= 2 && s.d > it.data));
+  if (fechou && a.st < 3) { c.motivo = `notícia anterior ao acerto dele com o ${nomeClube(fechou.to)}`; continue; }
   c.e = a;
   const ch = nrm(nome) + '>' + to;
   if (!novas.has(ch)) novas.set(ch, { nome, fr, to, pos, itens: [], elenco: lido.elenco });
@@ -446,7 +451,6 @@ for (const { t, itens: L } of suspeitas.values()) {
   if (!provas.length) { diz(`· a manchete fala em troca por ${t.p}, mas não achei o outro jogador em fonte confiável${nomePista ? ` (pista: ${nomePista})` : ''}.`); continue; }
   const votos = {}; for (const p of provas) (votos[p.nome] ||= []).push(p);
   const [nome, P1] = Object.entries(votos).sort((a, b) => b[1].length - a[1].length)[0];
-  if (P1.length < 2 && !P1.some(p => p.fonte.w >= 36)) { diz(`… AGUARDA  troca de ${t.p} por ${nome}: só ${P1[0].fonte.n} noticiou; espero uma segunda fonte.`); for (const i of L) delete estado.vistos[i.it.link]; nEspera++; continue; }
   const aceita = P1.filter(p => p.aceita).length * 2 >= P1.length, falta = P1.some(p => p.falta);
   P1.sort((a, b) => (b.aceita === aceita) - (a.aceita === aceita) || b.fonte.w - a.fonte.w || b.it.data - a.it.data);
   const textos = redigirTroca({ jogador: t.p, outro: nome, de: nomeClube(t.fr), para: nomeClube(t.to), aceita, falta });
@@ -466,7 +470,34 @@ for (const { t, itens: L } of suspeitas.values()) {
   novas.set(ch, { nome, fr: t.to, to: t.fr, pos, elenco: t.to, troca: { id: t.id, por: t.p, texto: textos.outro }, itens: P1.map(p => ({ it: p.it, fonte: p.fonte, e: { st: 1 } })) });
 }
 
-// negociações novas: exigem fonte forte ou duas fontes diferentes, e foto
+/** Procura a foto do jogador e grava em fotos/k.jpg. Devolve o crédito, ou null se nenhuma fonte tem. g = {nome, fr, to, pos, itens, elenco, troca} */
+async function acharFoto(g, k) {
+  // Ordem:
+  //  1. foto dele em campo: imagem da própria notícia ou de matéria recente sobre ele, de fonte confiável,
+  //     com legenda que cita o jogador (a cena fica inteira; só é ajustada ao quadro vertical do site);
+  //  2. retrato dele no cadastro, quando o cadastro o coloca no clube da notícia;
+  //  3. retrato da Wikipédia;
+  //  4. retrato do cadastro mesmo com outro clube (último clube conhecido);
+  //  5. foto de matéria fechada só no rosto, quando não há nenhuma mais aberta;
+  //  6. só em último caso, a miniatura da tira do elenco: ela tem 96 px e ampliada fica borrada.
+  let credito = null;
+  const tentar = async o => { if (!o || !(o.img || o.pronto) || !k) return false; try { await salvarFoto(o.img, k, o); credito = o; return true; } catch { return false; } };
+  const clubesG = [g.fr, g.to].filter(x => !semOrigemReal(x)).map(nomeClube);
+  const proprias = g.troca ? [] : g.itens.filter(c => !/^https:\/\/(x\.com|news\.google\.com)\//.test(c.it.link)).map(c => ({ link: c.it.link, fonte: c.fonte.n, img: c.it.imagem }));
+  const campo = k ? await fotoEmCampo(g.nome, clubesG, fonteDe, hostDe, { baixar, lerFeed, UA }, proprias, g.troca?.por).catch(() => null) : null;
+  let ok = !!campo && !campo.fechada && await tentar(campo);
+  const cad = !ok && k ? await fotoDoClube(g.nome, clubesG, g.pos) : null;
+  if (!ok && cad && cad.clubeBate) ok = await tentar({ ...cad, como: `retrato do cadastro, clube atual (${cad.clube})` });
+  if (!ok && k) { const w = await fotoDaWikipedia(g.nome); ok = await tentar(w && { ...w, como: 'retrato da Wikipédia' }); }
+  if (!ok && cad) ok = await tentar({ ...cad, como: `retrato do cadastro, último clube conhecido (${cad.clube})` });
+  if (!ok && campo) ok = await tentar(campo);
+  // última busca: imagem de qualquer site, desde que a legenda traga o nome do jogador. Só a foto vem daí, a notícia não
+  if (!ok && k) { const q = await fotoEmCampo(g.nome, clubesG, h => fonteDe(h) || { n: h }, hostDe, { baixar, lerFeed, UA }, [], g.troca?.por, true).catch(() => null); ok = await tentar(q); }
+  if (!ok && g.elenco && await fotoDoElenco(g.elenco, g.nome, k)) { ok = true; credito = { rotulo: 'Foto oficial', fonte: nomeClube(g.elenco), link: site.EF[g.elenco].u, como: 'miniatura do elenco (baixa resolução, trocar)' }; }
+  return ok ? { como: 'foto', ...credito } : null;
+}
+
+// negociações novas: entram com qualquer fonte da lista de confiáveis. Sem foto também entram, e a foto continua sendo procurada nas próximas rodadas
 let nNova = 0;
 const aguardando = [], guardar = g => { for (const c of g.itens) if (c.it.tipo !== 'x') aguardando.push(c.it); };
 const chavesUsadas = new Set([...todas.map(t => t.k), ...fs.readdirSync(P.fotos).map(f => f.replace(/\..*$/, ''))]);
@@ -480,39 +511,19 @@ for (const [ch, g] of novas) {
   }
   if (!g.itens.length) continue;
   const hosts = new Set(g.itens.map(c => c.fonte.h));
-  const forte = g.itens.some(c => c.fonte.w >= 36);   // sozinho, só grande veículo; os demais precisam de segunda fonte
+  const forte = g.itens.some(c => c.fonte.w >= 36);   // veículo menor sozinho também entra, mas o site segura a nota em 45 até outra fonte confirmar
   const rot = `${g.nome}: ${nomeClube(g.fr)} → ${nomeClube(g.to)}`;
-  if (!forte && hosts.size < 2) { nEspera++; diz(`… AGUARDA  ${rot}: só ${[...hosts].join(', ')} noticiou; espero uma segunda fonte.`); guardar(g); continue; } // links NÃO viram "vistos": tento de novo
-  // jogador que já tem foto no site (outra negociação dele): reaproveito a mesma chave e a mesma foto
+  if (!forte && hosts.size < 2) diz(`  ${rot}: só ${[...hosts].join(', ')} noticiou; entra com nota baixa até outra fonte confirmar.`);
+  // jogador que já está no site (outra negociação dele): mesma chave, e a mesma foto se já houver
   // nome de uma palavra só (Vitinho) pode ser outra pessoa: aí o clube atual também tem de ser o mesmo
-  const jaTem = todas.find(x => (site.PH[x.k] || auto.fotos[x.k]) && (/ /.test(g.nome) && / /.test(x.p) || x.fr === g.fr) && (formasDoNome(x.p).some(f => nrm(f) === nrm(g.nome)) || formasDoNome(g.nome).some(f => nrm(f) === nrm(x.p))));
+  const jaTem = todas.find(x => (/ /.test(g.nome) && / /.test(x.p) || x.fr === g.fr) && (formasDoNome(x.p).some(f => nrm(f) === nrm(g.nome)) || formasDoNome(g.nome).some(f => nrm(f) === nrm(x.p))));
   let k = jaTem ? jaTem.k : null, credito = null;
   if (jaTem) g.nome = jaTem.p;
   else {
     k = chave(g.nome, chavesUsadas);
-    // Ordem:
-    //  1. foto dele em campo: imagem da própria notícia ou de matéria recente sobre ele, de fonte confiável,
-    //     com legenda que cita o jogador (a cena fica inteira; só é ajustada ao quadro vertical do site);
-    //  2. retrato dele no cadastro, quando o cadastro o coloca no clube da notícia;
-    //  3. retrato da Wikipédia;
-    //  4. retrato do cadastro mesmo com outro clube (último clube conhecido);
-    //  5. foto de matéria fechada só no rosto, quando não há nenhuma mais aberta;
-    //  6. só em último caso, a miniatura da tira do elenco: ela tem 96 px e ampliada fica borrada.
-    const tentar = async o => { if (!o || !(o.img || o.pronto) || !k) return false; try { await salvarFoto(o.img, k, o); credito = o; return true; } catch { return false; } };
-    const clubesG = [g.fr, g.to].filter(x => !semOrigemReal(x)).map(nomeClube);
-    const proprias = g.troca ? [] : g.itens.filter(c => !/^https:\/\/(x\.com|news\.google\.com)\//.test(c.it.link)).map(c => ({ link: c.it.link, fonte: c.fonte.n, img: c.it.imagem }));
-    const campo = k ? await fotoEmCampo(g.nome, clubesG, fonteDe, hostDe, { baixar, lerFeed, UA }, proprias, g.troca?.por).catch(() => null) : null;
-    let ok = !!campo && !campo.fechada && await tentar(campo);
-    const cad = !ok && k ? await fotoDoClube(g.nome, clubesG, g.pos) : null;
-    if (!ok && cad && cad.clubeBate) ok = await tentar({ ...cad, como: `retrato do cadastro, clube atual (${cad.clube})` });
-    if (!ok && k) { const w = await fotoDaWikipedia(g.nome); ok = await tentar(w && { ...w, como: 'retrato da Wikipédia' }); }
-    if (!ok && cad) ok = await tentar({ ...cad, como: `retrato do cadastro, último clube conhecido (${cad.clube})` });
-    if (!ok && campo) ok = await tentar(campo);
-    // última busca: imagem de qualquer site, desde que a legenda traga o nome do jogador. Só a foto vem daí, a notícia não
-    if (!ok && k) { const q = await fotoEmCampo(g.nome, clubesG, h => fonteDe(h) || { n: h }, hostDe, { baixar, lerFeed, UA }, [], g.troca?.por, true).catch(() => null); ok = await tentar(q); }
-    if (!ok && g.elenco && await fotoDoElenco(g.elenco, g.nome, k)) { ok = true; credito = { rotulo: 'Foto oficial', fonte: nomeClube(g.elenco), link: site.EF[g.elenco].u, como: 'miniatura do elenco (baixa resolução, trocar)' }; }
-    if (!ok) { nEspera++; diz(`… AGUARDA  ${rot}: não achei foto do jogador em nenhuma fonte.`); guardar(g); continue; }
-    if (credito.como) diz(`  foto de ${g.nome}: ${credito.como}, ${credito.link}`);
+    if (!k) { nEspera++; diz(`… AGUARDA  ${rot}: sem chave livre para a foto.`); guardar(g); continue; }
+    credito = await acharFoto(g, k);
+    if (credito) diz(`  foto de ${g.nome}: ${credito.como}, ${credito.link}`); else { diz(`  ${rot}: entra sem foto; sigo procurando nas próximas rodadas.`); (estado.semFoto ||= {})[k] = agora; }
     chavesUsadas.add(k);
   }
   const t = { id: `${k}>${g.to}`, k, p: g.nome, fr: g.fr, to: g.to, base: false, src: [] };
@@ -534,6 +545,23 @@ for (const [ch, g] of novas) {
   nNova++; diz(`★ NOVA      ${rot} [${['sondagem', 'negociação', 'acerto', 'assinado'][Math.max(...n.src.map(s => s.st))]}] ${plural(n.src.length)}: "${g.itens[0].it.titulo}"`);
 }
 function plural(n) { return n === 1 ? '1 fonte' : n + ' fontes'; }
+
+
+// ---------- negociação que entrou sem foto: continuo procurando, as que esperam há mais tempo primeiro ----------
+{
+  const doSite = lerSite(auto).R, semFoto = estado.semFoto ||= {}, falta = [];
+  for (const n of auto.neg) if (n.novo && !site.PH[n.k] && !auto.fotos[n.k] && !auto.fora[n.id] && semFoto[n.k] !== agora && doSite.some(r => r.k === n.k) && !falta.some(x => x.k === n.k)) falta.push(n);
+  falta.sort((a, b) => (semFoto[a.k] || 0) - (semFoto[b.k] || 0));
+  for (const n of falta.slice(0, 4)) {
+    semFoto[n.k] = agora;
+    const { p, fr, to, pos } = n.novo, dono = [fr, to].find(c => elencos[c]?.some(([x]) => nrm(x) === nrm(p)));
+    const c = await acharFoto({ nome: p, fr, to, pos, elenco: dono, itens: n.src.map(s => ({ it: { link: s.u }, fonte: auto.fontes[s.h] || { n: s.h } })) }, n.k);
+    if (!c) { diz(`· ${p} segue sem foto; procuro de novo na próxima rodada.`); continue; }
+    auto.fotos[n.k] = [c.rotulo || 'Reprodução', c.fonte, c.link]; delete semFoto[n.k];
+    diz(`+ FOTO      ${p}: ${c.como}, ${c.link}`);
+  }
+  for (const k of Object.keys(semFoto)) if (!auto.neg.some(n => n.k === k) || site.PH[k] || auto.fotos[k]) delete semFoto[k];
+}
 
 const semEncaixe = candidatos.filter(c => c.motivo);
 if (semEncaixe.length) {

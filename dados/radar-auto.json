@@ -1,5 +1,5 @@
 {
- "now": 1798734771489,
+ "now": 1798736068864,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -6515,6 +6515,148 @@
      "u": "https://www.radiocaxias.com.br/juventude-confirma-permanencia-do-zagueiro-gabriel-pinheiro"
     }
    ]
+  },
+  {
+   "id": "cac>Krasnodar (RUS)",
+   "k": "cac",
+   "to": "Krasnodar (RUS)",
+   "novo": {
+    "p": "Carrascal",
+    "pos": "Meia",
+    "fr": "fla",
+    "to": "Krasnodar (RUS)"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798599955000,
+     "st": 0,
+     "t": "Krasnodar tem interesse em Carrascal, do Flamengo.",
+     "u": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/12/30/na-mira-do-krasnodar-carrascal-diz-que-continua-no-flamengo-ate-agora-sim.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "vti>Internacional (Série B)",
+   "k": "vti",
+   "to": "Internacional (Série B)",
+   "novo": {
+    "p": "Vitinho",
+    "pos": "Atacante",
+    "fr": "for",
+    "to": "Internacional (Série B)"
+   },
+   "src": [
+    {
+     "h": "correiodopovo.com.br",
+     "d": 1798616100000,
+     "st": 2,
+     "t": "Internacional encaminha o acerto com Vitinho, do Fortaleza.",
+     "u": "https://www.correiodopovo.com.br/esportes/inter/inter-encaminha-contratacao-de-vitinho-destaque-do-fortaleza-1.1776901"
+    }
+   ]
+  },
+  {
+   "id": "cor>cru",
+   "k": "cor",
+   "to": "cru",
+   "novo": {
+    "p": "Óscar Cortés",
+    "pos": "Atacante",
+    "fr": "Rangers (ESC)",
+    "to": "cru"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1798698060000,
+     "st": 0,
+     "t": "Cruzeiro tem interesse em Óscar Cortés, do Rangers.",
+     "u": "https://br.bolavip.com/cruzeiro/cruzeiro-monitora-atacante-colombiano-oscar-cortes-rangers"
+    }
+   ]
+  },
+  {
+   "id": "jul>cru",
+   "k": "jul",
+   "to": "cru",
+   "novo": {
+    "p": "Igor Julio",
+    "pos": "Zagueiro",
+    "fr": "Burnley (ING)",
+    "to": "cru"
+   },
+   "src": [
+    {
+     "h": "otempo.com.br",
+     "d": 1798576757000,
+     "st": 0,
+     "t": "Cruzeiro tem interesse em Igor Julio, do Burnley.",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdlc5SFhWelRKLWMxVWlKNERha1lrNHBzbk1WZ0lySHFkemc0OFpFNmQyMDVOQm9ndUVzb3lVUWUzYlJjYUs2ZUJLdXRENkdybTBHcDMwLXI1SVdlM08teWg2aVoyRjZYN3hQd3p4aWFvRzV1ZDdrOGpsS3dWSVg3dm1fTUdWZGxkZzNpWmNBSUlUbzRidVpENjFrTXhsOTdJTHJ2SzNYMmNvV2w1VFZjMk42RVJoRDdyaWVVYkJTa2xvUWxjTTdFMw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "viv>cam",
+   "k": "viv",
+   "to": "cam",
+   "novo": {
+    "p": "Vitinho",
+    "pos": "Atacante",
+    "fr": "Internacional (Série B)",
+    "to": "cam"
+   },
+   "src": [
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1798630612000,
+     "st": 0,
+     "t": "Atlético-MG tem interesse em Vitinho, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU1Uzb0QzSlVoeDA5UDVTOURObEpZaTJsV3FaREZkaDlJaU5INERycU85Smh5T1ZUSHlXQlJsMGpUcHNnT2s0S3kyRDM4VFpFUlo4ZU13SzlLTE1jM2pqZlU3UV80b0hzY0dDWUpYWTJ0UnRaRWxLV2ZLUDhaSUJ0dmgxQWRsemZ6eFloT0ZuQkdFRjFCV3p5Ym51cGRDbVZNblZ3Z0FWajViUFQycGhEQnh2aVRNNS0tZnNTUk5XQlY1aVRfUjZsTm9DbmpzQkt1N0kwV0lMRElFTk1V?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "nin>vas",
+   "k": "nin",
+   "to": "vas",
+   "novo": {
+    "p": "Nino",
+    "pos": "Zagueiro",
+    "fr": "Zenit (RUS)",
+    "to": "vas",
+    "v": "R$ 72 mi",
+    "vs": 0
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1798640770000,
+     "st": 0,
+     "t": "Vasco tem interesse em Nino, do Zenit. Valor citado: R$ 72 mi.",
+     "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWRJRmZmX2dKVWFHcklFOG83b2V4WVB6ejJyZmdBcll5dUl0akg3cnBjaWZqZFB1MXQtU3pmRVlpVTk5RkhPMkFHMUU5TjlDXzl3bTY5eFg3SFFDdVEycVgzdEZzbXpLci0wS1R2dld3dzhBbTZ2d0p4ZVdVV2dkNGhMbGhaMnFjd01pVg?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "ign>for",
+   "k": "ign",
+   "to": "for",
+   "novo": {
+    "p": "Ignacio Rodríguez",
+    "pos": "Lateral-esquerdo",
+    "fr": "Racing (ARG)",
+    "to": "for"
+   },
+   "src": [
+    {
+     "h": "opovo.com.br",
+     "d": 1798722350000,
+     "st": 1,
+     "t": "Fortaleza fez proposta por Ignacio Rodríguez, do Racing.",
+     "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV3ZLWHRfNldmc28ydkptWjk5X2tOcC1BWVprYzdtRzMwVWpzY0RGOVRPNlRKTFdOd25oMzUyRE5wZFR1RDB4ZGI3d2pvdjJscHVoN01KYmVYNmxqREd5SjBXTTN5dlNEZkdsUXV3eHM0ZmF0QU1tZHZyWjdoZDBvUGtYM3VFcS1rajA5dVZaelA3SWZNb3ZVRG5GeUJ1dDV1LVlDNmtEQjNKdlcwdnh1YlhfMzNNa2Y2T2xBaEhSMHpUMV9UZnpnbHRsRWxjVjBmR2Iw?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7179,6 +7321,36 @@
    "Reprodução",
    "GZH",
    "https://gauchazh.clicrbs.com.br/pioneiro/esportes/noticia/2026/11/gabriel-pinheiro-ou-titi-o-que-dizem-os-numeros-sobre-a-duvida-na-defesa-do-juventude-para-penultima-rodada-da-serie-b-cmw2e0mkt010u016065rmjlkx.html"
+  ],
+  "cac": [
+   "Reprodução",
+   "Metrópoles",
+   "https://www.metropoles.com/esportes/alvo-do-krasnodar-carrascal-afirma-que-segue-no-flamengo-ate-agora-sim"
+  ],
+  "vti": [
+   "Reprodução",
+   "O Povo",
+   "https://www.opovo.com.br/esportes/futebol/times/fortaleza/2026/07/18/apos-gol-vitinho-celebra-boa-fase-pelo-fortaleza-e-reforca-objetivo-subir-para-a-serie-a.html"
+  ],
+  "cor": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/cruzeiro/cruzeiro-monitora-atacante-colombiano-oscar-cortes-rangers"
+  ],
+  "jul": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/cruzeiro/burnley-pede-r-27-milhoes-por-igor-julio-alvo-do-cruzeiro"
+  ],
+  "nin": [
+   "Reprodução",
+   "O Dia",
+   "https://odia.ig.com.br/esporte/2026/12/7330884-sonho-de-vasco-e-fluminense-nino-so-sai-do-zenit-por-rs-927-milhoes.html"
+  ],
+  "ign": [
+   "Reprodução",
+   "ole.com.ar",
+   "https://www.ole.com.ar/racing/racing-ignacio-rodriguez-banfield_0_c2cYhGgAV9.html"
   ]
  },
  "cots": {
@@ -7479,6 +7651,9 @@
   "vvi>nov": "2026-12-29",
   "jir>Botafogo (Série B)": "2026-12-30",
   "ewe>vno": "2026-12-29",
-  "lan>Sport": "2026-12-29"
+  "lan>Sport": "2026-12-29",
+  "ron>FCSB (ROM)": "2026-12-30",
+  "pin>juv": "2026-12-28",
+  "vti>Internacional (Série B)": "2026-12-30"
  }
 }

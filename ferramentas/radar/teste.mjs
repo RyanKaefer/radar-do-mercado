@@ -256,6 +256,16 @@ ok('grafia: acento diferente do site é a mesma pessoa', () => { const { acertar
   ok('foto: homônimo de outro clube não serve', () => { assert.ok(homonimo('Inter encaminha contratação de Vitinho, destaque do Fortaleza', 'Vitinho', 'Internacional')); assert.ok(!homonimo('Vitinho marca e Inter vence', 'Vitinho', 'Internacional')); assert.ok(homonimo('Vitinho marca no Botafogo', 'Vitinho', 'Internacional')); assert.ok(!homonimo('Jair treina no Atlético-MG', 'Jair', 'Atlético-MG')); assert.ok(!homonimo('Bruno Rodrigues treina', 'Bruno Rodrigues', 'Cruzeiro')); });
 }
 
+// --- nota de negociação com uma fonte só, e negociação sem foto ---
+{
+  const DIA = 86400000, now = Date.UTC(2026, 11, 31, 15), F = (h, w) => ({ h, n: h, w, role: 'Portal', net: 'Portal', c: '#475569', url: 'https://' + h });
+  const ler = src => lerSite({ now, fontes: { 'menor.x': F('menor.x', 26), 'menor2.x': F('menor2.x', 26), 'grande.x': F('grande.x', 40) }, fora: {}, fotos: {}, trava: {}, neg: [{ id: 'zzz>vas', k: 'zzz', to: 'vas', novo: { p: 'Fulano Teste', pos: 'Meia', fr: 'Clube não informado', to: 'vas' }, src: src.map(([h, st]) => ({ h, st, d: now - DIA / 2, t: 'x', u: 'https://' + h })) }] });
+  const r = src => ler(src).R.find(x => x.k === 'zzz');
+  ok('nota: um só veículo menor fica em 45, mesmo no acerto', () => { const x = r([['menor.x', 2]]); assert.equal(x.cf, 45); assert.equal(x.tp, 2); assert.ok(r([['menor.x', 0]]).cf < 45); });
+  ok('nota: a segunda fonte ou um grande veículo tira o limite', () => { assert.ok(r([['menor.x', 2], ['menor2.x', 2]]).cf > 45); assert.ok(r([['grande.x', 2]]).cf > 45); });
+  ok('sem foto e sem origem conhecida: a negociação aparece no site', () => { const d = ler([['menor.x', 1]]); assert.ok(!d.PH.zzz); assert.equal(d.cl(d.R.find(x => x.k === 'zzz').fr).n, 'Clube não informado'); });
+}
+
 // --- troca de jogadores ---
 const EL = [['Pedro Gabriel', 'D'], ['Marlon', 'D'], ['Caio Paulista', 'D'], ['Amuzu', 'A']];
 const tr = f => acharTroca(f, { jogador: 'Luiz Araújo', elenco: EL });

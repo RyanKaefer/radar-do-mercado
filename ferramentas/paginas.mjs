@@ -70,7 +70,7 @@ ${corpo}
   for (const r of R) {
     const fr = cl(r.fr), to = cl(r.to), dest = CM[r.to] || CM[r.fr], url = SITE + uN(r).slice(1), t = hl(r);
     const outras = R.filter(x => x !== r && dest && (x.to === dest.id || x.fr === dest.id)).sort(ordem).slice(0, 6), foto = PH[r.k];
-    const teto = r.st < 2 && r.tt ? ` Sem acerto, a nota para em ${TETO[r.st]}.` : '';
+    const teto = r.tu && r.tt ? ` Só um veículo noticiou: até outro confirmar, a nota para em ${r.tm}.` : r.st < 2 && r.tt ? ` Sem acerto, a nota para em ${TETO[r.st]}.` : '';
     pagina(uN(r), {titulo: t, imagem: foto && r.k, data: iso(quando(r)),
       desc: `${fr.n} → ${to.n}. Confiança: ${r.cf}% (${TN[r.tp].toLowerCase()}). Estágio: ${ST[r.st].toLowerCase()}. ${plural(r.fn, 'fonte noticiou', 'fontes noticiaram')}; a mais recente em ${dia(quando(r))}, ${J[r.src[0].j].n}.`,
       corpo: `<p class="onde"><a href="/negociacao/">Negociações</a>${dest ? ` / <a href="${uC(dest)}">${e(dest.n)}</a>` : ''}</p>
