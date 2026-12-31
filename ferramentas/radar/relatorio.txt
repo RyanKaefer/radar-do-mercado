@@ -1,20 +1,17 @@
-Rodada de 30/12/2026, 22:05:18
+Rodada de 30/12/2026, 23:05:22
 
-Coleta: 61 de 61 feeds responderam, 2217 itens.
+Coleta: 61 de 61 feeds responderam, 2198 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 9 manchetes de mercado em fonte confiável. Fora: 748 antigas, 1423 já vistas, 29 de fonte não confiável, 7 sem relação com negociação.
-· a manchete fala em troca por Júnior Santos, mas não achei o outro jogador em fonte confiável.
-… AGUARDA  Wesley: Cruzeiro → Corinthians: só eotimedopovo.com.br noticiou; espero uma segunda fonte.
+Filtro: 6 manchetes de mercado em fonte confiável. Fora: 744 antigas, 1426 já vistas, 15 de fonte não confiável, 6 sem relação com negociação.
 … AGUARDA  Lucas Rodrigues: Vitória → Bragantino: só netvasco.com.br noticiou; espero uma segunda fonte.
 … AGUARDA  Ewerthon: Atlético-GO → Vila Nova: não achei foto do jogador em nenhuma fonte.
 … AGUARDA  Vitinho: Internacional → Vasco: só vasconoticias.com.br noticiou; espero uma segunda fonte.
 
-4 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de origem) Jogada10: "Grêmio oficializa contratação do meia-atacante Melk"
-   (sem clube de destino) ge: "Náutico confirma contratação do atacante Kleiton Pego, ex-Paysandu, para 2027"
-   (sem clube de origem) NetVasco: "Vasco vai apresentar ao Inter Miami proposta de compra de Telasco Segovia"
-   (sem clube de origem) NetVasco: "Vasco tem reunião marcada com o Al Ahli para fazer proposta por Matheus Gonçalves"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Metrópoles: "Destaque na Série B pelo Ceará, Melk é anunciado como novo atleta do Grêmio"
+   (não identifiquei o jogador) GZH: "Com futuro indefinido no Inter, Mercado se manifesta sobre possível acerto com clube argentino"
+   (não identifiquei o jogador) Bem Paraná: "Ex-Coritiba, Slimani negocia com clube do Líbano, mas procura desafio final"
 
-Fontes fora da lista de confiáveis (ignoradas): antenadosnofutebol.com.br (3), ogol.com.br (2), ofluminense.com.br (1), spacemoney.com.br (1), portaldogremista.com.br (1), esporte.ig.com.br (1), tmc.com.br (1), msn.com (1), seligaalagoinhas.com.br (1), bahianoticias.com.br (1), igamingbrazil.com (1), opopular.com.br (1), soumaispop.com.br (1), folhape.com.br (1), galaticosonline.com (1), portalmarcossantos.com.br (1), saopaulo.blog (1), jornaldotocantins.com.br (1), instagram.com (1), agazetadoacre.com (1), onefootball.com (1), netflu.com.br (1), mznoticia.com.br (1), supervasco.com (1), portalgurupi.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): rtiesporte.com.br (2), antenadosnofutebol.com.br (1), brasileirao.com.br (1), spacemoney.com.br (1), folhavitoria.com.br (1), boca.com.br (1), esporte.ig.com.br (1), saopaulo.blog (1), paranahoje.com.br (1), rcwtv.com.br (1), timesbrasil.com.br (1), ogol.com.br (1), netflu.com.br (1), jornalopiniao.net (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 4 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 3 aguardando.
