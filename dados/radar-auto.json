@@ -1,5 +1,5 @@
 {
- "now": 1798815909074,
+ "now": 1798819510546,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1531,6 +1531,13 @@
      "st": 1,
      "t": "Palmeiras negocia a contratação de Raphael Veiga, do América.",
      "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/11/abel-diz-que-veiga-voltara-pede-atencao-com-mamelodi-e-elogia-palmeiras-foi-ao-limite.ghtml"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798817155000,
+     "st": 3,
+     "t": "Raphael Veiga é confirmado como reforço do Palmeiras.",
+     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-anuncia-retorno-de-raphael-veiga-o-mesmo-mas-melhor.ghtml"
     }
    ]
   },
@@ -2137,13 +2144,6 @@
    },
    "src": [
     {
-     "h": "itatiaia.com.br",
-     "d": 1797968998000,
-     "st": 2,
-     "t": "Mirassol encaminha o acerto com Spinelli, do Vasco. O negócio é por empréstimo.",
-     "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZmlRWlpFQ1o5U1I0V2syQnNIaXhvSWt3QUFqTkJkQkRJVl9ENkI1UjZEX19nbGFBYXNzQV9jSHVLV3AwbW5PYldUcjNJQmgxM0FfQ1BqNVZSY0oyc3lQQ2pCTnJ4WFlQaXN0QmhmSWV1NmV3cEFoNnJaMlQ0T0FTYTJMeG1OZllkLTlZVkRIYS1TcE9lbTB5WTExWWZfenJ6M2k4VTZKMG1LTVAwR18zTEVWMGJNb3AyVUJYbXpjN1R5ZmRRaVBjeEdFR0FVU1VnQTR5b2JBUF92ZnFxaEljVnlWOTJXaENBLXBkSjAzTDg?oc=5"
-    },
-    {
      "h": "terra.com.br",
      "d": 1797969600000,
      "st": 2,
@@ -2205,6 +2205,13 @@
      "st": 3,
      "t": "Spinelli é confirmado como reforço do Mirassol.",
      "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWx5VER5WFNEODVmUW1JTmpVRmJvUnUwalBsSGRzaXF2alJKZUJsZTJZRVhwMnczVkJfTzZQQVQ0S0k1Tk4tOU9WMnBMdTYzZUFEcmxLM3B6aWpSakhYeTd6aDhwVF9qT3JEWmNqR3hvMUpjTGFUOTdYdzUzMmdFUHZ5bEtlWGM?oc=5"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1798789800000,
+     "st": 3,
+     "t": "Spinelli é confirmado como reforço do Mirassol.",
+     "u": "https://www.uol.com.br/esporte/ultimas-noticias/agencia/2027/01/01/mirassol-oficializa-a-contratacao-do-atacante-claudio-spinelli-do-vasco.htm"
     }
    ]
   },
@@ -4658,13 +4665,6 @@
      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZm9HMUthTVNCMkpLVGxreWlHbFg4TVc2YzRaNi03UzdtTVJ4eEdoSm1Nb3Q2aS1YMFZpY0dPcVJvWjBQeE9maGtUa2xLb0c5bnZtcjZuUXJUU1BQMW9SUzczdkdudExKdEpIX0NkWlVSeWk2MEZiSGJlXzlOQ0xYUEhmX29zcGItNF9DXzhsMHRKZ292NzVlZk12Z0U4czFlUl9Qeg?oc=5"
     },
     {
-     "h": "placar.com.br",
-     "d": 1797961417000,
-     "st": 1,
-     "t": "Juventude negocia a contratação de Júnior Santos, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdktoNk9JeFJWVjBUeGNuNWFTN01tX2pQSWFDdFpQbGl5ZVFQcEstNnhUUFhSaDJNd3NCOGg2Vkl3blBWX2Jxc29mYWthdGxuTVlyd3VZLWZ4YzBsaVI0S0pjRnM2RFlURFdXSnlrRFp5aFBWRWJicDlFVWllQUhwNjJlazNjVVVkOUxZTjl3Yzh0NlRiOWExVkhNRHdSUQ?oc=5"
-    },
-    {
      "h": "itatiaia.com.br",
      "d": 1798542540000,
      "st": 1,
@@ -4698,6 +4698,13 @@
      "st": 3,
      "t": "Júnior Santos é confirmado como reforço do Juventude. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU08waWMwUkhpVjBiVHEzeEgzbWlGejB4dHdhOGFQclpoZ0FBdm43a0dJa0tPZkVwWGFTLWhZckotNng2UG1JMEQwUzFmblhZMFRWTEJZZlEyYk84UXczVV9MbXB6aVZSMEdGZWNhb1kzTS02bzYxbTNJdGZiZWpURjUweFJtbGt3?oc=5"
+    },
+    {
+     "h": "gauchazh.clicrbs.com.br",
+     "d": 1798813625000,
+     "st": 3,
+     "t": "Júnior Santos é confirmado como reforço do Juventude.",
+     "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxQNl95T3dtN3AxaEJ1SUZhaGItYUhySjQ3Q3puQU9RN1lJRG0xSVUzZkJMTnhJdV9KSHVtdUxVcjd2dnpaU2Yyb3hqWTM5NjJpRTdIMm5MRGpDVjZzcjZ3OEQ4UE44aGM2VklabU5pN1R1SWFUejFHU2tic2NKdTVCLXBJdXcwTDRaMk5MS3Q1SkVWZmtYQVpfYk9QaUVnNmRMdkUzNFVlZlFGZ1V5TnFmNjRiS3RFNV81QmJQbVJzazQzdmZaRXJxTzhvd2xtMjNnNElGNkl0dE50SXJRWWRsWEtjYTRhRU5JMmFSSWtHcE9WM3ZkSDc5TndvVnhTb3FkS2tXN2FoSFptbm9Cbm5oejZnS1hfRVFublhGLVln?oc=5"
     }
    ]
   },
@@ -5611,13 +5618,6 @@
      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmYwU0lqLUFFM1BRM0YzTUJtdU5LQnU5SGhSWGVoeE8zbllheG9odXQtQVRqX2t0Nl9qZXZNTjNJd3Y0U0JTZng5QjdmR2RkMkJUMzQtV3ljY3BvYjg5b19neWZwU3BPeGlMQ25senZIZUNqVnQ2VWdZNEo0ZnZINGZ1X1hFZ3d5OUtZdUJ2S2pUNWNERzBYMkpTdWMydFNxVHpfVE9HbTg3aXlWQTEyT0RPUlJnRTFCM283QWhR?oc=5"
     },
     {
-     "h": "tupi.fm",
-     "d": 1798270440000,
-     "st": 2,
-     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
-     "u": "https://www.tupi.fm/sentinelas/botafogo-acerta-contratacao-ademir-bahia/"
-    },
-    {
      "h": "mixvale.com.br",
      "d": 1798463726000,
      "st": 2,
@@ -5665,6 +5665,13 @@
      "st": 3,
      "t": "Ademir é confirmado como reforço do Botafogo.",
      "u": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-ademir-ex-bahia-como-quarto-reforco-para-a-temporada-2027/"
+    },
+    {
+     "h": "futebolbaiano.com.br",
+     "d": 1798818720000,
+     "st": 3,
+     "t": "Ademir é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWg5V0c3NXhjV2RIMEg3aVlHOTRwcmNGNmxXTWlYTFlCNUdrSUhsSk52aDlucXhTME13cDdtaGZuZ3czaHg4bk15UXd3NUNHbzZGczVsOWxBMzl5amlWMVBtc2dkMEtpT0h4WnVrTTI5MDhELWJnM2NUaUszSGNMRnRuQ1AtZExUcG5STDVweFZGdTZOa0lRaDZXNW13RnF2MWtxdmxYQ28?oc=5"
     }
    ]
   },
@@ -6925,6 +6932,12 @@
    "h": "lance.com.br",
    "u": "https://www.lance.com.br/futebol-nacional/juventude-anuncia-a-contratacao-de-junior-santos-por-emprestimo.html",
    "p": "Júnior Santos"
+  },
+  "ads>sao": {
+   "d": 1798817643000,
+   "h": "ge.globo.com",
+   "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-nao-chega-a-acordo-com-o-vasco-e-recua-em-negocio-por-adson.ghtml",
+   "p": "Adson"
   }
  },
  "fotos": {
@@ -7867,7 +7880,6 @@
   "ccz>vit": "2026-12-09",
   "fbn>pal": "2026-12-16",
   "ade>Botafogo (Série B)": "2026-12-26",
-  "ads>sao": "2026-12-27",
   "fel>rbb": "2026-12-30",
   "sil>cap": "2026-12-27",
   "lep>juv": "2026-12-28",

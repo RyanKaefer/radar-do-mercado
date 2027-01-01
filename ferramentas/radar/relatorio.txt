@@ -1,26 +1,25 @@
-Rodada de 01/01/2027, 12:05:09
+Rodada de 01/01/2027, 13:05:10
 
-Coleta: 61 de 61 feeds responderam, 2144 itens.
+Coleta: 61 de 61 feeds responderam, 2141 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 10 manchetes de mercado em fonte confiável. Fora: 772 antigas, 1321 já vistas, 20 de fonte não confiável, 11 sem relação com negociação.
-+ ATUALIZA  Júnior Santos → Juventude [assinado] Placar: "Juventude anuncia Júnior Santos por empréstimo"
-  origem de Nahuel Losada: Clube não informado (nenhuma matéria diz)
-  origem de Gastón Ávila: Ajax (UOL)
-  Nahuel Losada: Clube não informado → Athletico-PR: só umdoisesportes.com.br noticiou; entra com nota baixa até outra fonte confirmar.
-  foto de Nahuel Losada: retrato do cadastro, último clube conhecido (Lanús), https://www.thesportsdb.com/player/34218653
-★ NOVA      Nahuel Losada: Clube não informado → Athletico-PR [negociação] 1 fonte: "Athletico negocia com goleiro argentino que foi herói em título da Sul-Americana"
-  Gastón Ávila: Ajax → Atlético-MG: só br.bolavip.com noticiou; entra com nota baixa até outra fonte confirmar.
-  foto de Gastón Ávila: foto em campo, legenda cita o jogador, https://jogada10.com.br/atletico-sonda-gaston-avila-mas-pedida-de-r-42-milhoes-trava-avanco/
-★ NOVA      Gastón Ávila: Ajax → Atlético-MG [negociação] 1 fonte: "Atlético-MG abre conversas por Gastón Ávila, zagueiro argentino do Ajax"
+Filtro: 13 manchetes de mercado em fonte confiável. Fora: 756 antigas, 1336 já vistas, 22 de fonte não confiável, 9 sem relação com negociação.
++ ATUALIZA  Raphael Veiga → Palmeiras [assinado] ge: "Palmeiras anuncia retorno de Raphael Veiga: "O mesmo, mas melhor""
+✗ SAI DO SITE  Adson → São Paulo: desmentido/recuo em ge. "São Paulo não chega a acordo com o Vasco e recua em negócio por Adson"
++ ATUALIZA  Spinelli → Mirassol [assinado] UOL: "Mirassol oficializa a contratação do atacante Claudio Spinelli, do Vasco"
++ ATUALIZA  Júnior Santos → Juventude [assinado] GZH: "Juventude anuncia artilheiro da libertadores de 2024 e fica perto de outro reforço para o ataque"
++ ATUALIZA  Ademir → Botafogo [assinado] Futebol Baiano: "Após deixar o Bahia, Ademir é anunciado como reforço do Botafogo"
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
+8 manchetes de mercado ficaram de fora por falta de dado:
+   (assunto de técnico, dirigente ou fora de campo) ge: "São Paulo anuncia Cícero Souza como executivo de futebol"
+   (não confirmei na matéria que é jogador) ge: "São Paulo anuncia a contratação de Rafael Guanaes"
    (sem clube de destino) Gazeta Esportiva: "Endrick sofre fratura no pé e vai passar por cirurgia, anuncia Real Madrid"
+   (não identifiquei o jogador) Furacao.com: "Athletico-PR vê Santos negociar com Goiás após saída do Furacão"
    (sem clube de destino) O Dia: "Botafogo anuncia lateral Benedetti, ex-Estudiantes, como reforço"
    (não identifiquei o jogador) Lance!: "Artilheiro da Libertadores pelo Botafogo acerta com o Juventude"
-   (não identifiquei o jogador) Bolavip: "Yuri Alberto se decide sobre negócio após receber proposta do Sevilla"
    (sem clube de destino) Bolavip: "Rollheiser revela convite de Neymar antes de acerto com o Santos"
+   (não identifiquei o jogador) Bem Paraná: "Zagueiro que disputou Copa do Mundo e esteve na mira do Athletico deve ficar livre no mercado"
 
-Fontes fora da lista de confiáveis (ignoradas): torcidaflamengo.com.br (3), n1n.com.br (2), agoralitoral.com.br (2), rbtv.com.br (1), bnews.com.br (1), boca.com.br (1), futebolinterior.com.br (1), cartacapital.com.br (1), tribunadosertao.com.br (1), t.co (1), esportenewsmundo.com.br (1), paranahoje.com.br (1), noataque.com.br (1), galaticosonline.com (1), m.dongqiudi.com (1), rfi.fr (1)
+Fontes fora da lista de confiáveis (ignoradas): msn.com (2), esportenewsmundo.com.br (2), tribunadonorte.com (1), bs9.com.br (1), brasileirao.com.br (1), fatopaulista.com.br (1), tufutbolero.com (1), jornalopiniao.net (1), explosaotricolor.com.br (1), 365scores.com (1), rtiesporte.com.br (1), bnews.com.br (1), portalmaratimba.com.br (1), 180graus.com (1), supervasco.com (1), saopaulofc.net (1), netflu.com.br (1), vascaino.net (1), vitorianews.com.br (1), somoscolorados.com (1)
 
-Resultado: 2 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 4 atualizações, 1 retiradas, 0 aguardando.
