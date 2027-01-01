@@ -1,21 +1,18 @@
-Rodada de 01/01/2027, 19:57:59
+Rodada de 01/01/2027, 20:05:13
 
-Coleta: 61 de 61 feeds responderam, 2153 itens.
+Coleta: 61 de 61 feeds responderam, 2158 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 7 manchetes de mercado em fonte confiável. Fora: 766 antigas, 1348 já vistas, 18 de fonte não confiável, 7 sem relação com negociação.
-· a manchete fala em troca por Claudinho, mas não achei o outro jogador em fonte confiável.
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 774 antigas, 1365 já vistas, 2 de fonte não confiável, 10 sem relação com negociação.
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
-· Artur segue sem foto; procuro de novo na próxima rodada.
++ FOTO      Artur: foto em campo, legenda cita o jogador, https://spfc.net/news/287972/artur-mal-deixou-o-sao-paulo-e-dois-clubes-ja-entraram-na-disputa-pelo-atacante
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Rádio Itatiaia: "TNT age no mercado e contrata repórteres de Cazé TV e Band, diz colunista"
+4 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Lance!: "Real Madrid anuncia contratação de promessa de 16 anos do Manchester United"
-   (não identifiquei o jogador) GZH: "Grêmio encaminha venda de atacante a gigante uruguaio"
-   (não confirmei na matéria que é jogador) ge: "São Paulo anuncia a contratação de Rafael Guanaes"
    (não identifiquei o jogador) Bem Paraná: "Paraná contrata um time inteiro, enquanto dupla Atletiba soma apenas dois reforços para 2027"
    (não identifiquei o jogador) Terra: "Palmeiras anuncia retorno de ídolo ao elenco"
+   (sem clube de destino) O Dia: "Equipe carioca aumenta proposta por Francis Amuzu"
 
-Fontes fora da lista de confiáveis (ignoradas): arqtricolor.com (2), ofutebolero.com.br (1), zonamista.com.br (1), portaldebeltrao.com.br (1), muitainformacao.com.br (1), conexao424.com.br (1), agendadopoder.com.br (1), crusoe.com.br (1), abcdoabc.com.br (1), arede.info (1), noticiasaominuto.com.br (1), esportenewsmundo.com.br (1), esportegoiano.com.br (1), portaltri.com.br (1), galaticosonline.com (1), m.dongqiudi.com (1), brasileirao.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): agazeta.com.br (1), agendadopoder.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
