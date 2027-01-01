@@ -1,5 +1,5 @@
 {
- "now": 1798812319288,
+ "now": 1798815909074,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -4679,13 +4679,6 @@
      "u": "https://gauchazh.clicrbs.com.br/pioneiro/esportes/noticia/2026/12/juventude-avanca-por-emprestimo-de-junior-santos-e-inclui-dois-atletas-da-base-no-acordo-com-o-atletico-mg-cmyam1r17012m015rd9hwl2i0.html"
     },
     {
-     "h": "radiocaxias.com.br",
-     "d": 1798723800000,
-     "st": 0,
-     "t": "Juventude tem interesse em Júnior Santos, do Atlético-MG.",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXhfRlNTZThXNC04WU9ERnlFRFl2cTctM2tRZjdObHZyajR4VzFXVW1sQ3NJWjcyVVRtN2hrVjYybjRPNmZ0NlRROVN4OEg3Z0luVVhhZlU1YkNLUGZSVnZzZExkbGZkUkdjbVZ1X0IybHMtS3RuZTY4dVFIbGphNzhxMXA1T3B3YkRSLTdpVzlaN1lJYmpDenVHNElXM1kxSnNBWVFEZWNoR01G?oc=5"
-    },
-    {
      "h": "lance.com.br",
      "d": 1798768440000,
      "st": 3,
@@ -4698,6 +4691,13 @@
      "st": 3,
      "t": "Júnior Santos é confirmado como reforço do Juventude.",
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRDFvM0ZXUG5ra1pkOG5oMkNUTDJtcWJaOV9xazc1cFdfU0FfY05aY2V0SXkza1hyQW5WSHAtQko5Y3BpZl9ua2hXY1FEbnlXMG1hVjc4eEJYbzVMTFFGY1RqNGI5UHAwQ29XQzZpSUhYZ1NXcm95Tkk0Ukl4ZXpBQWdfZFdPSzlHeU00eWkyRnhESW8?oc=5"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798812941000,
+     "st": 3,
+     "t": "Júnior Santos é confirmado como reforço do Juventude. O negócio é por empréstimo.",
+     "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU08waWMwUkhpVjBiVHEzeEgzbWlGejB4dHdhOGFQclpoZ0FBdm43a0dJa0tPZkVwWGFTLWhZckotNng2UG1JMEQwUzFmblhZMFRWTEJZZlEyYk84UXczVV9MbXB6aVZSMEdGZWNhb1kzTS02bzYxbTNJdGZiZWpURjUweFJtbGt3?oc=5"
     }
    ]
   },
@@ -6823,6 +6823,46 @@
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHRYTWN6Y2p6ZWZwb1B0NlNLRnF1U254cU1IOXItbXBBU0R2b2pkSGF3dWpiSUhpYTVGV1FqYjlZcy1fbUY5UU5OVk5fcDctWkVsV29GRGJGSzBpY2xJcUk0NGxTNzYtaURjdFh6eGxwZnB6ZlhBU0trOUJscnI3dU5uQk5GQWhleVJ3RjhDMjRzUWZ2aWpjQklXU21DV1lSUGFEVTIwd0V3azTSAasBQVVfeXFMT0h0WE1jemNqemVmcG9QdDZTS0ZxdVNueHFNSDlyLW1wQVNEdm9qZEhhd3VqYklIaWE1RldRamI5WXMtX21GOVFOTlZOX3A3LVpFbFdvRkRiRkswaWNsSXFJNDRsUzc2LWlEY3RYenhscGZwemZYQVNLazlCbHJyN3VObkJORkFoZXlSd0Y4QzI0c1FmdmlqY0JJV1NtQ1dZUlBhRFUyMHdFd2s0?oc=5"
     }
    ]
+  },
+  {
+   "id": "los>cap",
+   "k": "los",
+   "to": "cap",
+   "novo": {
+    "p": "Nahuel Losada",
+    "pos": "Goleiro",
+    "fr": "Clube não informado",
+    "to": "cap"
+   },
+   "src": [
+    {
+     "h": "umdoisesportes.com.br",
+     "d": 1798813060000,
+     "st": 1,
+     "t": "Athletico-PR negocia a contratação de Nahuel Losada.",
+     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGdUU2hCSEFxSkQ4eFkxV2hTWEJ5UkR2THNNSGNOWlFuUG9ZekVyd2tSY0VxbVdiTUZoQmpCanNNQklVQk1Bdzd4OWZacDVabG00OHU3SEhMeDZNbUxtcGZKT2hRaFNfZTQtVXRWRWs0SjQxSUk5Q3l6cmhJZHVoYjQ3R001akFtSjNjWXRkd2FyQTk4eW9zcmU3aHFTdVg2b0hvZzdfTENqNVRn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "avi>cam",
+   "k": "avi",
+   "to": "cam",
+   "novo": {
+    "p": "Gastón Ávila",
+    "pos": "Zagueiro",
+    "fr": "Ajax (HOL)",
+    "to": "cam"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1798814824000,
+     "st": 1,
+     "t": "Atlético-MG negocia a contratação de Gastón Ávila, do Ajax.",
+     "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEV6T05zQlQ1TEs3SWk0R1RBX3dEMTUyN2xmRVl0TndaUTJzcjhXUU5hRTd5YzVQcXJtbTB3N1FvYzM2Q2JITTZ1Q1RPS2w3Yk9PNnNvejJPWkJmQmFNazgtaUctcEkyWTFCTWpoem92NVpyMU5wek84a1ZzTzZjVm9R?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7532,6 +7572,16 @@
    "Reprodução",
    "Placar",
    "https://placar.com.br/brasil/benedetti-celebra-espaco-no-palmeiras-e-projeta-2027/"
+  ],
+  "los": [
+   "Reprodução",
+   "TheSportsDB",
+   "https://www.thesportsdb.com/player/34218653"
+  ],
+  "avi": [
+   "Reprodução",
+   "Jogada10",
+   "https://jogada10.com.br/atletico-sonda-gaston-avila-mas-pedida-de-r-42-milhoes-trava-avanco/"
   ]
  },
  "cots": {
@@ -7764,7 +7814,6 @@
   "fve>cam": "2026-12-03",
   "edr>vno": "2026-12-04",
   "cma>vno": "2026-12-04",
-  "poc>for": "2026-12-02",
   "amu>vas": "2026-12-31",
   "mor>Napoli (ITA)": "2026-12-29",
   "cla>san": "2026-12-24",
