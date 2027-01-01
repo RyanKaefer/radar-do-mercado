@@ -1,26 +1,17 @@
-Rodada de 31/12/2026, 21:05:14
+Rodada de 31/12/2026, 22:05:15
 
-Coleta: 61 de 61 feeds responderam, 2229 itens.
+Coleta: 61 de 61 feeds responderam, 2219 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 14 manchetes de mercado em fonte confiável. Fora: 751 antigas, 1433 já vistas, 14 de fonte não confiável, 8 sem relação com negociação.
-+ ATUALIZA  Ademir → Botafogo [assinado] Lance!: "Nos acréscimos de 2026: Botafogo anuncia a contratação de Ademir, ex-Bahia"
-  origem de Lorenzo: Clube não informado (nenhuma matéria diz)
-+ ATUALIZA  Ademir → Botafogo [assinado] Rádio Itatiaia: "Botafogo anuncia Ademir, ex-Bahia e Atlético, como quarto reforço para a temporada 2027"
-  origem de Atlético: Clube não informado (nenhuma matéria diz)
-+ ATUALIZA  Spinelli → Mirassol [assinado] NetVasco: "Mirassol anuncia a contratação de Spinelli"
-+ ATUALIZA  Ademir → Botafogo [assinado] ge: "Botafogo anuncia contratação de Ademir, ex-atacante do Bahia"
-  Atlético: Clube não informado → Juventude: só otempo.com.br noticiou; entra com nota baixa até outra fonte confirmar.
-  foto de Atlético: foto em campo, legenda cita o jogador, https://www.vavel.com/br/futebol/2026/08/05/atletico-mg/1267308-atletico-mg-marca-no-ultimo-lance-vence-o-juventude-e-avanca-as-quartas-da-copa-do-brasil.html
-★ NOVA      Atlético: Clube não informado → Juventude [acerto] 1 fonte: "Atlético negocia permanência de zagueiro e fica próximo de promessa da base do Juventude"
+Filtro: 5 manchetes de mercado em fonte confiável. Fora: 751 antigas, 1427 já vistas, 21 de fonte não confiável, 6 sem relação com negociação.
+  Benedetti: Palmeiras → Udinese: só correiobraziliense.com.br noticiou; entra com nota baixa até outra fonte confirmar.
+  foto de Benedetti: foto em campo, legenda cita o jogador, https://placar.com.br/brasil/benedetti-celebra-espaco-no-palmeiras-e-projeta-2027/
+★ NOVA      Benedetti: Palmeiras → Udinese [negociação] 1 fonte: "R$ 40 milhões! Palmeiras dá resposta para a Udinese sobre oferta por Benedetti"
 
-6 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Estadão: "Vasco anuncia a contratação de Bruno Duarte como reforço para o setor ofensivo: ‘Venho pronto’"
+3 manchetes de mercado ficaram de fora por falta de dado:
    (não identifiquei o jogador) Terra: "Red Bull Bragantino encaminha reforço de promessa do Fluminense"
-   (sem verbo de mercado sobre esta negociação) Correio Braziliense: "Ele disse isso, confirmado! Nino responde Vasco após proposta do clube"
-   (não identifiquei o jogador) Terra: "Mirassol anuncia centroavante que estava no Vasco"
-   (não identifiquei o jogador) Correio Braziliense: "Clube europeu faz proposta e zagueiro pode deixar o Fluminense"
    (não identifiquei o jogador) Lance!: "Nos acréscimos de 2026, Botafogo anuncia mais um reforço"
+   (sem clube de destino) Lance!: "Botafogo anuncia contratação de Benedetti, lateral do Estudiantes, por empréstimo"
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (1), cartacapital.com.br (1), dabeme.com.br (1), prensamercosur.org (1), mirassol.portaldacidade.com (1), noticiasaominuto.com.br (1), spacemoney.com.br (1), agoralitoral.com.br (1), t.co (1), supervasco.com (1), agazeta.com.br (1), netflu.com.br (1), takta.com.br (1), fogaonet.com (1)
+Fontes fora da lista de confiáveis (ignoradas): cartacapital.com.br (2), tmc.com.br (1), osul.com.br (1), supervasco.com (1), clicportela.com.br (1), onefootball.com (1), dol.com.br (1), brasilemfolhas.com.br (1), papao.com.br (1), esmeraldino.com (1), tribunadejundiai.com.br (1), agoralitoral.com.br (1), flashscore.com.br (1), lorena.ig.com.br (1), cbngoiania.com.br (1), remistas.com.br (1), m.supervasco.com (1), diariodegoias.com.br (1), m.dongqiudi.com (1), paranahoje.com.br (1)
 
-Resultado: 1 negociações novas, 4 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 1 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.

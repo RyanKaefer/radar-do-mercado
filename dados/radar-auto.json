@@ -1,5 +1,5 @@
 {
- "now": 1798761914269,
+ "now": 1798765515733,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -6774,6 +6774,28 @@
      "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSWY5WU5wS0JnYTdPVzBqSGthM25uMUJJZGNBdVBKakR2NjF5ODkxb2dkRjdwcFhzNW8wTFpJZjQ5RGY1QzZGT0ZBVFBXYm9JM3RneEdtdVdHbDdHNkFNR2VnZ3VTZUlHZWZ0YUhJcTVfb0VIWUZzTXRlSWkyRlFfV1FHRkNUZlRPZUVJU1Q3V1doMXhMbkV2UjRETVo4UzJUTGhPSEVJNk5qNGp6WU1YMnN4ZUdtR1lzNTY3X0hzWHR6MnVrRW1UWFd1ZndiQ1FPaEZjVVVhYkJ3WDJJM1AwSXVoU1BXZ2Y2R1l6cGNnVG5WS2xaUDI2QUtYTlgtUUVtemlhdUJLaWNwbFVOSGx2UkQxZTZEQlpoNlB4TE43LW4?oc=5"
     }
    ]
+  },
+  {
+   "id": "ben>Udinese",
+   "k": "ben",
+   "to": "Udinese",
+   "novo": {
+    "p": "Benedetti",
+    "pos": "Defensor",
+    "fr": "pal",
+    "to": "Udinese",
+    "v": "R$ 40 mi",
+    "vs": 1
+   },
+   "src": [
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1798627219000,
+     "st": 1,
+     "t": "Udinese fez proposta por Benedetti, do Palmeiras. Valor citado: R$ 40 mi.",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeXVNZUl2R0VwdUdaNE1YYjJnZjZQMmlnSWhhT25ydVFnS19GYlNGOG1FQzU4TjVhX3lkZzRrYlF4VUp2VFZLelAxbWFKMFNxWElNdFYzUFRTVFlUa1J3REJlQ0pzZklsZUZUa1BiTzhzb19LMlRod1BlN0wxYkdMdUk3a1hRdE5VVFg0T29taWxKZ3hjX2Y2S2hXWkYyYTFHa1pfOFF4WVVhUUlyLUF3YTJWX1NiMmZ2alNVV3BrRG8teHNXeXFDNGJwOGtRUmM3d0RMaTI0X3ZCSkFBcUhvN2ZwNA?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7478,6 +7500,11 @@
    "Reprodução",
    "vavel.com",
    "https://www.vavel.com/br/futebol/2026/08/05/atletico-mg/1267308-atletico-mg-marca-no-ultimo-lance-vence-o-juventude-e-avanca-as-quartas-da-copa-do-brasil.html"
+  ],
+  "ben": [
+   "Reprodução",
+   "Placar",
+   "https://placar.com.br/brasil/benedetti-celebra-espaco-no-palmeiras-e-projeta-2027/"
   ]
  },
  "cots": {
