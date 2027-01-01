@@ -1,5 +1,5 @@
 {
- "now": 1798833941986,
+ "now": 1798837514734,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2299,13 +2299,6 @@
      "u": "https://jogada10.com.br/palmeiras-negocia-com-bragantino-e-tenta-contratar-destaque-da-temporada/"
     },
     {
-     "h": "ge.globo.com",
-     "d": 1797606000000,
-     "st": 2,
-     "t": "Palmeiras acerta a compra de Lucas Barbosa e cede Erick Belé ao Bragantino. Falta o anúncio.",
-     "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/18/palmeiras-acerta-compra-de-lucas-barbosa-do-bragantino.ghtml"
-    },
-    {
      "h": "terra.com.br",
      "d": 1797845760000,
      "st": 2,
@@ -2346,6 +2339,13 @@
      "st": 2,
      "t": "Palmeiras encaminha o acerto com Lucas Barbosa, do Bragantino.",
      "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/26/bele-se-acerta-com-bragantino-e-negociacao-do-palmeiras-por-lucas-barbosa-fica-perto-de-anuncio.ghtml"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798834147000,
+     "st": 3,
+     "t": "Lucas Barbosa é confirmado como reforço do Palmeiras.",
+     "u": "https://www.gazetaesportiva.com/futebol/antes-de-ser-anunciado-lucas-barbosa-canta-hino-do-palmeiras-em-festa-de-reveillon/"
     }
    ]
   },
@@ -7046,6 +7046,46 @@
      "st": 1,
      "t": "São Paulo negocia a contratação de Artur, do Botafogo.",
      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOTNkXzE5b0pBS0hVY21fMXJlSDFxelpYV0lUZ3NmQVhId1RtcTBFRk5MQk5jdFFCU3NwVlBNeDZ0X3BCMkZJdDZ5bEJ3TWp0TjNyS25EZFNmdDNnZWh2TnFPNzlqWmgxZHplUVJzZWhqcGxlRHdabXZFN25qcDBBN1FtRkctWDRoTWV6elFtMHpLQmxsX21XYUZWMExtT3U2MjhuVWM3Qm4taEVTUkphRnF2M2JoS3B1V0FEZ2hEVTFaUElU?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "art>bah",
+   "k": "art",
+   "to": "bah",
+   "novo": {
+    "p": "Artur",
+    "pos": "Atacante",
+    "fr": "Botafogo (Série B)",
+    "to": "bah"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798829084000,
+     "st": 1,
+     "t": "Bahia negocia a contratação de Artur, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSElJVzZhQW1GNVlRQUZ2aV9YMHlraXhaS2RjMjJUWnI1dDgtbi0xOGRCLUU2a2pnQnI0TWdZa0N1alRrN0pUQkVGUXc0X1FBYWs3VzFqdlZsc2VBLW1lQ2xRSjdyWXBzVUoyRXBtWi00Y1UzYmJlSTlxc3FhNjJtTTNNaDVabkFUdFZ4UWVaLUlDRWlERkQ5c3otZHVzVS02MXVKWDJEWW1oU2F1WUQ4bGhVY1k2ZTNsMGZiVTVwMmxRUmFaeVBZ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "aar>cor",
+   "k": "aar",
+   "to": "cor",
+   "novo": {
+    "p": "Artur",
+    "pos": "Jogador",
+    "fr": "sao",
+    "to": "cor"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1798833970000,
+     "st": 1,
+     "t": "Corinthians negocia a contratação de Artur, do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekNnZ01KLUJaaG4wSnk2WHlBeDczZ0FmZ0FwZEFxTVZQdlRuVHVId0JrQkpUS3FlSFlqVzE5YnhVdGY5SGtueS1ONHRqMTZOQW05SU5yREw1MXBKU2EtSFpLVlFWQzdvNGNGaTBheHJjVHVpWk5OM2h6REZoSzhLcA?oc=5"
     }
    ]
   }

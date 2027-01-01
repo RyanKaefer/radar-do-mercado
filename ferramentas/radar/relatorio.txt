@@ -1,26 +1,30 @@
-Rodada de 01/01/2027, 17:05:41
+Rodada de 01/01/2027, 18:05:14
 
-· Google News limitou as consultas; sigo sem ele nesta rodada.
-Coleta: 56 de 61 feeds responderam, 1875 itens.
+Coleta: 61 de 61 feeds responderam, 2151 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 11 manchetes de mercado em fonte confiável. Fora: 757 antigas, 1064 já vistas, 28 de fonte não confiável, 7 sem relação com negociação.
-+ ATUALIZA  André Silva → Athletico-PR [sondagem] ge: "São Paulo negocia rescisão de contrato de André Silva, que deve ir para o Athletico-PR"
-↺ VOLTA AO SITE Júnior Santos → Botafogo: notícia nova em Rádio Itatiaia.
-+ ATUALIZA  Júnior Santos → Botafogo [acerto] Rádio Itatiaia: "Clube da Série A acerta contratação de Júnior Santos, atacante do Atlético"
-+ ATUALIZA  Johan Carbonero → Athletico-PR [sondagem] Furacao.com: "Athletico-PR mira Carbonero, mas oito gols não contam a história toda"
-+ ATUALIZA  Caio Paulista → Grêmio [acerto] Bolavip: "Contratação: Caio Paulista acerta com Grêmio até 2028 após liberação do Palmeiras"
-  origem de Artur: Botafogo (A Tarde)
-★ NOVA      Artur: Botafogo → São Paulo [negociação] 1 fonte: "Artur negocia com Bahia após adeus ao São Paulo e retorno ao Botafogo"
+Filtro: 15 manchetes de mercado em fonte confiável. Fora: 760 antigas, 1316 já vistas, 43 de fonte não confiável, 11 sem relação com negociação.
++ ATUALIZA  Lucas Barbosa → Palmeiras [assinado] Gazeta Esportiva: "Antes de ser anunciado, Lucas Barbosa canta hino do Palmeiras em festa de Réveillon"
+  origem de Artur: São Paulo (UOL, R7, Gazeta Esportiva)
+· a manchete fala em troca por Amuzu, mas não achei o outro jogador em fonte confiável (pista: Gabriel Pereira).
+★ NOVA      Artur: Botafogo → Bahia [negociação] 1 fonte: "Botafogo tem negociações avançadas por transferência do atacante Artur ao Bahia | Ge"
+  Artur: São Paulo → Corinthians: só br.bolavip.com noticiou; entra com nota baixa até outra fonte confirmar.
+  Artur: São Paulo → Corinthians: entra sem foto; sigo procurando nas próximas rodadas.
+★ NOVA      Artur: São Paulo → Corinthians [negociação] 1 fonte: "Corinthians negocia contratação de Artur, mas enfrenta entrave financeiro"
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Bem Paraná: "Paraná contrata um time inteiro, enquanto dupla Atletiba soma apenas dois reforços para 2027"
-   (não identifiquei o jogador) A Tarde: "Bahia tem negociação avançada para trazer Artur de volta em 2027"
+10 manchetes de mercado ficaram de fora por falta de dado:
+   (sem clube de destino) Trivela: "Arsenal volta à carga por meia que ‘dispensou’ para contratar Bruno Guimarães"
+   (não identifiquei o jogador) Gazeta Esportiva: "Mourinho: “Internazionale ainda não fez proposta por Eriksen”"
+   (sem clube de destino) Gazeta Esportiva: "Berrío é anunciado como novo reforço do América-MG"
    (não identifiquei o jogador) GZH: "Grêmio encaminha venda de atacante a gigante uruguaio"
    (sem clube de destino) Rádio Itatiaia: "Botafogo anuncia Rodrigo Caetano, ex-Atlético e Seleção Brasileira, como CEO do futebol"
+   (sem clube de destino) Bolavip: "Rollheiser revela convite de Neymar antes de acerto com o Santos"
    (não confirmei na matéria que é jogador) ge: "São Paulo anuncia a contratação de Rafael Guanaes"
+   (não identifiquei o jogador) Bem Paraná: "Paraná contrata um time inteiro, enquanto dupla Atletiba soma apenas dois reforços para 2027"
+   (o clube atual resiste, mas a negociação não acabou) O Tempo: "Artur Jorge revela procura do Flamengo, mas descarta saída do Cruzeiro: 'Estou muito envolvido'"
+   (não identifiquei o jogador) Terra: "Artur Jorge revela bastidores da sondagem do Flamengo"
 
-Fontes fora da lista de confiáveis (ignoradas): supervasco.com (3), noataque.com.br (2), m.dongqiudi.com (2), egool.com.br (2), tufutbolero.com (2), autoracing.com.br (1), portaldogremista.com.br (1), br.paipee.com (1), ofutebolero.com.br (1), jornalopiniao.net (1), povonarua.com.br (1), spfc.net (1), jmonline.com.br (1), guaiba.com.br (1), zonamista.com.br (1), revistaoeste.com (1), n3news.com.br (1), diarioceleste.com.br (1), bahianoticias.com.br (1), clickpb.com.br (1), gaz.com.br (1), 365scores.com (1)
+Fontes fora da lista de confiáveis (ignoradas): antenadosnofutebol.com.br (6), agoralitoral.com.br (3), flashscore.pt (2), jornalopiniao.net (2), abcdoabc.com.br (2), tufutbolero.com (2), regiaonoroeste.com (2), ecbahia.com (1), agazeta.com.br (1), jornalfolhadoestado.com (1), portalvv8.com.br (1), sgc.com.br (1), nossoflu.com.br (1), supervasco.com (1), opiniaoce.com.br (1), portal.gremio.net (1), portalmarcossantos.com.br (1), ofutebolero.com.br (1), esportenewsmundo.com.br (1), santistas.net (1), nacaotricolor.com (1), netfla.com.br (1), tvsimbrasil.com.br (1), arqtricolor.com (1), tnsul.com (1)
 
-Resultado: 1 negociações novas, 4 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 2 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
