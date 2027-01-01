@@ -1,5 +1,5 @@
 {
- "now": 1798808711328,
+ "now": 1798812319288,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5597,13 +5597,6 @@
    },
    "src": [
     {
-     "h": "jogada10.com.br",
-     "d": 1798269060000,
-     "st": 2,
-     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
-     "u": "https://jogada10.com.br/botafogo-encaminha-contratacao-de-ademir-do-bahia/"
-    },
-    {
      "h": "terra.com.br",
      "d": 1798297860000,
      "st": 2,
@@ -5665,6 +5658,13 @@
      "st": 3,
      "t": "Ademir é confirmado como reforço do Botafogo.",
      "u": "https://odia.ig.com.br/esporte/botafogo/2027/01/7336258-botafogo-anuncia-contratacao-de-ademir-ex-bahia-e-atletico-mg.html"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798771560000,
+     "st": 3,
+     "t": "Ademir é confirmado como reforço do Botafogo.",
+     "u": "https://www.cnnbrasil.com.br/esportes/futebol/botafogo/botafogo-anuncia-ademir-ex-bahia-como-quarto-reforco-para-a-temporada-2027/"
     }
    ]
   },
