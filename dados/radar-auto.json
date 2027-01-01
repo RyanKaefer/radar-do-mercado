@@ -1,5 +1,5 @@
 {
- "now": 1798819510546,
+ "now": 1798823135146,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1538,6 +1538,13 @@
      "st": 3,
      "t": "Raphael Veiga é confirmado como reforço do Palmeiras.",
      "u": "https://ge.globo.com/futebol/times/palmeiras/noticia/2027/01/01/palmeiras-anuncia-retorno-de-raphael-veiga-o-mesmo-mas-melhor.ghtml"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798777380000,
+     "st": 3,
+     "t": "Raphael Veiga é confirmado como reforço do Palmeiras.",
+     "u": "https://www.lance.com.br/palmeiras/palmeiras-oficializa-retorno-de-veiga-e-chega-a-dois-reforcos-para-2027.html"
     }
    ]
   },
@@ -5801,13 +5808,6 @@
    },
    "src": [
     {
-     "h": "espn.com.br",
-     "d": 1798384040000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQUlVQ0ZvaTdLNXBlYW5kTzVFSXhwUEx6ZS1tRHdkQjh5QmtPUWRCUFFUUEhTVmxTTTg1QjFOUktXNDVzTkluUXBwY3RUNmR2c1NONldfMno0ZXVGNW5WemZVam1nV3JnX1lHM05rTFIyNDNLc2VTNjctbGNOLUx2ZzNZN3RFV2VIbmpuWTQ5QWNhVVd6ak1ablhsYnM1RVdmSU1KbGFoRnpJaHg5TVpuOXN1bGViTmZadXJFU0Uxa20xdnZWUkEza0FXQQ?oc=5"
-    },
-    {
      "h": "br.bolavip.com",
      "d": 1798385502000,
      "st": 2,
@@ -5869,6 +5869,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Adson, do Vasco. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcENBZ1JDOEV6aGxELUxnOXZHS05JME44bWIwOGl0Y0dCa29EOE9rdzJsc2tpMWhEeW4wRFF0NzdQU2xNbEVoTE41cHNDYk94UXhCT1JScE0xREJheFVkUHhBUGNib2hCVzlRS1VmVHoxUDFJV1g4Tmt1MzlvX0ViTGhFTXZXUUhUa2RxcEgzZDA5d9IBlwFBVV95cUxOcDVka3pGbEZPWk1OeHZabk9DN3NMQktuMUhhbmk1WGdXYk9aeEMzZFJiTFA0QWI3RVEtV1k0NXpBV0ptaW5LQVVKMUt0akRxcDF1UzV3RTB0ZnJ4RzB1VjZSV19namk0bXh1cWVFQ05iTkwteTA3YTlCOTA5bWNVR0llU3JFQmhJN2lCbUY5dXhTRFhOZjNZ?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798819435000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQajFsZTVNeFo4SjlCenBoM2lLS3hfVzE2OGtfWFRheXdOQTB1RHFBUndoczRJR3RsMVJRSEQxMkJRNHduc3VZZDVybDdTS3RkVVZidlRTRUt1ZHozeFhoeXYweG1rQ3BwNndXcVFrYmVrS0dlTGtaR1NsQXJFcl9IYUxSNF82cE9kRW9iSHVXVExPcURRalZqM3otaU93cEtBV1Y2QWppZ2tVMlBEdXY2bU9sLWstM0dkNDI5MzNjOVVyVGZIN0RYS3VUYVdQYmxDeFMtNnhialB6QQ?oc=5"
     }
    ]
   },
@@ -6766,6 +6773,13 @@
      "st": 1,
      "t": "Coritiba fez proposta por Igor Rabello, do Fluminense.",
      "u": "https://ge.globo.com/pr/futebol/noticia/2026/12/31/coritiba-tem-proposta-recusada-por-igor-rabello-do-fluminense.ghtml"
+    },
+    {
+     "h": "umdoisesportes.com.br",
+     "d": 1798780080000,
+     "st": 1,
+     "t": "Coritiba fez proposta por Igor Rabello, do Fluminense.",
+     "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-proposta-recusada-reserva-fluminense-ex-alvo-athletico/"
     }
    ]
   },
@@ -6870,6 +6884,26 @@
      "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEV6T05zQlQ1TEs3SWk0R1RBX3dEMTUyN2xmRVl0TndaUTJzcjhXUU5hRTd5YzVQcXJtbTB3N1FvYzM2Q2JITTZ1Q1RPS2w3Yk9PNnNvejJPWkJmQmFNazgtaUctcEkyWTFCTWpoem92NVpyMU5wek84a1ZzTzZjVm9R?oc=5"
     }
    ]
+  },
+  {
+   "id": "ssa>vas",
+   "k": "ssa",
+   "to": "vas",
+   "novo": {
+    "p": "Santiago",
+    "pos": "Zagueiro",
+    "fr": "Olaria",
+    "to": "vas"
+   },
+   "src": [
+    {
+     "h": "netvasco.com.br",
+     "d": 1798739040000,
+     "st": 2,
+     "t": "Vasco encaminha o acerto com Santiago, do Olaria.",
+     "u": "https://www.netvasco.com.br/news/noticias10/15472.shtml"
+    }
+   ]
   }
  ],
  "fora": {
@@ -6932,12 +6966,6 @@
    "h": "lance.com.br",
    "u": "https://www.lance.com.br/futebol-nacional/juventude-anuncia-a-contratacao-de-junior-santos-por-emprestimo.html",
    "p": "Júnior Santos"
-  },
-  "ads>sao": {
-   "d": 1798817643000,
-   "h": "ge.globo.com",
-   "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-nao-chega-a-acordo-com-o-vasco-e-recua-em-negocio-por-adson.ghtml",
-   "p": "Adson"
   }
  },
  "fotos": {
@@ -7880,6 +7908,7 @@
   "ccz>vit": "2026-12-09",
   "fbn>pal": "2026-12-16",
   "ade>Botafogo (Série B)": "2026-12-26",
+  "ads>sao": "2026-12-27",
   "fel>rbb": "2026-12-30",
   "sil>cap": "2026-12-27",
   "lep>juv": "2026-12-28",
@@ -7898,6 +7927,7 @@
   "ron>FCSB (ROM)": "2026-12-30",
   "pin>juv": "2026-12-28",
   "vti>Internacional (Série B)": "2026-12-30",
-  "atl>juv": "2026-12-31"
+  "atl>juv": "2026-12-31",
+  "ssa>vas": "2026-12-31"
  }
 }
