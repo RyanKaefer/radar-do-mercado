@@ -1,5 +1,5 @@
 {
- "now": 1798801513480,
+ "now": 1798805115992,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5597,13 +5597,6 @@
    },
    "src": [
     {
-     "h": "otempo.com.br",
-     "d": 1798268340000,
-     "st": 2,
-     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
-     "u": "https://www.otempo.com.br/sports/futebol-nacional/botafogo/2026/12/26/botafogo-acerta-contratacao-de-ademir-do-bahia-para-a-disputa-da-serie-b"
-    },
-    {
      "h": "jogada10.com.br",
      "d": 1798269060000,
      "st": 2,
@@ -5665,6 +5658,13 @@
      "st": 3,
      "t": "Ademir é confirmado como reforço do Botafogo.",
      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb1ljVmdLYVNqbXF3LVRNN3laSTdMU1oxWmxFMXpxdVBJZDhzcDRjQ2o4V3Ribmd4NnBCd1VaZ1lxdk8xd1hnYmtGNWN6UUdFb1dYM0RYNFZmRF9FRnh1dzgxaHBDc3lCS1lGUFFKaTRhc09hRzJnSzF2bHk4YVBFYklBdzFLNmRMcVZGa3c5aE1JTXF5d3daOXBLa3RCQjNQSDlCcHRhREs0dURJSEFaOVJ4bVVRb1VRb3ZfNHUtbWVZaTlnX3hVbg?oc=5"
+    },
+    {
+     "h": "odia.ig.com.br",
+     "d": 1798765260000,
+     "st": 3,
+     "t": "Ademir é confirmado como reforço do Botafogo.",
+     "u": "https://odia.ig.com.br/esporte/botafogo/2027/01/7336258-botafogo-anuncia-contratacao-de-ademir-ex-bahia-e-atletico-mg.html"
     }
    ]
   },
@@ -6801,6 +6801,26 @@
      "st": 1,
      "t": "Udinese fez proposta por Benedetti, do Palmeiras. Valor citado: R$ 40 mi.",
      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeXVNZUl2R0VwdUdaNE1YYjJnZjZQMmlnSWhhT25ydVFnS19GYlNGOG1FQzU4TjVhX3lkZzRrYlF4VUp2VFZLelAxbWFKMFNxWElNdFYzUFRTVFlUa1J3REJlQ0pzZklsZUZUa1BiTzhzb19LMlRod1BlN0wxYkdMdUk3a1hRdE5VVFg0T29taWxKZ3hjX2Y2S2hXWkYyYTFHa1pfOFF4WVVhUUlyLUF3YTJWX1NiMmZ2alNVV3BrRG8teHNXeXFDNGJwOGtRUmM3d0RMaTI0X3ZCSkFBcUhvN2ZwNA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "sot>san",
+   "k": "sot",
+   "to": "san",
+   "novo": {
+    "p": "Soteldo",
+    "pos": "Jogador",
+    "fr": "Vila Belmiro",
+    "to": "san"
+   },
+   "src": [
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798794712000,
+     "st": 1,
+     "t": "Santos fez proposta por Soteldo, do Vila Belmiro.",
+     "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSHRYTWN6Y2p6ZWZwb1B0NlNLRnF1U254cU1IOXItbXBBU0R2b2pkSGF3dWpiSUhpYTVGV1FqYjlZcy1fbUY5UU5OVk5fcDctWkVsV29GRGJGSzBpY2xJcUk0NGxTNzYtaURjdFh6eGxwZnB6ZlhBU0trOUJscnI3dU5uQk5GQWhleVJ3RjhDMjRzUWZ2aWpjQklXU21DV1lSUGFEVTIwd0V3azTSAasBQVVfeXFMT0h0WE1jemNqemVmcG9QdDZTS0ZxdVNueHFNSDlyLW1wQVNEdm9qZEhhd3VqYklIaWE1RldRamI5WXMtX21GOVFOTlZOX3A3LVpFbFdvRkRiRkswaWNsSXFJNDRsUzc2LWlEY3RYenhscGZwemZYQVNLazlCbHJyN3VObkJORkFoZXlSd0Y4QzI0c1FmdmlqY0JJV1NtQ1dZUlBhRFUyMHdFd2s0?oc=5"
     }
    ]
   }
