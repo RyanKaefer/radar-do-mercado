@@ -1,5 +1,5 @@
 {
- "now": 1798776312090,
+ "now": 1798779913524,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -666,13 +666,6 @@
    "to": "pal",
    "src": [
     {
-     "h": "br.bolavip.com",
-     "d": 1796901280000,
-     "st": 2,
-     "t": "Palmeiras encaminha o acerto com Danilo, do Botafogo.",
-     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTUtBbzJ5S3BORUhXVHoyTUFwOEpYSHFDTXhKZzZwTzRHbElFU0hpal9uOUJjUndOeGpwYWNvVVllTzdWVFNJWnQ5VXYyYkFwZlZnSjdnemRwUUxyZko5YlZMZkFYLW9NRmgwQTRKeUhNUGhfa2lCRE9NaUpxUnRmaA?oc=5"
-    },
-    {
      "h": "band.com.br",
      "d": 1796928418000,
      "st": 1,
@@ -734,6 +727,13 @@
      "st": 1,
      "t": "Palmeiras negocia a contratação de Danilo, do Botafogo.",
      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXhxQ0wzTDBWbmkxYTYxeGlIVmRsMjl3bEVZZmhaV2pFQlg0d05FQnBIRHM4VEpvUnNXamNkQlBBY2gyRFZXWW4tdjdfREt2WUl4REN1X0RzbkdsU0ViMnVpd1d0aWJmUWF5RGFPYXVZT24wU2RuQXh3Vm14UU5rTEhDN3VVMDZpTndQcThjT0VUQlB0Qy1rUFZBNW5kSG9USzhv0gGoAUFVX3lxTE1yQmVqb3VhdDBDbklUWkZBU0dvU2I0cjVTbGdVbXVBYVJoSXduNTFJZlNJaGFWWDZTU0R2U3EzeU9tVkt5dXFvWXpxUS1FQXdJbFNNbU1BV3lYRlotQ2ZIRVgzeVZKOTRvSFRkdXYwUy1YSUIxaTlLSDh4N2Nia0ZubzRpSUl2M1J2V1FDZGdYLXo4RVdPNm5ObDBsRzVLWGhFX3dyRk1pTw?oc=5"
+    },
+    {
+     "h": "band.com.br",
+     "d": 1798654661000,
+     "st": 1,
+     "t": "Palmeiras negocia a contratação de Danilo, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczY5ODloWXVzNURsWko1MFBFVXpkWmVBZGxsQ0tZWjlmLWI2Rzg5U0NZY3d0eFJZdmFjd1lWblgwQUZEQnAzbDhlWWozaUExbWNqM2ExellENzFpbHlobF90V0RRTVE0MmxfRFotWFNoMHNSUTBHemlaVFBPbHRqNV9yN0N2UFNlZzNtYzQwLTRUN2gw?oc=5"
     }
    ]
   },
@@ -6840,12 +6840,6 @@
    "h": "umdoisesportes.com.br",
    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZExoQkFfLTJaYnpWSkY3OERaMDVLSzZVa0E0QVo2V2t6ZndCYUM2cHJFeGRseWZpVUQyRHN1aGJxWktwNjhpenJfR3F4akNBVG56VTdRaUNVcXZyMjVGYWhsT29MV0lWc1hTQk5hZnNnNU1xTVU4Zy1yZUVjU1hVV2NGTEZqQkVKZ2ZvbDRHamswaUFrRjJtVW5YZjNKUzhTN19XMWlHbTIzc25jbFE?oc=5",
    "p": "Gabriel Batista"
-  },
-  "dan>pal": {
-   "d": 1798525980000,
-   "h": "espn.com.br",
-   "u": "https://www.espn.com.br/futebol/santos/artigo/_/id/17684778/santos-esfria-interesse-em-danilo-do-botafogo-e-palmeiras-tem-caminho-livre-no-brasil-pelo-meio-campista",
-   "p": "Danilo"
   },
   "rod>vas": {
    "d": 1798583840000,
