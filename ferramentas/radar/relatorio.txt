@@ -1,14 +1,12 @@
-Rodada de 01/01/2027, 03:05:28
+Rodada de 01/01/2027, 04:05:10
 
-Coleta: 61 de 61 feeds responderam, 2126 itens.
+Coleta: 61 de 61 feeds responderam, 2186 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 745 antigas, 1369 já vistas, 5 de fonte não confiável, 3 sem relação com negociação.
+Filtro: 1 manchetes de mercado em fonte confiável. Fora: 767 antigas, 1403 já vistas, 6 de fonte não confiável, 9 sem relação com negociação.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Gazeta Esportiva: "Rogério Ceni recebe “proposta” de torcedor e ri da brincadeira"
+1 manchetes de mercado ficaram de fora por falta de dado:
    (sem clube de destino) ge: "Botafogo anuncia a contratação do lateral-esquerdo Benedetti, ex-Estudiantes"
-   (não identifiquei o jogador) Bem Paraná: "Botafogo anuncia contratação de lateral que estava na mira do Coritiba"
 
-Fontes fora da lista de confiáveis (ignoradas): juventude.com.br (1), flashscore.pt (1), tufutbolero.com (1), galaticosonline.com (1), gp1.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): deolhonacidade.net (1), jornalopiniao.net (1), record.pt (1), n1n.com.br (1), atlaspublico.com.br (1), fogaonet.com (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
