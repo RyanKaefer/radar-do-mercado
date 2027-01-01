@@ -1,30 +1,22 @@
-Rodada de 01/01/2027, 18:05:14
+Rodada de 01/01/2027, 19:05:11
 
-Coleta: 61 de 61 feeds responderam, 2151 itens.
+Coleta: 61 de 61 feeds responderam, 2162 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 15 manchetes de mercado em fonte confiável. Fora: 760 antigas, 1316 já vistas, 43 de fonte não confiável, 11 sem relação com negociação.
-+ ATUALIZA  Lucas Barbosa → Palmeiras [assinado] Gazeta Esportiva: "Antes de ser anunciado, Lucas Barbosa canta hino do Palmeiras em festa de Réveillon"
-  origem de Artur: São Paulo (UOL, R7, Gazeta Esportiva)
-· a manchete fala em troca por Amuzu, mas não achei o outro jogador em fonte confiável (pista: Gabriel Pereira).
-★ NOVA      Artur: Botafogo → Bahia [negociação] 1 fonte: "Botafogo tem negociações avançadas por transferência do atacante Artur ao Bahia | Ge"
-  Artur: São Paulo → Corinthians: só br.bolavip.com noticiou; entra com nota baixa até outra fonte confirmar.
-  Artur: São Paulo → Corinthians: entra sem foto; sigo procurando nas próximas rodadas.
-★ NOVA      Artur: São Paulo → Corinthians [negociação] 1 fonte: "Corinthians negocia contratação de Artur, mas enfrenta entrave financeiro"
+Filtro: 8 manchetes de mercado em fonte confiável. Fora: 775 antigas, 1325 já vistas, 37 de fonte não confiável, 13 sem relação com negociação.
++ ATUALIZA  Artur → Corinthians [sondagem] É o Time do Povo: "Artur entra na mira do Corinthians, e Botafogo libera com uma condição"
++ ATUALIZA  Artur → Bahia [negociação] Futebol Baiano: "Bahia envia proposta ao Botafogo e avança para contratar o atacante Artur"
+· a manchete fala em troca por Artur, mas não achei o outro jogador em fonte confiável.
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
+· Artur segue sem foto; procuro de novo na próxima rodada.
 
-10 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Trivela: "Arsenal volta à carga por meia que ‘dispensou’ para contratar Bruno Guimarães"
-   (não identifiquei o jogador) Gazeta Esportiva: "Mourinho: “Internazionale ainda não fez proposta por Eriksen”"
-   (sem clube de destino) Gazeta Esportiva: "Berrío é anunciado como novo reforço do América-MG"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Lance!: "Real Madrid anuncia contratação de promessa de 16 anos do Manchester United"
    (não identifiquei o jogador) GZH: "Grêmio encaminha venda de atacante a gigante uruguaio"
-   (sem clube de destino) Rádio Itatiaia: "Botafogo anuncia Rodrigo Caetano, ex-Atlético e Seleção Brasileira, como CEO do futebol"
-   (sem clube de destino) Bolavip: "Rollheiser revela convite de Neymar antes de acerto com o Santos"
    (não confirmei na matéria que é jogador) ge: "São Paulo anuncia a contratação de Rafael Guanaes"
    (não identifiquei o jogador) Bem Paraná: "Paraná contrata um time inteiro, enquanto dupla Atletiba soma apenas dois reforços para 2027"
-   (o clube atual resiste, mas a negociação não acabou) O Tempo: "Artur Jorge revela procura do Flamengo, mas descarta saída do Cruzeiro: 'Estou muito envolvido'"
-   (não identifiquei o jogador) Terra: "Artur Jorge revela bastidores da sondagem do Flamengo"
+   (sem clube de destino) Trivela: "Arsenal volta à carga por meia que ‘dispensou’ para contratar Bruno Guimarães"
 
-Fontes fora da lista de confiáveis (ignoradas): antenadosnofutebol.com.br (6), agoralitoral.com.br (3), flashscore.pt (2), jornalopiniao.net (2), abcdoabc.com.br (2), tufutbolero.com (2), regiaonoroeste.com (2), ecbahia.com (1), agazeta.com.br (1), jornalfolhadoestado.com (1), portalvv8.com.br (1), sgc.com.br (1), nossoflu.com.br (1), supervasco.com (1), opiniaoce.com.br (1), portal.gremio.net (1), portalmarcossantos.com.br (1), ofutebolero.com.br (1), esportenewsmundo.com.br (1), santistas.net (1), nacaotricolor.com (1), netfla.com.br (1), tvsimbrasil.com.br (1), arqtricolor.com (1), tnsul.com (1)
+Fontes fora da lista de confiáveis (ignoradas): antenadosnofutebol.com.br (7), brasileirao.com.br (3), futebolinterior.com.br (2), tufutbolero.com (2), crusoe.com.br (1), zeiro.com.br (1), deolhonacidade.net (1), abcmais.com (1), estadomaior.com.br (1), osul.com.br (1), vitorianews.com.br (1), cmfor.ce.gov.br (1), agoralitoral.com.br (1), deusmedibre.com.br (1), sempauta.com.br (1), saopaulo.blog (1), ecbahia.com (1), tvsimbrasil.com.br (1), fogaonet.com (1), flashscore.pt (1), instagram.com (1), atleticomg.net (1), nossoflu.com.br (1), 365scores.com (1), araraquaranews.com.br (1)
 
-Resultado: 2 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 2 atualizações, 0 retiradas, 0 aguardando.
