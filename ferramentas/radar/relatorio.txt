@@ -1,15 +1,14 @@
-Rodada de 01/01/2027, 02:05:13
+Rodada de 01/01/2027, 03:05:28
 
-Coleta: 61 de 61 feeds responderam, 2188 itens.
+Coleta: 61 de 61 feeds responderam, 2126 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 751 antigas, 1420 já vistas, 10 de fonte não confiável, 3 sem relação com negociação.
-↺ VOLTA AO SITE Danilo → Palmeiras: notícia nova em Band.
-+ ATUALIZA  Danilo → Palmeiras [negociação] Band: "Palmeiras insiste em negociação do volante Danilo, do Botafogo"
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 745 antigas, 1369 já vistas, 5 de fonte não confiável, 3 sem relação com negociação.
 
-2 manchetes de mercado ficaram de fora por falta de dado:
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Gazeta Esportiva: "Rogério Ceni recebe “proposta” de torcedor e ri da brincadeira"
    (sem clube de destino) ge: "Botafogo anuncia a contratação do lateral-esquerdo Benedetti, ex-Estudiantes"
    (não identifiquei o jogador) Bem Paraná: "Botafogo anuncia contratação de lateral que estava na mira do Coritiba"
 
-Fontes fora da lista de confiáveis (ignoradas): galaticosonline.com (2), fogaonet.com (2), barbacenaonline.com.br (1), relatabahia.com.br (1), deusmedibre.com.br (1), atlaspublico.com.br (1), brasileirao.com.br (1), m.supervasco.com (1)
+Fontes fora da lista de confiáveis (ignoradas): juventude.com.br (1), flashscore.pt (1), tufutbolero.com (1), galaticosonline.com (1), gp1.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
