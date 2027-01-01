@@ -1,5 +1,5 @@
 {
- "now": 1798758326339,
+ "now": 1798761914269,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2130,13 +2130,6 @@
    },
    "src": [
     {
-     "h": "boainformacao.com.br",
-     "d": 1797813300000,
-     "st": 1,
-     "t": "Vasco aceita a proposta do Mirassol por Spinelli.",
-     "u": "https://boainformacao.com.br/2026/12/mirassol-tem-aval-do-vasco-para-contratar-spinelli/"
-    },
-    {
      "h": "itatiaia.com.br",
      "d": 1797968998000,
      "st": 2,
@@ -2198,6 +2191,13 @@
      "st": 3,
      "t": "Spinelli é confirmado como reforço do Mirassol. O negócio é por empréstimo.",
      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWxTYjNHTllUNGY2aFp4SDNlcFBSNXpHU3c3RHBCd3MzRDl2WWdSWXZNR19wdFBHc0I1QncxYzdJcEVwbWFPbV9NZVM3aGxzZnFnZHl1MktqYVhpRmktV2dPREdia1JwcWNXYW5odUN0aEZEZXhodVA5V3AxQklNd2ZSc21VeGJpRkp3cmNpdEhRdVV0VFpkSUdGVm5JSzA5RS02dzJ3?oc=5"
+    },
+    {
+     "h": "netvasco.com.br",
+     "d": 1798758180000,
+     "st": 3,
+     "t": "Spinelli é confirmado como reforço do Mirassol.",
+     "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWx5VER5WFNEODVmUW1JTmpVRmJvUnUwalBsSGRzaXF2alJKZUJsZTJZRVhwMnczVkJfTzZQQVQ0S0k1Tk4tOU9WMnBMdTYzZUFEcmxLM3B6aWpSakhYeTd6aDhwVF9qT3JEWmNqR3hvMUpjTGFUOTdYdzUzMmdFUHZ5bEtlWGM?oc=5"
     }
    ]
   },
@@ -5590,13 +5590,6 @@
    },
    "src": [
     {
-     "h": "lance.com.br",
-     "d": 1798257000000,
-     "st": 2,
-     "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
-     "u": "https://www.lance.com.br/botafogo/botafogo-acerta-contratacao-de-ademir-do-bahia-para-a-disputa-da-serie-b.html"
-    },
-    {
      "h": "br.bolavip.com",
      "d": 1798268340000,
      "st": 2,
@@ -5644,6 +5637,27 @@
      "st": 2,
      "t": "Botafogo encaminha o acerto com Ademir, do Bahia.",
      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUlBZ2FvdS1MLXNjZnVuYUd1ZFdteGJoRWpIZ21CR0VPdXpMemVmSXFnRkJTcGhnam9XTDM5aW01ekl6czRHRWRnb3BCMzZhQmdLNy1nY2g4MG10Wl9WZzE3czZqWGV6NlF2WEVEb24ybkNCZm1ieDlxdUMtRWljSk9KQ2lfY2phc1BpdUQ0U09JVU8zYjBaVjRmZ1c0dw?oc=5"
+    },
+    {
+     "h": "lance.com.br",
+     "d": 1798721280000,
+     "st": 3,
+     "t": "Ademir é confirmado como reforço do Botafogo.",
+     "u": "https://www.lance.com.br/futebol-nacional/nos-acrescimos-de-2026-botafogo-anuncia-a-contratacao-de-ademir-ex-bahia.html"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798731720000,
+     "st": 3,
+     "t": "Ademir é confirmado como reforço do Botafogo.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-carioca/botafogo/botafogo-anuncia-ademir-ex-bahia-e-atletico-como-quarto-reforco-para-a-temporada-2027/"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798760066000,
+     "st": 3,
+     "t": "Ademir é confirmado como reforço do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEFQSUlBVkVKVEdNd0wyd0IwTE1zeTUwSEJ1Q3hKUG1hWDdvUEZPcUN2TFdJN2lpSFViU245WmVseE5NUy1oOTM3WXhZZkg2TmR5NXA0OElTaVF1dVRZNE5TTnZxSDM0YjVDMHVxUmpRaUlaSUhNQ0lTT0hsMnpfd2JBSE95U0NONGs3RU1jVFR5ZTN2MVZ4Z3pzeWF1WloySWdqZXVTMmxCbVEtS2hweEs0ZlJENzVkaWh6UG5fV1Fuc21mQVRF0gHWAUFVX3lxTE1NZkdHUXV3c3kxS3oxUUs2OVlBbl9jR2ZpVUk2aHlQR0JXUWRUSzZDMk5tcGU2OGJaVVM0M2UzcUVhUnJ6Qnl0Z0NtWEhtbkVMSEc3M2FCOTB3RlJWNTFuZzhyVWR2YUVMejQ3RWF2SVpZVm5jSktNMWxIRzdFN25pVTR2Um9waWhqdFZrZkMtV3RuTzZKNGotRFN1U3Jjd29jYnF4UFJNNW9mQmhfcXJNTnBYWVlCckt4MHJ2Qk15WEx0WjYzV1oyazV6bDZIZURpMHp4Wmc?oc=5"
     }
    ]
   },
@@ -6740,6 +6754,26 @@
      "u": "https://ge.globo.com/pr/futebol/noticia/2026/12/31/coritiba-tem-proposta-recusada-por-igor-rabello-do-fluminense.ghtml"
     }
    ]
+  },
+  {
+   "id": "atl>juv",
+   "k": "atl",
+   "to": "juv",
+   "novo": {
+    "p": "Atlético",
+    "pos": "Zagueiro",
+    "fr": "Clube não informado",
+    "to": "juv"
+   },
+   "src": [
+    {
+     "h": "otempo.com.br",
+     "d": 1798724363000,
+     "st": 2,
+     "t": "Juventude encaminha o acerto com Atlético.",
+     "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOSWY5WU5wS0JnYTdPVzBqSGthM25uMUJJZGNBdVBKakR2NjF5ODkxb2dkRjdwcFhzNW8wTFpJZjQ5RGY1QzZGT0ZBVFBXYm9JM3RneEdtdVdHbDdHNkFNR2VnZ3VTZUlHZWZ0YUhJcTVfb0VIWUZzTXRlSWkyRlFfV1FHRkNUZlRPZUVJU1Q3V1doMXhMbkV2UjRETVo4UzJUTGhPSEVJNk5qNGp6WU1YMnN4ZUdtR1lzNTY3X0hzWHR6MnVrRW1UWFd1ZndiQ1FPaEZjVVVhYkJ3WDJJM1AwSXVoU1BXZ2Y2R1l6cGNnVG5WS2xaUDI2QUtYTlgtUUVtemlhdUJLaWNwbFVOSGx2UkQxZTZEQlpoNlB4TE43LW4?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7439,6 +7473,11 @@
    "Reprodução",
    "Terra",
    "https://www.terra.com.br/esportes/fluminense/igor-rabello-descarta-saida-para-o-coritiba-e-permanece-no-fluminense,41ce6dd0b303cb4c265c1e15899fdbaeu2saeuxz.html"
+  ],
+  "atl": [
+   "Reprodução",
+   "vavel.com",
+   "https://www.vavel.com/br/futebol/2026/08/05/atletico-mg/1267308-atletico-mg-marca-no-ultimo-lance-vence-o-juventude-e-avanca-as-quartas-da-copa-do-brasil.html"
   ]
  },
  "cots": {
@@ -7743,6 +7782,7 @@
   "lan>Sport": "2026-12-29",
   "ron>FCSB (ROM)": "2026-12-30",
   "pin>juv": "2026-12-28",
-  "vti>Internacional (Série B)": "2026-12-30"
+  "vti>Internacional (Série B)": "2026-12-30",
+  "atl>juv": "2026-12-31"
  }
 }
