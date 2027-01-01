@@ -1,13 +1,9 @@
-Rodada de 01/01/2027, 06:05:16
+Rodada de 01/01/2027, 07:05:19
 
-Coleta: 61 de 61 feeds responderam, 2173 itens.
+Coleta: 61 de 61 feeds responderam, 2167 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 741 antigas, 1420 já vistas, 4 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  Kaio César → Vasco [negociação] Jogada10: "Vasco aumenta proposta por Amuzu após negócio por Kaio César travar"
+Filtro: 0 manchetes de mercado em fonte confiável. Fora: 739 antigas, 1414 já vistas, 8 de fonte não confiável, 6 sem relação com negociação.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (assunto de técnico, dirigente ou fora de campo) Terra: "Palmeiras negocia três reforços para a base em 2027"
+Fontes fora da lista de confiáveis (ignoradas): msn.com (1), mancheteesportiva.com.br (1), portalgoleada.com.br (1), dnoticias.pt (1), imprensa24h.com.br (1), galaticosonline.com (1), prensamercosur.org (1), deolhonacidade.net (1)
 
-Fontes fora da lista de confiáveis (ignoradas): 180graus.com (1), folhape.com.br (1), netfla.com.br (1), fatopaulista.com.br (1)
-
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
