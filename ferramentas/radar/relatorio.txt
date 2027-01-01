@@ -1,9 +1,13 @@
-Rodada de 01/01/2027, 07:05:19
+Rodada de 01/01/2027, 08:05:13
 
-Coleta: 61 de 61 feeds responderam, 2167 itens.
+Coleta: 61 de 61 feeds responderam, 2159 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 0 manchetes de mercado em fonte confiável. Fora: 739 antigas, 1414 já vistas, 8 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 1 manchetes de mercado em fonte confiável. Fora: 755 antigas, 1376 já vistas, 14 de fonte não confiável, 8 sem relação com negociação.
+· a manchete fala em troca por Danilo, mas não achei o outro jogador em fonte confiável.
 
-Fontes fora da lista de confiáveis (ignoradas): msn.com (1), mancheteesportiva.com.br (1), portalgoleada.com.br (1), dnoticias.pt (1), imprensa24h.com.br (1), galaticosonline.com (1), prensamercosur.org (1), deolhonacidade.net (1)
+1 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Terra: "Flamengo quer levar jogo do cariocão para o Nordeste, mas há entrave"
+
+Fontes fora da lista de confiáveis (ignoradas): noticiasaominuto.com.br (2), vitorianews.com.br (2), brasileirao.com.br (1), folhavitoria.com.br (1), noataque.com.br (1), msn.com (1), spacemoney.com.br (1), bnews.com.br (1), rtiesporte.com.br (1), esportenewsmundo.com.br (1), tvsimbrasil.com.br (1), deolhonacidade.net (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
