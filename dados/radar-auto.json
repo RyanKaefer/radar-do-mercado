@@ -1,5 +1,5 @@
 {
- "now": 1798830314666,
+ "now": 1798833941986,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -3384,6 +3384,13 @@
      "st": 1,
      "t": "Grêmio negocia a contratação de Caio Paulista, do Palmeiras.",
      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kUDc3OUZET1dXNHp3MHlkbXI0OExPVVpvY1Uxc2ZtVEhfZFVzSHYxLW9hRU5hTXFEYjNUUXNJcVg0REg3SFRtNDU5cGpNOXl0d0J3bEJIRGswVTZHdk03MWlUZXFKWDhoZTU4WGZZdG9VWVRhVVd3eQ?oc=5"
+    },
+    {
+     "h": "br.bolavip.com",
+     "d": 1798830385000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Caio Paulista, do Palmeiras.",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JX0RJbmwtNkZROHc5M0FLVGRhWDZCVzlDZ2xBaDdDVDVwME1CTlRVUVBXVUFjWWx1WHFQVUtIdFo5YVBqempPbUdsT3NOa3lPN18yM0NTbGJnR3NPUUJWOS1FMW4tSEVoa0dla3QwV2Q?oc=5"
     }
    ]
   },
@@ -4817,6 +4824,13 @@
      "st": 1,
      "t": "Botafogo negocia a contratação de Júnior Santos, do Atlético-MG.",
      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcUotTFROMVJZdnZxbGVFZTJXTFdRa0szZDU2MFF4TEdDaS04UEZPNVdmcDdCdmQwOVFaRFhaNGprcjBvSXZtNnJRSk9pT0VOSjByNFdGbkUtaVZIVEhmaFJiNkJQTWtUSl9OMWZWelFYYkViNC1jVmdSV09SZGpObzQzYnJqSUtmSFlXM1F2YzdTMS1ZOG5ydkdoakd3SFF5Xy11TlhQZGJhaHc?oc=5"
+    },
+    {
+     "h": "itatiaia.com.br",
+     "d": 1798774680000,
+     "st": 2,
+     "t": "Botafogo encaminha o acerto com Júnior Santos, do Atlético-MG.",
+     "u": "https://www.itatiaia.com.br/esportes/futebol/mercado-da-bola/clube-da-serie-a-acerta-contratacao-de-junior-santos-atacante-do-atletico/"
     }
    ]
   },
@@ -6034,6 +6048,13 @@
      "st": 2,
      "t": "Athletico-PR encaminha o acerto com André Silva, do São Paulo.",
      "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcHRFMkc2dW5YMVlHMU14MG1KeG1taTlyWXJRRXlvYmJwNWJQMVdUOEJJX1hhcVp0Smh0MkZNTUVOei1kMk1qNVl6QkhlUWRRZEpyel9CNnNtbUloX1otY2VYV2R1OHdOQm9MMEVfWWVVb1hGVlF6WEt5T2RScS1pdkNubXhxNVlQZFdFXy1maTJ0X0h2dHJSWWgwTFdmTzltbkFlZjBZV09rYTRvQklmR2tuUXdkY3NLMS0yOVFjQTAyNnFDQ1UzTmJ6bUhBOVFJSkhOd0gtMmZfbnVXVGNFdWVSTGFGNVZwZjV0WTV2b1gtMlE?oc=5"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798833066000,
+     "st": 0,
+     "t": "Athletico-PR tem interesse em André Silva, do São Paulo.",
+     "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/01/sao-paulo-negocia-rescisao-de-contrato-de-andre-silva-que-deve-ir-para-o-athletico-pr.ghtml"
     }
    ]
   },
@@ -6993,6 +7014,40 @@
      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM2haTVQ2amVPT2ZydjQzamNpSGVrNTJkMExSdkxWTmNzMnA4NzVlVHBrQXc5TWE2cU9ZanlqOE13clRZM2FxUGZTQlJ0R0NpcTBGMnlRbW5YdXcxWUp2el8ycjg1aEZNR3pVXzRaNWxBdGI4dGRZSzJoc3NjVS1CVWl3U1NWY3lXbmpPTC1weEtzY3ZLaHc?oc=5"
     }
    ]
+  },
+  {
+   "id": "cbo>cap",
+   "k": "cbo",
+   "to": "cap",
+   "src": [
+    {
+     "h": "furacao.com",
+     "d": 1798809600000,
+     "st": 0,
+     "t": "Athletico-PR tem interesse em Johan Carbonero, do Internacional.",
+     "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtWHduQS11TENRS0owTExEakdabWx6M0c4d2NYSHU1UVBSX3BPT0RQTGtfVEFLQ2lMcjNoYTVVWlZiZENIUlJNTGZtZnhaSWYwb0tEOExDXzR0ZHV2YmdKWC1Rbw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "art>sao",
+   "k": "art",
+   "to": "sao",
+   "novo": {
+    "p": "Artur",
+    "pos": "Jogador",
+    "fr": "Botafogo (Série B)",
+    "to": "sao"
+   },
+   "src": [
+    {
+     "h": "espn.com.br",
+     "d": 1798831106000,
+     "st": 1,
+     "t": "São Paulo negocia a contratação de Artur, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOTNkXzE5b0pBS0hVY21fMXJlSDFxelpYV0lUZ3NmQVhId1RtcTBFRk5MQk5jdFFCU3NwVlBNeDZ0X3BCMkZJdDZ5bEJ3TWp0TjNyS25EZFNmdDNnZWh2TnFPNzlqWmgxZHplUVJzZWhqcGxlRHdabXZFN25qcDBBN1FtRkctWDRoTWV6elFtMHpLQmxsX21XYUZWMExtT3U2MjhuVWM3Qm4taEVTUkphRnF2M2JoS3B1V0FEZ2hEVTFaUElU?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7049,12 +7104,6 @@
    "h": "globo.com",
    "u": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-de-jair-ex-vasco.ghtml",
    "p": "Jair"
-  },
-  "jun>Botafogo (Série B)": {
-   "d": 1798768440000,
-   "h": "lance.com.br",
-   "u": "https://www.lance.com.br/futebol-nacional/juventude-anuncia-a-contratacao-de-junior-santos-por-emprestimo.html",
-   "p": "Júnior Santos"
   },
   "ads>sao": {
    "d": 1798822952000,
@@ -7981,6 +8030,7 @@
   "pav>Talleres (ARG)": "2026-12-20",
   "rma>Criciúma": "2026-12-17",
   "fab>vno": "2026-12-26",
+  "pau>gre": "2027-01-01",
   "kla>gre": "2026-12-24",
   "eme>san": "2026-12-24",
   "ebe>rbb": "2026-12-18",
@@ -7997,6 +8047,7 @@
   "leo>bah": "2026-12-21",
   "jun>juv": "2026-12-22",
   "jam>vit": "2026-12-22",
+  "jun>Botafogo (Série B)": "2027-01-01",
   "pei>vno": "2026-12-22",
   "kan>sao": "2026-12-24",
   "xav>vit": "2026-12-25",
