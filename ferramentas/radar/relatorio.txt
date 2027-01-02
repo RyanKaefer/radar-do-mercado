@@ -1,17 +1,17 @@
-Rodada de 02/01/2027, 00:05:07
+Rodada de 02/01/2027, 01:05:12
 
 Coleta: 61 de 61 feeds responderam, 2161 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 780 antigas, 1368 já vistas, 7 de fonte não confiável, 3 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 775 antigas, 1369 já vistas, 14 de fonte não confiável, 0 sem relação com negociação.
   origem de Cristian Olivera: Clube não informado (nenhuma matéria diz)
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
 3 manchetes de mercado ficaram de fora por falta de dado:
    (quem vende é o clube apontado como destino) Bolavip: "Grêmio encaminha venda de Cristian Olivera ao Nacional por US$ 1,5 milhão"
-   (sem clube de destino) Gazeta Esportiva: "Berrío é anunciado como novo reforço do América-MG"
    (não identifiquei o jogador) Terra: "Palmeiras anuncia retorno de ídolo ao elenco"
+   (não identifiquei o jogador) Correio Braziliense: "Tottenham prepara oferta milionária e Cruzeiro pode perder joia"
 
-Fontes fora da lista de confiáveis (ignoradas): diariodegoias.com.br (1), ofluminense.com.br (1), avozdocampo.com (1), poconet.com.br (1), abcdoabc.com.br (1), faroldabahia.com.br (1), explosaotricolor.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): agoralitoral.com.br (1), msn.com (1), brasileirao.com.br (1), flashscore.com.br (1), flashscore.pt (1), imprensa24h.com.br (1), saopaulo.blog (1), m.supervasco.com (1), jornalopiniao.net (1), causaoperaria.org.br (1), m.dongqiudi.com (1), blogdoanderson.com (1), diariodaregiao.com.br (1), esportenewsmundo.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
