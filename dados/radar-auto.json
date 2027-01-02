@@ -1,5 +1,5 @@
 {
- "now": 1798851908435,
+ "now": 1798855510608,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -5899,13 +5899,6 @@
      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUmZqVjZuQ3BMRUJILWJ2MnZFZXlMSDJpY3dpdHloWF9WZUZPS3hQaEhYREdlcGYyTXhaUkw3Qi12Tk9ZNU5SYXdSTWloV3JBVzJDTE1MeVJfUkd2T2pvazZkYjJMaHFYakVsa1NvdUtrN3pvZlpWZElCX3ZmSHkzTXp2cnFtci1Eb0E?oc=5"
     },
     {
-     "h": "itatiaia.com.br",
-     "d": 1798394780000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
-     "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVkxaWlhDbkxQb2lfT0twdTZtVEtFM2cyVDZ5OEhRVlRsbkI4VC12OTBCSzQ5NFBHMnREMHprV3VNUlUxZ2hya3RmR2ZpMU5IZFpIZ1lnMTA5YmJZOHZfZWU2emZCLTY0SWx2S19CTHF4eUY0NFdlNE1HUUdTNlY3ZnEyVFJzMm0xUWdrQ2xnUWlGeDM5bm0wcTdCUWhTak5VNW83b3FNZDRSUERMMkVSbVRxTnRqN2RBd2M2VmplNEtrUWxoNDF6Tk9iMWQ2RXRqN0gxRW9xVzVGOGYtWkM4TnlSd1V1UQ?oc=5"
-    },
-    {
      "h": "terra.com.br",
      "d": 1798400160000,
      "st": 2,
@@ -5953,6 +5946,13 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQajFsZTVNeFo4SjlCenBoM2lLS3hfVzE2OGtfWFRheXdOQTB1RHFBUndoczRJR3RsMVJRSEQxMkJRNHduc3VZZDVybDdTS3RkVVZidlRTRUt1ZHozeFhoeXYweG1rQ3BwNndXcVFrYmVrS0dlTGtaR1NsQXJFcl9IYUxSNF82cE9kRW9iSHVXVExPcURRalZqM3otaU93cEtBV1Y2QWppZ2tVMlBEdXY2bU9sLWstM0dkNDI5MzNjOVVyVGZIN0RYS3VUYVdQYmxDeFMtNnhialB6QQ?oc=5"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798833679000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Adson, do Vasco.",
+     "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZEV6QjItWGQ2T3ZGaUpNaHZ1dmU1MGJTSjNkY0lwQlhOWkFQSUxTY19laFhKVnVqdGZOb25rcVdHSERVNnEwV2J2aXdJbWxMaVNBZGxZSF9pcV9iaG9ELXJRcWg5MTh3U1hxVkQxdFhUZmV0RmEzYnJjMDJWNnVYVVMzem1oa3U1QmVXWkc5RnBEWWJPSHZPallCcVltODd0LWQteWh6cnZQVTNlMzlIVGlhUmNnZzNSd1FFNVRKX2ZqakdBTHRwc2p4Nk54cXk4ZHVlV19NZUc?oc=5"
     }
    ]
   },
@@ -7172,12 +7172,6 @@
    "h": "globo.com",
    "u": "https://oglobo.globo.com/esportes/futebol/botafogo/noticia/2026/12/30/botafogo-anuncia-a-contratacao-de-jair-ex-vasco.ghtml",
    "p": "Jair"
-  },
-  "ads>sao": {
-   "d": 1798822952000,
-   "h": "lance.com.br",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONk1TcmM1RDRBTERCcGlycU56ZHVVQ2hyWmh3OEhKVU9mMFJLajFiTzQyTExWdTQ0OUZ6aWczU3FPcGozYUljbHkyaGNhSlROTUlSVVlzQ2F5SElEclV6RVFnYVByamVmbjhwd3dOb1Q1S1ZuTWg2NmNXS0JwV0ZEel9zeUVKekZULUd3TXJZQnVwNmVvYWc1WEREdUJBcTVLZkJMd0ZzRFFTMWJWWTl4SHA0Z0lodw?oc=5",
-   "p": "Adson"
   }
  },
  "fotos": {
@@ -8132,6 +8126,7 @@
   "ccz>vit": "2026-12-09",
   "fbn>pal": "2026-12-16",
   "ade>Botafogo (Série B)": "2026-12-26",
+  "ads>sao": "2026-12-27",
   "fel>rbb": "2026-12-30",
   "sil>cap": "2026-12-27",
   "lep>juv": "2026-12-28",
