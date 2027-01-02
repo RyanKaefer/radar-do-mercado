@@ -1,5 +1,5 @@
 {
- "now": 1798895110151,
+ "now": 1798898710628,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -1021,6 +1021,13 @@
      "st": 3,
      "t": "Hereda é confirmado como reforço do Novorizontino.",
      "u": "https://www.terra.com.br/esportes/novorizontino-confirma-contratacao-do-lateral-hereda-para-a-temporada-2027,580d13743f1efb47ee49f92126fbf556wbfzo4wi.html"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798896987000,
+     "st": 3,
+     "t": "Hereda é confirmado como reforço do Novorizontino.",
+     "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZWtYaFRYeC1JeDBuOGRYaWFHbUxINmpzaHRIeU9xVTFhQ1hHWWd1eTd3cGllZTF5NDg5X0FPYWYxQlM4Q2F4SmY0b2h0UzN0SjQxcUE2REJOZGdCUEN2UDVZNlZxNU5WX2NwY1o3MzdSYnZtNlRFUzBfYzl1d25YNnhZQk1SWmI1Y3htUnBidGdsMDltNlVpRVN3OVlmTlk0OUhNUDM4REtDd1N3ZGZMOWtvU2I5aVRuZmZmakZrLVlINmtzWmJxck1ZWVBHRjlQUnU0aXprMzgtb1BoZmdfV2U4NWdvUk3SAfYBQVVfeXFMTldYYkhWY0I1d3U4YVRuN2l0bHZxNHF6V3p5dC04SXNPbUFrTjNzd2ZOaDVmMFcwaWtjV1JITUtmT29jT3dGdzJ6T3pKVE1FRHE0dUVqaVR1d2ZDZmw2dF90RVpORWdCWjRRbUtydHh2V3lnVkJNVXpfMnI5Q0VWbF96U2hXcDFDMVM2bG55YjRNVUFHZk9NSzh2SzgtbVdFNmdodWd2VkdTT2E3SHBhZW5tVHBJMHBRLVE4amRSd2ZCZDFoZG42YW9GR3Q4c29kTUJDcTlZRVZrT2EyVWFYMkE1dFMyM25vX3BGcHFhRzdBM1d2S2pR?oc=5"
     }
    ]
   },
@@ -1622,6 +1629,13 @@
      "st": 1,
      "t": "Clube inglês entra na briga por Vitinho. O Cruzeiro ainda precisa de acordo com o Botafogo.",
      "u": "https://www.terra.com.br/esportes/futebol/mercado-da-bola/botafogo-clube-ingles-sonda-vitinho-e-cruzeiro-monitora-lateral,f246bd1efa34229b7a07ea78ed6e907csn8yvv5k.html"
+    },
+    {
+     "h": "espn.com.br",
+     "d": 1798898012000,
+     "st": 2,
+     "t": "Cruzeiro encaminha o acerto com Vitinho, do Botafogo.",
+     "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYVBvekJKY0hQWGh6MFZuR0U2U25ZVFhVSDhZWncyYjlIOWN6VDEySWtCNVJCZzdvdmVleXZURmRqSXFxRWxjcVNNdFpZd05NU1lKV21qTDEwUUJsRE1oUnZUZjByaDJaeHhIN0lVOEJCODFxUTZoalhFSXR0QlpYVklHODNFdnZoVkp0TU9LN29WX2JKQ0lFOXd5cTRGdHk1MmN5V19YZ3Z4bU9QdnA2TVJoT1NnSXUzVkFSOEJNQklLbmJwUWdmdDBleHh3Z0FTQ2lXOXktbDF0dw?oc=5"
     }
    ]
   },
@@ -2572,25 +2586,11 @@
    },
    "src": [
     {
-     "h": "uol.com.br",
-     "d": 1797679860000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino.",
-     "u": "https://www.uol.com.br/esporte/colunas/gabriel-sa/2026/12/19/sao-paulo-encaminha-contratacao-de-patrick-do-furia-novorizontino.htm"
-    },
-    {
      "h": "espn.com.br",
      "d": 1797705882000,
      "st": 2,
      "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino.",
      "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GbDJmWFBuWklZdDBPR04xT0dic1c4YzBXZjVWOXppWEJucmpjVnlwWFdvdG5BeTdJTXdPU0VOU0o4OGZGZjNVU1Z4TUhxd3N6aGZXZWplbDVaMTFQaVE?oc=5"
-    },
-    {
-     "h": "boainformacao.com.br",
-     "d": 1797693600000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Patrick, do Novorizontino.",
-     "u": "https://boainformacao.com.br/2026/12/sao-paulo-negocia-zagueiro-patrick-com-novorizontino-sob-risco-de-divida/"
     },
     {
      "h": "cnnbrasil.com.br",
@@ -2640,6 +2640,20 @@
      "st": 3,
      "t": "Patrick é confirmado como reforço do São Paulo.",
      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnNkVDBpOE01MnNEWnVKMjNzWUduUnNGYWtoVGhKbkFQNGZxWWc5UnpMb20zb1NVZjFnR3hWendMa09IeERWNkZNQ0h4QkI1T09hbDFoOFBScGVtTHJVM28wZUIySUNWaDlvdUJYMmVwb1ZiRXZfaXJUa1dJOS11M1Bfelg4ZmZRajNBMVR6c3ZUU1A5eWdXQkNfcXZyV3RtTGlVN05BanVKSy13ZzRCOWM4N1V4LThjal9mQXBNczBCdlBVdGtuRjNGY2hySnBaeFdGY3ZKMkdBcjk0OEYyckZuYw?oc=5"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1798896900000,
+     "st": 3,
+     "t": "Patrick é confirmado como reforço do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSTFIc1gybHo3VkI0dGVwektPaWV3ZVNFRFZEMHFfRWZZcTg2LVVxM2FvVFp4aGR2NWNRdE1wa2tKRU85X2lVNHA5U1ZhNDNCR29oX3lURkdjb0YzMHVJSVVjZTlTVDN6QVdWUmd3RXY4ZG0zUW84Ti1tTVR6UDZyMWpLY0RxcGJEOUg2c3BGMjUzRlNOM0ZBejIxckZMWDdDV3pBTnNOazVNajE0SGJyZk9VQWdrVzNlQlNYUy0zWmpZcDBpMmZ1QnBEckMxaHhtaXNFeUQyczB0N056RDlaZHNaOThXRmRXNWlXa1BjNnBkN3M?oc=5"
+    },
+    {
+     "h": "band.com.br",
+     "d": 1798897974000,
+     "st": 3,
+     "t": "Patrick é confirmado como reforço do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUVxNm5JcTc3Z3FMUnN6b25YU19mb2NpZlhOY3RORXY2c2poNVNXMl9USE5uYk10Qm5QX3RQQ3M5MkU3SHpib0ZOQ1ZMLUs2NUpPS1ZVTDg2Tlgwa3pFaWRhTkV1YldkUnc5Q0J0dzRTYUxSclEwUEFPekU0a1czcVNCdnNkckFzdld2eE5uRkNkODNPU0VYOWVHcVVBeE9BaDF3Z3VLWFhIdkI0eVE?oc=5"
     }
    ]
   },
@@ -7183,6 +7197,46 @@
      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjhUMHVtbzVVeWEyVnhnOERTbjNuUDF2TmxxRDlUX205Znk1Y3pKMlFDZk1rSDJHQmZvdjc1SGdNQWJhTGpTVkM2VjFmbVAxT0Y1Q3VoOUtUS2J3SkYtcm9GOGRsSXM2V1phb05QLU96M1FpNTdLajBWdUJKLUp2YTBabVFYQm12cnVkU0s3RkpiX2ZpMGtBazlRd0tfcFZ6RHVLSHdtUGtsTTBjbUZsV19vM19KRDB1Z0JMMGo1a3BwQUFxMWNGTNIBzgFBVV95cUxOV2tadFdDZ05BUHc2c0YwUERXVFNqZXp5NWVJRW5iYWQwUWtLVmtaTlp1eVo4TFNkSVBtclp1bnBNMlhUcWpCRXJ6Umg2WEFWMU5fXy0zSTE4QXBsQm1mVGI2ZUpVNWQxc1FKcndpay0wMEJtN2lXT2hRbDl4eDJ2b2pYV1NZX2R0eTl0cXZOWXNSemtqamVOZjR6TU1TbER0NmxGZTFrS19odFhUbGE2TUNoSnhwd0U0dldSYlU0ZG5SVjVjVXhDWHl0U3ZTdw?oc=5"
     }
    ]
+  },
+  {
+   "id": "sca>gre",
+   "k": "sca",
+   "to": "gre",
+   "novo": {
+    "p": "Gustavo Scarpa",
+    "pos": "Meio-campista",
+    "fr": "cam",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "br.bolavip.com",
+     "d": 1798892044000,
+     "st": 1,
+     "t": "Grêmio negocia a contratação de Gustavo Scarpa, do Atlético-MG.",
+     "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRkdVUUNpWmZvZG5pRjhacWdvakFMckx0OWpMc3lHdE1kRTdVa3U5Y1hfRzREaEVXYTZuODhvRUprV3hEcEhXWXAtYll5ZUtEa1VaR2c1OFRqSjF3ejU0RVBvZE9xZHVOSGh2RENEWjkwSndRWWVTWVJoV2pDbS1VYmV3QUhySUVpd0hTdGM0amJVSTk1WTMwOXBWR05SR0trMTZRRzZxTHdDMWstU0pxZkt3SjN4LUxvSzhzdlJn?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "kik>gre",
+   "k": "kik",
+   "to": "gre",
+   "novo": {
+    "p": "Kike",
+    "pos": "Jogador",
+    "fr": "Clube não informado",
+    "to": "gre"
+   },
+   "src": [
+    {
+     "h": "sougremio.com.br",
+     "d": 1798896000000,
+     "st": 2,
+     "t": "Grêmio encaminha o acerto com Kike.",
+     "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN29Vb2UzeE9aWU9OZ3RjSTVrYndIel9LMmxxOEhxekxtWU9HRUstNThhYU1xZi1TODM5c2U5eWZuLVdRbGJfN2hFWTR5bjdtNi1FUE91TWdNUXRXal9VZEJldkdNVUg3ZXBzV18xNmFNRld6eHpqTk82TnpleXZjVDFjUjQ?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7911,6 +7965,11 @@
    "Foto",
    "Wikimedia Commons",
    "https://commons.wikimedia.org/wiki/File:Caen_-_Rennes_20140709_-_Pedro_Henrique.JPG"
+  ],
+  "kik": [
+   "Reprodução",
+   "portaldogremista.com.br",
+   "https://portaldogremista.com.br/kike-olivera-nacional-salario-gremio-negociacao/"
   ]
  },
  "cots": {
@@ -8127,6 +8186,7 @@
   "rre>vas": "2026-11-18",
   "and>Napoli (ITA)": "2026-12-17",
   "vei>pal": "2026-12-03",
+  "vit>cru": "2027-01-02",
   "mar>pal": "2026-12-29",
   "mos>vas": "2026-12-10",
   "mdc>gre": "2026-11-15",
@@ -8220,6 +8280,7 @@
   "atl>juv": "2026-12-31",
   "ssa>vas": "2026-12-31",
   "dio>Marcelo Teixeira": "2027-01-01",
-  "peh>Paysandu (Série C)": "2027-01-02"
+  "peh>Paysandu (Série C)": "2027-01-02",
+  "kik>gre": "2027-01-02"
  }
 }

@@ -1,26 +1,37 @@
-Rodada de 02/01/2027, 10:05:10
+Rodada de 02/01/2027, 11:05:10
 
-Coleta: 61 de 61 feeds responderam, 2236 itens.
+Coleta: 61 de 61 feeds responderam, 2248 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 12 manchetes de mercado em fonte confiável. Fora: 770 antigas, 1406 já vistas, 30 de fonte não confiável, 6 sem relação com negociação.
-+ ATUALIZA  Patrick → São Paulo [assinado] ge: "São Paulo anuncia a contratação do zagueiro Patrick, do Novorizontino"
-+ ATUALIZA  Patrick → São Paulo [assinado] Estadão: "São Paulo anuncia a contratação do zagueiro Patrick, primeiro reforço para a temporada 2027"
-  Pedro Henrique: Flamengo → Paysandu: só correiobraziliense.com.br noticiou; entra com nota baixa até outra fonte confirmar.
-  foto de Pedro Henrique: retrato da Wikipédia, https://commons.wikimedia.org/wiki/File:Caen_-_Rennes_20140709_-_Pedro_Henrique.JPG
-★ NOVA      Pedro Henrique: Flamengo → Paysandu [acerto] 1 fonte: "Flamengo oficializa Pedro Henrique no elenco profissional e ganha primeiro reforço para 2027"
-  Carrascal: Flamengo → Cruzeiro: só odia.ig.com.br noticiou; entra com nota baixa até outra fonte confirmar.
-★ NOVA      Carrascal: Flamengo → Cruzeiro [negociação] 1 fonte: "Artur Jorge diz ter recebido oferta do Flamengo antes de Papa chegar"
+Filtro: 23 manchetes de mercado em fonte confiável. Fora: 764 antigas, 1383 já vistas, 48 de fonte não confiável, 14 sem relação com negociação.
+  estágio baixou para 2: "contrata" sem confirmação no texto. "São Paulo contrata Patrick, zagueiro que se destacou pelo Novorizontino"
+  origem de Kike: Clube não informado (nenhuma matéria diz)
++ ATUALIZA  Patrick → São Paulo [assinado] UOL: "São Paulo anuncia a contratação do zagueiro Patrick, primeiro reforço para a temporada 2027"
++ ATUALIZA  Hereda → Novorizontino [assinado] ge: "Novorizontino oficializa a contratação do lateral Hereda, ex-CRB"
++ ATUALIZA  Patrick → São Paulo [assinado] Band: "São Paulo anuncia o zagueiro Patrick como primeiro reforço para 2027"
++ ATUALIZA  Vitinho → Cruzeiro [acerto] ESPN: "Cruzeiro vence concorrência do Atlético-MG e encaminha contratação de Vitinho, do Botafogo"
+  Gustavo Scarpa: Atlético-MG → Grêmio: só br.bolavip.com noticiou; entra com nota baixa até outra fonte confirmar.
+★ NOVA      Gustavo Scarpa: Atlético-MG → Grêmio [negociação] 1 fonte: "Grêmio busca acordo com Atlético-MG para contratar Gustavo Scarpa"
+  Kike: Clube não informado → Grêmio: só sougremio.com.br noticiou; entra com nota baixa até outra fonte confirmar.
+  foto de Kike: foto em campo, legenda cita o jogador, https://portaldogremista.com.br/kike-olivera-nacional-salario-gremio-negociacao/
+★ NOVA      Kike: Clube não informado → Grêmio [acerto] 1 fonte: "Grêmio aceita proposta por Kike, mas Nacional ainda precisa acertar salário"
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 · Gustavinho segue sem foto; procuro de novo na próxima rodada.
 
-5 manchetes de mercado ficaram de fora por falta de dado:
-   (sem clube de destino) Jogada10: "Botafogo anuncia a contratação de Túlio Eduardo, da Chapecoense"
+12 manchetes de mercado ficaram de fora por falta de dado:
+   (assunto de técnico, dirigente ou fora de campo) ge: "Carlos Coronel abre mão de contrato, aceita parcelar dívida e encaminha saída do São Paulo"
+   (não identifiquei o jogador) Mais Goiás: "Vila Nova acerta contratação de atacante ex-Joinville e chega a 11 reforços anunciados"
+   (não identifiquei o jogador) Lance!: "Corinthians avalia futuro de três nomes do elenco antes do Paulistão"
+   (sem clube de destino) Lance!: "Palmeiras tenta negociar Felipe Anderson, mas enfrenta dificuldades"
+   (não identifiquei o jogador) Bolavip: "Hugo Farias mal saiu do Corinthians e já vai assinar com novo clube"
    (não identifiquei o jogador) Correio Braziliense: "Europeus de olho: zagueiro vira preocupação e muda os planos do Cruzeiro"
    (assunto de técnico, dirigente ou fora de campo) Correio Braziliense: "Antes de Papa, Flamengo tentou técnico com contrato até 2030"
-   (não identifiquei o jogador) Bolavip: "Hugo Farias mal saiu do Corinthians e já vai assinar com novo clube"
-   (não identifiquei o jogador) Correio Braziliense: "Oferecido ao Inter, atacante do Tijuana entra no radar colorado"
+   (não identifiquei o jogador) UOL: "São Paulo anuncia zagueiro campeão da Série B pelo Novorizontino"
+   (não identifiquei o jogador) Mais Goiás: "Atacante ex-Joinville é o 11° reforço do Vila Nova anunciado para a temporada 2027"
+   (não identifiquei o jogador) Lance!: "São Paulo anuncia contratação de reforço para a zaga"
+   (assunto de técnico, dirigente ou fora de campo) Meu Timão: "Corinthians acerta a contratação de pivô com passagem pela base"
+   (não identifiquei o jogador) Rádio Caxias: "Juventude encaminha acerto com atacante ex-Sport"
 
-Fontes fora da lista de confiáveis (ignoradas): vitorianews.com.br (4), tribunadejundiai.com.br (2), m.dongqiudi.com (2), soutigrao.com (1), wscom.com.br (1), thefootball.com.br (1), bnews.com.br (1), msn.com (1), jornalopiniao.net (1), zeiro.com.br (1), vascaino.net (1), spfc.net (1), netflu.com.br (1), boca.com.br (1), gazetaweb.com (1), saopaulofc.net (1), saopaulo.blog (1), jornaldotocantins.com.br (1), arqtricolor.com (1), instagram.com (1), abcdoabc.com.br (1), folhavitoria.com.br (1), esportegoiano.com.br (1), maisfutebol.iol.pt (1), carlosbatista.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): vitorianews.com.br (3), tmc.com.br (3), atribuna.com.br (2), portalhortolandia.com.br (2), egool.com.br (2), m.dongqiudi.com (2), noataque.com.br (1), aratuon.com.br (1), gazetaderiopreto.com.br (1), soutigrao.com (1), antena10fm.com.br (1), agoralitoral.com.br (1), soufortaleza.com (1), nossoflu.com.br (1), esportenewsmundo.com.br (1), itamarajunoticias.com.br (1), antenadosnofutebol.com.br (1), jornalopiniao.net (1), supervasco.com (1), bnews.com.br (1), abcdjornal.com.br (1), 365scores.com (1), saopaulosecreto.com (1), t.co (1), esporte.ig.com.br (1)
 
-Resultado: 2 negociações novas, 2 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 2 negociações novas, 4 atualizações, 0 retiradas, 0 aguardando.
