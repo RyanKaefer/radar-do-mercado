@@ -1,5 +1,5 @@
 {
- "now": 1798891511595,
+ "now": 1798895110151,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -2572,20 +2572,6 @@
    },
    "src": [
     {
-     "h": "ge.globo.com",
-     "d": 1797605028000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Patrick, do Novorizontino.",
-     "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/18/sao-paulo-negocia-a-contratacao-de-zagueiro-patrick-do-novorizontino.ghtml"
-    },
-    {
-     "h": "gazetaesportiva.com",
-     "d": 1797615489000,
-     "st": 1,
-     "t": "São Paulo negocia a contratação de Patrick, do Novorizontino.",
-     "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-negociacao-novorizontino-patrick/"
-    },
-    {
      "h": "uol.com.br",
      "d": 1797679860000,
      "st": 2,
@@ -2640,6 +2626,20 @@
      "st": 2,
      "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino. Valor citado: R$ 6,6 mi.",
      "u": "https://www.terra.com.br/esportes/sao-paulo/sao-paulo-hoje-reuniao-por-renovacao-de-lucas-moura-possivel-saida-de-arboleda-acerto-de-r-66-milhoes-por-patrick-tentativa-por-barletta-pedida-de-r-10-milhoes-por-mailton-e-liberacao-de-maik,abc14f1dab36e34fc92af907da1f4678dnxfp6de.html"
+    },
+    {
+     "h": "ge.globo.com",
+     "d": 1798892479000,
+     "st": 3,
+     "t": "Patrick é confirmado como reforço do São Paulo.",
+     "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sao-paulo-anuncia-a-contratacao-do-zagueiro-patrick-do-novorizontino.ghtml"
+    },
+    {
+     "h": "estadao.com.br",
+     "d": 1798894246000,
+     "st": 3,
+     "t": "Patrick é confirmado como reforço do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnNkVDBpOE01MnNEWnVKMjNzWUduUnNGYWtoVGhKbkFQNGZxWWc5UnpMb20zb1NVZjFnR3hWendMa09IeERWNkZNQ0h4QkI1T09hbDFoOFBScGVtTHJVM28wZUIySUNWaDlvdUJYMmVwb1ZiRXZfaXJUa1dJOS11M1Bfelg4ZmZRajNBMVR6c3ZUU1A5eWdXQkNfcXZyV3RtTGlVN05BanVKSy13ZzRCOWM4N1V4LThjal9mQXBNczBCdlBVdGtuRjNGY2hySnBaeFdGY3ZKMkdBcjk0OEYyckZuYw?oc=5"
     }
    ]
   },
@@ -7143,6 +7143,46 @@
      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXdqaVdwZWxHU1pwNVNPZzF0WnBSdk5iWUJOR3NaVEZtSkduSG53Qzg2RlBlUXRqUFJ4NmxXUVotTUJBVkYyc0dzQ0g1SklZakJZM1dxa0wweHUtaTNrakY3S0hnQ2ZJNnU1eGVkb09mV2VEd2liRE5BWjhVLUx3UDk0Y28wdGhmdTFUY2diai1HelFmUnF2V2RYbnQ4RFJ0SnJwV9IBqgFBVV95cUxNbDBvVmVGX0VEQTZQNG1QaE9vbTV5M3dMNkNsUHNsTVRzSWVNa2tXRWlER3lWYWM1Y3R1MnZWaEkwMWFPeG0yaVZiNDZFMzdPa0RzQUJXUFB2QTlXYmk5N253M3NLbjBlbk5NYklQVGs1eTN2eHFJVTlVVkQxS01JZ29yRVBMaVVwNlhpamdQVkY0VlE5SHFIYlhXZzdmWUM1Um1XSlBmcE4zdw?oc=5"
     }
    ]
+  },
+  {
+   "id": "peh>Paysandu (Série C)",
+   "k": "peh",
+   "to": "Paysandu (Série C)",
+   "novo": {
+    "p": "Pedro Henrique",
+    "pos": "Meio-campista",
+    "fr": "fla",
+    "to": "Paysandu (Série C)"
+   },
+   "src": [
+    {
+     "h": "correiobraziliense.com.br",
+     "d": 1798863000000,
+     "st": 2,
+     "t": "Paysandu encaminha o acerto com Pedro Henrique, do Flamengo.",
+     "u": "https://1news.correiobraziliense.com.br/noticia/917620/esportes/flamengo-oficializa-pedro-henrique-no-elenco-profissional-e-ganha-primeiro-reforco-para-2027-02012027"
+    }
+   ]
+  },
+  {
+   "id": "cac>cru",
+   "k": "cac",
+   "to": "cru",
+   "novo": {
+    "p": "Carrascal",
+    "pos": "Atacante",
+    "fr": "fla",
+    "to": "cru"
+   },
+   "src": [
+    {
+     "h": "odia.ig.com.br",
+     "d": 1798893791000,
+     "st": 1,
+     "t": "Cruzeiro fez proposta por Carrascal, do Flamengo.",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZjhUMHVtbzVVeWEyVnhnOERTbjNuUDF2TmxxRDlUX205Znk1Y3pKMlFDZk1rSDJHQmZvdjc1SGdNQWJhTGpTVkM2VjFmbVAxT0Y1Q3VoOUtUS2J3SkYtcm9GOGRsSXM2V1phb05QLU96M1FpNTdLajBWdUJKLUp2YTBabVFYQm12cnVkU0s3RkpiX2ZpMGtBazlRd0tfcFZ6RHVLSHdtUGtsTTBjbUZsV19vM19KRDB1Z0JMMGo1a3BwQUFxMWNGTNIBzgFBVV95cUxOV2tadFdDZ05BUHc2c0YwUERXVFNqZXp5NWVJRW5iYWQwUWtLVmtaTlp1eVo4TFNkSVBtclp1bnBNMlhUcWpCRXJ6Umg2WEFWMU5fXy0zSTE4QXBsQm1mVGI2ZUpVNWQxc1FKcndpay0wMEJtN2lXT2hRbDl4eDJ2b2pYV1NZX2R0eTl0cXZOWXNSemtqamVOZjR6TU1TbER0NmxGZTFrS19odFhUbGE2TUNoSnhwd0U0dldSYlU0ZG5SVjVjVXhDWHl0U3ZTdw?oc=5"
+    }
+   ]
   }
  ],
  "fora": {
@@ -7866,6 +7906,11 @@
    "Reprodução",
    "spfc.net",
    "https://spfc.net/news/287972/artur-mal-deixou-o-sao-paulo-e-dois-clubes-ja-entraram-na-disputa-pelo-atacante"
+  ],
+  "peh": [
+   "Foto",
+   "Wikimedia Commons",
+   "https://commons.wikimedia.org/wiki/File:Caen_-_Rennes_20140709_-_Pedro_Henrique.JPG"
   ]
  },
  "cots": {
@@ -8174,6 +8219,7 @@
   "vti>Internacional (Série B)": "2026-12-30",
   "atl>juv": "2026-12-31",
   "ssa>vas": "2026-12-31",
-  "dio>Marcelo Teixeira": "2027-01-01"
+  "dio>Marcelo Teixeira": "2027-01-01",
+  "peh>Paysandu (Série C)": "2027-01-02"
  }
 }
