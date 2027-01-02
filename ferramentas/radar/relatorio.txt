@@ -1,14 +1,21 @@
-Rodada de 02/01/2027, 07:05:12
+Rodada de 02/01/2027, 08:05:10
 
-Coleta: 61 de 61 feeds responderam, 2216 itens.
+Coleta: 61 de 61 feeds responderam, 2173 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 777 antigas, 1420 já vistas, 11 de fonte não confiável, 6 sem relação com negociação.
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 766 antigas, 1380 já vistas, 18 de fonte não confiável, 3 sem relação com negociação.
++ ATUALIZA  André Silva → Athletico-PR [acerto] UmDois Esportes: "Atacante rescinde com gigante da Série A e abre caminho para acerto com Athletico"
+  origem de Gustavinho: Clube não informado (nenhuma matéria diz)
+· a manchete fala em troca por Danilo, mas não achei o outro jogador em fonte confiável.
+  Gustavinho: Clube não informado → Vasco: só vasconoticias.com.br noticiou; entra com nota baixa até outra fonte confirmar.
+  Gustavinho: Clube não informado → Vasco: entra sem foto; sigo procurando nas próximas rodadas.
+★ NOVA      Gustavinho: Clube não informado → Vasco [negociação] 1 fonte: "Athletic-MG faz proposta ao Vasco pelo empréstimo de Gustavinho"
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (assunto de técnico, dirigente ou fora de campo) UOL: "São Paulo anuncia a contratação do técnico Rafael Guanaes até o final de 2028"
    (não identifiquei o jogador) Gazeta Esportiva: "Presidente do Flamengo anuncia parceria com o BRB"
 
-Fontes fora da lista de confiáveis (ignoradas): m.dongqiudi.com (3), netfla.com.br (1), tribunadejundiai.com.br (1), opopular.com.br (1), esporte.ig.com.br (1), sobralonline.com.br (1), noticiasdecoimbra.pt (1), vitorianews.com.br (1), instagram.com (1)
+Fontes fora da lista de confiáveis (ignoradas): vitorianews.com.br (4), esportenewsmundo.com.br (3), tribunadosertao.com.br (2), noticiasaominuto.com.br (1), fogaonet.com (1), leonino.pt (1), reporterdiario.com.br (1), folhadoleste.com.br (1), reporterpb.com.br (1), portalgoleada.com.br (1), opopular.com.br (1), m.dongqiudi.com (1)
 
-Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 1 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
