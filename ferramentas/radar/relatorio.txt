@@ -1,18 +1,17 @@
-Rodada de 01/01/2027, 23:05:10
+Rodada de 02/01/2027, 00:05:07
 
-Coleta: 61 de 61 feeds responderam, 2155 itens.
+Coleta: 61 de 61 feeds responderam, 2161 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 5 manchetes de mercado em fonte confiável. Fora: 769 antigas, 1359 já vistas, 15 de fonte não confiável, 6 sem relação com negociação.
-↺ VOLTA AO SITE Adson → São Paulo: notícia nova em CNN Brasil.
-+ ATUALIZA  Adson → São Paulo [acerto] CNN Brasil: "Adson é reprovado em exames médicos e negociação entre São Paulo e Vasco é cancelada"
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 780 antigas, 1368 já vistas, 7 de fonte não confiável, 3 sem relação com negociação.
+  origem de Cristian Olivera: Clube não informado (nenhuma matéria diz)
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
 3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) Meu Timão: "Corinthians acerta venda parcelada de zagueiro ao Vitória"
+   (quem vende é o clube apontado como destino) Bolavip: "Grêmio encaminha venda de Cristian Olivera ao Nacional por US$ 1,5 milhão"
+   (sem clube de destino) Gazeta Esportiva: "Berrío é anunciado como novo reforço do América-MG"
    (não identifiquei o jogador) Terra: "Palmeiras anuncia retorno de ídolo ao elenco"
-   (não identifiquei o jogador) GZH: "ACBF anuncia pivô como segundo reforço para a temporada de 2027"
 
-Fontes fora da lista de confiáveis (ignoradas): maisregiao.com.br (1), saopaulo.blog (1), flashscore.pt (1), msn.com (1), radiopampa.com.br (1), antenadosnofutebol.com.br (1), jurua24horas.com (1), brasileirao.com.br (1), supervasco.com (1), esportenewsmundo.com.br (1), ncnews.com.br (1), esporte.ig.com.br (1), opopular.com.br (1), polemicaparaiba.com.br (1), m.dongqiudi.com (1)
+Fontes fora da lista de confiáveis (ignoradas): diariodegoias.com.br (1), ofluminense.com.br (1), avozdocampo.com (1), poconet.com.br (1), abcdoabc.com.br (1), faroldabahia.com.br (1), explosaotricolor.com.br (1)
 
-Resultado: 0 negociações novas, 1 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
