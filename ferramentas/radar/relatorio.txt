@@ -1,17 +1,18 @@
-Rodada de 02/01/2027, 01:05:12
+Rodada de 02/01/2027, 02:05:28
 
-Coleta: 61 de 61 feeds responderam, 2161 itens.
+Coleta: 61 de 61 feeds responderam, 2179 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 3 manchetes de mercado em fonte confiável. Fora: 775 antigas, 1369 já vistas, 14 de fonte não confiável, 0 sem relação com negociação.
+Filtro: 3 manchetes de mercado em fonte confiável. Fora: 761 antigas, 1394 já vistas, 16 de fonte não confiável, 3 sem relação com negociação.
   origem de Cristian Olivera: Clube não informado (nenhuma matéria diz)
+  origem de Luís Mandaca: Clube não informado (nenhuma matéria diz)
+· a manchete fala em troca por Amuzu, mas não achei o outro jogador em fonte confiável (pista: Gabriel Pereira).
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
+2 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Boa Informação: "Grêmio São-Carlense contrata atacante marroquino Luciano"
    (quem vende é o clube apontado como destino) Bolavip: "Grêmio encaminha venda de Cristian Olivera ao Nacional por US$ 1,5 milhão"
-   (não identifiquei o jogador) Terra: "Palmeiras anuncia retorno de ídolo ao elenco"
-   (não identifiquei o jogador) Correio Braziliense: "Tottenham prepara oferta milionária e Cruzeiro pode perder joia"
 
-Fontes fora da lista de confiáveis (ignoradas): agoralitoral.com.br (1), msn.com (1), brasileirao.com.br (1), flashscore.com.br (1), flashscore.pt (1), imprensa24h.com.br (1), saopaulo.blog (1), m.supervasco.com (1), jornalopiniao.net (1), causaoperaria.org.br (1), m.dongqiudi.com (1), blogdoanderson.com (1), diariodaregiao.com.br (1), esportenewsmundo.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): m.dongqiudi.com (5), esportenewsmundo.com.br (2), supervasco.com (1), gaz.com.br (1), brasileirao.com.br (1), diariodaregiao.com.br (1), netfla.com.br (1), causaoperaria.org.br (1), saopaulo.blog (1), araraquaranews.com.br (1), tufutbolero.com (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
