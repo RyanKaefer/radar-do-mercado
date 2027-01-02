@@ -1,15 +1,16 @@
-Rodada de 02/01/2027, 03:05:11
+Rodada de 02/01/2027, 04:05:28
 
-Coleta: 61 de 61 feeds responderam, 2151 itens.
+Coleta: 61 de 61 feeds responderam, 2193 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 2 manchetes de mercado em fonte confiável. Fora: 774 antigas, 1367 já vistas, 4 de fonte não confiável, 4 sem relação com negociação.
-  origem de Cristian Olivera: Clube não informado (nenhuma matéria diz)
+Filtro: 4 manchetes de mercado em fonte confiável. Fora: 766 antigas, 1409 já vistas, 6 de fonte não confiável, 8 sem relação com negociação.
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
-1 manchetes de mercado ficaram de fora por falta de dado:
-   (quem vende é o clube apontado como destino) Bolavip: "Grêmio encaminha venda de Cristian Olivera ao Nacional por US$ 1,5 milhão"
+3 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Flamengo mira "ano da escadinha" em 2027 e terá chance de alcançar feito raro nos pontos corridos"
+   (não identifiquei o jogador) Gazeta Esportiva: "Presidente do Flamengo anuncia parceria com o BRB"
+   (sem clube de destino) Gazeta Esportiva: "Berrío é anunciado como novo reforço do América-MG"
 
-Fontes fora da lista de confiáveis (ignoradas): m.dongqiudi.com (1), portalterradaluz.com.br (1), ofutebolero.com.br (1), esporte.ig.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): seucreditodigital.com.br (1), msn.com (1), jornalopiniao.net (1), metro1.com.br (1), record.pt (1), antenadosnofutebol.com.br (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
