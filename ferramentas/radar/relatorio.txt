@@ -1,16 +1,18 @@
-Rodada de 02/01/2027, 04:05:28
+Rodada de 02/01/2027, 05:05:32
 
-Coleta: 61 de 61 feeds responderam, 2193 itens.
+Coleta: 61 de 61 feeds responderam, 2211 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 4 manchetes de mercado em fonte confiável. Fora: 766 antigas, 1409 já vistas, 6 de fonte não confiável, 8 sem relação com negociação.
+Filtro: 7 manchetes de mercado em fonte confiável. Fora: 767 antigas, 1422 já vistas, 12 de fonte não confiável, 2 sem relação com negociação.
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
 
-3 manchetes de mercado ficaram de fora por falta de dado:
-   (não identifiquei o jogador) ge: "Flamengo mira "ano da escadinha" em 2027 e terá chance de alcançar feito raro nos pontos corridos"
+5 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) Goal: "Serie A em vez da Inglaterra! Empresário diz que Ancelotti convenceu Andre, reforço de € 13 milhões do Napoli, a recusar outras ofertas"
    (não identifiquei o jogador) Gazeta Esportiva: "Presidente do Flamengo anuncia parceria com o BRB"
    (sem clube de destino) Gazeta Esportiva: "Berrío é anunciado como novo reforço do América-MG"
+   (assunto de técnico, dirigente ou fora de campo) UmDois Esportes: "Técnico que foi campeão pelo Athletico é anunciado pelo São Paulo"
+   (não identifiquei o jogador) Estadão: "OAB manifesta apoio à proposta de Fachin contra ‘guerra de liminares’ no Supremo"
 
-Fontes fora da lista de confiáveis (ignoradas): seucreditodigital.com.br (1), msn.com (1), jornalopiniao.net (1), metro1.com.br (1), record.pt (1), antenadosnofutebol.com.br (1)
+Fontes fora da lista de confiáveis (ignoradas): m.dongqiudi.com (2), futebolinterior.com.br (1), cbnparaiba.com.br (1), noataque.com.br (1), galaticosonline.com (1), nossofla.com.br (1), atlaspublico.com.br (1), netfla.com.br (1), esporte.ig.com.br (1), vitorianews.com.br (1), tvprefeito.com (1)
 
 Resultado: 0 negociações novas, 0 atualizações, 0 retiradas, 0 aguardando.
