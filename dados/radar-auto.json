@@ -1,5 +1,5 @@
 {
- "now": 1798902315359,
+ "now": 1798905910308,
  "fontes": {
   "ge.globo.com": {
    "h": "ge.globo.com",
@@ -657,6 +657,15 @@
    "net": "Rádio",
    "c": "#15803d",
    "url": "https://www.radiocaxias.com.br/"
+  },
+  "francesnews.com.br": {
+   "h": "francesnews.com.br",
+   "n": "Francês News",
+   "w": 20,
+   "role": "Portal de notícias de Alagoas",
+   "net": "Portal",
+   "c": "#be123c",
+   "url": "https://francesnews.com.br/"
   }
  },
  "neg": [
@@ -1657,6 +1666,34 @@
      "st": 3,
      "t": "Vitinho é confirmado como reforço do Cruzeiro.",
      "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXBzb3ppemt3Y25Fb3htOGtXRndRQXZoVzJMNEpPMGlHR3c4dVIxOE1NUHMyM0RkRUNJb3FQRkVYWlowYVhZRnkzdlFzcGlRR0pTbHcxUk5BRTIyX05kb0ZNQXc4Q3VHZGtRT1JQQXozT3lEZlJ5UlM3ZE94SzB4UW1oMnQ3SFY2WHcxaVFvbGYxb05hdnhMdDNUOGlnU25CSENTdjlabEJGSUN4c1lsLXNXUUhBVjM5ZVR4YVc1UTEtOF9vYkp1MkFDYmRaMzdOSWl0WVlJRzdMV1hvSDhhM1F1dVpxdGZyQU5raA?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798904540000,
+     "st": 3,
+     "t": "Vitinho é confirmado como reforço do Cruzeiro.",
+     "u": "https://www.gazetaesportiva.com/times/cruzeiro/cruzeiro-oficializa-contratacao-vitinho-botafogo/"
+    },
+    {
+     "h": "jogada10.com.br",
+     "d": 1798871880000,
+     "st": 3,
+     "t": "Vitinho é confirmado como reforço do Cruzeiro.",
+     "u": "https://jogada10.com.br/cruzeiro-anuncia-contratacao-do-lateral-direito-vitinho-do-botafogo/"
+    },
+    {
+     "h": "uol.com.br",
+     "d": 1798901486000,
+     "st": 3,
+     "t": "Vitinho é confirmado como reforço do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1ZoOExNUF9YS2VVX01uMWZKWW5meXphN0tmZTNKMDhldHBCNjZ3bUd3bzdrS01NWThlQ3dXN1F0X1hQNG5mNzZfNi1BZkJ5d0t1aEU4bHVRTEU3bWZyLWdYd244V3RlRWRvUFpXYXJCWXpIU2d0Y1h0U29HZW1IUnp0dDVOVmlORnZBV204TmJQbjZwMVgtT0ZCRVJXRkVPYkFaYnBzV1hfNDZtbXdGN1lQYlBYc05tZ3prbFFZc0JUTWpkSXUxMw?oc=5"
+    },
+    {
+     "h": "metropoles.com",
+     "d": 1798902780000,
+     "st": 3,
+     "t": "Vitinho é confirmado como reforço do Cruzeiro.",
+     "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHo5czZ0WWVNdjBodFhNa0xEazVSSjhOWXJEOFJFYmc2aDItcmRvNGNpQ1RkVkJPRUR4Y3kxVmFMRHZHUlRQdTYxaEs4TVB3RGRQUXFqUDFHSjVCdzJMTERaVzUwZV84enV2V0k0WGd6ZlJNN1JqX1BJREttRy1XS1BnZnpJLUJydXo0N2ozNF9Qd1kwVWhBWVZNZ2FFZy10RElETGxfR0w?oc=5"
     }
    ]
   },
@@ -2628,13 +2665,6 @@
      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYkNpdUVjUG8tX09lNjZFY2p3OTdtTTlXSVhkYkExdmNRR2hUajRuUTM4SHU0NUtsWlMyZXcyeFMwNWFxUnRzVE44QUc0TWwtOHVzOW1SUm9ZZ1BDaW9ibUNUWGFnQW9zb0t0cEFuNENjeVFxX3RCMmlUdWVyZXhXcjROT0ZqcEZETVZIS3VDTFd1bG5kZEx3aw?oc=5"
     },
     {
-     "h": "band.com.br",
-     "d": 1797892390000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Patrick, do Novorizontino.",
-     "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUlCU181TFVHeTBvUXFrakdZdnZGXzhtLTA4MHFQaEhpSEpSaXRtbHpad2swalYzczVXRmgxM29fMlR6U2FnemktREVoRWJ6SndXNGhSOTlMc1ExTE1JM29PNVBBSDZjWDJGNk5aT1FVSXZNUloxdGloVGFRZ05aT2VIS0pGcmdSaGNRUGd1ZGdjUjRBRFAydHNodHFnUHRTV0JaZVpFbkdYU2J6?oc=5"
-    },
-    {
      "h": "itatiaia.com.br",
      "d": 1797892636000,
      "st": 2,
@@ -2675,6 +2705,13 @@
      "st": 3,
      "t": "Patrick é confirmado como reforço do São Paulo.",
      "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUVxNm5JcTc3Z3FMUnN6b25YU19mb2NpZlhOY3RORXY2c2poNVNXMl9USE5uYk10Qm5QX3RQQ3M5MkU3SHpib0ZOQ1ZMLUs2NUpPS1ZVTDg2Tlgwa3pFaWRhTkV1YldkUnc5Q0J0dzRTYUxSclEwUEFPekU0a1czcVNCdnNkckFzdld2eE5uRkNkODNPU0VYOWVHcVVBeE9BaDF3Z3VLWFhIdkI0eVE?oc=5"
+    },
+    {
+     "h": "gazetaesportiva.com",
+     "d": 1798903256000,
+     "st": 3,
+     "t": "Patrick é confirmado como reforço do São Paulo.",
+     "u": "https://www.gazetaesportiva.com/times/sao-paulo/sao-paulo-anuncia-patrick-e-encaminha-contratacao-de-kanu/"
     }
    ]
   },
@@ -5186,13 +5223,6 @@
    },
    "src": [
     {
-     "h": "lance.com.br",
-     "d": 1798113372000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
-     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGpDZlBidVJnY2tfRjdYNjBrM3VJXzVPaldHZlpBRG1KNkU4cVlfcDdRU1VJWE0ycFhNVWRpaDJTNjByelF5NHlDWVJiVFQ5NEdzN1laV0J5RzJRZFMwSHVvX3lQQktJMEJENXhoRTh4b05pX2RZNzdHb0hjelY3UHJ1VWM0TUwwOUJ1NXVRamdyOTA1UURvMVlORnFRdw?oc=5"
-    },
-    {
      "h": "gazetaesportiva.com",
      "d": 1798115485000,
      "st": 2,
@@ -5221,13 +5251,6 @@
      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzExUWlsdkJaY0dOSk9KR2d3dy1qT1ZGTHJuM0JGVFFuS0RsdkxNM1VPelllVllVRElLN3RRWWMxczdabExJTGNQNWJnOGxzWkUzaEVsVlpDT2tOZUhmM1J6Y2MzQnhGVFh4amFHSkVUa0hmVGlFQ3dpZWdhOHpsOWgtR2ZwZGlQQVBGaVVpRFFvUm1ncDA5RGVsbThFZw?oc=5"
     },
     {
-     "h": "r7.com",
-     "d": 1798099980000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
-     "u": "https://esportes.r7.com/lance/sao-paulo-encaminha-contratacao-de-kanu-zagueiro-do-bahia-24122026/"
-    },
-    {
      "h": "uol.com.br",
      "d": 1798353900000,
      "st": 2,
@@ -5243,17 +5266,31 @@
     },
     {
      "h": "ge.globo.com",
-     "d": 1798639735000,
-     "st": 2,
-     "t": "São Paulo encaminha o acerto com Kanu, do Bahia.",
-     "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/30/kanu-e-aprovado-em-exames-medicos-no-sao-paulo-e-vai-assinar-contrato-de-dois-anos.ghtml"
-    },
-    {
-     "h": "ge.globo.com",
      "d": 1798902188000,
      "st": 3,
      "t": "Kanu é confirmado como reforço do São Paulo.",
      "u": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2027/01/02/sao-paulo-anuncia-a-contratacao-do-zagueiro-kanu-do-bahia.ghtml"
+    },
+    {
+     "h": "terra.com.br",
+     "d": 1798903500000,
+     "st": 3,
+     "t": "Kanu é confirmado como reforço do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWVpiX1hQTXo1eWFxUXlPc1ZmbERfcldUb0w3SUROQjN3NDluZC16bWUydTZiWE1DS0RiVDVmNFBrYkc0Y05YdG9NYXVFWXgxSkRtVmhib1M0Nk5kY2IwRmZjalhzYmE1Y0VGZVpzZ2lta0t6VF9EMjctVEswczMtX3BDOU05dUplYjc2dm5yR1p4Z0o4Qm55M2lieDBrTmYzMFBzWTVTYjVaUnNNWUw4NjFrNFh4OWRhSjZNcEFYOHZqenpoWTA4QXFCT1U5akpFM3pSSQ?oc=5"
+    },
+    {
+     "h": "metropoles.com",
+     "d": 1798903740000,
+     "st": 3,
+     "t": "Kanu é confirmado como reforço do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2U4alU0NjkxcG5pWjczWHpmbVlqbXBwQ3hRaHFZX0JIR3BCeTFrOHZ6Z3hLVDJPYUx6b0NNT0xyMkxXTWoxaHZrMlp4UVh2aGN5MjRBU0NLUmo5bnUySHdNa3dYbW54QWNiZDhwQ2stV0U0QnpQLS1rZXBpVzFMX2pmMG5QT3k3MjN3RnM5bGd1MWJiVXo5T2o1N1Z4X243VmdZeFFR?oc=5"
+    },
+    {
+     "h": "cnnbrasil.com.br",
+     "d": 1798904998000,
+     "st": 3,
+     "t": "Kanu é confirmado como reforço do São Paulo.",
+     "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXNYcEY5bXF1YVhIN0pIOHR2aTd4V3ZJaUxMQkhrakdVOTBvMUZNNml6bEwzYVpGZTNsNVhicFNUWExZMTRKTDRhYWdTOE8zUjhWNGxic0JIb2lQSnQ3d0VlMlNweDZSMDFjQm9qdEo0T1o3X09nbllZY2ZVVy1XTjJIZzlhQ2lFT29QbUxhOVlMWVNSUUcwWDh3emRRVkdUUEhNd3JwT0diSnRMYzd0R2I5bFI?oc=5"
     }
    ]
   },
@@ -6906,6 +6943,13 @@
      "st": 1,
      "t": "Coritiba fez proposta por Igor Rabello, do Fluminense.",
      "u": "https://www.umdoisesportes.com.br/coritiba/coritiba-proposta-recusada-reserva-fluminense-ex-alvo-athletico/"
+    },
+    {
+     "h": "placar.com.br",
+     "d": 1798862760000,
+     "st": 1,
+     "t": "Coritiba negocia a contratação de Igor Rabello, do Fluminense.",
+     "u": "https://placar.com.br/brasileirao/coritiba-tenta-negociacao-com-zagueiro-do-fluminense-mas-recebe-negativa/"
     }
    ]
   },
@@ -7283,6 +7327,86 @@
      "st": 2,
      "t": "Internacional encaminha o acerto com Gustavo Cazonatti, do Mirassol.",
      "u": "https://br.bolavip.com/internacional/gustavo-cazonatti-mirassol-internacional"
+    }
+   ]
+  },
+  {
+   "id": "eud>sao",
+   "k": "eud",
+   "to": "sao",
+   "novo": {
+    "p": "Vitor Eudes",
+    "pos": "Goleiro",
+    "fr": "flu",
+    "to": "sao"
+   },
+   "src": [
+    {
+     "h": "ge.globo.com",
+     "d": 1798904394000,
+     "st": 2,
+     "t": "São Paulo encaminha o acerto com Vitor Eudes, do Fluminense.",
+     "u": "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-encaminha-a-transferencia-de-vitor-eudes-para-o-sao-paulo.ghtml"
+    }
+   ]
+  },
+  {
+   "id": "luc>flu",
+   "k": "luc",
+   "to": "flu",
+   "novo": {
+    "p": "Lucas Perri",
+    "pos": "Goleiro",
+    "fr": "Clube não informado",
+    "to": "flu"
+   },
+   "src": [
+    {
+     "h": "terra.com.br",
+     "d": 1798874220000,
+     "st": 0,
+     "t": "Fluminense tem interesse em Lucas Perri.",
+     "u": "https://www.terra.com.br/esportes/fluminense/fluminense-estaria-interessado-no-goleiro-lucas-perri-ex-botafogo,38d04ba2230930c9eefa018c27ff08bcx8yrjjd7.html"
+    }
+   ]
+  },
+  {
+   "id": "cco>Depois",
+   "k": "cco",
+   "to": "Depois",
+   "novo": {
+    "p": "Carlos Coronel",
+    "pos": "Goleiro",
+    "fr": "sao",
+    "to": "Depois"
+   },
+   "src": [
+    {
+     "h": "estadao.com.br",
+     "d": 1798874640000,
+     "st": 3,
+     "t": "Carlos Coronel é confirmado como reforço do Depois.",
+     "u": "https://www.estadao.com.br/esportes/futebol/sao-paulo-encaminha-rescisao-com-goleiro-e-confirma-contratacao-de-zagueiro-npres/"
+    }
+   ]
+  },
+  {
+   "id": "hug>for",
+   "k": "hug",
+   "to": "for",
+   "novo": {
+    "p": "Hugo",
+    "pos": "Lateral-esquerdo",
+    "fr": "cor",
+    "to": "for"
+   },
+   "src": [
+    {
+     "h": "francesnews.com.br",
+     "d": 1798905600000,
+     "st": 2,
+     "t": "Fortaleza encaminha o acerto com Hugo, do Corinthians.",
+     "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPem9Vb1RZM3pwcUhmN05CalhFanQ2dXBybnk0V0dQOHhmSm5UUWRTaS1weFREekdFaFc4a24zZ2tZbTJxTl9TTDJ5N2VfeVlPZVQ3NW0yOXpJT0lSS2RLOXZULUYyYVBOdU5ic05UR01ORmNFcC04RzBPalFLQnozSTF4NGdxdmMyWm8yV2I4UkhVRk5CUmU1aHYteFNxZw?oc=5"
     }
    ]
   }
@@ -8028,6 +8152,26 @@
    "Reprodução",
    "Lance!",
    "https://www.lance.com.br/mais-esportes/gustavinho-preve-jogo-duro-com-vasco-nao-lamenta-calendario.html"
+  ],
+  "eud": [
+   "Reprodução",
+   "ge",
+   "https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-encaminha-a-transferencia-de-vitor-eudes-para-o-sao-paulo.ghtml"
+  ],
+  "luc": [
+   "Reprodução",
+   "Bolavip",
+   "https://br.bolavip.com/fluminense/fluminense-monitora-goleiro-lucas-perri-ex-botafogo"
+  ],
+  "cco": [
+   "Reprodução",
+   "UOL",
+   "https://www.uol.com.br/esporte/colunas/gabriel-sa/2027/01/01/sao-paulo-avanca-por-rescisao-contratual-de-carlos-coronel.htm"
+  ],
+  "hug": [
+   "Reprodução",
+   "Estadão",
+   "https://www.estadao.com.br/em-alta/esportes/futebol/hugo-souza-alerta-arbitro-de-rosario-central-x-corinthians-ativa-protocolo-antirracismo-npres/"
   ]
  },
  "cots": {
@@ -8339,6 +8483,9 @@
   "dio>Marcelo Teixeira": "2027-01-01",
   "peh>Paysandu (Série C)": "2027-01-02",
   "kik>gre": "2027-01-02",
-  "caz>Internacional (Série B)": "2027-01-02"
+  "caz>Internacional (Série B)": "2027-01-02",
+  "eud>sao": "2027-01-02",
+  "cco>Depois": "2027-01-02",
+  "hug>for": "2027-01-02"
  }
 }

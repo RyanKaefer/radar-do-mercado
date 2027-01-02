@@ -1,36 +1,49 @@
-Rodada de 02/01/2027, 12:05:15
+Rodada de 02/01/2027, 13:05:10
 
-Coleta: 61 de 61 feeds responderam, 2244 itens.
+Coleta: 61 de 61 feeds responderam, 2261 itens.
 · X: sem chave da API oficial configurada; rodada só com portais.
-Filtro: 30 manchetes de mercado em fonte confiável. Fora: 771 antigas, 1355 já vistas, 50 de fonte não confiável, 11 sem relação com negociação.
-+ ATUALIZA  Vitinho → Cruzeiro [assinado] ge: "Cruzeiro anuncia a contratação de Vitinho, do Botafogo"
-+ ATUALIZA  Kanu → São Paulo [assinado] ge: "São Paulo anuncia a contratação do zagueiro Kanu, do Bahia"
-+ ATUALIZA  Artur → Bahia [negociação] Placar: "Bahia avança em negociação por Artur, do Botafogo, para reforçar ataque"
-+ ATUALIZA  Vitinho → Cruzeiro [assinado] Rádio Itatiaia: "Presente de aniversário: Cruzeiro anuncia contratação do lateral Vitinho, ex-Botafogo"
-+ ATUALIZA  Vitinho → Cruzeiro [assinado] Terra: "Cruzeiro anuncia contratação do lateral-direito Vitinho, do Botafogo"
-  Gustavo Cazonatti: Mirassol → Internacional: só br.bolavip.com noticiou; entra com nota baixa até outra fonte confirmar.
-  foto de Gustavo Cazonatti: foto em campo, legenda cita o jogador, https://br.bolavip.com/internacional/gustavo-cazonatti-mirassol-internacional
-★ NOVA      Gustavo Cazonatti: Mirassol → Internacional [acerto] 1 fonte: "Internacional confirma contratação de Gustavo Cazonatti, do Mirassol"
+Filtro: 37 manchetes de mercado em fonte confiável. Fora: 773 antigas, 1325 já vistas, 64 de fonte não confiável, 16 sem relação com negociação.
++ ATUALIZA  Patrick → São Paulo [assinado] Gazeta Esportiva: "São Paulo anuncia as contratações dos zagueiros Patrick e Kanu"
++ ATUALIZA  Vitinho → Cruzeiro [assinado] Gazeta Esportiva: "Cruzeiro oficializa contratação de Vitinho, ex-Botafogo, até 2030"
++ ATUALIZA  Igor Rabello → Coritiba [negociação] Placar: "Coritiba tenta negociação com zagueiro do Fluminense, mas recebe negativa"
+  estágio baixou para 2: o texto diz que falta o anúncio ou a assinatura. "São Paulo oficializa contratação do zagueiro Kanu"
++ ATUALIZA  Vitinho → Cruzeiro [assinado] Jogada10: "Cruzeiro anuncia contratação do lateral-direito Vitinho, do Botafogo"
+  origem de Lucas Perri: Clube não informado (nenhuma matéria diz)
++ ATUALIZA  Vitinho → Cruzeiro [assinado] UOL: "Cruzeiro anuncia contratação de Vitinho, do Botafogo, até junho de 2030"
++ ATUALIZA  Vitinho → Cruzeiro [assinado] Metrópoles: "Cruzeiro anuncia a contratação do lateral-direito Vitinho, do Botafogo"
++ ATUALIZA  Kanu → São Paulo [assinado] Terra: "São Paulo anuncia a contratação do zagueiro Kanu"
++ ATUALIZA  Kanu → São Paulo [assinado] Metrópoles: "São Paulo confirma a contratação de Kanu; Bahia se despede do atleta"
++ ATUALIZA  Kanu → São Paulo [assinado] CNN Brasil: "São Paulo anuncia a contratação do zagueiro Kanu, ex-Bahia"
+  origem de Hugo: Corinthians (Francês News)
+  foto de Vitor Eudes: foto em campo, legenda cita o jogador, https://ge.globo.com/futebol/times/fluminense/noticia/2027/01/02/fluminense-encaminha-a-transferencia-de-vitor-eudes-para-o-sao-paulo.ghtml
+★ NOVA      Vitor Eudes: Fluminense → São Paulo [acerto] 1 fonte: "Fluminense encaminha a transferência de Vitor Eudes para o São Paulo"
+  foto de Lucas Perri: foto em campo, legenda cita o jogador, https://br.bolavip.com/fluminense/fluminense-monitora-goleiro-lucas-perri-ex-botafogo
+★ NOVA      Lucas Perri: Clube não informado → Fluminense [sondagem] 1 fonte: "Fluminense estaria interessado no goleiro Lucas Perri, ex-Botafogo"
+  foto de Carlos Coronel: foto em campo, matéria sobre o jogador (sem legenda), https://www.uol.com.br/esporte/colunas/gabriel-sa/2027/01/01/sao-paulo-avanca-por-rescisao-contratual-de-carlos-coronel.htm
+★ NOVA      Carlos Coronel: São Paulo → Depois [assinado] 1 fonte: "São Paulo encaminha rescisão com goleiro e confirma contratação de zagueiro"
+  Hugo: Corinthians → Fortaleza: só francesnews.com.br noticiou; entra com nota baixa até outra fonte confirmar.
+  foto de Hugo: foto em campo, matéria sobre o jogador (sem legenda), https://www.estadao.com.br/em-alta/esportes/futebol/hugo-souza-alerta-arbitro-de-rosario-central-x-corinthians-ativa-protocolo-antirracismo-npres/
+★ NOVA      Hugo: Corinthians → Fortaleza [acerto] 1 fonte: "Fortaleza encaminha contratação do alagoano Hugo"
 · Soteldo segue sem foto; procuro de novo na próxima rodada.
 · Santiago segue sem foto; procuro de novo na próxima rodada.
-+ FOTO      Gustavinho: foto em campo, legenda cita o jogador, https://www.lance.com.br/mais-esportes/gustavinho-preve-jogo-duro-com-vasco-nao-lamenta-calendario.html
 
-14 manchetes de mercado ficaram de fora por falta de dado:
-   (assunto de técnico, dirigente ou fora de campo) ESPN: "São Paulo anuncia contratação de Rafael Guanaes, ex-Mirassol, como treinador"
+15 manchetes de mercado ficaram de fora por falta de dado:
+   (não identifiquei o jogador) ge: "Fluminense mira quebrar jejum de 38 anos na Copinha em primeiro torneio nacional de Fred"
    (não identifiquei o jogador) Mais Goiás: "Vila Nova acerta contratação de atacante ex-Joinville e chega a 11 reforços anunciados"
-   (assunto de técnico, dirigente ou fora de campo) bahia.ba: "Jogador revelado na base do Bahia é anunciado por clube europeu"
+   (não confirmei na matéria que é jogador) Gazeta Esportiva: "Grêmio: Herrmann anuncia oficialmente a contratação de Felipão"
    (não identifiquei o jogador) Bolavip: "Hugo Farias mal saiu do Corinthians e já vai assinar com novo clube"
    (não identifiquei o jogador) UOL: "São Paulo anuncia zagueiro campeão da Série B pelo Novorizontino"
    (não identifiquei o jogador) Mais Goiás: "Atacante ex-Joinville é o 11° reforço do Vila Nova anunciado para a temporada 2027"
    (não identifiquei o jogador) Lance!: "São Paulo anuncia contratação de reforço para a zaga"
-   (não identifiquei o jogador) Lance!: "Corinthians avalia futuro de três nomes do elenco antes do Paulistão"
    (não identifiquei o jogador) Rádio Caxias: "Juventude encaminha acerto com atacante ex-Sport"
-   (sem clube de destino) Lance!: "Palmeiras afasta propostas por Benedetti, que terá protagonismo no Paulistão"
    (não identifiquei o jogador) NSC Total: "Com investimento de R$ 16 milhões, Cruzeiro vence concorrência do Atlético-MG e anuncia a contratação de campeão da Libertadores"
    (sem clube de destino) Lance!: "Botafogo anuncia rescisão com Cristian Medina"
    (não identifiquei o jogador) Bolavip: "Internacional fecha com meio-campista de 30 anos que estava no Mirassol"
    (sem clube de destino) ge: "Flamengo-PI anuncia a contratação do volante Erick Pitbull, ex-Santa Cruz, para 2027"
+   (sem clube de destino) ge: "Avaí anuncia a contratação do atacante Nicolas: "o arqueiro está na Ilha""
+   (não identifiquei o jogador) Placar: "Cruzeiro anuncia contratação de lateral do Botafogo até 2030"
+   (sem clube de destino) NSC Total: "Ex-Paysandu e Goiás, atacante Nicolas é anunciado por time da Série C aos 37 anos"
 
-Fontes fora da lista de confiáveis (ignoradas): ogol.com.br (4), antenadosnofutebol.com.br (4), esporte.ig.com.br (3), m.dongqiudi.com (3), msn.com (2), bnews.com.br (2), abcdjornal.com.br (2), centraldatoca.com.br (2), galaticosonline.com (1), noataque.com.br (1), maisminas.com.br (1), dgabc.com.br (1), soutigrao.com (1), rede98.com.br (1), ojogo.pt (1), saibamais.jor.br (1), alagoas24horas.com.br (1), deusmedibre.com.br (1), vitorianews.com.br (1), rtiesporte.com.br (1), supervasco.com (1), vgnoticias.com.br (1), gazetaderiopreto.com.br (1), aratuon.com.br (1), tufutbolero.com (1)
+Fontes fora da lista de confiáveis (ignoradas): esporte.ig.com.br (4), ogol.com.br (3), m.dongqiudi.com (3), diariodegoias.com.br (2), saopaulofc.net (2), centraldatoca.com.br (2), jornalopiniao.net (2), spacemoney.com.br (2), instagram.com (2), tribunadejundiai.com.br (2), tufutbolero.com (2), vitorianews.com.br (2), supervasco.com (1), spfc.net (1), dgabc.com.br (1), osaogoncalo.com.br (1), msn.com (1), portaldogremista.com.br (1), arqtricolor.com (1), abola.pt (1), antenadosnofutebol.com.br (1), zerozero.pt (1), mancheteesportiva.com.br (1), saopaulodigital.com.br (1), tvi.iol.pt (1)
 
-Resultado: 1 negociações novas, 5 atualizações, 0 retiradas, 0 aguardando.
+Resultado: 4 negociações novas, 9 atualizações, 0 retiradas, 0 aguardando.
